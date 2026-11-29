@@ -1,11 +1,12 @@
 name: Deploy Employee Site (GitHub Pages)
 
-# 임직원 페이지(GitHub Pages) 배포. 관리자 페이지(admin.html)는 여기서 빼고,
-# 이메일 인증이 걸린 별도 주소(Cloudflare Pages)에서만 열리게 합니다.
+# GitHub Pages 배포. 관리자 페이지(admin.html)도 함께 배포합니다. (공통 비밀번호로 보호)
+# 저장소 Settings ▸ Pages ▸ Source 가 'GitHub Actions' 일 때만 배포되고,
+# 'Deploy from a branch' 로 두었다면 아래 deploy 작업은 실패해도 무시됩니다(사이트에는 영향 없음).
 on:
   push:
     branches: [main]
-  # 자동 수집 커밋은 [skip ci] 라 push 로는 배포가 안 되므로, 수집/아카이브 작업이 끝나면 배포
+  # 수집/아카이브 커밋은 [skip ci] 라 push 로는 배포가 안 되므로, 해당 작업이 끝나면 배포
   workflow_run:
     workflows: ['Daily News Scrape', 'Archive Published News']
     types: [completed]
@@ -23,6 +24,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    continue-on-error: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -31,12 +33,10 @@ jobs:
         with:
           ref: main
 
-      - name: Build site (관리자·내부 파일 제외)
+      - name: Build site
         run: |
           mkdir -p _site
-          rsync -a ./ _site/ \
-            --exclude '.git' --exclude '.github' --exclude '_site' \
-            --exclude 'admin.html' --exclude 'SETUP.md' --exclude 'scrape_naver.py'
+          rsync -a ./ _site/ --exclude '.git' --exclude '.github' --exclude '_site'
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5

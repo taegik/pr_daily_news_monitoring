@@ -745,7 +745,7 @@
       var days = S.stats && S.stats.days || {};
       var dates = Object.keys(days).filter(function (d) { return days[d][S.aff]; }).sort().slice(-14);
       if (dates.length < 2) {
-        $('trendBody').innerHTML = '<div class="state" style="padding:40px 10px;">수집 통계가 2일 이상 쌓이면 추이가 표시됩니다.<br>(평일 자동 수집 기준)</div>';
+        $('trendBody').innerHTML = '<div class="state" style="padding:40px 10px;">수집 통계가 2일 이상 쌓이면 추이가 표시됩니다.<br>(수집한 날 기준)</div>';
         return;
       }
       var max = Math.max.apply(null, dates.map(function (d) { return days[d][S.aff].total; })) || 1;

@@ -182,18 +182,18 @@
       <!-- 수집 -->
       <section class="panel" id="p-collect" hidden>
         <div class="box">
-          <h3>🤖 자동 수집 · 매일 오전 6시 30분</h3>
+          <h3>🔎 수집 안내 · 직접 실행</h3>
           <div class="rules">
-            <div><b>상상인 · 엠아이텍 · 시너지이노베이션 · 메디카코리아</b><br>영업일마다 <b>직전 영업일 00:00 ~ 당일 06:30</b> 기사 (예: 화 → 월~화 6시 30분 / 월 → 금~월 6시 30분)</div>
-            <div><b>뉴로바이오젠 · 사회공헌 (위클리)</b><br>매주 <b>금요일에만</b>, 지난주 금요일 00:00 ~ 금요일 06:30 기사</div>
-            <div><b>쉬는 날</b><br>주말·공휴일(대체공휴일 포함)·회사 휴무일은 건너뛰고, 다음 영업일에 쉬는 기간까지 함께 모읍니다.</div>
+            <div><b>수집 방식</b><br>자동 수집은 사용하지 않습니다. 메인 관리자가 아래 <b>[수집 실행]</b>에서 직접 실행합니다.</div>
+            <div><b>기간을 비워 두면(기본)</b><br>매일 발행 4곳은 <b>직전 영업일 00:00 ~ 지금</b>, 위클리 2곳(뉴로바이오젠·사회공헌)은 <b>최근 7일</b> 기사를 모읍니다.</div>
+            <div><b>쉬는 날</b><br>주말·공휴일(대체공휴일 포함)·회사 휴무일은 영업일 계산에서 빠집니다. (예: 월요일 수집 → 금요일 00:00부터)</div>
             <div><b>중복</b><br>이미 발행한 기사는 후보에서 자동 제외됩니다.</div>
           </div>
           <div class="status ok" id="autoStatus" style="margin-top:10px;"></div>
         </div>
         <div class="box">
-          <h3>🔍 추가 수집 <small style="color:var(--muted);font-weight:700;">메인 관리자 전용</small></h3>
-          <p class="hint">네이버 검색 한도를 아끼기 위해 수동 수집은 잠겨 있습니다. 누락 기사를 다시 모으거나 기간을 바꿔 수집해야 할 때만 비밀번호를 입력해 사용하세요.</p>
+          <h3>🔍 수집 실행 <small style="color:var(--muted);font-weight:700;">메인 관리자 전용</small></h3>
+          <p class="hint">네이버 검색 한도를 아끼기 위해 수집은 메인 관리자만 실행할 수 있게 잠겨 있습니다. 발행 전에 비밀번호를 입력하고 수집을 시작하세요.</p>
           <div id="runLock">
             <div class="row nowrap"><input class="input grow" type="password" id="mainPw" placeholder="메인 관리자 비밀번호" autocomplete="off"><button class="btn btn-primary" id="btnMainUnlock">🔓 해제</button></div>
           </div>
@@ -215,7 +215,7 @@
             <div class="field"><label>종료일</label><input class="input" type="date" id="dEnd"></div>
           </div>
           <div class="pills" style="margin-bottom:8px;">
-            <button class="chip" data-preset="auto">자동(권장)</button>
+            <button class="chip" data-preset="auto">기본(권장)</button>
             <button class="chip" data-preset="yd">전일~오늘</button>
             <button class="chip" data-preset="we">주말 포함(금~월)</button>
             <button class="chip" data-preset="d3">최근 3일</button>
@@ -229,7 +229,7 @@
         </div>
         <div class="box" id="holBox" hidden>
           <h3>📅 회사 휴무일 설정</h3>
-          <p class="hint">대한민국 공휴일(대체공휴일 포함)은 자동으로 반영됩니다. 회사만 쉬는 날은 [추가], 공휴일이지만 근무하는 날은 [근무일로 지정]에 한 줄에 하나씩 <b>YYYY-MM-DD</b> 형식으로 적고 저장하세요. 이 날들은 자동 수집에서 쉬는 날(또는 근무일)로 계산됩니다.</p>
+          <p class="hint">대한민국 공휴일(대체공휴일 포함)은 자동으로 반영됩니다. 회사만 쉬는 날은 [추가], 공휴일이지만 근무하는 날은 [근무일로 지정]에 한 줄에 하나씩 <b>YYYY-MM-DD</b> 형식으로 적고 저장하세요. 이 날들은 수집 기간을 계산할 때 쉬는 날(또는 근무일)로 처리됩니다.</p>
           <div class="grid2">
             <div class="field"><label>회사 휴무일 추가</label><textarea class="textarea" id="holAdd" rows="4" placeholder="2026-12-31"></textarea></div>
             <div class="field"><label>근무일로 지정</label><textarea class="textarea" id="holRemove" rows="4" placeholder="2026-07-17"></textarea></div>
@@ -527,7 +527,7 @@
     }
     async function putJson(path, obj, message) { return (await updateJson(path, function () { return obj; }, message)).res; }
 
-    /* ═════════ 자동 수집 현황 · 메인 관리자 잠금 · 휴무일 ═════════ */
+    /* ═════════ 수집 현황 · 메인 관리자 잠금 · 휴무일 ═════════ */
     function mainOk() { try { return sessionStorage.getItem('pr_main_ok') === '1'; } catch (e) { return false; } }
     function renderAutoInfo() {
       var d = A.pool && A.pool.diagnostics, u = (A.pool && A.pool.usage) || {}, el = $('autoStatus'), today = P.todayIso(), ym = today.slice(0, 7);
@@ -1059,7 +1059,7 @@
     }
     function renderRangeHint() {
       var s = $('dStart').value, e = $('dEnd').value, h = $('rangeHint'), t = runTargets();
-      if (!s && !e) { h.textContent = '기간을 비워 두면(자동) 매일 발행 대상은 직전 영업일 00:00 ~ 지금(주말·휴일은 건너뜀), 주간 발행 대상(뉴로바이오젠·사회공헌)은 최근 7일을 수집합니다.'; return; }
+      if (!s && !e) { h.textContent = '기간을 비워 두면(기본) 매일 발행 대상은 직전 영업일 00:00 ~ 지금(주말·휴일은 건너뜀), 주간 발행 대상(뉴로바이오젠·사회공헌)은 최근 7일을 수집합니다.'; return; }
       var msg = '선택한 기간(' + P.toDot(s || '?') + ' ~ ' + P.toDot(e || '?') + ')이 선택한 모든 대상에 똑같이 적용됩니다.';
       if (t.some(function (k) { return P.isWeekly(k); }) && s && e && P.parseIso(e) - P.parseIso(s) < 6 * 864e5) msg += ' 주간 발행 대상은 7일 이상 권장합니다.';
       h.textContent = msg;
@@ -1112,7 +1112,7 @@
       var g = gh(); if (!g.token) { P.toast('🔑 먼저 [설정]에서 GitHub 토큰을 등록해주세요.'); setTab('set'); return; }
       var s = $('dStart').value, e = $('dEnd').value, targets = orderKeys(runTargets());
       if (!targets.length) { P.toast('⚠️ 수집 대상을 하나 이상 선택해주세요.'); return; }
-      if ((s && !e) || (!s && e)) { P.toast('⚠️ 시작일과 종료일을 둘 다 선택하거나, 둘 다 비워 [자동]으로 수집하세요.'); return; }
+      if ((s && !e) || (!s && e)) { P.toast('⚠️ 시작일과 종료일을 둘 다 선택하거나, 둘 다 비워 [기본]으로 수집하세요.'); return; }
       if (s && e && s > e) { P.toast('⚠️ 시작일이 종료일보다 늦을 수 없습니다.'); return; }
       var names = targets.map(function (k) { return P.AFFILIATES[k].name; }).join(', ');
       var btn = $('btnRun'), st = $('runStatus'); btn.disabled = true;

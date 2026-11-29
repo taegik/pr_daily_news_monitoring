@@ -19,19 +19,21 @@
 - 화면에 나오는 `ADMIN_PW_HASH: '…'` 값을 `assets/common.js` 에 붙여넣어 커밋하면 다른 기기에서도 같은 비밀번호로 접속됩니다.
 - GitHub 토큰: **Fine-grained 토큰**을 이 저장소 한 곳에만, 권한 *Contents: Read and write* + *Actions: Read and write* 로 발급해 [설정] 탭에 등록
 
-## 4. 자동 일정 (매일 오전 6시 30분, 한국시간)
-GitHub가 매일 06:30경 자동으로 실행하고, 프로그램이 오늘 수집할지 판단합니다.
+## 4. 수집 방법 (직접 실행)
+자동(예약) 수집은 사용하지 않습니다. 매일 메인 관리자가 직접 실행합니다.
 
-| 대상 | 수집하는 날 | 수집 기간 |
-|---|---|---|
-| 상상인 · 엠아이텍 · 시너지이노베이션 · 메디카코리아 | 영업일(월~금, 공휴일 제외) | 직전 영업일 00:00 ~ 당일 06:30 |
-| 뉴로바이오젠 · 사회공헌 (위클리) | 그 주 마지막 영업일(보통 금요일) | 지난주 같은 요일 00:00 ~ 당일 06:30 |
+1. 관리자 ▸ [수집] 탭 ▸ **메인 관리자 비밀번호** 입력 ▸ 수집 대상 선택 ▸ [수집 시작]
+2. 또는 GitHub ▸ Actions ▸ *Daily News Scrape* ▸ Run workflow
 
-- 예) 화요일: 월 00:00~화 06:30 / 월요일: 금 00:00~월 06:30 / 연휴 다음 날: 연휴 직전 영업일 00:00부터
-- 주말·공휴일(대체공휴일 포함)·회사 휴무일은 건너뜁니다. 회사 휴무일은 관리자 ▸ 수집 탭(비밀번호 해제 후) 또는 `holidays.json` 에서 추가합니다.
+| 대상 | 기간을 비워 둘 때(기본) |
+|---|---|
+| 상상인 · 엠아이텍 · 시너지이노베이션 · 메디카코리아 | 직전 영업일 00:00 ~ 지금 |
+| 뉴로바이오젠 · 사회공헌 (위클리) | 최근 7일 |
+
+- 월요일 수집은 금요일 00:00부터, 연휴 다음 날은 연휴 직전 영업일 00:00부터 모읍니다. 기간을 직접 지정할 수도 있습니다.
+- 공휴일(대체공휴일 포함)은 자동 반영되고, 회사 휴무일은 관리자 ▸ 수집 탭(비밀번호 해제 후) 또는 `holidays.json` 에서 추가합니다.
 - 이미 발행한 기사는 후보에서 자동 제외됩니다.
-- 수동 수집은 관리자 ▸ 수집 탭에서 **메인 관리자 비밀번호**를 입력해야 실행됩니다. (네이버 검색 한도 보호)
-GitHub 스케줄은 혼잡 시 수 분~수십 분 늦을 수 있습니다. 수집 종료 시각은 항상 당일 06:30로 고정이라 늦어져도 기간은 변하지 않습니다.
+- 수집 실행은 메인 관리자 비밀번호가 있어야 열립니다. (네이버 검색 한도 보호)
 
 ## 5. 데이터 구조
 - `holidays.json` : 회사 휴무일 추가 / 근무일 지정
@@ -41,20 +43,9 @@ GitHub 스케줄은 혼잡 시 수 분~수십 분 늦을 수 있습니다. 수�
 - `archive/` : 날짜별 발행 기록(최근 90일), `index.json`(날짜 목록) · `search.json`(검색용) · `stats.json`(추이 통계)
 - 색상 변경: `assets/common.css` 상단의 `--brand` 등 변수만 수정
 
-## 6. 관리자 페이지 주소 분리 (담당자만 접속)
-임직원 페이지(GitHub Pages)에서는 관리자 페이지와 링크가 빠집니다. 관리자 페이지는 회사 이메일 인증을 거쳐야 열리는 별도 주소에서만 씁니다.
-
-1. **GitHub Pages 배포 방식 변경**: 저장소 ▸ Settings ▸ Pages ▸ *Build and deployment* ▸ Source 를 **GitHub Actions** 로 변경
-   (이후 `.github/workflows/pages.yml` 이 관리자 파일을 뺀 채로 임직원 페이지를 배포합니다. 기존 주소의 `/admin.html` 은 404가 됩니다.)
-2. **Cloudflare Pages 연결** (dash.cloudflare.com, 무료 가입)
-   - Workers & Pages ▸ Create ▸ Pages ▸ *Connect to Git* ▸ 이 저장소 선택
-   - Framework preset: None / Build command: 비움 / Build output directory: `/`
-   - 배포가 끝나면 `https://<프로젝트이름>.pages.dev/admin.html` 이 새 관리자 주소입니다.
-3. **이메일 인증 걸기** (Cloudflare Zero Trust, 50명까지 무료)
-   - Zero Trust ▸ Access ▸ Applications ▸ Add ▸ *Self-hosted*
-   - Domain: `<프로젝트이름>.pages.dev` 와 `*.<프로젝트이름>.pages.dev` (미리보기 주소) 두 개 추가
-   - Policy: Action *Allow*, Include ▸ *Emails* 에 PR팀 담당자 이메일 입력
-   - Settings ▸ Authentication 에서 *One-time PIN* (이메일로 받는 6자리 코드) 사용
-4. 담당자에게 새 주소를 공유합니다. 새 주소에서는 [설정] 탭에서 GitHub 토큰을 한 번 다시 등록해야 합니다.
-
-기존 관리자 비밀번호 화면은 이메일 인증 뒤의 2차 잠금으로 그대로 남습니다.
+## 6. 관리자 페이지 접속
+- 주소: `https://taegik.github.io/pr_daily_news_monitoring/admin.html` (임직원 페이지에는 링크가 없습니다. 담당자만 주소를 알고 접속합니다.)
+- 접속 방법: PR팀 공통 비밀번호만 입력합니다. (3번 항목의 `ADMIN_PW_HASH`)
+- 저장소 Settings ▸ Pages ▸ Source 는 **Deploy from a branch (main / root)** 또는 **GitHub Actions** 어느 쪽이든 동작합니다.
+  (Actions 로 바꿨다면 `.github/workflows/pages.yml` 이 사이트 전체를 배포합니다.)
+- 이전에 안내했던 Cloudflare 이메일 인증 방식은 사용하지 않습니다. 이미 연결해 두었다면 Cloudflare Pages 프로젝트는 지워도 됩니다.

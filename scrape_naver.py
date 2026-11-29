@@ -39,7 +39,7 @@ AFFILIATE_ORDER = ['sangsangin', 'mitech', 'synergy', 'medica', 'neurobiogen', '
 WEEKLY_AFFILIATES = {'neurobiogen', 'csr'}
 
 DAILY_AFFILIATES = ['sangsangin', 'mitech', 'synergy', 'medica']   # 매 영업일 발행
-CUTOFF_HOUR = 6            # 자동 수집의 종료 시각: 당일 오전 6시 30분 (이후 기사는 다음 수집에 포함)
+CUTOFF_HOUR = 6            # 예약(자동) 실행 시의 종료 시각. 현재는 예약 실행을 쓰지 않아 수동 실행에는 영향이 없습니다.
 CUTOFF_MINUTE = 30
 HOLIDAY_FILE = 'holidays.json'   # {"add": ["YYYY-MM-DD"...], "remove": [...]} 회사 휴무일 추가/공휴일이지만 근무하는 날 제외
 # 'holidays' 패키지를 설치하지 못했을 때를 위한 비상용 목록 (2026~2027)
