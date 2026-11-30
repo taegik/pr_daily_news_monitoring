@@ -5239,8 +5239,28 @@
     "mitech": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 302,
+      "count": 303,
       "articles": [
+        {
+          "id": 1796080856576,
+          "category": "ind",
+          "press": "청년의사",
+          "title": "“심방세동 치료 패러다임 바꾸는 PFA…시술 기회 넓어져”",
+          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045014",
+          "pubDateISO": "2026-11-30T10:54:01+09:00",
+          "time": "2026.11.30 10:54",
+          "pubTs": 1796003641.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045014",
+          "addedTs": 1796080856.576637,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "펄스장 절제술(Pulsed Field Ablation, PFA)의 등장이 심방세동 치료 패러다임을 바꾸고 있다. 기존 절제술보다 짧은 시술 시간과 주변 조직 손상 위험 감소를 바탕으로 시술 대상 환자가 확대되는 것은 물론, 의료진이 절제술을 권고하는 시점도 앞당겨지고 있다.",
+          "image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202611/3045014_3049068_518_v150.jpg"
+        },
         {
           "id": 1796080775094,
           "category": "ind",
@@ -25341,15 +25361,15 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:19:35 KST",
+    "runAt": "2026-12-01 08:20:56 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://www.inews365.com/news/article.html?no=945944",
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045014",
         "ok": true,
-        "title": "[충북일보] 의료 AI·로봇수술이 여는 미래 의학",
+        "title": "“심방세동 치료 패러다임 바꾸는 PFA…시술 기회 넓어져”",
         "error": "",
-        "press": "충북일보"
+        "press": "청년의사"
       }
     ]
   }
