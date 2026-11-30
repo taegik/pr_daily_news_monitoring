@@ -45,5 +45,9 @@ jobs:
         with:
           path: _site
 
+      # 업로드 직후 바로 배포하면 GitHub 가 파일을 아직 못 찾아 실패하는 경우가 있어 잠시 기다립니다.
+      - name: Wait for artifact
+        run: sleep 20
+
       - id: deployment
         uses: actions/deploy-pages@v4
