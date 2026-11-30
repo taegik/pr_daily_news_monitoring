@@ -5239,8 +5239,28 @@
     "mitech": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 300,
+      "count": 301,
       "articles": [
+        {
+          "id": 1796080433497,
+          "category": "comp",
+          "press": "아시아경제",
+          "title": "넥스트바이오메디컬, 메드트로닉 출신 드루 로건과 전략 자문 계약",
+          "url": "https://view.asiae.co.kr/article/2026120108105281686",
+          "pubDateISO": "2026-12-01T08:10:52+09:00",
+          "time": "2026.12.01 08:10",
+          "pubTs": 1796080252.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://view.asiae.co.kr/article/2026120108105281686",
+          "addedTs": 1796080433.49782,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "넥스트바이오메디컬이 글로벌 의료기기 기업 메드트로닉 출신&nbsp;드루 로건(Drew Logan)과 전략 자문 계약을 맺었다.",
+          "image": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news_2026.png"
+        },
         {
           "id": 1796077656123,
           "category": "comp",
@@ -25299,5 +25319,18 @@
     "2026-11-27": 159,
     "2026-11-30": 170,
     "2026-12-01": 157
+  },
+  "manualAdd": {
+    "runAt": "2026-12-01 08:13:53 KST",
+    "affiliate": "mitech",
+    "items": [
+      {
+        "url": "https://view.asiae.co.kr/article/2026120108105281686",
+        "ok": true,
+        "title": "넥스트바이오메디컬, 메드트로닉 출신 드루 로건과 전략 자문 계약",
+        "error": "",
+        "press": "아시아경제"
+      }
+    ]
   }
 }
