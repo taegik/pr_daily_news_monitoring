@@ -19,8 +19,8 @@
   --own-bg: #E2F6F4;
   --comp: #C2650A;
   --comp-bg: #FFF1E0;
-  --ind: #4256B5;
-  --ind-bg: #E9EDFA;
+  --ind: #3A6296;
+  --ind-bg: #E8EFF7;
   --danger: #D1434E;
   --danger-bg: #FDECEE;
   --warn-bg: #FFF6DB;
@@ -54,8 +54,8 @@
   --own-bg: rgba(31, 211, 201, .13);
   --comp: #F5A24B;
   --comp-bg: rgba(245, 162, 75, .13);
-  --ind: #93A3F2;
-  --ind-bg: rgba(147, 163, 242, .14);
+  --ind: #8FB3E0;
+  --ind-bg: rgba(143, 179, 224, .14);
   --danger: #FF7B86;
   --danger-bg: rgba(255, 123, 134, .13);
   --warn-bg: rgba(255, 200, 80, .12);
