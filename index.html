@@ -13,7 +13,7 @@
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-  <link rel="stylesheet" href="assets/common.css">
+  <link rel="stylesheet" href="assets/common.css?v=20261130b">
   <style>
     /* ───────── 상상인그룹 톤앤매너: 네이비 워드마크 + 청록 심볼, 둥근 형태, 넉넉한 여백 ───────── */
     :root {
@@ -447,7 +447,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
 
-  <script src="assets/common.js"></script>
+  <script src="assets/common.js?v=20261130b"></script>
   <script>
   (function () {
     'use strict';
@@ -1018,6 +1018,11 @@
     });
     if (/iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone) $('iosHint').style.display = 'block';
     if ('serviceWorker' in navigator && !PREVIEW && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      // 새 버전의 서비스워커가 적용되면 화면을 한 번 자동으로 새로고침해 최신 화면을 보여줍니다.
+      (function () {
+        var had = !!navigator.serviceWorker.controller, done = false;
+        navigator.serviceWorker.addEventListener('controllerchange', function () { if (had && !done) { done = true; location.reload(); } });
+      })();
       window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
     }
 

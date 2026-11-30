@@ -1,5 +1,5 @@
 /* 임직원 페이지 오프라인/빠른 로딩용 서비스워커 (관리자 페이지와 데이터 JSON은 항상 최신을 우선) */
-const VERSION = 'pr-news-v9';
+const VERSION = 'pr-news-v10';
 const SHELL = ['./index.html', './assets/common.css', './assets/common.js', './icons/symbol.png', './icons/icon-192.png', './manifest.json'];
 
 self.addEventListener('install', (e) => {
@@ -26,7 +26,8 @@ self.addEventListener('fetch', (e) => {
   if (isData || isCore || req.mode === 'navigate') {
     // 네트워크 우선, 실패 시 캐시
     e.respondWith(
-      fetch(req).then((res) => {
+      // cache: 'no-cache' = 브라우저 임시 저장분이 있어도 서버에 최신 여부를 확인 (배포 직후 옛 화면 방지)
+      fetch(req.url, { cache: 'no-cache' }).then((res) => {
         const copy = res.clone();
         caches.open(VERSION).then((c) => c.put(req, copy)).catch(() => {});
         return res;
