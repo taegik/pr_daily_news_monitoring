@@ -25382,15 +25382,14 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:26:21 KST",
+    "runAt": "2026-12-01 08:28:26 KST",
     "affiliate": "sangsangin",
     "items": [
       {
-        "url": "https://n.news.naver.com/mnews/article/011/0004687691?sid=101",
-        "ok": true,
-        "title": "애큐온저축은행, 자체 AI 코딩 지원 플랫폼 구축",
-        "error": "",
-        "press": "서울경제"
+        "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (TimeoutError)"
       }
     ]
   }
