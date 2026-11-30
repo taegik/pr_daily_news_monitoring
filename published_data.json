@@ -71,7 +71,22 @@
       "지방암희귀환자정밀검사차질빚나검체재위탁제한논란",
       "시각장애인만안마사외국인정치활동금지위헌헌재26일결론",
       "제1회대한민국환자중심대상에한국아스트라제네카의희망샘건강",
-      "스시자로찾아대마도갔다가나라망신새치기에쓰레기투기까"
+      "스시자로찾아대마도갔다가나라망신새치기에쓰레기투기까",
+      "식약처철퇴맞고도대웅제약또부당광고적발",
+      "국산pcab3종허가4조궤양약시장정조준",
+      "rd하면약가덜깎는다지만움직일기업은9곳뿐혁신인증제의역설",
+      "gc녹십자sk바사유한양행등10곳1천억원이상수출",
+      "병명달라도폐굳으면한치료대상으로커지는폐섬유증시장",
+      "46개사몰린케렌디아특허전제네릭생동시험도첫발",
+      "동아쏘시오그룹창립94주년기념식하나의동아로",
+      "심장조기진단강자amcg투자금몰려프리ipo목표증액",
+      "정부외국기업규제개선국조실장투자협력확대당부",
+      "임기근규제합리화출발점은기업현장목소리외투기업투자확대",
+      "k의료제품우즈벡수출길넓어진다의약품허가21060일단축",
+      "온코닉테라퓨틱스자큐보중국에품목허가6조시장진출",
+      "승인치료제없는bk바이러스출혈방광염루카스바이오신약개발",
+      "실적걱정에rd확대보다품목정리에더바쁜제약사들혁신인증제의",
+      "신약개발강국된국내바이오기업도현지거점마련경쟁"
     ],
     "mitech": [
       "의료기기주혼조속종목별차별화수술로봇진단미용기기시장주목을",
@@ -209,141 +224,144 @@
       "name": "메디카코리아",
       "manager": "PR팀",
       "cycle": "매일 오전 9시~9시반",
-      "date": "2026.11.27",
-      "dayLabel": "금",
+      "date": "2026.12.01",
+      "dayLabel": "화",
       "scrapeWindow": "매일 오전 9시~9시반 · 담당: PR팀 · 확정 15건",
-      "quote": "11/05(목)",
-      "author": "/우리는 혼자서는 아주 적은 일을 할 수 있지만, 함께라면 아주 많은 일을 할 수 있다./ - 헬렌 켈러",
+      "quote": "당신이 할 수 있다고 생각하든, 할 수 없다고 생각하든, 어느 쪽이든 당신의 생각이 맞다.",
+      "author": "헨리 포드",
       "articles": [
         {
-          "category": "own",
-          "press": "doctorstimes",
-          "title": "[의료기기업계 소식] 11월 25일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241264",
-          "summary": "김 원장은 올해 1월 대한피부항노화학회와 9월 국제 피부 학술대회인 '코리아더마(KOREA DERMA)'에서도... ■ 스카이랩스, 獨 'MEDICA 2026'서 유럽 의료 시장 공략 박차 스카이랩스(대표 이병환)는 독일에서 개최된 세계...",
-          "pubDateISO": "2026-11-25T16:02:00+09:00"
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "[단독]식약처 철퇴 맞고도…대웅제약, 또 부당광고 적발",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889446",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014354725?sid=102",
+          "summary": "대학수학능력시험을 앞둔 시기에 수험생과 학부모를 대상으로 일반식품을 효과가 있는 건강기능식품 등인 것처럼 부당광고한 혐의로 경찰에 고발된 대웅제약이 수정된 광고에서도 부당 내용을 포함해...",
+          "pubDateISO": "2026-12-01T07:01:00+09:00"
         },
         {
           "category": "comp",
-          "press": "이데일리",
-          "title": "기등재 약가 인하액 첫 공개…제약사 수익성 촉각",
-          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366575",
-          "summary": "재평가 대상 품목이 많은 기업으로는 한미약품과 종근당, 대웅바이오 등이 거론된다. 앞서 공개된 재평가 대상 목록을 기준으로 한미약품은 232개, 종근당은 200개, 대웅바이오는 188개 품목이 포함된 것으로 알려졌다....",
-          "pubDateISO": "2026-11-25T11:28:00+09:00"
+          "press": "서울경제",
+          "title": "국산 P-CAB 3종 中 허가…年4조 궤양약 시장 정조준",
+          "url": "https://www.sedaily.com/article/20120723?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004687892?sid=105",
+          "summary": "온코닉테라퓨틱스(476060)의 ‘자큐보’가 중국 품목허가를 획득하면서 HK이노엔(195940) ‘케이캡’, 대웅제약(069620) ‘펙수클루’에 이어 국산 칼륨 경쟁적 위산분비억제제(P-CAB) 3개 제품이 연 4조 원대 규모의 중국...",
+          "pubDateISO": "2026-12-01T07:01:00+09:00"
         },
         {
           "category": "comp",
-          "press": "메디파나뉴스",
-          "title": "약가제 개편 후 개량신약 가산 연장 첫 적용…R&D 유인 주목",
-          "url": "https://www.medipana.com/news/articleView.html?idxno=422673",
-          "summary": "개량신약 약가 가산 연장, '트루셋'·'코대원플러스' 첫 적용 25일 보건복지부 약제 급여 목록 및 급여 상한금액표 일부개정고시에 따르면 유한양행 고혈압 치료제 '트루셋정 20/2.5/6.25mg'과 대원제약 진해거담제...",
-          "pubDateISO": "2026-11-26T06:06:00+09:00"
+          "press": "아시아경제",
+          "title": "R&D 하면 약가 덜 깎는다지만 움직일 기업은 9곳뿐[혁신 인증제의 역설...",
+          "url": "https://view.asiae.co.kr/article/2026112515094469957",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005849417?sid=101",
+          "summary": "업계에 따르면 상장 제약사 30곳의 올해 상반기 R&D 비용은 지난해 같은 기간보다 20.9% 늘었지만, 증가분은 종근당(36.6%), 한미약품(18.3%) 등 일부 대형사에 쏠렸다. 반면 환인제약(-31.3%)과 한국파마(-28.6%) 등 일부 중소...",
+          "pubDateISO": "2026-11-30T09:20:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "의학신문",
+          "title": "GC녹십자·SK바사·유한양행 등 10곳 1천억원 이상 수출",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017478",
+          "summary": "또한 유한양행 3603억원, 대웅제약 2679억원, 한미약품 2298억원, 파마리서치 2244억원, 휴젤 2198억원, 동아에스티 1348억원, 동국제약 1107억원, 메디폭스 1031억원 등 총 10개사의 수출/해외매출이 1천억원을...",
+          "pubDateISO": "2026-11-30T06:00:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "병명 달라도 폐 굳으면 한 치료 대상으로…커지는 폐섬유증 시장",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/01/BEOXSTXT5BHFTHIM6BYXCQZNKY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001208363?sid=101",
+          "summary": "대웅제약은 특발성 폐섬유증 치료제 후보물질 ‘베르시포로신’을 개발하고 있다. 지난 5월 임상 2상 환자 모집을 마쳤으며, 주요 결과는 내년 상반기 발표할 예정이다. 대웅제약은 2023년 영국 CS파마슈티컬스에...",
+          "pubDateISO": "2026-12-01T07:09:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "데일리팜",
+          "title": "46개사 몰린 '케렌디아' 특허전…제네릭 생동 시험도 첫발",
+          "url": "https://www.dailypharm.com/user/news/345195?REFERER=NP",
+          "summary": "급여 등재와 동시에 종근당과 손을 잡고 대형병원 내분비내과·신장내과는 물론 일선 의원급 의료기관까지 처방 영역을 빠르게 넓히며 만성 콩팥병 및 심혈관계 합병증 통합 치료의 핵심 옵션으로 자리 잡았다....",
+          "pubDateISO": "2026-12-01T06:02:00+09:00"
         },
         {
           "category": "comp",
           "press": "한국경제",
-          "title": "현대그린푸드, '병원 간납사' 메디굿파트너스 인수 본계약",
-          "url": "https://www.hankyung.com/article/202611250185r",
-          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005358182?sid=101",
-          "summary": "소모성자재(MRO) 전문업체 서브원에 1000억원대에 매각됐다. 연세대 세브란스병원의 간납사인 에비슨케어는 대웅제약 오너 윤재승 최고비전책임자(CVO)의 개인 회사인 이지메디컴에 지난 5월 2500억원에 매각됐다.",
-          "pubDateISO": "2026-11-25T17:51:00+09:00"
-        },
-        {
-          "category": "comp",
-          "press": "MTN",
-          "title": "약가 우대 기준 상향에…5대 제약사 R&D 투자 15%↑",
-          "url": "https://news.mtn.co.kr/article/2026112516411229476",
-          "summary": "9% 증가했습니다.종근당 연구개발비는 전년 동기 대비 27.4% 늘어난 1610억원으로 가장 높은 증가율을... 88%로 가장 높았고 한미약품과 종근당이 그 뒤를 이었습니다.유한양행과 GC녹십자도 각각 10.1%, 9.9%를 기록했습니다....",
-          "pubDateISO": "2026-11-25T17:48:00+09:00"
-        },
-        {
-          "category": "comp",
-          "press": "메디파나뉴스",
-          "title": "대원제약, 약가 인하-계절 영향으로 3분기 매출·수익 감소",
-          "url": "https://www.medipana.com/news/articleView.html?idxno=422628",
-          "summary": "최근 강력한 위산분비 억제 효과로 처방이 급속도로 늘고 있는 P-CAB 시장은 현재 HK이노엔 케이캡(성분명:테고프라잔)과 대웅제약 펙수클루(펙수프라잔) 유한양행 레바넥스(레바프라잔)과 최근 건강보험 급여가...",
-          "pubDateISO": "2026-11-25T12:06:00+09:00"
+          "title": "동아쏘시오그룹, 창립 94주년 기념식…\"하나의 동아로\"",
+          "url": "https://magazine.hankyung.com/business/article/202612010277b",
+          "naverUrl": "https://n.news.naver.com/mnews/article/050/0000113980?sid=101",
+          "summary": "이날 열린 창립 기념식에는 동아제약, 동아ST, 동아오츠카, DAI(디에이아이) 대표와 그룹사 임직원들이 참석했다. 참석하지 못한 그룹사 임직원들은 온라인으로 함께했다. 창립 기념식은 김민영 동아제약 대표이사 사장의...",
+          "pubDateISO": "2026-12-01T05:38:00+09:00"
         },
         {
           "category": "ind",
-          "press": "뉴시스",
-          "title": "\"한층 깐깐해졌네\"…바뀐 제약바이오 공시보니",
-          "url": "https://www.newsis.com/view/NISX20261125_0003883204",
-          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014345736?sid=102",
-          "summary": "품목허가 관련 신약 대상범위 확대에는 바이오베터(개량 바이오신약)를 포함한다. 공시 기준이 되는 매출액이나 자기자본이 0이하인 경우 자본금을 기준으로 해 공시의무를 부과한다. 마일스톤을 공시할 때는 진행경과를...",
-          "pubDateISO": "2026-11-26T06:01:00+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "뉴시스",
-          "title": "항암 바이오신약 최초 FDA 허가…최인영 한미약품 부사장 목련장",
-          "url": "https://www.newsis.com/view/NISX20261125_0003882116",
-          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014343623?sid=102",
-          "summary": "유효성·안전성 난제 해결에 기여하고 임상시험까지 연결해 세계 최고 수준 치료 효과를 입증하는 등 희귀 난치성 질환 병인 규명과 유전자 교정 연구 공로로 근정포장을 받았다. 바이오의약품 정맥주사를 피하주사로...",
-          "pubDateISO": "2026-11-25T10:00:00+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "KBS",
-          "title": "청소년 건강 들여다보니…남학생은 비만, 여학생은 우울감",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8722864&ref=A",
-          "naverUrl": "https://n.news.naver.com/mnews/article/056/0012301401?sid=103",
-          "summary": "[임은정/보건복지부 건강정책과장 : \"성별, 지역별 건강 격차를 줄일 수 있도록 집단별 건강위험 요인에 집중 대응할 필요가 있습니다.\"] 운동 부족도 눈여겨봐야 할 대목입니다. 중고등학생의 유산소 신체활동 실천율은...",
-          "pubDateISO": "2026-11-26T06:45:00+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "뉴스1",
-          "title": "100세 장수시대, 구강건강부터 지키자[김현정의 준비된 노후]",
-          "url": "https://www.news1.kr/bio/healthcare/6366278",
-          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009310699?sid=103",
-          "summary": "이를 위해서는 보건복지부뿐만 아니라 교육부가 적극적으로 나서야 한다. 구강 질환의 치료는 보건의료의 영역이지만, 평생 지속되는 건강한 구강 관리 습관의 형성은 교육의 영역이기 때문이다. 어린 시절부터 자신의...",
-          "pubDateISO": "2026-11-26T06:30:00+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "SBS",
-          "title": "국민연금 68세로 늦춘다?…장관까지 나서 해명",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863894&plink=ORI&cooper=NAVER",
-          "naverUrl": "https://n.news.naver.com/mnews/article/055/0001405894?sid=102",
-          "summary": "2달 전 열린 토론회에 참석했던 한 전문가의 발언에서 시작된 것인데, 보건복지부 장관이 직접 나서서 사실이 아니라고 해명했습니다. 정경윤 기자입니다. <기자> 발단은 지난 9월 말, 국회에서 열린 국민연금 구조개혁...",
-          "pubDateISO": "2026-11-26T06:28:00+09:00"
+          "press": "한국경제",
+          "title": "'심장 조기진단' 강자 AMCG, 투자금 몰려 프리IPO 목표 증액",
+          "url": "https://www.hankyung.com/article/202611309568r",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005360205?sid=101",
+          "summary": "누워서 검사하는 병원용 MCG-S는 2022년 식품의약품안전처 품목허가, 2024년 미국 식품의약국(FDA) 판매 허가(510(k))를 획득해 글로벌 시장 진출의 교두보를 마련했다. 또 과학기술정보통신부 혁신제품으로 지정돼 3년간...",
+          "pubDateISO": "2026-12-01T05:59:00+09:00"
         },
         {
           "category": "ind",
           "press": "연합뉴스",
-          "title": "지방 암·희귀환자 정밀검사 차질 빚나…검체 재위탁 제한 논란",
-          "url": "https://www.yna.co.kr/view/AKR20261125134300530?input=1195m",
-          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016464047?sid=102",
-          "summary": "보건복지부는 검사료 할인 경쟁을 막고 검사의 질을 높이기 위해 내년 1월 1일부터 검체검사 위수탁 제도를 27년 만에 전면 개편한다. 검사료 할인 경쟁 막고 질 관리 강화…27년 만의 개편 26일 의료계에 따르면...",
-          "pubDateISO": "2026-11-26T06:11:00+09:00"
+          "title": "정부, 외국기업 규제개선…국조실장 \"투자·협력 확대 당부\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130118300001?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016472183?sid=100",
+          "summary": "지식재산처는 특허권 존속 기간 연장 심사제도를 개선하고, 보건복지부는 의료장비 성능에 따라 수가를 차등화했다. 기후에너지환경부는 전기차 구매 보조금 지원 사업 평가 제도를 개선하고, 해상풍력 발전사업 입찰...",
+          "pubDateISO": "2026-11-30T17:00:00+09:00"
         },
         {
           "category": "ind",
           "press": "뉴스1",
-          "title": "'시각장애인만 안마사' '외국인 정치활동 금지' 위헌?…헌재 26일 결론",
-          "url": "https://www.news1.kr/society/court-prosecution/6366114",
-          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009310659?sid=102",
-          "summary": "헌재는 2006년 시각장애인에게만 안마사 자격을 준 보건복지부 규칙을 위헌으로 결정했다. 이에 국회는 같은 해 의료법에 이 요건을 직접 담았다. 이후 헌법소원이 잇따랐지만 헌재는 2008년부터 2021년까지 5차례 모두...",
-          "pubDateISO": "2026-11-26T06:00:00+09:00"
+          "title": "임기근 \"규제합리화 출발점은 기업 현장 목소리\"…외투기업 투자 확대 ...",
+          "url": "https://www.news1.kr/politics/president/6370764",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009318460?sid=100",
+          "summary": "보건복지부는 저성능·노후 장비로 인한 재촬영을 줄이기 위해 내년 중 특수의료장비의 품질검사 결과에 등급을 매기고 이에 따라 검사 수가를 차등화하는 방안을 추진한다. 기후에너지환경부는 내년 상반기부터 전기차...",
+          "pubDateISO": "2026-11-30T17:00:00+09:00"
         },
         {
           "category": "ind",
-          "press": "한겨레",
-          "title": "제1회 대한민국 환자중심대상에 한국아스트라제네카의 ‘희망샘’ [건강...",
-          "url": "https://www.hani.co.kr/arti/hanihealth/medical/1289155.html",
-          "naverUrl": "https://n.news.naver.com/mnews/article/028/0002834015?sid=103",
-          "summary": "심사위원회는 정진향 한국희귀·난치성질환연합회 사무총장이 위원장을 맡고, 라선영 연세대 의대 교수, 오상우 동국대 의대 교수, 이은영 한국환자단체연합회 이사, 이재국 한국제약바이오협회 부회장, 조주희 성균관대...",
-          "pubDateISO": "2026-11-26T05:02:00+09:00"
+          "press": "뉴스1",
+          "title": "K-의료제품 우즈벡 수출길 넓어진다…의약품 허가 210→60일 단축",
+          "url": "https://www.news1.kr/bio/general/6370599",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009317950?sid=105",
+          "summary": "우즈베키스탄이 대한민국 식품의약품안전처를 의료제품 분야 '공식 참조기관'으로 인정하면서 국내 의약품의 현지 허가 심사 기간이 최대 210일에서 60일로 대폭 줄고, 제조소 현장 실사까지 면제된다....",
+          "pubDateISO": "2026-11-30T14:41:00+09:00"
         },
         {
           "category": "ind",
-          "press": "조선일보",
-          "title": "'스시자로' 찾아 대마도 갔다가 '나라 망신'?…새치기에 쓰레기 투기까...",
-          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60096",
-          "naverUrl": "https://n.news.naver.com/mnews/article/053/0000063349?sid=104",
-          "summary": "한편 식품의약품안전처와 관세청은 지난 12일부터 정상적인 의료 절차를 거쳐 처방·구매한 자가 치료용 의약품의 국내 휴대 반입을 허용했다. 허용 기준을 초과하거나 짧은 기간에 반복적으로 의약품을 반입할 경우...",
-          "pubDateISO": "2026-11-26T01:15:00+09:00"
+          "press": "뉴스1",
+          "title": "온코닉테라퓨틱스 '자큐보', 중국에품목허가…6조 시장 진출",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6370510",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009317800?sid=103",
+          "summary": "자큐보는 2024년 4월 식품의약품안전처로부터 품목허가를 받은 칼륨 경쟁적 위산분비억제제(P-CAB) 계열 신약이다. 하루 한 번 식사와 관계없이 복용할 수 있는 것이 특징이다. 지난해 10월에는 알약을 삼키기 어려운...",
+          "pubDateISO": "2026-11-30T13:59:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "승인 치료제 없는 BK 바이러스 출혈 방광염…루카스바이오, 신약 개발 '...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02273046645650968&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006417504?sid=105",
+          "summary": "후보물질이 식품의약품안전처의 개발단계 희귀의약품으로 지정되면서 임상 2상만 마치고도 품목허가를 신청할 수 있게 됐다. 바이러스 면역치료제 전문기업 루카스바이오는 BK 바이러스 특이적 기억 T세포 치료제 'LB...",
+          "pubDateISO": "2026-11-30T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "실적 걱정에 R&D 확대보다 품목정리에 더 바쁜 제약사들[혁신 인증제의...",
+          "url": "https://view.asiae.co.kr/article/2026112515125684348",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005849418?sid=101",
+          "summary": "아시아경제가 이달 약가인하 대상에 해당하는 제약사 8곳(A그룹 4곳·B그룹 1곳·C그룹 3곳)의 실무자를 대상으로 서면 설문을 진행한 결과, 이들은 기등재 약가인하로 인해 연간 매출이 5% 미만에서 많게는 20% 이상까지...",
+          "pubDateISO": "2026-11-30T09:21:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "신약개발 강국 된 中…국내 바이오기업도 현지거점 마련 경쟁",
+          "url": "https://www.yna.co.kr/view/AKR20261130139600017?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016472633?sid=101",
+          "summary": "착수…SK바이오팜, 현지 연구센터 추진 선불금 5천만달러 이상 라이선스 계약서 中 과반 차지…글로벌 제약... 한국바이오협회의 '한국 바이오 대기업, 중국 오픈이노베이션 추진 동향'에 따르면 올해 3분기까지 선불금이...",
+          "pubDateISO": "2026-12-01T06:30:00+09:00"
         }
       ]
     },
