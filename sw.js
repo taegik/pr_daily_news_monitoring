@@ -1,5 +1,5 @@
 /* 임직원 페이지 오프라인/빠른 로딩용 서비스워커 (관리자 페이지와 데이터 JSON은 항상 최신을 우선) */
-const VERSION = 'pr-news-v8';
+const VERSION = 'pr-news-v9';
 const SHELL = ['./index.html', './assets/common.css', './assets/common.js', './icons/symbol.png', './icons/icon-192.png', './manifest.json'];
 
 self.addEventListener('install', (e) => {
@@ -21,7 +21,9 @@ self.addEventListener('fetch', (e) => {
   if (url.pathname.endsWith('/admin.html')) return;
 
   const isData = url.pathname.endsWith('.json') && !url.pathname.endsWith('manifest.json');
-  if (isData || req.mode === 'navigate') {
+  // 화면을 구성하는 핵심 파일(common.js·common.css)도 네트워크 우선: 배포 직후 옛 파일이 먼저 보이는 문제 방지
+  const isCore = url.pathname.endsWith('/assets/common.js') || url.pathname.endsWith('/assets/common.css');
+  if (isData || isCore || req.mode === 'navigate') {
     // 네트워크 우선, 실패 시 캐시
     e.respondWith(
       fetch(req).then((res) => {
