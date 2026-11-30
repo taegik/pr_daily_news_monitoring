@@ -190,8 +190,29 @@
     "sangsangin": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 300,
+      "count": 301,
       "articles": [
+        {
+          "id": 1796081181694,
+          "category": "ind",
+          "press": "서울경제",
+          "title": "애큐온저축은행, 자체 AI 코딩 지원 플랫폼 구축",
+          "url": "https://n.news.naver.com/mnews/article/011/0004687691?sid=101",
+          "pubDateISO": "2026-12-01T08:26:21.694726+09:00",
+          "time": "2026.12.01 08:26",
+          "pubTs": 1796081181.694726,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/mnews/article/011/0004687691?sid=101",
+          "addedTs": 1796081181.694726,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "애큐온저축은행이 자체 인공지능(AI) 코딩 지원 도구 ‘AI 기반 개발 지원 플랫폼’을 구축했다고 30일 밝혔다. 요구사항 분석부터 설계, 개발, 테스트, 문서화에 이르는 모든 단계를 AI가 지원하는 시스템이다. 이",
+          "image": "https://imgnews.pstatic.net/image/011/2026/11/30/0004687691_001_20261130154710468.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004687691?sid=101"
+        },
         {
           "id": 1796077655352,
           "category": "own",
@@ -25361,15 +25382,15 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:20:56 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-01 08:26:21 KST",
+    "affiliate": "sangsangin",
     "items": [
       {
-        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045014",
+        "url": "https://n.news.naver.com/mnews/article/011/0004687691?sid=101",
         "ok": true,
-        "title": "“심방세동 치료 패러다임 바꾸는 PFA…시술 기회 넓어져”",
+        "title": "애큐온저축은행, 자체 AI 코딩 지원 플랫폼 구축",
         "error": "",
-        "press": "청년의사"
+        "press": "서울경제"
       }
     ]
   }
