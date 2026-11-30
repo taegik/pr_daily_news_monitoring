@@ -5260,8 +5260,128 @@
     "mitech": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 303,
+      "count": 308,
       "articles": [
+        {
+          "id": 1796081735082,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 11월 30일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
+          "pubDateISO": "2026-11-30T16:00:00+09:00",
+          "time": "2026.11.30 16:00",
+          "pubTs": 1796022000.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■고려대의료원, SM엔터와 손잡고 미얀마에 SMile 선물고려대의료원(의무부총장 겸 의료원장 윤을식)이 SM엔터테인먼트(대표 장철혁·탁영준, 이하 SM엔터)와 함께 미얀마 현지 구순구개열 환아 25명에게 새로운 미소와 희망의 선율을 전했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202611/241322_115726_4254_v150.jpg"
+        },
+        {
+          "id": 1796081735080,
+          "category": "comp",
+          "press": "연합뉴스",
+          "title": "온라인 의료기기 불법광고 자료제출 안하면 최대 500만원 과태료",
+          "url": "https://www.yna.co.kr/view/AKR20261130022200017",
+          "pubDateISO": "2026-11-30T08:55:40+09:00",
+          "time": "2026.11.30 08:55",
+          "pubTs": 1795996540.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.yna.co.kr/view/AKR20261130022200017",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식품의약품안전처의 온라인 불법 의료기기 광고 관련 자료 제출 요구에 정당한 사유 없이 불응하면 최대 500만원...",
+          "image": "https://img8.yna.co.kr/photo/cms/2025/12/16/67/PCM20251216000067990_P4.jpg"
+        },
+        {
+          "id": 1796081735079,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "의료 AI 경쟁 달라졌다…'잘 찾는 기술' 넘어 '병원 효율'로",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=422892",
+          "pubDateISO": "2026-11-30T07:04:02+09:00",
+          "time": "2026.11.30 07:04",
+          "pubTs": 1795989842.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.medipana.com/news/articleView.html?idxno=422892",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "글로벌 의료 인공지능(AI) 시장의 경쟁 구도가 달라지고 있다. 영상에서 질환을 얼마나 정확하게 찾아내느냐에 집중했던 기술 경쟁이 환자의 검사시간을 줄이고 의료진의 업무 부담을 낮추는 등 의료기관의 운영 효율을 높이는 방향으로 확장되고 있다. 29일(현지시간) 미국 시카고에서 개막한 북미영상의학회(RSNA 2026)는 이 같은 변화를 엿볼 수 있는 무대다.",
+          "image": "https://cdn.medipana.com/news/photo/202611/422892_331092_022.jpg"
+        },
+        {
+          "id": 1796081735078,
+          "category": "comp",
+          "press": "의학신문",
+          "title": "‘장비’서 ‘AI·진단·웨어러블’로…K-의료기기, MEDICA 2026 판도 바꿨다",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017575",
+          "pubDateISO": "2026-11-30T05:50:00+09:00",
+          "time": "2026.11.30 05:50",
+          "pubTs": 1795985400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.bosa.co.kr/news/articleView.html?idxno=3017575",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[의학신문·일간보사=오인규 기자] 세계 최대 의료기기 전시회 ‘메디카(MEDICA) 2026’의 지형도가 완전히 달라졌다. 과거 대형 영상장비나 수술기구 등 전통",
+          "image": "https://cdn.bosa.co.kr/news/photo/202611/3017575_418399_1929.jpg"
+        },
+        {
+          "id": 1796081735077,
+          "category": "ind",
+          "press": "헬스이슈앤뉴스",
+          "title": "내시경 시술용 경화침 급여 확대…위절제 림프조영술도 추가",
+          "url": "https://www.hin.company/news/articleView.html?idxno=46169",
+          "pubDateISO": "2026-11-30T09:00:00+09:00",
+          "time": "2026.11.30 09:00",
+          "pubTs": 1795996800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.hin.company/news/articleView.html?idxno=46169",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "내시경 시술에 사용하는 치료재료인 'Sclerosing Needle(경화침)'의 건강보험 급여 인정 범위가 확대됐다. 기존 내시경적 종양 절제술과 출혈 지혈술 등",
+          "image": "https://cdn.hin.company/news/photo/202611/46169_46403_4044.jpg"
+        },
+        {
+          "id": 1796081735076,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "딥노이드·고려대, 의료영상 자동 분할 AI 개발",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=422939",
+          "pubDateISO": "2026-11-30T12:06:16+09:00",
+          "time": "2026.11.30 12:06",
+          "pubTs": 1796007976.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.medipana.com/news/articleView.html?idxno=422939",
+          "addedTs": 1796081735.076989,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "딥노이드가 고려대학교와 공동으로 의료진 수동 입력 없이 의료영상 내 병변과 장기를 찾아 분할하는 인공지능(AI) 기술을 개발했다. 기존 의료영상 분할 모델의 수동 입력 의존성과 오탐 문제를 개선한 기술을 바탕으로 의료 AI 솔루션 고도화에 나선다는 계획이다. 딥노이드는 고려대학교 인공지능학과 석흥일 교수 연구팀과 의료영상 자동 분할 AI 기술 'DReAM-",
+          "image": "https://cdn.medipana.com/news/photo/202611/422939_331147_54.jpg"
+        },
         {
           "id": 1796080856576,
           "category": "ind",
@@ -5811,23 +5931,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/421/0009316718?sid=103",
           "summary": "모노폴라 고주파(RF) 기반 피부미용 의료기기 '올리지오'와 고강도 집속 초음파(HIFU) 기반 '울트라스킨... 한편 원텍은 1999년 설립된 피부미용 의료기기 전문기업으로, 고주파 리프팅 장비 '올리지오'와 레이저 장비...",
-          "rank": 60
-        },
-        {
-          "id": 1796077656114,
-          "category": "comp",
-          "press": "연합뉴스",
-          "title": "온라인 의료기기 불법광고 자료제출 안하면 최대 500만원 과태료",
-          "url": "https://www.yna.co.kr/view/AKR20261130022200017?input=1195m",
-          "pubDateISO": "2026-11-30T08:55:00+09:00",
-          "time": "2026.11.30 08:55",
-          "pubTs": 1795996500.0,
-          "matchedKw": "식약처",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016470194?sid=101",
-          "summary": "식약처, 의료기기법 시행령 일부 개정안 입법예고 식품의약품안전처의 온라인 불법 의료기기 광고 관련... 우선 온라인 의료기기 표시·광고가 명백히 법령을 위반한 경우 식약처장은 정보통신서비스 제공자에게 소비자...",
           "rank": 60
         },
         {
@@ -25382,14 +25485,57 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:28:26 KST",
-    "affiliate": "sangsangin",
+    "runAt": "2026-12-01 08:35:35 KST",
+    "affiliate": "mitech",
     "items": [
       {
-        "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (TimeoutError)"
+        "url": "https://www.medipana.com/news/articleView.html?idxno=422939",
+        "ok": true,
+        "title": "딥노이드·고려대, 의료영상 자동 분할 AI 개발",
+        "error": "",
+        "press": "메디파나뉴스"
+      },
+      {
+        "url": "https://www.hin.company/news/articleView.html?idxno=46169",
+        "ok": true,
+        "title": "내시경 시술용 경화침 급여 확대…위절제 림프조영술도 추가",
+        "error": "",
+        "press": "헬스이슈앤뉴스"
+      },
+      {
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017575",
+        "ok": true,
+        "title": "‘장비’서 ‘AI·진단·웨어러블’로…K-의료기기, MEDICA 2026 판도 바꿨다",
+        "error": "",
+        "press": "의학신문"
+      },
+      {
+        "url": "https://www.medipana.com/news/articleView.html?idxno=422892",
+        "ok": true,
+        "title": "의료 AI 경쟁 달라졌다…'잘 찾는 기술' 넘어 '병원 효율'로",
+        "error": "",
+        "press": "메디파나뉴스"
+      },
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261130022200017",
+        "ok": true,
+        "title": "온라인 의료기기 불법광고 자료제출 안하면 최대 500만원 과태료",
+        "error": "",
+        "press": "연합뉴스"
+      },
+      {
+        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241351",
+        "ok": true,
+        "title": "[의료기기업계 소식] 11월 30일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
+        "ok": true,
+        "title": "[병원계 소식] 11월 30일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   }
