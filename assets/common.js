@@ -19,15 +19,20 @@
     // ── 계열사 ───────────────────────────────────────────────────────────
     AFFILIATES: {
       sangsangin:  { name: '상상인',          manager: 'PR팀', cycle: '매일 오전 8시~8시반', publishHour: 8,
-                     quote: '위기는 곧 기회의 다른 이름이다.', author: '워런 버핏' },
+                     quote: '위기는 곧 기회의 다른 이름이다.', author: '워런 버핏',
+                     contact: { name: '박슬기', rank: '과장', role: 'PR팀 / PR', mobile: '010-8751-0616', email: 'sweetieseul@gmail.com' } },
       mitech:      { name: '엠아이텍',        manager: 'PR팀', cycle: '매일 오전 9시~9시반', publishHour: 9,
-                     quote: '작은 디테일이 위대한 품질의 차이를 만든다.', author: '피터 드러커' },
+                     quote: '작은 디테일이 위대한 품질의 차이를 만든다.', author: '피터 드러커',
+                     contact: { name: '박한솔', rank: '대리', role: 'PR팀 / IR', mobile: '010-6701-8003', email: 'hansol.park@mitechglobal.com' } },
       synergy:     { name: '시너지이노베이션', manager: 'PR팀', cycle: '매일 오전 9시~9시반', publishHour: 9,
-                     quote: '시너지는 전체가 부분의 합보다 크다는 것을 증명한다.', author: '스티븐 코비' },
+                     quote: '시너지는 전체가 부분의 합보다 크다는 것을 증명한다.', author: '스티븐 코비',
+                     contact: { name: '박한솔', rank: '대리', role: 'PR팀 / IR', mobile: '010-6701-8003', email: 'hansol.park@mitechglobal.com' } },
       medica:      { name: '메디카코리아',    manager: 'PR팀', cycle: '매일 오전 9시~9시반', publishHour: 9,
-                     quote: '나는 실패한 것이 아니다. 단지 효과가 없는 1만 가지 방법을 발견했을 뿐이다.', author: '토머스 에디슨' },
+                     quote: '나는 실패한 것이 아니다. 단지 효과가 없는 1만 가지 방법을 발견했을 뿐이다.', author: '토머스 에디슨',
+                     contact: { name: '김태기', rank: '과장', role: 'PR팀 / EX', mobile: '010-9065-6685', email: 'sioll@naver.com' } },
       neurobiogen: { name: '뉴로바이오젠',    title: '뉴로바이오젠 위클리 모니터링', manager: 'PR팀', cycle: '주 1회 (매주 금요일)', publishHour: 9, weeklyDay: 5,
-                     quote: '과학의 진보는 불가능해 보이는 질문을 던지는 데서 시작된다.', author: '알베르트 아인슈타인' },
+                     quote: '과학의 진보는 불가능해 보이는 질문을 던지는 데서 시작된다.', author: '알베르트 아인슈타인',
+                     contact: { name: '김성목', rank: '대리', role: 'PR팀 / BC', mobile: '010-9340-2068', email: 'sungmok2068@naver.com' } },
       // 사회공헌: 계열사가 아니라 '주간 리포트' 형태의 구분값입니다 (매주 금요일 발행).
       // type: 'report' 이면 임직원 화면이 주간 리포트 레이아웃(키워드·금주의 코멘트·섹션·종합 인사이트)으로 바뀝니다.
       csr:         { name: '사회공헌',        type: 'report', title: '사회공헌 위클리 모니터링', manager: 'PR팀 사회공헌담당',
@@ -39,8 +44,11 @@
                      sectionTitles: { own: 'SI 고정 키워드 이슈', comp: 'Weekly SI 키워드 이슈', ind: '사회공헌 트렌드' },
                      fixedKeywords: ['휠체어', '이동성', '자립지원', '조직문화', '임직원참여'],
                      weeklyKeywords: ['비즈니스기반', '지역사회', 'IT사회공헌', '의료사회공헌'],
-                     closing: '회사와 사회를 위한 따뜻한 마음에 언제나 귀기울입니다.\n사회공헌활동에 많은 관심과 다양한 의견 부탁 드립니다.' }
+                     closing: '회사와 사회를 위한 따뜻한 마음에 언제나 귀기울입니다.\n사회공헌활동에 많은 관심과 다양한 의견 부탁 드립니다.',
+                     contact: { name: '권현우', rank: '과장', role: 'PR팀 / SI', mobile: '010-4728-4484', email: 'khyunwoo4@hanmail.net' } }
     },
+    // ── 담당자 서명(임직원 화면 맨 하단) 공통 주소 ──────────────────────────
+    CONTACT_ADDRESS: { text: '서울특별시 영등포구 여의대로 108', detail: '파크원 타워1 49층' },
     CATS: {
       own:  { label: '자사',   desc: '자사 직접 보도' },
       comp: { label: '경쟁사', desc: '주요 경쟁사 동향' },

@@ -192,6 +192,25 @@
     .foot { margin: 28px 16px 0; padding: 22px 8px 8px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: .76rem; line-height: 1.8; }
     .foot::before { content: ""; display: block; width: 22px; height: 22px; margin: 0 auto 10px; background: url("icons/symbol.png") center / contain no-repeat; opacity: .9; }
     .foot a { color: var(--ink-2); font-weight: 700; }
+    /* 담당자 서명 카드 */
+    .sig { margin: 18px 16px 34px; border-radius: 20px; overflow: hidden; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow-sm, 0 1px 2px rgba(31,40,53,.05)); }
+    .sig[hidden] { display: none; }
+    .sig-head { position: relative; overflow: hidden; isolation: isolate; padding: 15px 18px 14px; background: var(--navy); color: #fff; border-bottom: 3px solid var(--brand); }
+    .sig-head::after { content: ""; position: absolute; right: -14px; bottom: -22px; width: 92px; height: 92px; z-index: -1; background: url("icons/symbol.png") center / contain no-repeat; opacity: .14; }
+    .sig-brand { display: block; font-size: .78rem; font-weight: 800; letter-spacing: .02em; color: var(--brand); }
+    .sig-who { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; margin-top: 5px; }
+    .sig-name { font-size: 1.08rem; font-weight: 800; letter-spacing: -.01em; }
+    .sig-role { font-size: .8rem; font-weight: 500; color: rgba(255,255,255,.72); }
+    .sig-body { padding: 6px 6px 8px; }
+    .sig-row { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 14px; color: var(--ink); text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background .15s; }
+    a.sig-row:active { background: var(--brand-50); }
+    @media (hover: hover) { a.sig-row:hover { background: var(--brand-50); } }
+    .sig-ico { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: var(--brand-50); color: var(--brand-700); }
+    .sig-ico svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .sig-txt { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+    .sig-k { font-size: .68rem; font-weight: 800; letter-spacing: .06em; color: var(--brand-700); text-transform: uppercase; }
+    .sig-v { font-size: .9rem; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; line-height: 1.4; }
+    .sig-v small { display: block; font-size: .78rem; font-weight: 500; color: var(--muted); }
 
     /* 바텀시트 공통 다듬기 */
     .sheet { border-radius: 26px 26px 0 0; }
@@ -356,6 +375,7 @@
     <main id="list"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></main>
 
     <footer class="foot" id="foot"></footer>
+    <section class="sig" id="sig" aria-label="담당자 연락처" hidden></section>
   </div>
 
   <!-- 달력 -->
@@ -444,6 +464,9 @@
       spark: '<svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg>',
       clock: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
       archive: '<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></svg>',
+      phone: '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>',
+      mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
+      pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
       up: '<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>'
     };
     var isRep = function () { return P.isReport(S.aff); };
@@ -690,8 +713,28 @@
         '담당 ' + esc(cfg.manager) + ' · ' + esc(cfg.cycle);
     }
 
+    // 담당자 서명: 전화·메일·지도로 바로 연결됩니다 (정보는 assets/common.js 의 contact 에서 수정)
+    function renderSig() {
+      var host = $('sig'), c = (P.AFFILIATES[S.aff] || {}).contact, ad = P.CONTACT_ADDRESS || {};
+      if (!c) { host.hidden = true; host.innerHTML = ''; return; }
+      var tel = String(c.mobile || '').replace(/[^0-9+]/g, '');
+      var map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(ad.text || '');
+      function row(ico, k, v, href, ext) {
+        var inner = '<span class="sig-ico">' + ICON[ico] + '</span><span class="sig-txt"><span class="sig-k">' + k + '</span><span class="sig-v">' + v + '</span></span>';
+        return href ? '<a class="sig-row" href="' + href + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + inner + '</a>' : '<div class="sig-row">' + inner + '</div>';
+      }
+      host.innerHTML =
+        '<div class="sig-head"><span class="sig-brand">상상인그룹</span><div class="sig-who"><span class="sig-name">' + esc(c.name) + ' ' + esc(c.rank) + '</span><span class="sig-role">' + esc(c.role) + '</span></div></div>' +
+        '<div class="sig-body">' +
+          (c.mobile ? row('phone', 'Mobile', esc(c.mobile), 'tel:' + tel) : '') +
+          (c.email ? row('mail', 'E-mail', esc(c.email), 'mailto:' + encodeURI(c.email)) : '') +
+          (ad.text ? row('pin', 'Address', esc(ad.text) + (ad.detail ? '<small>' + esc(ad.detail) + '</small>' : ''), map, true) : '') +
+        '</div>';
+      host.hidden = false;
+    }
+
     function renderAll() {
-      renderAffTabs(); renderHero(); renderNotices(); renderCatTabs(); renderList(); renderFoot();
+      renderAffTabs(); renderHero(); renderNotices(); renderCatTabs(); renderList(); renderFoot(); renderSig();
       if (!PREVIEW) syncUrl();
     }
 
