@@ -5263,24 +5263,24 @@
       "count": 308,
       "articles": [
         {
-          "id": 1796081897868,
-          "category": "comp",
+          "id": 1796081997553,
+          "category": "ind",
           "press": "의사신문",
-          "title": "[의료기기업계 소식] 11월 30일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241351",
+          "title": "[병원계 소식] 11월 30일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
           "pubDateISO": "2026-11-30T16:00:00+09:00",
           "time": "2026.11.30 16:00",
           "pubTs": 1796022000.0,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
-          "srcUrl": "http://www.doctorstimes.com/news/articleView.html?idxno=241351",
-          "addedTs": 1796081897.868517,
+          "srcUrl": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
+          "addedTs": 1796081997.552887,
           "rank": 999,
           "duplicate": false,
           "selected": false,
-          "summary": "■ 딥노이드·고려대, 의료영상 분할 완전 자동화 AI 개발딥노이드(대표 최우식)와 석흥일 고려대 인공지능학과 교수 연구팀이 의료영상 내 병변과 장기를 사람의 개입 없이 스스로 찾아 분할하는 차세대 AI 기술 ‘DReAM-SAM’을 공동 개발했다.",
-          "image": "http://www.doctorstimes.com/news/thumbnail/202611/241351_115803_712_v150.jpg"
+          "summary": "■고려대의료원, SM엔터와 손잡고 미얀마에 SMile 선물고려대의료원(의무부총장 겸 의료원장 윤을식)이 SM엔터테인먼트(대표 장철혁·탁영준, 이하 SM엔터)와 함께 미얀마 현지 구순구개열 환아 25명에게 새로운 미소와 희망의 선율을 전했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202611/241322_115726_4254_v150.jpg"
         },
         {
           "id": 1796081735080,
@@ -25485,13 +25485,20 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:38:17 KST",
+    "runAt": "2026-12-01 08:39:57 KST",
     "affiliate": "mitech",
     "items": [
       {
         "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241351",
         "ok": true,
         "title": "[의료기기업계 소식] 11월 30일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
+        "ok": true,
+        "title": "[병원계 소식] 11월 30일",
         "error": "",
         "press": "의사신문"
       }
