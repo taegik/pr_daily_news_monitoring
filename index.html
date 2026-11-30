@@ -185,6 +185,12 @@
     .card.read .title { color: var(--muted); font-weight: 600; }
     .card.read .thumb { opacity: .55; }
     .empty { margin: 0 0 10px; padding: 22px 16px; border: 1.5px dashed var(--line); border-radius: 20px; color: var(--muted); text-align: center; font-size: .88rem; font-weight: 600; }
+    .wait-card { margin: 18px 16px 8px; padding: 32px 22px 30px; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; }
+    .wait-ico { display: grid; place-items: center; width: 52px; height: 52px; margin: 0 auto 14px; border-radius: 16px; background: var(--brand-50); color: var(--brand-700); }
+    .wait-ico svg { width: 26px; height: 26px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .wait-title { margin: 0 0 10px; font-size: 1.12rem; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+    .wait-text { margin: 0; word-break: keep-all; font-size: .9rem; line-height: 1.75; color: var(--muted); font-weight: 500; }
+    .wait-text b { color: var(--ink-2); font-weight: 700; }
     .state { padding: 60px 24px; text-align: center; color: var(--muted); font-weight: 600; line-height: 1.7; }
     .skeleton { height: 112px; margin: 10px 16px; border-radius: 20px; background: linear-gradient(90deg, var(--card) 25%, var(--card-2) 37%, var(--card) 63%); background-size: 400% 100%; animation: sk 1.3s ease infinite; }
     @keyframes sk { 0% { background-position: 100% 50%; } 100% { background-position: 0 50%; } }
@@ -478,7 +484,7 @@
     var S = {
       aff: 'medica', iso: '', filter: 'all', entry: null,
       pub: null, archive: null, stats: null, days: {}, search: null,
-      calMonth: null, loaded: false
+      calMonth: null, loaded: false, wait: false, explicit: false
     };
     var store = {
       get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -565,6 +571,22 @@
       return P.fmtIso(d);
     }
 
+    // 주간(위클리) 화면: 발행일~그 주 일요일까지만 최신 기사를 보여주고, 그 이후(월~목)는 안내 화면을 보여줍니다.
+    // 사용자가 '지난 기사 보기'로 날짜를 직접 고른 경우에는 항상 해당 기사를 보여줍니다.
+    function isWaiting(aff, explicit) {
+      var cfg = P.AFFILIATES[aff];
+      if (PREVIEW || explicit || !cfg || !cfg.weeklyDay) return false;
+      var lp = datesFor(aff)[0]; if (!lp) return true;      // 아직 발행 이력이 없어도 안내 화면
+      var d = P.parseIso(lp); if (!d) return false;
+      while (d.getDay() !== 0) d.setDate(d.getDate() + 1);
+      return P.todayIso() > P.fmtIso(d);
+    }
+    function nextSendText(aff) {
+      var cfg = P.AFFILIATES[aff], d = new Date(); d.setHours(0, 0, 0, 0);
+      while (d.getDay() !== cfg.weeklyDay) d.setDate(d.getDate() + 1);
+      return '다음 발송 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + P.DAYS[d.getDay()] + '요일';
+    }
+
     function surgeInfo(aff) {
       var days = S.stats && S.stats.days; if (!days) return null;
       var dates = Object.keys(days).filter(function (d) { return days[d][aff]; }).sort();
@@ -578,7 +600,7 @@
 
     function renderNotices() {
       var html = '', lp = datesFor(S.aff)[0];
-      if (!PREVIEW) {
+      if (!PREVIEW && !S.wait) {
         var exp = expectedIso(S.aff);
         if (!lp) {
           html += '<div class="notice warn">' + ICON.clock + '<div>아직 발행된 ' + NOUN(S.aff) + '가 없습니다.</div></div>';
@@ -605,28 +627,29 @@
       var cfg = P.AFFILIATES[S.aff], e = S.entry, rep = isRep();
       var dates = datesFor(S.aff), i = dates.indexOf(S.iso);
       $('heroKicker').textContent = P.isWeekly(S.aff) ? 'WEEKLY NEWS MONITORING' : 'DAILY NEWS MONITORING';
-      $('heroDate').textContent = S.iso ? ((rep ? ((e && e.weekLabel) || P.weekLabel(S.iso)) + ' · ' : '') + dateText(S.iso)) : '';
+      $('heroDate').textContent = S.wait ? nextSendText(S.aff) : (S.iso ? ((rep ? ((e && e.weekLabel) || P.weekLabel(S.iso)) + ' · ' : '') + dateText(S.iso)) : '');
       var ttl = cfg.title || (rep ? cfg.name + ' 리포트' : cfg.name + ' 모니터링');
       $('heroTitle').textContent = ttl;
-      document.title = '[' + (S.iso ? P.toDot(S.iso) : '') + '] ' + (cfg.title || cfg.name + (P.isWeekly(S.aff) ? ' 위클리 모니터링' : ' 데일리 뉴스모니터링'));
-      $('btnCalText').textContent = S.iso ? '지난 기사 보기' : '날짜 선택';
+      document.title = (S.wait ? '' : '[' + (S.iso ? P.toDot(S.iso) : '') + '] ') + (cfg.title || cfg.name + (P.isWeekly(S.aff) ? ' 위클리 모니터링' : ' 데일리 뉴스모니터링'));
+      $('btnCalText').textContent = (S.iso || S.wait) ? '지난 기사 보기' : '날짜 선택';
       $('btnPrev').disabled = !(i >= 0 && i < dates.length - 1);   // 더 과거 존재
       $('btnNext').disabled = !(i > 0);
+      $('btnPrev').style.display = $('btnNext').style.display = S.wait ? 'none' : '';
       var arts = e && e.articles || [], c = counts(arts);
       var lb = function (x) { return P.catLabel(S.aff, x); };
-      $('heroStats').innerHTML = arts.length
+      $('heroStats').innerHTML = (arts.length && !S.wait)
         ? '<span class="stat">전체<b>' + c.all + '</b></span><span class="stat">' + lb('own') + '<b>' + c.own + '</b></span><span class="stat">' + lb('comp') + '<b>' + c.comp + '</b></span><span class="stat">' + lb('ind') + '<b>' + c.ind + '</b></span>'
         : '';
       $('quoteBox').hidden = rep;
       var qo = quoteFor(S.iso, e), q = qo.quote, au = qo.author;
-      $('quoteBox').hidden = rep || !q;
+      $('quoteBox').hidden = rep || !q || S.wait;
       $('quoteText').textContent = q ? '“' + q + '”' : '';
       $('quoteAuthor').textContent = au ? '- ' + au : '';
     }
 
     function renderCatTabs() {
-      $('catTabs').hidden = isRep();
-      if (isRep()) { $('catTabs').innerHTML = ''; return; }
+      $('catTabs').hidden = isRep() || S.wait;
+      if (isRep() || S.wait) { $('catTabs').innerHTML = ''; return; }
       var c = counts(S.entry && S.entry.articles || []);
       var defs = [['all', '전체'], ['own', '자사'], ['comp', '경쟁사'], ['ind', '업계']];
       $('catTabs').innerHTML = defs.map(function (d) {
@@ -688,6 +711,12 @@
       var arts = S.entry && S.entry.articles || [];
       var host = $('list');
       if (!S.loaded) return;
+      if (S.wait) {
+        var ttl = P.AFFILIATES[S.aff].title || P.AFFILIATES[S.aff].name;
+        host.innerHTML = '<div class="wait-card"><div class="wait-ico">' + ICON.cal + '</div><h2 class="wait-title">매주 금요일에 발송됩니다</h2>' +
+          '<p class="wait-text"><b>' + esc(ttl) + '</b>은 매주 금요일에 발송됩니다.<br>지난 기사는 상단 <b>[지난 기사 보기]</b>에서 확인해 주세요.</p></div>';
+        return;
+      }
       if (isRep() && arts.length) { renderReport(); return; }
       if (!arts.length) {
         host.innerHTML = '<div class="state">' + (S.iso ? '해당 날짜에 발행된 기사가 없습니다.' : '발행된 ' + NOUN(S.aff) + '가 아직 없습니다.<br>PR팀이 발행하면 이곳에 표시됩니다.') + '</div>';
@@ -707,9 +736,9 @@
 
     function renderFoot() {
       var cfg = P.AFFILIATES[S.aff];
-      $('foot').innerHTML = (isRep()
-        ? '상상인그룹 PR팀 ' + esc(cfg.title || cfg.name) + '<br>그룹사 사회공헌 소식과 CSR 트렌드를 주 1회 전해드립니다.<br>'
-        : (P.isWeekly(S.aff) ? '상상인그룹 PR팀 ' + esc(cfg.title || cfg.name) + ' (주 1회)<br>' : '상상인그룹 PR팀 데일리 뉴스모니터링<br>') + '과거 모니터링과 중복된 기사는 자동 제외되었습니다.<br>') +
+      $('foot').innerHTML = (P.isWeekly(S.aff)
+        ? '상상인그룹 PR팀 ' + esc(cfg.title || cfg.name) + '<br>매주 금요일 위클리 모니터링이 발송됩니다.<br>'
+        : '상상인그룹 PR팀 데일리 뉴스모니터링<br>과거 모니터링과 중복된 기사는 자동 제외되었습니다.<br>') +
         '담당 ' + esc(cfg.manager) + ' · ' + esc(cfg.cycle);
     }
 
@@ -742,7 +771,7 @@
       try {
         var u = new URL(location.href);
         u.searchParams.set('corp', S.aff);
-        if (S.iso && S.iso !== datesFor(S.aff)[0]) u.searchParams.set('d', S.iso); else u.searchParams.delete('d');
+        if (S.iso && !S.wait && (S.iso !== datesFor(S.aff)[0] || S.explicit)) u.searchParams.set('d', S.iso); else u.searchParams.delete('d');
         history.replaceState(null, '', u.toString());
       } catch (e) {}
     }
@@ -751,7 +780,10 @@
     function go(aff, iso) {
       S.aff = aff; S.filter = 'all';
       var dates = datesFor(aff);
-      S.iso = (iso && dates.indexOf(iso) >= 0) ? iso : (dates[0] || '');
+      S.explicit = !!(iso && dates.indexOf(iso) >= 0);
+      S.iso = S.explicit ? iso : (dates[0] || '');
+      S.wait = isWaiting(aff, S.explicit);
+      if (S.wait) { S.entry = null; S.loaded = true; renderAll(); return Promise.resolve(); }   // 안내 화면: 기사 데이터를 불러오지 않음
       S.entry = null; S.loaded = false;
       renderAll();
       $('list').innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
