@@ -63,8 +63,9 @@
       }
     },
     DAYS: ['일', '월', '화', '수', '목', '금', '토'],
-    TARGET_COUNT: 15,
-    MIN_COUNT: 10
+    TARGET_COUNT: 15,      // 권장(추천) 건수
+    MIN_COUNT: 10,
+    MAX_COUNT: 20          // 한 번에 선택·발행할 수 있는 최대 건수
   };
 
   // ── 구분값(계열사/사회공헌) 도우미 ────────────────────────────────────
@@ -80,6 +81,7 @@
     return PRM.CATS[cat] ? PRM.CATS[cat].desc : '';
   };
   PRM.targetOf = function (aff) { var c = PRM.AFFILIATES[aff]; return (c && c.target) || PRM.TARGET_COUNT; };
+  PRM.maxOf = function (aff) { var c = PRM.AFFILIATES[aff]; return Math.max((c && c.max) || PRM.MAX_COUNT, PRM.targetOf(aff)); };
   PRM.minOf = function (aff) { var c = PRM.AFFILIATES[aff]; return (c && c.min) || PRM.MIN_COUNT; };
   PRM.isWeekly = function (aff) { var c = PRM.AFFILIATES[aff]; return !!(c && c.weeklyDay); };
 

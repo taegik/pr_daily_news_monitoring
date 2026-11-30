@@ -623,6 +623,7 @@
       return out;
     }
     function setSel(k, on) {
+      if (on && !A.sel[k] && selectedList().length >= P.maxOf(A.aff)) { P.toast('⚠️ 최대 ' + P.maxOf(A.aff) + '건까지 선택할 수 있습니다.'); return false; }
       if (on) { A.sel[k] = true; if (A.order.indexOf(k) < 0) A.order.push(k); }
       else { delete A.sel[k]; A.order = A.order.filter(function (x) { return x !== k; }); }
       saveSel();
@@ -698,9 +699,9 @@
     }
     function renderBar() {
       var l = selectedList(), c = { own: 0, comp: 0, ind: 0 }; l.forEach(function (a) { c[catOf(a)]++; });
-      var tg = P.targetOf(A.aff), mn = P.minOf(A.aff);
-      $('selCnt').textContent = l.length; $('selCnt').className = l.length > tg ? 'over' : '';
-      $('selTarget').textContent = tg;
+      var tg = P.targetOf(A.aff), mn = P.minOf(A.aff), mx = P.maxOf(A.aff);
+      $('selCnt').textContent = l.length; $('selCnt').className = '';
+      $('selTarget').textContent = tg + ' · 최대 ' + mx;
       $('selBreak').textContent = L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + (l.length && l.length < mn ? ' · 최소 ' + mn + '건 권장' : '');
     }
     function renderCand() { renderPoolStatus(); renderPills(); renderKwBar(); renderList(); renderBar(); }
@@ -1000,7 +1001,7 @@
       $('pubDate').value = store.get('pr_pub_date_' + P.todayIso(), '') || P.toDot(P.todayIso());
       var c = { own: 0, comp: 0, ind: 0 }; l.forEach(function (a) { c[catOf(a)]++; });
       var tg = P.targetOf(A.aff), mn = P.minOf(A.aff), rep = P.isReport(A.aff);
-      var warn = l.length > tg ? ' (권장 ' + mn + '~' + tg + '건 초과)' : (l.length < mn ? ' (권장 ' + mn + '건 미만)' : '');
+      var warn = l.length < mn ? ' (권장 ' + mn + '건 미만)' : '';
       $('pubSummary').className = 'status ' + (warn ? 'warn' : 'ok');
       $('pubSummary').innerHTML = '<div class="grow"><b>' + esc(cfg().name) + '</b> · ' + l.length + '건' + warn + '<br>' + L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + '</div>';
       $('pubReport').hidden = !rep; $('pubQuoteInfo').hidden = rep;
@@ -1024,7 +1025,7 @@
       var rep = P.isReport(A.aff), tg = P.targetOf(A.aff);
       if (!rep && !e.quote && !confirm('이 날짜(' + e.date + ')에 등록된 명언이 없습니다.\n[명언] 탭에서 먼저 등록하면 모든 계열사에 공통 적용됩니다.\n\n명언 없이(기본 문구로) 발행할까요?')) return;
       if (e.date !== P.toDot(P.todayIso()) && !confirm('발행일이 오늘(' + P.toDot(P.todayIso()) + ')이 아닌 ' + e.date + ' 입니다. 계속할까요?')) return;
-      if (e.articles.length > tg && !confirm('권장 건수(' + tg + '건)를 넘었습니다. 그대로 발행할까요?')) return;
+      if (e.articles.length > P.maxOf(A.aff)) { P.toast('⚠️ 최대 ' + P.maxOf(A.aff) + '건까지 발행할 수 있습니다. 기사를 줄여주세요.'); return; }
       var btn = $('btnDoPublish'); btn.disabled = true; btn.textContent = '⏳ 발행 중…';
       try {
         var out = await updateJson('published_data.json', function (cur) {     // 저장 직전 최신 파일을 읽어 내 계열사 부분만 갱신 (충돌 시 자동 재시도)
