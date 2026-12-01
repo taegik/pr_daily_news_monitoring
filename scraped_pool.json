@@ -5295,8 +5295,88 @@
     "mitech": {
       "scrapedAt": "2026-12-02 07:26:58 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.01 ~ 2026.12.02",
-      "count": 318,
+      "count": 322,
       "articles": [
+        {
+          "id": 1796167348575,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 1일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241355",
+          "pubDateISO": "2026-12-01T16:00:00+09:00",
+          "time": "2026.12.01 16:00",
+          "pubTs": 1796108400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ztXKpe",
+          "addedTs": 1796167348.57281,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■분당서울대병원-서울대병원, 2026 임상유전체의학 공동 심포지엄 성료분당서울대병원(원장 전영태)은 지난 27일 서울대병원과 함께 ‘2026 임상유전체의학 공동 심포지엄’을 개최했다고 밝혔다.심포지엄은 임상유전체의학 분야의 최신 연구 성과와 임상 경험을 공유하고, 유전체 기반 정밀의료의 임상 적용 확대 및 미래 발전 방향을 모색하기 위해 마련됐다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241355_115814_473_v150.jpg"
+        },
+        {
+          "id": 1796167348574,
+          "category": "ind",
+          "press": "서울신문",
+          "title": "수술실·내시경센터·검사실 확충… 2032년 신관 ‘마스터플랜’ 시동",
+          "url": "https://www.seoul.co.kr/news/society/health-medical/2026/12/01/20261201015002",
+          "pubDateISO": "2026-12-01T00:37:51+09:00",
+          "time": "2026.12.01 00:37",
+          "pubTs": 1796053071.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/wN6alT",
+          "addedTs": 1796167348.57281,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "고려대 안산병원이 올해 수술실, 내시경센터, 외과 외래, 진단검사의학과, 약제팀 시설을 잇달아 개선했다. 교육동 증축과 2032년 신관 건립을 포함한 마스터플랜도 본격화해 중증질환 중심 인프라를 단계적으로 넓힐 계획이다.",
+          "image": "https://img.seoul.co.kr//img/upload/2026/12/01/SSC_20261201003749_O2.png.webp"
+        },
+        {
+          "id": 1796167348573,
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "AI 투자 대학병원…대규모 인프라 확충 주목",
+          "url": "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=943120",
+          "pubDateISO": "2026-12-02T08:22:28.572810+09:00",
+          "time": "2026.12.02 08:22",
+          "pubTs": 1796167348.57281,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/4IXjWB",
+          "addedTs": 1796167348.57281,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "﻿﻿﻿국내 주요 대학병원들이 인공지능(AI) 활용에 필요한 원내 인프라 확보에 나서고 있다. 고성능 그래픽처리장치(GPU) 서버부터 의료데이터 플랫폼, 의료진 업무지원 시스템까지 구축 대상도 다양하다.30일 병원계에 따르면 최근 서울대병원과 분당서울대병원, 연세의료원 등 수도권 주요 대학병원을 비롯해 지역 국립대병원들이 잇따라 관련 사업을 발주하고 있다.",
+          "image": "https://dailymedi.com/data/news_file/sns/thumb-832902480_wbxmMuLh_04b01cc5d03368a9e101883f987130a323511ba1_800x400.png"
+        },
+        {
+          "id": 1796167348572,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "전문성 더해 환자 이동 극복…AI로 잇는 지역 암 진료",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=422981",
+          "pubDateISO": "2026-12-01T06:00:00+09:00",
+          "time": "2026.12.01 06:00",
+          "pubTs": 1796072400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/L5P6Ll",
+          "addedTs": 1796167348.57281,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "72세 진행성 위암환자가 지역 대학병원을 찾았다고 가정해 보자. 인접 장기인 췌장까지 암이 침범했을 가능성이 있어 곧바로 수술할지, 선행항암요법을 시행한 뒤 수술할지 결정해야 하는 상황이다. 환자는 지역에서도 충분한 치료를 받을 수 있는지 확신하지 못하고, 서울에 거주하는 자녀는 수도권 병원에서 진료받을 것을 권한다. 환자가 원하는 것은 반드시 서울에서 치",
+          "image": "https://cdn.medipana.com/news/photo/202611/422981_331197_2550.jpg"
+        },
         {
           "id": 1796167257427,
           "category": "ind",
@@ -25885,78 +25965,36 @@
     "2026-12-02": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-02 08:20:57 KST",
+    "runAt": "2026-12-02 08:22:28 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/vMQhr7",
+        "url": "https://is.gd/L5P6Ll",
         "ok": true,
-        "title": "글로벌 탐내는 기술 만들고도…홍콩은 왜 미국 부러워할까",
+        "title": "전문성 더해 환자 이동 극복…AI로 잇는 지역 암 진료",
         "error": "",
-        "press": "포춘코리아"
+        "press": "메디파나뉴스"
       },
       {
-        "url": "https://is.gd/yQh4sz",
+        "url": "https://is.gd/4IXjWB",
         "ok": true,
-        "title": "[데일리팜]이미 찍은 영상의 재발견…국산 의료AI, 진단 넘어 추적으로",
+        "title": "AI 투자 대학병원…대규모 인프라 확충 주목",
         "error": "",
-        "press": "데일리팜"
+        "press": "데일리메디"
       },
       {
-        "url": "https://is.gd/UDPwRK",
+        "url": "https://is.gd/wN6alT",
         "ok": true,
-        "title": "‘혈관용스텐트 및 카테터 자주 묻는 허가심사 사례집’ 민원인안내서 개정",
+        "title": "수술실·내시경센터·검사실 확충… 2032년 신관 ‘마스터플랜’ 시동",
         "error": "",
-        "press": "의료기기뉴스라인"
+        "press": "서울신문"
       },
       {
-        "url": "https://is.gd/ws1ZKI",
+        "url": "https://is.gd/ztXKpe",
         "ok": true,
-        "title": "\"X선 촬영 줄여도 영상 끊김 없어 … AI로 심장 방사선 피폭 걱정 뚝\"",
+        "title": "[병원계 소식] 12월 1일",
         "error": "",
-        "press": "매일경제"
-      },
-      {
-        "url": "https://is.gd/dBQd9q",
-        "ok": true,
-        "title": "[굿클리닉] 2cm 신장결석도 AI로봇이 제거…환자 안전성·회복 속도 높인다",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/iD1i9b",
-        "ok": true,
-        "title": "의료데이터 중심병원 45곳, 데이터 제공부터 의료 AI 현장 검증 수행",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/zJhHmu",
-        "ok": true,
-        "title": "고려대 연구팀, 진료회신서 초안 작성하는 의료 AI 개발",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/mrcNtt",
-        "ok": true,
-        "title": "[단독] 심장혈관 막힌 응급환자에 희소식…쇄석술 수가 8개 신설",
-        "error": "",
-        "press": "EBN"
-      },
-      {
-        "url": "https://is.gd/05UOiT",
-        "ok": true,
-        "title": "'주름개선' 집속형초음파자극시스템 지침 제정",
-        "error": "",
-        "press": "의학신문"
-      },
-      {
-        "url": "https://is.gd/HUwgXN",
-        "ok": true,
-        "title": "약과 디지털치료기기 결합 시대…허가 관문은 임상? 실사용 평가?",
-        "error": "",
-        "press": "청년의사"
+        "press": "의사신문"
       }
     ]
   }
