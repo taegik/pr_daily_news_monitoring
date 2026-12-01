@@ -10474,7 +10474,7 @@
       "count": 304,
       "articles": [
         {
-          "id": 1796084824260,
+          "id": 1796084939042,
           "category": "ind",
           "press": "의사신문",
           "title": "[제약업계 소식] 11월 30일",
@@ -10486,7 +10486,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/rSXRKK",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -10494,7 +10494,7 @@
           "image": "http://www.doctorstimes.com/news/thumbnail/202611/241329_115741_3618_v150.jpg"
         },
         {
-          "id": 1796084824258,
+          "id": 1796084939040,
           "category": "ind",
           "press": "한국경제",
           "title": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\"",
@@ -10506,7 +10506,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/G3YLhH",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -10514,7 +10514,7 @@
           "image": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
         },
         {
-          "id": 1796084824257,
+          "id": 1796084939039,
           "category": "ind",
           "press": "뉴스웍스",
           "title": "식약처 허가 수수료 '최대 6배' 인상…420일 허가 240일로 줄어들까",
@@ -10526,7 +10526,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/yYKGEC",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -10534,7 +10534,7 @@
           "image": "https://cdn.newsworks.co.kr/news/photo/202611/905006_907239_3435.jpg"
         },
         {
-          "id": 1796084824256,
+          "id": 1796084939038,
           "category": "ind",
           "press": "(주)와이즈맥스 - 산업용 IoT센서 모니터링 시스템",
           "title": "식약처, 무균의약품 GMP 가이드라인 2종…PUPSIT·동결건조 관리",
@@ -10546,7 +10546,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/ckZr2u",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -10554,7 +10554,7 @@
           "image": "https://wismax.co.kr/data/file/board01/news_20261130_1685_card_ff7f5d5c.jpg"
         },
         {
-          "id": 1796084824254,
+          "id": 1796084939036,
           "category": "ind",
           "press": "메디파나뉴스",
           "title": "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
@@ -10566,7 +10566,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/TARewE",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -10574,7 +10574,7 @@
           "image": "https://cdn.medipana.com/news/photo/202611/422876_331071_3858.jpg"
         },
         {
-          "id": 1796084824253,
+          "id": 1796084939035,
           "category": "comp",
           "press": "머니투데이",
           "title": "아미코젠, 글로벌 세포배양배지 '셀루프로'와 사업 합의서 체결",
@@ -10586,7 +10586,7 @@
           "source": "manual",
           "manual": true,
           "srcUrl": "https://is.gd/GrZNXT",
-          "addedTs": 1796084824.253548,
+          "addedTs": 1796084939.035782,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -25592,7 +25592,7 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 09:27:04 KST",
+    "runAt": "2026-12-01 09:28:59 KST",
     "affiliate": "synergy",
     "items": [
       {
@@ -25610,7 +25610,7 @@
         "press": "메디파나뉴스"
       },
       {
-        "url": "https://is.gd/Kv22uz",
+        "url": "https://thepharmanews.net/article/biopharmaceutical-production-celltrion-mx2spusd",
         "ok": false,
         "title": "",
         "error": "페이지를 열 수 없습니다 (HTTP 429) — 접근이 제한된 사이트일 수 있습니다."
