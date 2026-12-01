@@ -10471,24 +10471,127 @@
     "synergy": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 300,
+      "count": 304,
       "articles": [
         {
-          "id": 1796077655365,
+          "id": 1796084824260,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 11월 30일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241329",
+          "pubDateISO": "2026-11-30T16:00:00+09:00",
+          "time": "2026.11.30 16:00",
+          "pubTs": 1796022000.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/rSXRKK",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■대웅제약, 오픈이노베이션 기반 디지털융합의약품 개발 추진대웅제약(대표이사 박성수·이창재)은 의약품 연구개발 역량과 디지털헬스케어 사업 경험을 바탕으로 디지털융합의약품 개발을 추진한다고 30일 밝혔다. 의약품의 약리학적 치료 효과와 디지털 기술에 기반한 치료 효과를 결합해 기존 치료의 한계를 보완하고 환자와 의료진의 미충족 수요를 해결한다는 목표다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202611/241329_115741_3618_v150.jpg"
+        },
+        {
+          "id": 1796084824258,
+          "category": "ind",
+          "press": "한국경제",
+          "title": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\"",
+          "url": "https://www.hankyung.com/article/2026113097861",
+          "pubDateISO": "2026-11-30T17:24:16+09:00",
+          "time": "2026.11.30 17:24",
+          "pubTs": 1796027056.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/G3YLhH",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\", 모상현 바이오에프디엔씨 대표 동물세포보다 배양 비용 저렴 김 활용한 노화세포 제거 연구",
+          "image": "https://static.hankyung.com/img/logo/logo-news-sns.png?v=20201130"
+        },
+        {
+          "id": 1796084824257,
+          "category": "ind",
+          "press": "뉴스웍스",
+          "title": "식약처 허가 수수료 '최대 6배' 인상…420일 허가 240일로 줄어들까",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905006",
+          "pubDateISO": "2026-11-30T18:06:41+09:00",
+          "time": "2026.11.30 18:06",
+          "pubTs": 1796029601.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/yYKGEC",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[뉴스웍스=박시은 기자] 식품의약품안전처가 의약품 품목허가 수수료를 최대 6배 인상하면서 허가·심사 역량 강화를 위한 재원 확보에 나섰다. 확보한 재원이 전문 심",
+          "image": "https://cdn.newsworks.co.kr/news/photo/202611/905006_907239_3435.jpg"
+        },
+        {
+          "id": 1796084824256,
+          "category": "ind",
+          "press": "(주)와이즈맥스 - 산업용 IoT센서 모니터링 시스템",
+          "title": "식약처, 무균의약품 GMP 가이드라인 2종…PUPSIT·동결건조 관리",
+          "url": "https://wismax.co.kr/board01/%EC%8B%9D%EC%95%BD%EC%B2%98-%EB%AC%B4%EA%B7%A0%EC%9D%98%EC%95%BD%ED%92%88-gmp-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8-2%EC%A2%85pupsit%EB%8F%99%EA%B2%B0%EA%B1%B4%EC%A1%B0-%EA%B4%80%EB%A6%AC/",
+          "pubDateISO": "2026-11-30T10:15:35+09:00",
+          "time": "2026.11.30 10:15",
+          "pubTs": 1796001335.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ckZr2u",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식약처가 개정 무균의약품 GMP 이행을 돕는 가이드라인 2종을 제정했다. 필터 완전성 시험(PUPSIT)과 동결건조공정 작업원 간섭 최소화를 다룬다. 두 항목이 포…",
+          "image": "https://wismax.co.kr/data/file/board01/news_20261130_1685_card_ff7f5d5c.jpg"
+        },
+        {
+          "id": 1796084824254,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=422876",
+          "pubDateISO": "2026-11-29T09:42:15+09:00",
+          "time": "2026.11.29 09:42",
+          "pubTs": 1795912935.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/TARewE",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "삼성바이오로직스가 글로벌 바이오의약품 위탁개발생산(CDMO) 시장에서 새로운 성장 국면을 준비하고 있다. 대규모 생산시설을 선제적으로 확보하며 외형을 키워온 전략이 성과를 거둔 가운데, 앞으로는 신규 수주 회복과 생산시설 가동률, 사업영역 확대가 성장의 방향을 결정할 것으로 전망된다. 특히 기존 항체의약품 중심의 생산능력 확대에 펩타이드 CDMO 사업이 더",
+          "image": "https://cdn.medipana.com/news/photo/202611/422876_331071_3858.jpg"
+        },
+        {
+          "id": 1796084824253,
           "category": "comp",
           "press": "머니투데이",
           "title": "아미코젠, 글로벌 세포배양배지 '셀루프로'와 사업 합의서 체결",
           "url": "https://www.mt.co.kr/stock/2026/11/30/2026113017450510271",
-          "pubDateISO": "2026-11-30T18:07:00+09:00",
+          "pubDateISO": "2026-11-30T18:07:40+09:00",
           "time": "2026.11.30 18:07",
-          "pubTs": 1796029620.0,
-          "matchedKw": "아미코젠",
-          "source": "naver",
+          "pubTs": 1796029660.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/GrZNXT",
+          "addedTs": 1796084824.253548,
+          "rank": 999,
           "duplicate": false,
           "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005448548?sid=101",
-          "summary": "아미코젠이 글로벌 세포배양배지 전문기업 셀루프로(CelluPro)와 손잡고 인천 송도 공장에서 배지 시험... 30일 아미코젠에 따르면 회사는 셀루프로와 세포배양배지 사업 LOA(합의서)를 체결했다. 양사는 △공동 제품 개발...",
-          "rank": 74
+          "summary": "아미코젠이 글로벌 세포배양배지 전문기업 셀루프로(CelluPro)와 손잡고 인천 송도 공장에서 배지 시험 생산에 나선다. 30일 아미코젠에 따르면 회사는 셀루프로와 세포배양배지 사업 LOA(합의서)를 체결했다.",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1000,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/11/2026113017450510271_1.jpg"
         },
         {
           "id": 1796077655368,
@@ -11855,23 +11958,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/009/0005771084?sid=103",
           "summary": "중증 당뇨병 환자 4만7000명에 대한 의료기기 지원도 확대한다. 그동안 기기 가격을 전액 내온 중증 2형 환자 1만1000명이 새로 혜택을 받는다. 췌장장애로 등록된 환자는 인슐린 자동 주입기와 연속 혈당 측정용...",
-          "rank": 50
-        },
-        {
-          "id": 1796077655454,
-          "category": "comp",
-          "press": "한국경제",
-          "title": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\"",
-          "url": "https://www.hankyung.com/article/2026113097861",
-          "pubDateISO": "2026-11-30T17:25:00+09:00",
-          "time": "2026.11.30 17:25",
-          "pubTs": 1796027100.0,
-          "matchedKw": "세포배양",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005360040?sid=105",
-          "summary": "동물세포 중심의 17조원 규모 글로벌 세포배양 시장에서 식물세포 비중을 높이는 게 목표다. 모 대표는 “매출보다는 회사 가치를, 사람을 우선하는 경영을 바탕으로 식물세포 플랫폼 기술 선도기업이 되겠다”고...",
           "rank": 50
         },
         {
@@ -25506,15 +25592,63 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 09:22:14 KST",
-    "affiliate": "sangsangin",
+    "runAt": "2026-12-01 09:27:04 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
+        "url": "https://is.gd/GrZNXT",
         "ok": true,
-        "title": "매물 나온 다올투자증권…저축은행 1500억 풋옵션 '변수'",
+        "title": "아미코젠, 글로벌 세포배양배지 '셀루프로'와 사업 합의서 체결",
         "error": "",
-        "press": "블로터"
+        "press": "머니투데이"
+      },
+      {
+        "url": "https://is.gd/TARewE",
+        "ok": true,
+        "title": "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
+        "error": "",
+        "press": "메디파나뉴스"
+      },
+      {
+        "url": "https://is.gd/Kv22uz",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 429) — 접근이 제한된 사이트일 수 있습니다."
+      },
+      {
+        "url": "https://is.gd/ckZr2u",
+        "ok": true,
+        "title": "식약처, 무균의약품 GMP 가이드라인 2종…PUPSIT·동결건조 관리",
+        "error": "",
+        "press": "(주)와이즈맥스 - 산업용 IoT센서 모니터링 시스템"
+      },
+      {
+        "url": "https://is.gd/yYKGEC",
+        "ok": true,
+        "title": "식약처 허가 수수료 '최대 6배' 인상…420일 허가 240일로 줄어들까",
+        "error": "",
+        "press": "뉴스웍스"
+      },
+      {
+        "url": "https://is.gd/G3YLhH",
+        "ok": true,
+        "title": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\"",
+        "error": "",
+        "press": "한국경제"
+      },
+      {
+        "url": "https://is.gd/EtAObI",
+        "ok": true,
+        "title": "[의료기기업계 소식] 11월 30일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/rSXRKK",
+        "ok": true,
+        "title": "[제약업계 소식] 11월 30일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   }
