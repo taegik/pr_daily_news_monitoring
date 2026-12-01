@@ -15548,21 +15548,25 @@
       "count": 300,
       "articles": [
         {
-          "id": 1796077655402,
+          "id": 1796088897086,
           "category": "comp",
           "press": "뉴시스",
           "title": "[단독]식약처 철퇴 맞고도…대웅제약, 또 부당광고 적발",
-          "url": "https://www.newsis.com/view/NISX20261130_0003889446",
-          "pubDateISO": "2026-12-01T07:01:00+09:00",
-          "time": "2026.12.01 07:01",
-          "pubTs": 1796076060.0,
-          "matchedKw": "대웅제약",
-          "source": "naver",
-          "duplicate": false,
+          "url": "https://n.news.naver.com/mnews/article/003/0014354725",
+          "pubDateISO": "2026-12-01T10:34:57.086567+09:00",
+          "time": "2026.12.01 10:34",
+          "pubTs": 1796088897.086567,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/mnews/article/003/0014354725",
+          "addedTs": 1796088897.086567,
+          "rank": 999,
+          "duplicate": true,
           "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014354725?sid=102",
-          "summary": "대학수학능력시험을 앞둔 시기에 수험생과 학부모를 대상으로 일반식품을 효과가 있는 건강기능식품 등인 것처럼 부당광고한 혐의로 경찰에 고발된 대웅제약이 수정된 광고에서도 부당 내용을 포함해...",
-          "rank": 60
+          "summary": "대학수학능력시험을 앞둔 시기에 수험생과 학부모를 대상으로 일반식품을 효과가 있는 건강기능식품 등인 것처럼 부당광고한 혐의로 경찰에 고발된 대웅제약이 수정된 광고에서도 부당 내용을 포함해 식품의약품안전처가 추가 조치에",
+          "image": "https://imgnews.pstatic.net/image/003/2026/12/01/NISI20261130_0002306513_web_20261130172431_20261201071716139.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014354725"
         },
         {
           "id": 1796077655407,
@@ -25592,63 +25596,15 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 09:28:59 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-01 10:34:57 KST",
+    "affiliate": "medica",
     "items": [
       {
-        "url": "https://is.gd/GrZNXT",
+        "url": "https://n.news.naver.com/mnews/article/003/0014354725",
         "ok": true,
-        "title": "아미코젠, 글로벌 세포배양배지 '셀루프로'와 사업 합의서 체결",
+        "title": "[단독]식약처 철퇴 맞고도…대웅제약, 또 부당광고 적발",
         "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/TARewE",
-        "ok": true,
-        "title": "삼성바이오로직스, 6공장보다 중요한 것은 수주…성장 공식 바뀌나",
-        "error": "",
-        "press": "메디파나뉴스"
-      },
-      {
-        "url": "https://thepharmanews.net/article/biopharmaceutical-production-celltrion-mx2spusd",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 429) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/ckZr2u",
-        "ok": true,
-        "title": "식약처, 무균의약품 GMP 가이드라인 2종…PUPSIT·동결건조 관리",
-        "error": "",
-        "press": "(주)와이즈맥스 - 산업용 IoT센서 모니터링 시스템"
-      },
-      {
-        "url": "https://is.gd/yYKGEC",
-        "ok": true,
-        "title": "식약처 허가 수수료 '최대 6배' 인상…420일 허가 240일로 줄어들까",
-        "error": "",
-        "press": "뉴스웍스"
-      },
-      {
-        "url": "https://is.gd/G3YLhH",
-        "ok": true,
-        "title": "모상현 \"식물세포로 항체 생산 성공…이젠 역노화 시대 열겠다\"",
-        "error": "",
-        "press": "한국경제"
-      },
-      {
-        "url": "https://is.gd/EtAObI",
-        "ok": true,
-        "title": "[의료기기업계 소식] 11월 30일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/rSXRKK",
-        "ok": true,
-        "title": "[제약업계 소식] 11월 30일",
-        "error": "",
-        "press": "의사신문"
+        "press": "뉴시스"
       }
     ]
   }
