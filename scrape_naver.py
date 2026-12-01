@@ -400,6 +400,18 @@ ANALYST_REPORT_RE = re.compile(r'목표\s?주가|목표가|투자\s?의견|커�
 NAVER_ECON_SID = '101'     # 네이버 뉴스 '경제' 섹션(금융·증권 포함)
 
 
+MOEF_KW = ('보건복지부', '복지부')
+MOEF_CTX_RE = re.compile(r'의약|의료|병원|건강|바이오|임상|식약|허가|급여|제네릭|백신|치료|신약|약가|약사|제약|보험|감염|질병|환자|진료|수가|응급|간호|의사|공공의료|의대|필수의료|복약|건기식|화장품|헬스')
+
+
+def is_moef_offtopic(item):
+    """보건복지부 키워드로만 걸렸고 의료·제약 관련 내용이 없는 기사(국민연금·입양·기부 등)"""
+    if item.get('matchedKw') not in MOEF_KW:
+        return False
+    tx = f"{item.get('title') or ''} {item.get('summary') or ''}".replace('보건복지부', ' ').replace('복지부', ' ')
+    return MOEF_CTX_RE.search(tx) is None
+
+
 def is_analyst_report(title):
     return ANALYST_REPORT_RE.search(title or '') is not None
 
@@ -419,6 +431,8 @@ def compute_quick_rank(item, kw_all, core_kw):
         bonus += 10 if re.search(r'[?&]sid=' + NAVER_ECON_SID + r'(?!\d)', nu) else 3   # 네이버 경제면 우선
     if is_analyst_report(item.get('title')):
         bonus -= 35                                                                       # 애널리스트 리포트 후순위
+    if is_moef_offtopic(item):
+        bonus -= 50                                                                       # 보건복지부 무관 기사 후순위
     return tier_score + kw_score + bonus
 
 

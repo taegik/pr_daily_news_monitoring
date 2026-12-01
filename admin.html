@@ -639,6 +639,11 @@
       var cv = a._cov || 1;                                                                                  // ③ 같은 이슈를 여러 매체가 보도
       if (cv >= 2) { if (a._lead !== false) { tb += (cv >= 4 ? 9 : (cv === 3 ? 6 : 3)); reasons.push(cv + '개 매체 보도'); } else reasons.push('같은 이슈(' + cv + '개 매체)'); }   // 가점은 대표 기사 1건만
       var lb = learnBonus(a); if (lb.b) { tb += lb.b; reasons.push(lb.why); }                                // ④ 과거 선정 이력 학습
+      var mo = I.MOEF_OFFTOPIC;                                                                              // ⑤ 보건복지부 장관 발언 등 관련 없는 기사 하단으로
+      if (mo && Object.keys(matched).length && Object.keys(matched).every(function (k) { return /^(보건)?복지부$/.test(k); })) {
+        var tx = ((a.title || '') + ' ' + (a.summary || '')).replace(/보건복지부|복지부/g, ' ');
+        if (!new RegExp(mo.ctx).test(tx)) { tb -= mo.penalty; reasons.push('보건복지부 무관 기사(후순위)'); }
+      }
       nb += tb;
       var rec = 5;
       if (a.pubTs) { var h = Math.max(0, (Date.now() / 1000 - a.pubTs) / 3600); rec = Math.max(0, Math.round(10 - h * 0.15)); if (h < 12) reasons.push('최신'); }
