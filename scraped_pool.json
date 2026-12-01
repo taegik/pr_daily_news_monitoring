@@ -15548,19 +15548,19 @@
       "count": 300,
       "articles": [
         {
-          "id": 1796088897086,
+          "id": 1796088984246,
           "category": "comp",
           "press": "뉴시스",
           "title": "[단독]식약처 철퇴 맞고도…대웅제약, 또 부당광고 적발",
           "url": "https://n.news.naver.com/mnews/article/003/0014354725",
-          "pubDateISO": "2026-12-01T10:34:57.086567+09:00",
-          "time": "2026.12.01 10:34",
-          "pubTs": 1796088897.086567,
+          "pubDateISO": "2026-12-01T10:36:24.246227+09:00",
+          "time": "2026.12.01 10:36",
+          "pubTs": 1796088984.246227,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
           "srcUrl": "https://n.news.naver.com/mnews/article/003/0014354725",
-          "addedTs": 1796088897.086567,
+          "addedTs": 1796088984.246227,
           "rank": 999,
           "duplicate": true,
           "selected": false,
@@ -25596,7 +25596,7 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 10:34:57 KST",
+    "runAt": "2026-12-01 10:36:24 KST",
     "affiliate": "medica",
     "items": [
       {
