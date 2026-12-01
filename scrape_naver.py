@@ -365,6 +365,45 @@ def keyword_relevant(kw, title, desc):
     return True
 
 
+# ---------------------------------------------------------------------------
+# '제약' 동음이의어 걸러내기: 제약(製藥, 제약업계)이 아니라 제약(制約, 제한·규제)의 뜻으로 쓰인 기사는 제외
+# ---------------------------------------------------------------------------
+_JEYAK_RESTRICT_AFTER = re.compile(r'^\s?(도|을|이|은|만|에|의|으로|이라는)?\s?(따르|받|없|많|큰|풀|푼|완화|해소|조건|요인|사항|걸|가해|생기|넘|적|이 되|으로 작용|으로 인해|때문)')
+_JEYAK_RESTRICT_BEFORE = re.compile(r'(시간|공간|공급|물리|기술|재정|예산|자금|규제|법적|제도적|현실적|구조적|운용|투자|운영|활동|거래|이동|접근|환경|지리적|물량|비용|인력|한도|수요)(상|적|의)?\s?$')
+_JEYAK_PHARMA_AFTER = re.compile(r'^\s?(사|바이오|업|회사|협|산업|지수|주|그룹|공업|소식|사들|업계|약품|병원|ㆍ|·|/|,)')
+_PHARMA_CONTEXT = re.compile(r'의약|신약|임상|식약처|식품의약품|제네릭|바이오|의료|치료제|백신|약가|병원|건강보험|품목허가|CMO|CDMO|API|의약품|완제')
+
+
+def jeyak_not_pharma(title, desc):
+    """'제약'이 들어 있지만 모두 제한·규제(制約)의 뜻으로만 쓰인 기사면 True (= 제외 대상)"""
+    text = f"{title} {desc}"
+    if '제약' not in text:
+        return False
+    has_ctx = _PHARMA_CONTEXT.search(text) is not None
+    for m in re.finditer('제약', text):
+        left = text[max(0, m.start() - 8):m.start()]
+        right = text[m.end():m.end() + 8]
+        if _JEYAK_RESTRICT_AFTER.match(right) or _JEYAK_RESTRICT_BEFORE.search(left):
+            continue                       # 제한·규제 의미
+        if _JEYAK_PHARMA_AFTER.match(right):
+            return False                   # 제약사·제약바이오·제약업계 등
+        if left and re.search(r'[가-힣A-Za-z0-9]$', left):
+            return False                   # 대웅제약·동국제약처럼 회사명 일부
+        if not left.strip() or left.rstrip()[-1:] in '[(<‘“"\'·,':
+            return False                   # 제목 맨 앞·괄호 뒤의 '제약' = 제약업계
+        if has_ctx:
+            return False                   # 의약·신약 등 제약업계 문맥
+    return True
+
+
+ANALYST_REPORT_RE = re.compile(r'목표\s?주가|목표가|투자\s?의견|커버리지|애널리스트|증권사\s?리포트|\[클릭\s?e종목\]|종목\s?분석|리서치센터|매수\s?(의견|추천)')
+NAVER_ECON_SID = '101'     # 네이버 뉴스 '경제' 섹션(금융·증권 포함)
+
+
+def is_analyst_report(title):
+    return ANALYST_REPORT_RE.search(title or '') is not None
+
+
 def compute_quick_rank(item, kw_all, core_kw):
     title_l = (item.get('title') or '').lower()
     press = item.get('press', '')
@@ -374,7 +413,13 @@ def compute_quick_rank(item, kw_all, core_kw):
     kw_score = min(36, 12 + matched_cnt * 10)
     if core_kw and any(k.lower() in title_l for k in core_kw):
         kw_score += 12
-    return tier_score + kw_score
+    bonus = 0
+    nu = item.get('naverUrl') or ''
+    if nu:
+        bonus += 10 if re.search(r'[?&]sid=' + NAVER_ECON_SID + r'(?!\d)', nu) else 3   # 네이버 경제면 우선
+    if is_analyst_report(item.get('title')):
+        bonus -= 35                                                                       # 애널리스트 리포트 후순위
+    return tier_score + kw_score + bonus
 
 
 # ---------------------------------------------------------------------------
@@ -697,6 +742,9 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
             if not title or not orig_link:
                 continue
             if not keyword_relevant(kw, title, desc):
+                continue
+            if jeyak_not_pharma(title, desc):      # '제약'이 제한·규제 뜻으로만 쓰인 기사 제외
+                diag['jeyakExcluded'] = diag.get('jeyakExcluded', 0) + 1
                 continue
             try:
                 pub_dt = parsedate_to_datetime(pub_raw).astimezone(KST)

@@ -597,9 +597,12 @@
       var qb = 0;
       if (/\[단독\]|\[기획\]|특징주|실적|수출|승인|임상|허가|약가|공시|MOU|인수|투자/.test(a.title || '')) { qb += 6; reasons.push('핵심 이슈어'); }
       if (/\[포토\]|\[인사\]|\[부고\]|\[동정\]|이벤트|프로모션/.test(a.title || '')) qb -= 10;
+      var nb = 0, nm = /[?&]sid=(\d+)/.exec(a.naverUrl || '');
+      if (nm && nm[1] === '101') { nb = 10; reasons.push('네이버 경제면'); } else if (a.naverUrl) nb = 3;          // 네이버 뉴스 경제(금융·증권 포함) 우선
+      if (/목표\s?주가|목표가|투자\s?의견|커버리지|애널리스트|증권사\s?리포트|\[클릭\s?e종목\]|종목\s?분석|리서치센터|매수\s?(의견|추천)/.test(a.title || '')) { nb -= 35; reasons.push('증권사 리포트(후순위)'); }  // 애널리스트 리포트 가급적 제외
       var rec = 5;
       if (a.pubTs) { var h = Math.max(0, (Date.now() / 1000 - a.pubTs) / 3600); rec = Math.max(0, Math.round(10 - h * 0.15)); if (h < 12) reasons.push('최신'); }
-      return { score: Math.max(10, Math.min(99, ps + ks + qb + rec)), tier: tier, reasons: reasons };
+      return { score: Math.max(10, Math.min(99, ps + ks + qb + nb + rec)), tier: tier, reasons: reasons };
     }
     function cands() {
       var list = ((A.pool && A.pool.affiliates && A.pool.affiliates[A.aff] && A.pool.affiliates[A.aff].articles) || []).concat(A.extra || []);
