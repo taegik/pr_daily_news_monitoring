@@ -190,8 +190,29 @@
     "sangsangin": {
       "scrapedAt": "2026-12-01 07:27:35 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.11.30 ~ 2026.12.01",
-      "count": 301,
+      "count": 302,
       "articles": [
+        {
+          "id": 1796084534833,
+          "category": "comp",
+          "press": "블로터",
+          "title": "매물 나온 다올투자증권…저축은행 1500억 풋옵션 '변수'",
+          "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
+          "pubDateISO": "2026-12-01T09:22:14.833418+09:00",
+          "time": "2026.12.01 09:22",
+          "pubTs": 1796084534.833418,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
+          "addedTs": 1796084534.833418,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "다올투자증권 경영권이 인수합병(M&A) 시장에 매물로 나온 가운데 자회사 다올저축은행 지분에 걸린 풋옵션이 핵심 변수로 떠올랐다. 과거 저축은행 인수 당시 함께 참여한 재무적투자자(FI) 지분의 만기가 돌아와 다올투",
+          "image": "https://imgnews.pstatic.net/image/293/2026/11/30/0000094000_001_20261130083018591.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101"
+        },
         {
           "id": 1796081181694,
           "category": "ind",
@@ -25485,22 +25506,15 @@
     "2026-12-01": 157
   },
   "manualAdd": {
-    "runAt": "2026-12-01 08:39:57 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-01 09:22:14 KST",
+    "affiliate": "sangsangin",
     "items": [
       {
-        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241351",
+        "url": "https://n.news.naver.com/mnews/article/293/0000094000?sid=101",
         "ok": true,
-        "title": "[의료기기업계 소식] 11월 30일",
+        "title": "매물 나온 다올투자증권…저축은행 1500억 풋옵션 '변수'",
         "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241322",
-        "ok": true,
-        "title": "[병원계 소식] 11월 30일",
-        "error": "",
-        "press": "의사신문"
+        "press": "블로터"
       }
     ]
   }
