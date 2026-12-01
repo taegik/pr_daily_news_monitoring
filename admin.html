@@ -583,6 +583,38 @@
     }
     function kwGroups() { var k = A.kw[A.aff] || {}; return { own: k.own || [], comp: k.comp || [], ind: k.ind || [] }; }
     function allKws() { var g = kwGroups(); return g.own.concat(g.comp, g.ind); }
+    /* ═════════ 임직원 관심도: 누적 학습 · 여러 매체 보도 ═════════ */
+    function learnWords(t) {
+      var stop = new RegExp('^(' + ((P.INTEREST || {}).STOP || '기자') + ')$'), out = {};
+      String(t || '').replace(/\[[^\]]*\]/g, ' ').split(/[^가-힣A-Za-z0-9]+/).forEach(function (w) {
+        w = w.toLowerCase();
+        if (w.length >= 3) w = w.replace(/(은|는|이|가|을|를|의|에|에서|으로|로|와|과|도|만)$/, '');
+        if (w.length >= 2 && w.length <= 10 && !/^\d+$/.test(w) && !stop.test(w)) out[w] = 1;
+      });
+      return Object.keys(out);
+    }
+    function learnBonus(a) {
+      var L = A.pub && A.pub.learn && A.pub.learn[A.aff]; if (!L || !(L.n >= 3)) return { b: 0 };   // 발행 3회 이상 쌓인 뒤부터 반영
+      var pc = (L.press || {})[a.press] || 0, pb = pc >= 5 ? 3 : (pc >= 2.5 ? 2 : (pc >= 1 ? 1 : 0)), sum = 0;
+      learnWords(a.title).forEach(function (w) { var c = (L.words || {})[w] || 0; if (c >= 2) sum += Math.min(2, 0.7 * Math.log(1 + c) / Math.LN2); });
+      var b = Math.min(7, pb + Math.min(6, Math.round(sum)));
+      return { b: b, why: b ? '지난 선정 기사와 유사' : '' };
+    }
+    var BG = new WeakMap();
+    function markCoverage(list) {                                   // 비슷한 제목을 가진 서로 다른 매체 수 = 같은 이슈의 보도 매체 수
+      list.forEach(function (a) { if (!BG.has(a)) BG.set(a, bigrams(a.title)); });
+      list.forEach(function (a) {
+        if (a._k) return;
+        var ps = {}, lead = true, ta = tierOf(a.press), ia = list.indexOf(a); ps[a.press || ''] = 1;
+        list.forEach(function (b, ib) {
+          if (b === a || jacc(BG.get(a), BG.get(b)) < 0.35) return;
+          ps[b.press || ''] = 1;
+          var tb2 = tierOf(b.press);                                 // 대표 기사 = 같은 이슈 중 언론사 등급이 높고, 같으면 최신
+          if (tb2 < ta || (tb2 === ta && ((b.pubTs || 0) > (a.pubTs || 0) || ((b.pubTs || 0) === (a.pubTs || 0) && ib < ia)))) lead = false;
+        });
+        a._cov = Object.keys(ps).length; a._lead = lead;
+      });
+    }
     function scoreOf(a) {
       var t = (a.title || '').toLowerCase(), tier = tierOf(a.press), reasons = [];
       if (a.manual) return { score: 99, tier: tier, reasons: ['직접 추가'] };
@@ -600,13 +632,22 @@
       var nb = 0, nm = /[?&]sid=(\d+)/.exec(a.naverUrl || '');
       if (nm && nm[1] === '101') { nb = 10; reasons.push('네이버 경제면'); } else if (a.naverUrl) nb = 3;          // 네이버 뉴스 경제(금융·증권 포함) 우선
       if (/목표\s?주가|목표가|투자\s?의견|커버리지|애널리스트|증권사\s?리포트|\[클릭\s?e종목\]|종목\s?분석|리서치센터|매수\s?(의견|추천)/.test(a.title || '')) { nb -= 35; reasons.push('증권사 리포트(후순위)'); }  // 애널리스트 리포트 가급적 제외
+      var I = P.INTEREST || {}, tb = 0, tl = [];                                                              // ① 임직원 관심 주제(공통+계열사별)
+      ((I.common || []).concat(I[A.aff] || [])).forEach(function (r) { try { if (new RegExp(r.re, 'i').test(a.title || '')) { tb += r.w; tl.push(r.label); } } catch (x) {} });
+      if (tb) { tb = Math.min(I.TOPIC_CAP || 8, tb); reasons.push('관심 주제: ' + tl.slice(0, 2).join('·')); }
+      try { if (I.LOW && new RegExp(I.LOW).test(a.title || '')) { tb -= (I.LOW_PENALTY || 12); reasons.push('관심 낮은 유형'); } } catch (x) {}   // ② 관심 낮은 유형 감점
+      var cv = a._cov || 1;                                                                                  // ③ 같은 이슈를 여러 매체가 보도
+      if (cv >= 2) { if (a._lead !== false) { tb += (cv >= 4 ? 9 : (cv === 3 ? 6 : 3)); reasons.push(cv + '개 매체 보도'); } else reasons.push('같은 이슈(' + cv + '개 매체)'); }   // 가점은 대표 기사 1건만
+      var lb = learnBonus(a); if (lb.b) { tb += lb.b; reasons.push(lb.why); }                                // ④ 과거 선정 이력 학습
+      nb += tb;
       var rec = 5;
       if (a.pubTs) { var h = Math.max(0, (Date.now() / 1000 - a.pubTs) / 3600); rec = Math.max(0, Math.round(10 - h * 0.15)); if (h < 12) reasons.push('최신'); }
-      return { score: Math.max(10, Math.min(99, ps + ks + qb + nb + rec)), tier: tier, reasons: reasons };
+      var raw = ps + ks + qb + nb + rec; return { score: Math.max(10, Math.min(99, raw)), raw: raw, tier: tier, reasons: reasons };
     }
     function cands() {
       var list = ((A.pool && A.pool.affiliates && A.pool.affiliates[A.aff] && A.pool.affiliates[A.aff].articles) || []).concat(A.extra || []);
-      list.forEach(function (a) { if (!a._k) { a._k = key(a); var m = scoreOf(a); a._score = m.score; a._tier = m.tier; a._why = m.reasons; } });
+      if (list.some(function (a) { return !a._k; })) markCoverage(list);
+      list.forEach(function (a) { if (!a._k) { a._k = key(a); var m = scoreOf(a); a._score = m.score; a._raw = m.raw; a._tier = m.tier; a._why = m.reasons; } });
       return list;
     }
     function catOf(a) { return A.catOv[a._k] || a.category || 'ind'; }
@@ -652,7 +693,7 @@
       arr.sort(function (x, y) {
         if (A.sort === 'latest') return (y.pubTs || 0) - (x.pubTs || 0);
         if (A.sort === 'press') return (x._tier - y._tier) || ((x.press || '').localeCompare(y.press || '', 'ko')) || (y._score - x._score);
-        return (y._score - x._score) || ((y.pubTs || 0) - (x.pubTs || 0));
+        return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0));
       });
       return arr;
     }
@@ -781,11 +822,11 @@
     function jacc(a, b) { var ka = Object.keys(a), n = 0; ka.forEach(function (k) { if (b[k]) n++; }); var u = ka.length + Object.keys(b).length - n; return u ? n / u : 0; }
     function autoSelect() {
       var pool = cands().filter(function (a) { return !a.duplicate; }).slice();
-      pool.sort(function (x, y) { return (y._score - x._score) || ((y.pubTs || 0) - (x.pubTs || 0)); });
+      pool.sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0)); });
       var kept = [], grams = [];
       pool.forEach(function (a) {                                  // 유사 기사 제거
         var g = bigrams(a.title);
-        for (var i = 0; i < grams.length; i++) if (jacc(g, grams[i]) >= 0.55) return;
+        for (var i = 0; i < grams.length; i++) if (jacc(g, grams[i]) >= 0.4) return;
         grams.push(g); kept.push(a);
       });
       var picked = [], pressCnt = {}, catCnt = { own: 0, comp: 0, ind: 0 };
@@ -1038,6 +1079,20 @@
           var set = new Set(pubJson.history[A.aff] || []);
           e.articles.forEach(function (a) { var n = P.normTitle(a.title); if (n) set.add(n); });
           pubJson.history[A.aff] = Array.from(set).slice(-800);
+          pubJson.learn = pubJson.learn || {};                    // 누적 학습: 발행할 때마다 선정 기사의 언론사·주제어를 쌓음(오래된 것은 서서히 감소)
+          var Lr = pubJson.learn[A.aff] || { n: 0, press: {}, words: {}, cat: { own: 0, comp: 0, ind: 0 } };
+          if (Lr.last !== e.date) {                               // 같은 날 재발행은 중복 반영하지 않음
+            ['press', 'words'].forEach(function (m) { Object.keys(Lr[m]).forEach(function (k) { Lr[m][k] = Math.round(Lr[m][k] * 97) / 100; if (Lr[m][k] < 0.3) delete Lr[m][k]; }); });
+            e.articles.forEach(function (a) {
+              Lr.press[a.press] = Math.round(((Lr.press[a.press] || 0) + 1) * 100) / 100;
+              learnWords(a.title).forEach(function (w) { Lr.words[w] = Math.round(((Lr.words[w] || 0) + 1) * 100) / 100; });
+              Lr.cat[a.category] = (Lr.cat[a.category] || 0) + 1;
+            });
+            var top = Object.keys(Lr.words).sort(function (x, y) { return Lr.words[y] - Lr.words[x]; }).slice(0, 400), nw = {};
+            top.forEach(function (k) { nw[k] = Lr.words[k]; }); Lr.words = nw;
+            Lr.n = (Lr.n || 0) + 1; Lr.last = e.date;
+          }
+          pubJson.learn[A.aff] = Lr;
           return pubJson;
         }, 'publish: ' + e.name + ' daily news (' + e.date + ')');
         var pubJson = out.json;
