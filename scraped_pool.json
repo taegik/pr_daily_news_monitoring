@@ -10794,8 +10794,28 @@
     "synergy": {
       "scrapedAt": "2026-12-02 08:24:05 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.01 ~ 2026.12.02",
-      "count": 311,
+      "count": 312,
       "articles": [
+        {
+          "id": 1796168283090,
+          "category": "ind",
+          "press": "(주) 서울경제티브이",
+          "title": "[기획] 세계 2위 바이오시밀러 강국…정작 국내선 왜 안 쓰나",
+          "url": "https://www.sentv.co.kr/article/view/sentv202611300002",
+          "pubDateISO": "2026-12-02T08:38:03.090732+09:00",
+          "time": "2026.12.02 08:38",
+          "pubTs": 1796168283.090732,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ZYWQsN",
+          "addedTs": 1796168283.090732,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "미국 식품의약국(FDA)이 올해 상반기까지 승인한 87개 바이오시밀러 중 우리나라 기업이 허가받은 제품은 19개로 미국(31개)에 이어 세계에서 두 번째로",
+          "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/01/sentv20261201000002.jpg"
+        },
         {
           "id": 1796168197965,
           "category": "ind",
@@ -26042,78 +26062,15 @@
     "2026-12-02": 337
   },
   "manualAdd": {
-    "runAt": "2026-12-02 08:36:37 KST",
+    "runAt": "2026-12-02 08:38:03 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/WTI3NL",
+        "url": "https://is.gd/ZYWQsN",
         "ok": true,
-        "title": "머크 라이프사이언스, 국내 과학계 리더와 산학협력 논의",
+        "title": "[기획] 세계 2위 바이오시밀러 강국…정작 국내선 왜 안 쓰나",
         "error": "",
-        "press": "메디파나뉴스"
-      },
-      {
-        "url": "https://is.gd/uTViNf",
-        "ok": true,
-        "title": "엔테로바이옴, 균주·배양기술 차별화...글로벌 NGP 시장 정조준",
-        "error": "",
-        "press": "팜뉴스"
-      },
-      {
-        "url": "https://is.gd/hkCBX0",
-        "ok": true,
-        "title": "바이오의약품 CDMO 규제지원 특별법 31일 시행…수출제조업 등록 허용",
-        "error": "",
-        "press": "팍스메디컬뉴스"
-      },
-      {
-        "url": "https://is.gd/RR1GKP",
-        "ok": true,
-        "title": "이연제약 \"첨단재생의료 규제개선 수혜…충주공장 CDMO 탄력\"",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/i7YVaY",
-        "ok": true,
-        "title": "듀셀, 안양공장 ‘첨단바이오의약품 제조업’ 허가 획득",
-        "error": "",
-        "press": "바이오스펙테이터"
-      },
-      {
-        "url": "https://is.gd/MUggGH",
-        "ok": true,
-        "title": "[약업신문]식약처, 신약 허가 신청 60~120일 내 실태조사…KGCP 개정 추진",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/iPXRF2",
-        "ok": true,
-        "title": "식약처, 규제역량 강화 분야 세계 최초 WHO 협력센터 지정",
-        "error": "",
-        "press": "메디파나뉴스"
-      },
-      {
-        "url": "https://is.gd/GlVsMi",
-        "ok": true,
-        "title": "[데일리팜]대웅제약·한미약품, 디지털융합의약품 개발…식약처 제도 정비",
-        "error": "",
-        "press": "데일리팜"
-      },
-      {
-        "url": "https://is.gd/fe8c2W",
-        "ok": true,
-        "title": "식약처, 민원 20만 건서 추린 '자주하는 질문' 1000건 공개",
-        "error": "",
-        "press": "약사공론"
-      },
-      {
-        "url": "https://is.gd/DD43L8",
-        "ok": true,
-        "title": "식약처, ‘의약외품 생리대 원료 심사 사례집 및 체크리스트’ 발간…업계 허가·심사 준비 지원",
-        "error": "",
-        "press": "와이드경제"
+        "press": "(주) 서울경제티브이"
       }
     ]
   }
