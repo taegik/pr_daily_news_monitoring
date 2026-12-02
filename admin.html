@@ -675,10 +675,18 @@
       var cv = a._cov || 1;                                                                                  // ③ 같은 이슈를 여러 매체가 보도
       if (cv >= 2) { if (a._lead !== false) { tb += (cv >= 4 ? 9 : (cv === 3 ? 6 : 3)); reasons.push(cv + '개 매체 보도'); } else reasons.push('같은 이슈(' + cv + '개 매체)'); }   // 가점은 대표 기사 1건만
       var lb = learnBonus(a); if (lb.b) { tb += lb.b; reasons.push(lb.why); }                                // ④ 과거 선정 이력 학습
-      var mo = I.MOEF_OFFTOPIC;                                                                              // ⑤ 보건복지부 장관 발언 등 관련 없는 기사 하단으로
+      var mo = I.MOEF_OFFTOPIC, moHit = false;                                                               // ⑤ 보건복지부 장관 발언 등 관련 없는 기사 하단으로
       if (mo && Object.keys(matched).length && Object.keys(matched).every(function (k) { return /^(보건)?복지부$/.test(k); })) {
         var tx = ((a.title || '') + ' ' + (a.summary || '')).replace(/보건복지부|복지부/g, ' ');
-        if (!new RegExp(mo.ctx).test(tx)) { tb -= mo.penalty; reasons.push('보건복지부 무관 기사(후순위)'); }
+        if (!new RegExp(mo.ctx).test(tx)) { tb -= mo.penalty; reasons.push('보건복지부 무관 기사(후순위)'); moHit = true; }
+      }
+      if (I.WEAK_KW && a.matchedKw && !moHit) {                                                              // ⑥ 기관명·일반어가 본문에서만 걸린 기사 감점
+        try {
+          if (new RegExp(I.WEAK_KW).test(String(a.matchedKw).trim())) {
+            var tt = t.replace(/\s+/g, ''), inTitle = allKws().some(function (k) { k = String(k || '').replace(/\s+/g, '').toLowerCase(); return k && tt.indexOf(k) >= 0; });
+            if (!inTitle) { tb -= (I.WEAK_PENALTY || 20); reasons.push('기관명·일반어 본문만 일치(후순위)'); }
+          }
+        } catch (x) {}
       }
       nb += tb;
       var rec = 5;

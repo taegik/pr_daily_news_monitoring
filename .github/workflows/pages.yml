@@ -8,7 +8,7 @@ on:
     branches: [main]
   # 수집/아카이브 커밋은 [skip ci] 라 push 로는 배포가 안 되므로, 해당 작업이 끝나면 배포
   workflow_run:
-    workflows: ['Daily News Scrape', 'Archive Published News']
+    workflows: ['Daily News Scrape', 'Archive Published News', 'Reset Learning Data (학습 데이터 초기화)']
     types: [completed]
   workflow_dispatch:
 

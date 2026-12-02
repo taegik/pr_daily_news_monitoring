@@ -1,0 +1,17 @@
+# pr_daily_news_monitoring — Claude 작업 규칙
+
+상상인그룹 PR팀 뉴스 모니터링 사이트(GitHub Pages). 임직원용 `index.html`, 담당자용 `admin.html`.
+
+## 가이드 사이트 동기화 (필수)
+임직원 화면(`index.html`, `assets/common.js`의 임직원 노출 문구)의 기능·문구·메뉴·알림·설치 방법을 바꾸면,
+**같은 작업 안에서** 사용 가이드 저장소 `taegik/pr_news_guide`(https://taegik.github.io/pr_news_guide/)도 고칩니다.
+대응표와 작업 순서는 가이드 저장소의 `CLAUDE.md`에 있습니다. 가이드와 무관한 변경(관리자 화면, 점수 계산, 수집)은 "가이드 변경 없음"으로 알립니다.
+
+## 배포 규칙
+- 변경 후 `index.html` 변경 시 `sw.js`의 `VERSION`을 올리고, `assets/common.js` 변경 시 `index.html`의 `common.js?v=` 값을 올립니다.
+- push 후 Actions의 Pages 배포 job 결과를 확인합니다. (수집/알림/초기화 워크플로 이름을 바꾸면 `pages.yml`의 `workflow_run.workflows`도 같이 고칩니다.)
+
+## 운영 메모
+- 정식 오픈 2026-12-07, 베타 학습 데이터(`published_data.json`의 `learn`)는 12/6 00:10(KST)에 `reset_learning.yml`이 자동 삭제.
+- 알림(OneSignal)은 `published_data.json` 변경 push 시 즉시 발송.
+- 관리자 비밀번호·토큰·API 키를 파일·채팅에 적지 않습니다.
