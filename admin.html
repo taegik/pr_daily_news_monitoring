@@ -411,7 +411,22 @@
         <button class="btn grow" id="btnPreview">👀 미리보기</button>
         <button class="btn btn-primary grow" id="btnDoPublish">🚀 발행하기</button>
       </div>
+      <button class="btn btn-soft" id="btnShareMake" style="width:100%;margin-top:8px;">📋 공유 문구 미리 만들기 (단톡방·메일용)</button>
       <p class="hint" style="margin:12px 0 0;font-size:.78rem;color:var(--muted);">발행 즉시 임직원 페이지에 반영되고, 지난 기사 보관(아카이브)은 약 1분 뒤 갱신됩니다.</p>
+    </div>
+  </section>
+
+  <!-- 공유 문구 -->
+  <section class="sheet" id="shareSheet" role="dialog" aria-label="공유 문구">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title" id="shareTitle">공유 문구</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body">
+      <p class="hint" style="margin:0 0 10px;font-size:.82rem;color:var(--muted);">아래 문구를 복사해서 단톡방·메일에 붙여넣으세요. 내용은 직접 수정해도 됩니다.</p>
+      <textarea class="textarea" id="shareText" rows="13"></textarea>
+      <div class="row" style="margin-top:12px;">
+        <button class="btn grow" data-close>닫기</button>
+        <button class="btn btn-primary grow" id="btnShareCopy">📋 문구 복사</button>
+      </div>
     </div>
   </section>
 
@@ -1068,6 +1083,25 @@
       fr.src = './index.html?preview=1&t=' + Date.now();
       fr.onload = function () { setTimeout(send, 150); };
     }
+    /* ═════════ 발행 후 공유 문구 ═════════ */
+    function buildShareText(e) {
+      var rep = P.isReport(A.aff), m = String(e.date || '').split('.'), arts = e.articles || [];
+      var site = location.origin + location.pathname.replace(/[^\/]*$/, '') + 'index.html?corp=' + A.aff;
+      var cut = function (t) { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > 58 ? t.slice(0, 57) + '…' : t; };
+      var lines = ['[' + (+m[1]) + '/' + (+m[2]) + '(' + (e.dayLabel || '') + ')] ' + e.name + (rep ? ' 리포트가' : ' 모니터링이') + ' 발행되었습니다 📰', ''];
+      if (arts.length) {
+        lines.push('▪ 오늘의 주요 기사 (총 ' + arts.length + '건)');
+        arts.slice(0, 3).forEach(function (a, i) { lines.push((i + 1) + '. ' + cut(a.title) + ' (' + a.press + ')'); });
+        lines.push('');
+      }
+      lines.push('👉 전체 기사 보기', site, '', '※ 홈 화면에 추가하면 앱처럼 바로 열 수 있어요.');
+      return lines.join('\n');
+    }
+    function openShare(e, title) { $('shareTitle').textContent = title || '공유 문구'; $('shareText').value = buildShareText(e); showSheet('shareSheet'); }
+    async function copyText(t) {
+      try { await navigator.clipboard.writeText(t); return true; } catch (x) {}
+      try { var ta = $('shareText'); ta.focus(); ta.select(); return document.execCommand('copy'); } catch (y) { return false; }
+    }
     async function doPublish() {
       var e = buildEntry();
       if (!/^\d{4}\.\d{2}\.\d{2}$/.test(e.date)) { P.toast('⚠️ 발행일을 YYYY.MM.DD 형식으로 입력해주세요.'); return; }
@@ -1105,6 +1139,7 @@
         store.set('pr_pub_date_' + P.todayIso(), e.date);
         closeSheets(); P.toast('🚀 [' + e.name + '] 발행 완료! 지난 기사 보관은 약 1분 뒤 반영됩니다.', 4200);
         renderCand();
+        openShare(e, '🚀 발행 완료 · 공유 문구');
       } catch (x) { P.toast('❌ 발행 오류: ' + x.message, 4200); }
       btn.disabled = false; btn.textContent = '🚀 발행하기';
     }
@@ -1298,6 +1333,11 @@
     $('more').addEventListener('click', function () { A.limit += 40; renderList(); });
     $('selInfo').addEventListener('click', function () { renderSelSheet(); showSheet('selSheet'); });
     $('btnPublish').addEventListener('click', openPublish);
+    $('btnShareMake').addEventListener('click', function () {
+      var e = buildEntry(); if (!/^\d{4}\.\d{2}\.\d{2}$/.test(e.date)) { P.toast('⚠️ 발행일을 YYYY.MM.DD 형식으로 입력해주세요.'); return; }
+      openShare(e, '공유 문구 (발행 전 미리보기)');
+    });
+    $('btnShareCopy').addEventListener('click', async function () { P.toast((await copyText($('shareText').value)) ? '✅ 복사했습니다. 단톡방·메일에 붙여넣으세요.' : '⚠️ 복사하지 못했습니다. 문구를 길게 눌러 직접 복사해 주세요.', 3000); });
     $('btnPreview').addEventListener('click', openPreview);
     $('btnDoPublish').addEventListener('click', doPublish);
     $('btnRun').addEventListener('click', runScrape);

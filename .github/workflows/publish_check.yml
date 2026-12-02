@@ -1,0 +1,39 @@
+name: Publish Check (발행 누락 점검)
+
+on:
+  schedule:
+    - cron: '40 0 * * 1-5'   # UTC 00:40 = 한국 시간 09:40 (월~금). 쉬는 날은 스크립트가 건너뜁니다.
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '시험용 날짜 YYYY-MM-DD (비우면 오늘)'
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      START_DATE: '2026-12-07'     # 정식 배포일 - 이 날짜 이전에는 점검하지 않습니다
+      INPUT_DATE: ${{ github.event.inputs.date }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: 발행 여부 점검
+        id: chk
+        run: python3 .github/scripts/check_published.py
+      - name: 미발행 알림 이슈 만들기
+        if: steps.chk.outputs.missing != '0' && steps.chk.outputs.missing != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          T="[발행 누락] $(TZ=Asia/Seoul date +%Y.%m.%d) 미발행 계열사 ${{ steps.chk.outputs.missing }}곳"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "$T" --body-file missing.md --assignee "$GITHUB_REPOSITORY_OWNER" \
+            || gh issue create --repo "$GITHUB_REPOSITORY" --title "$T" --body-file missing.md || true
+      - name: 실패 처리(이메일 알림 유도)
+        if: steps.chk.outputs.missing != '0' && steps.chk.outputs.missing != ''
+        run: |
+          cat missing.md >> "$GITHUB_STEP_SUMMARY"
+          exit 1
