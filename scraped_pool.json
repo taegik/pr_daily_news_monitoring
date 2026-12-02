@@ -26459,22 +26459,14 @@
     "2026-12-03": 166
   },
   "manualAdd": {
-    "runAt": "2026-12-03 08:44:52 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-03 08:57:03 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/kaAsXP",
-        "ok": true,
-        "title": "오유경 식약처장 \"AI 기술에 AI로 대응… 가짜 의사 광고부터 신약 심사·마약 감시까지",
-        "error": "",
-        "press": "아주경제"
-      },
-      {
-        "url": "https://is.gd/PT8zgZ",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 2일",
-        "error": "",
-        "press": "의사신문"
+        "url": "https://is.gd/0YqL5e",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
       }
     ]
   }
