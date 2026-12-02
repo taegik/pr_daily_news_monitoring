@@ -74,6 +74,26 @@
     [data-theme="dark"] .a2hs { background: color-mix(in srgb, var(--brand) 14%, var(--card)); border-bottom-color: var(--line); }
     [data-theme="dark"] .a2hs-txt b { color: var(--brand); }
     [data-theme="dark"] .a2hs-go { background: var(--brand); color: #05302D; }
+    .a2hs-txt { cursor: pointer; }
+    .a2hs-step { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--brand-100); color: var(--brand-800); font-size: .68rem; font-weight: 800; vertical-align: 1px; }
+    [data-theme="dark"] .a2hs-step { background: color-mix(in srgb, var(--brand) 22%, var(--card)); color: var(--brand); }
+    #btnPush { position: relative; }
+    #btnPush .bell-dot { position: absolute; top: 9px; right: 9px; width: 9px; height: 9px; border-radius: 50%; background: #EF4444; border: 2px solid var(--bg, #fff); box-sizing: content-box; }
+    #btnPush.on .bell-dot { display: none; }
+    #btnPush.on svg path:first-of-type { fill: var(--brand); fill-opacity: .28; }
+    .guide-lead { margin: 0 0 14px; font-size: .92rem; line-height: 1.5; color: var(--ink-2); }
+    .guide-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .guide-list li { display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+    .guide-list .g-ck { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: .85rem; background: var(--brand-50); color: var(--brand-800); border: 1.5px solid var(--brand-100); }
+    .guide-list li.done .g-ck { background: var(--brand-700); color: #fff; border-color: var(--brand-700); }
+    .guide-list li.done { opacity: .8; }
+    .guide-list .g-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: .78rem; color: var(--muted); line-height: 1.4; }
+    .guide-list .g-tx b { font-size: .95rem; color: var(--ink); font-weight: 800; }
+    .guide-list .g-go { flex: none; border: 0; border-radius: 999px; padding: 8px 14px; background: var(--brand-700); color: #fff; font-weight: 800; font-size: .82rem; cursor: pointer; }
+    .guide-list .g-go:disabled { background: var(--line); color: var(--muted); cursor: default; }
+    .guide-list .g-done { flex: none; font-size: .78rem; font-weight: 800; color: var(--brand-800); }
+    [data-theme="dark"] .guide-list .g-go { background: var(--brand); color: #05302D; }
+    [data-theme="dark"] .guide-list li.done .g-ck { background: var(--brand); color: #05302D; border-color: var(--brand); }
     .a2hs-x { flex: none; border: 0; background: transparent; color: var(--muted); font-size: 1rem; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; }
     .a2hs-steps { margin: 0; padding: 0; list-style: none; counter-reset: st; display: flex; flex-direction: column; gap: 10px; }
     .a2hs-steps li { counter-increment: st; display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; line-height: 1.5; }
@@ -397,14 +417,15 @@
       <div class="header-actions">
         <button class="icon-btn" id="btnSearch" aria-label="기사 검색"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
         <button class="icon-btn" id="btnBookmarks" aria-label="북마크"><svg viewBox="0 0 24 24"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg></button>
+        <button class="icon-btn" id="btnPush" aria-label="새 뉴스 알림 설정"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><i class="bell-dot" aria-hidden="true"></i></button>
         <button class="icon-btn" id="btnMore" aria-label="더보기"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></svg></button>
       </div>
     </header>
     <div class="preview-banner" id="previewBanner" hidden>👀 발행 전 미리보기 화면입니다 (임직원에게는 아직 공개되지 않았습니다)</div>
 
-    <div class="a2hs" id="a2hs" hidden role="region" aria-label="홈 화면 추가 안내">
-      <span class="a2hs-ico" aria-hidden="true">📲</span>
-      <div class="a2hs-txt"><b>홈 화면에 추가하면</b><span>뉴스모니터링을 앱처럼 바로 열 수 있어요</span></div>
+    <div class="a2hs" id="a2hs" hidden role="region" aria-label="시작 안내">
+      <span class="a2hs-ico" id="a2hsIco" aria-hidden="true">📲</span>
+      <div class="a2hs-txt" id="a2hsTxt"><b id="a2hsTitle">홈 화면에 추가하면</b><span id="a2hsSub">뉴스모니터링을 앱처럼 바로 열 수 있어요</span></div>
       <button class="a2hs-go" id="a2hsGo">추가하기</button>
       <button class="a2hs-x" id="a2hsX" aria-label="안내 닫기">✕</button>
     </div>
@@ -493,6 +514,13 @@
     <div class="sheet-body" id="a2hsBody"></div>
   </section>
 
+  <!-- 시작 가이드 -->
+  <section class="sheet" id="guideSheet" role="dialog" aria-label="시작 가이드">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title">시작 가이드</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body" id="guideBody"></div>
+  </section>
+
   <!-- 더보기 -->
   <section class="sheet" id="pushSheet" role="dialog" aria-label="새 뉴스 알림">
     <div class="sheet-grip"></div>
@@ -508,6 +536,7 @@
       <button class="btn menu-btn" id="mCopy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>오늘 모니터링 텍스트로 복사 (문자·메신저용)</button>
       <button class="btn menu-btn" id="mShare"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>이 화면 링크 공유</button>
       <button class="btn menu-btn" id="mFeedback"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>기사 제보 · 문의 (담당자에게 메일)</button>
+      <button class="btn menu-btn" id="mGuide"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>시작 가이드 (홈 화면 추가 · 알림)</button>
       <button class="btn menu-btn" id="mPush"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>새 뉴스 알림 받기</button>
       <button class="btn menu-btn" id="mTour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>사용 방법 보기</button>
       <button class="btn menu-btn" id="mInstall" hidden><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 8v6M9 11l3 3 3-3"/></svg>홈 화면에 추가</button>
@@ -1186,7 +1215,7 @@
     var TOUR = [
       { i: '🏢', t: '우리 회사 뉴스만 골라 봐요', d: '맨 위의 <b>계열사 탭</b>을 눌러 계열사별 기사를 확인하세요.<br>기사는 <b>자사 · 경쟁사 · 업계</b>로 나뉘어 있어요.' },
       { i: '📅', t: '지난 기사도 다시 볼 수 있어요', d: '<b>지난 기사 보기</b>에서 날짜를 고르면 이전 기사를 볼 수 있어요.<br>기사의 <b>북마크</b>로 저장해 두고 위쪽 북마크 버튼에서 모아 보세요.' },
-      { i: '⚙️', t: '더 편하게 쓰려면', d: '오른쪽 위 <b>⋯ 더보기</b>에서 <b>홈 화면 추가</b>, <b>글자 크기</b>, <b>다크 모드</b>를 설정할 수 있어요.' }
+      { i: '⚙️', t: '더 편하게 쓰려면', d: '<b>홈 화면에 추가</b>하면 앱처럼 열 수 있고, 위쪽 <b>🔔</b>에서 <b>새 뉴스 알림</b>을 켤 수 있어요.<br>글자 크기와 다크 모드는 <b>⋯ 더보기</b>에 있어요.' }
     ], tourIdx = 0;
     function renderTour() {
       var t = TOUR[tourIdx];
@@ -1196,7 +1225,7 @@
       $('tourSkip').style.visibility = tourIdx === TOUR.length - 1 ? 'hidden' : 'visible';
     }
     function openTour() { tourIdx = 0; renderTour(); store.set('pr_tour_done', 1); showSheet('tourSheet'); }
-    $('tourNext').addEventListener('click', function () { if (tourIdx < TOUR.length - 1) { tourIdx++; renderTour(); } else closeSheets(); });
+    $('tourNext').addEventListener('click', function () { if (tourIdx < TOUR.length - 1) { tourIdx++; renderTour(); } else { closeSheets(); if (typeof guideAfterTour === 'function') guideAfterTour(); } });
     $('tourSkip').addEventListener('click', closeSheets);
     $('mTour').addEventListener('click', openTour);
     if (!PREVIEW && !store.get('pr_tour_done', 0)) setTimeout(openTour, 900);
@@ -1227,13 +1256,10 @@
     var IS_INAPP = IS_KAKAO || /NAVER\(inapp|FBAN|FBAV|Instagram|Line\/|DaumApps|; wv\)/i.test(UA);
     var IS_STANDALONE = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
     var A2HS_DAYS = 7;
-    function a2hsDone() { store.set('pr_a2hs_done', 1); $('a2hs').hidden = true; closeSheets(); }
-    function a2hsShouldShow() {
-      if (PREVIEW || IS_STANDALONE || !(IS_IOS || IS_AND)) return false;
-      if (store.get('pr_a2hs_done', 0)) return false;
-      var t = store.get('pr_a2hs_x', 0);
-      return !(t && Date.now() - t < A2HS_DAYS * 864e5);
-    }
+    function a2hsDone() { store.set('pr_a2hs_done', 1); closeSheets(); if (typeof updateStart === 'function') updateStart(); }
+    function isMobile() { return IS_IOS || IS_AND; }
+    function needInstall() { return !PREVIEW && isMobile() && !IS_STANDALONE && !store.get('pr_a2hs_done', 0); }
+    function dismissed(k) { var t = store.get(k, 0); return !!(t && Date.now() - t < A2HS_DAYS * 864e5); }
     function a2hsGuide() {
       var h = '';
       if (IS_INAPP) {
@@ -1252,9 +1278,11 @@
       if (ext) ext.addEventListener('click', function () { location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href); });
       showSheet('a2hsSheet');
     }
-    if (a2hsShouldShow()) $('a2hs').hidden = false;
-    $('a2hsGo').addEventListener('click', function () { if (!IS_INAPP && firePrompt()) return; a2hsGuide(); });
-    $('a2hsX').addEventListener('click', function () { store.set('pr_a2hs_x', Date.now()); $('a2hs').hidden = true; });
+    function doInstall() { if (!IS_INAPP && firePrompt()) return; a2hsGuide(); }
+    var bannerMode = '';
+    $('a2hsGo').addEventListener('click', function () { if (bannerMode === 'push') openPush(); else doInstall(); });
+    $('a2hsX').addEventListener('click', function () { store.set(bannerMode === 'push' ? 'pr_push_x' : 'pr_a2hs_x', Date.now()); updateStart(); });
+    $('a2hsTxt').addEventListener('click', function () { openGuide(); });
     /* 홈 화면 앱이 내 계열사로 열리도록: 주소에 계열사를 항상 유지(iPhone은 현재 주소로 추가됨) + iPhone 전용 시작 주소 보정 */
     var _manifestUrl = null;
     function keepAffInUrl(aff) {
@@ -1327,11 +1355,64 @@
       var ext = $('pushExt'); if (ext) ext.addEventListener('click', function () { location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href); });
       var ah = $('pushA2hs'); if (ah) ah.addEventListener('click', a2hsGuide);
     }
+    function pushOn() { return pushSupported() && Notification.permission === 'granted' && pushAffs().length > 0; }
+    function needPush() { return !PREVIEW && !pushOn(); }
+    function pushWelcome() {
+      try {
+        navigator.serviceWorker.ready.then(function (reg) {
+          reg.showNotification('상상인그룹 뉴스모니터링', { body: '✅ 알림이 켜졌어요. 새 뉴스가 발행되면 이렇게 알려드릴게요.', icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'pr-welcome' });
+        }).catch(function () {});
+      } catch (e) {}
+    }
+    /* 상단 🔔 + 단계형 배너(① 홈 화면 추가 → ② 알림 켜기) 상태 갱신 */
+    function updateStart() {
+      var bell = $('btnPush'), el = $('a2hs');
+      if (PREVIEW) { bell.hidden = true; el.hidden = true; return; }
+      var on = pushOn();
+      bell.classList.toggle('on', on);
+      bell.setAttribute('aria-label', '새 뉴스 알림 설정 (' + (on ? '켜짐' : '꺼짐') + ')');
+      var mode = '';
+      if (needInstall() && !dismissed('pr_a2hs_x')) mode = 'install';
+      else if (needPush() && pushSupported() && Notification.permission !== 'denied' && !dismissed('pr_push_x')) mode = 'push';
+      bannerMode = mode;
+      el.hidden = !mode;
+      if (!mode) return;
+      var chip = isMobile() ? '<span class="a2hs-step">' + (mode === 'install' ? '1/2' : '2/2') + ' 단계</span>' : '';
+      if (mode === 'install') {
+        $('a2hsIco').textContent = '📲'; $('a2hsTitle').innerHTML = '홈 화면에 추가하면' + chip; $('a2hsSub').textContent = '뉴스모니터링을 앱처럼 바로 열 수 있어요'; $('a2hsGo').textContent = '추가하기';
+      } else {
+        $('a2hsIco').textContent = '🔔'; $('a2hsTitle').innerHTML = '새 뉴스가 나오면 알려드릴까요?' + chip; $('a2hsSub').textContent = '발행되면 바로 알림이 와요'; $('a2hsGo').textContent = '켜기';
+      }
+    }
+    /* 시작 가이드(체크리스트) */
+    function guideSteps() {
+      var st = [];
+      if (isMobile()) st.push({ k: 'a2hs', t: '홈 화면에 추가', d: '아이콘으로 앱처럼 바로 열어요', done: IS_STANDALONE || !!store.get('pr_a2hs_done', 0), btn: '방법 보기' });
+      var lock = IS_IOS && !IS_STANDALONE;
+      st.push({ k: 'push', t: '새 뉴스 알림 켜기', d: lock ? 'iPhone은 ①을 마친 뒤 홈 화면 앱에서 켤 수 있어요' : '발행되면 바로 알려드려요', done: pushOn(), btn: '켜기', lock: lock });
+      return st;
+    }
+    function guideIncomplete() { return !PREVIEW && guideSteps().some(function (x) { return !x.done; }); }
+    function renderGuide() {
+      var st = guideSteps(), all = st.every(function (x) { return x.done; });
+      var h = '<p class="guide-lead">' + (all ? '모두 끝났어요! 이제 새 뉴스가 나오면 바로 알려드릴게요 🎉' : (st.length > 1 ? '2가지만 해두면 매일 더 편하게 볼 수 있어요.' : '알림을 켜두면 새 뉴스가 나올 때 바로 알려드려요.')) + '</p><ol class="guide-list">';
+      st.forEach(function (x, i) {
+        h += '<li class="' + (x.done ? 'done' : '') + '"><span class="g-ck">' + (x.done ? '✓' : (i + 1)) + '</span><div class="g-tx"><b>' + x.t + '</b><span>' + x.d + '</span></div>' +
+          (x.done ? '<span class="g-done">완료</span>' : '<button class="g-go" data-g="' + x.k + '"' + (x.lock ? ' disabled' : '') + '>' + x.btn + '</button>') + '</li>';
+      });
+      $('guideBody').innerHTML = h + '</ol>';
+    }
+    function openGuide() { renderGuide(); showSheet('guideSheet'); }
+    function guideAfterTour() { if (!IS_STANDALONE && guideIncomplete() && !store.get('pr_guide_seen', 0)) { store.set('pr_guide_seen', 1); setTimeout(openGuide, 250); } }
+    $('guideBody').addEventListener('click', function (e) { var b = e.target.closest('button[data-g]'); if (!b || b.disabled) return; if (b.dataset.g === 'a2hs') doInstall(); else openPush(); });
+    $('mGuide').addEventListener('click', openGuide);
+    $('btnPush').addEventListener('click', function () { openPush(); });
     function openPush() {
       renderPush(); showSheet('pushSheet');
       if (pushSupported()) loadPushSdk().catch(function () {});       // 켜기 버튼을 누르기 전에 미리 준비(허용 창이 바로 뜨도록)
     }
     function pushToggle(aff, on) {
+      var first = on && !pushAffs().length && !store.get('pr_push_welcome', 0);
       return loadPushSdk().then(function (OS) {
         if (!on) { return OS.User.removeTag('n_' + aff).then(function () { return false; }); }
         var ask = Notification.permission === 'granted' ? Promise.resolve() : Promise.resolve(OS.Notifications.requestPermission());
@@ -1343,7 +1424,8 @@
         if (res === null) { P.toast('알림이 허용되지 않았어요.'); return; }
         var l = pushAffs().filter(function (x) { return x !== aff; }); if (res) l.push(aff); store.set('pr_push_affs', l);
         P.toast(res ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
-      }).catch(function () { P.toast('알림 설정에 실패했어요. 잠시 후 다시 시도해 주세요.'); }).then(renderPush);
+        if (res && first) { store.set('pr_push_welcome', 1); setTimeout(pushWelcome, 600); }
+      }).catch(function () { P.toast('알림 설정에 실패했어요. 잠시 후 다시 시도해 주세요.'); }).then(function () { renderPush(); updateStart(); });
     }
     $('mPush').addEventListener('click', function () { openPush(); });
     $('pushBody').addEventListener('change', function (e) { var c = e.target.closest ? e.target.closest('input[data-pa]') : null; if (c) pushToggle(c.dataset.pa, c.checked); });
@@ -1351,6 +1433,8 @@
       if (pushAffs().length && Notification.permission === 'granted') setTimeout(function () { loadPushSdk().catch(function () {}); }, 2500);   // 이미 켠 사람: 구독 상태 유지
       else if (IS_STANDALONE && Notification.permission === 'default' && !store.get('pr_push_ask', 0) && store.get('pr_tour_done', 0)) setTimeout(function () { store.set('pr_push_ask', 1); openPush(); }, 3500);   // 홈 화면 앱으로 열었을 때 한 번만 안내
     }
+
+    updateStart();
 
     /* ───────── 관리자 미리보기 연동 ───────── */
     if (PREVIEW) {
