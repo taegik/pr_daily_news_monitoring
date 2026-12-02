@@ -199,8 +199,29 @@
     "sangsangin": {
       "scrapedAt": "2026-12-03 07:23:33 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.02 ~ 2026.12.03",
-      "count": 302,
+      "count": 303,
       "articles": [
+        {
+          "id": 1796252919272,
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "\"투자 아쉽다\" 美국채·반도체 ETF 혼쭐… 대형 저축은행 휘청",
+          "url": "https://n.news.naver.com/mnews/article/008/0005449485?sid=101",
+          "pubDateISO": "2026-12-03T08:08:39.272914+09:00",
+          "time": "2026.12.03 08:08",
+          "pubTs": 1796252919.272914,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/mnews/article/008/0005449485?sid=101",
+          "addedTs": 1796252919.272914,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "업계 상위권 저축은행의 올해 3분기 실적이 크게 흔들렸다. 전년 동기 또는 직전 분기 대비 순익이 90% 이상 빠지기도 했다. 본업 경쟁력을 회복하지 못한 상황에서 미국 국채·반도체 ETF 등 유가증권 투자에서 손실",
+          "image": "https://imgnews.pstatic.net/image/008/2026/12/02/0005449485_001_20261203042026429.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005449485?sid=101"
+        },
         {
           "id": 1796084534833,
           "category": "comp",
@@ -26120,15 +26141,15 @@
     "2026-12-03": 166
   },
   "manualAdd": {
-    "runAt": "2026-12-02 08:38:03 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-03 08:08:39 KST",
+    "affiliate": "sangsangin",
     "items": [
       {
-        "url": "https://is.gd/ZYWQsN",
+        "url": "https://n.news.naver.com/mnews/article/008/0005449485?sid=101",
         "ok": true,
-        "title": "[기획] 세계 2위 바이오시밀러 강국…정작 국내선 왜 안 쓰나",
+        "title": "\"투자 아쉽다\" 美국채·반도체 ETF 혼쭐… 대형 저축은행 휘청",
         "error": "",
-        "press": "(주) 서울경제티브이"
+        "press": "머니투데이"
       }
     ]
   }
