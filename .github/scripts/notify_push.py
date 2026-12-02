@@ -61,6 +61,20 @@ def label(entry):
     except Exception:
         return d
 
+def report(nid):
+    """OneSignal 이 실제로 몇 대에 보냈는지 잠시 뒤 확인해 로그에 남깁니다(문제 원인 파악용)."""
+    for wait in (8, 15, 25):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(f'https://api.onesignal.com/notifications/{nid}?app_id={APP_ID}', headers={'Authorization': f'Key {KEY}'})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                d = json.loads(r.read().decode('utf-8') or '{}')
+            keys = ('successful', 'failed', 'errored', 'remaining', 'converted', 'queued_at', 'completed_at', 'platform_delivery_stats', 'target_channel', 'filters')
+            print('   ↳ 발송 결과: ' + json.dumps({k: d.get(k) for k in keys if k in d}, ensure_ascii=False))
+            if d.get('remaining') in (0, None) and d.get('completed_at'): return
+        except Exception as e:
+            print(f'   ↳ 결과 조회 실패: {e}')
+
 def send(aff, entry, test=False):
     arts = entry.get('articles') or []
     name = entry.get('name') or aff
@@ -84,7 +98,9 @@ def send(aff, entry, test=False):
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             res = json.loads(r.read().decode('utf-8') or '{}')
-            print(f'[{aff}] 발송 요청 완료 (id={res.get("id")}, 수신 대상 {res.get("recipients", "-")})')
+            print(f'[{aff}] 발송 요청 완료 (id={res.get("id")}, 응답={json.dumps({k: v for k, v in res.items() if k != "id"}, ensure_ascii=False)})')
+            if res.get('id'): report(res['id'])
+            else: print(f'[{aff}] ⚠️ 알림 ID가 없습니다 → 이 계열사 알림을 켠 기기가 없거나 요청이 거절됐을 수 있습니다.')
             return True
     except urllib.error.HTTPError as e:
         print(f'[{aff}] 발송 실패 HTTP {e.code}: {e.read().decode("utf-8", "ignore")[:300]}')
