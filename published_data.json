@@ -131,7 +131,9 @@
       "식약처도마약과전면전선언ai투입해감시",
       "223억투입하는ai심비의약품허가얼마나빨라질까",
       "식품의약품안전처12월3일목요일",
-      "환영사하는오유경식품의약품안전처장"
+      "환영사하는오유경식품의약품안전처장",
+      "식약처의약품허가심사에ai도입2028년전분야로확대",
+      "의약품허가심사에ai투입식약처심비가동"
     ],
     "mitech": [
       "의료기기주혼조속종목별차별화수술로봇진단미용기기시장주목을",
@@ -341,7 +343,7 @@
       "cycle": "매일 오전 9시~9시반",
       "date": "2026.12.03",
       "dayLabel": "목",
-      "scrapeWindow": "매일 오전 9시~9시반 · 담당: PR팀 · 확정 15건",
+      "scrapeWindow": "매일 오전 9시~9시반 · 담당: PR팀 · 확정 14건",
       "quote": "어둠은 어둠을 몰아낼 수 없다. 오직 빛만이 그렇게 할 수 있다.",
       "author": "마틴 루서 킹 주니어",
       "articles": [
@@ -357,21 +359,30 @@
         },
         {
           "category": "comp",
+          "press": "머니투데이",
+          "title": "몸집 키운 마더스제약, IPO 도전…생산 확대·신약 개발로 매출 1兆 목표",
+          "url": "https://www.mt.co.kr/thebio/2026/12/02/2026120213315955752",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005449626?sid=101",
+          "summary": "마더스제약은 2일 서울 여의도 콘래드호텔에서 기자간담회를 열고 △개량신약·복합제 등 제품 다변화 △익산 공장 확대를 통한 생산·위탁생산(CMO) 강화 △일반의약품 출시와 종합병원으로 판매망 확충 △신약...",
+          "pubDateISO": "2026-12-02T14:37:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "오유경 식약처장 \"아파트 10층 높이 신약 심사자료, AI 비서가 검토\"",
+          "url": "https://view.asiae.co.kr/article/2026120216425303973",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005851032?sid=101",
+          "summary": "식약처에 따르면 심비는 올해 신약과 제네릭의약품의 품질·동등성 심사에 먼저 도입된다. 내년에는 안전성·유효성 심사와 바이오의약품 품질 심사로 적용 범위가 넓어지고, 2028년에는 의약품 허가·심사 전 분야에...",
+          "pubDateISO": "2026-12-02T16:42:00+09:00"
+        },
+        {
+          "category": "comp",
           "press": "SBS",
           "title": "젤리 먹고 서울대?…56억 매출 올린 대웅, 결국 환불",
           "url": "https://biz.sbs.co.kr/article_hub/20000350300?division=NAVER",
           "naverUrl": "https://n.news.naver.com/mnews/article/374/0000547177?sid=101",
           "summary": "대웅제약이 서울대생 등을 내세워 수험생 영양제라고 제품을 부당하게 광고하다 식품의약품안전처로 부터 경찰 고발을 당했는데요. 이후에도 문제의 광고 판매가 이어지자 식약처가 추가적인 조치에 나섰습니다. 결국...",
           "pubDateISO": "2026-12-02T11:58:00+09:00"
-        },
-        {
-          "category": "comp",
-          "press": "매일경제",
-          "title": "바이오포트, 어린 배 추출물 식약처 인정…건기식 원료 사업 확대",
-          "url": "https://www.mk.co.kr/article/12223595",
-          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005771974?sid=101",
-          "summary": "바이오포트는 앞서 근력 개선과 관절 건강 기능성을 인정받은 오미자 추출물을 종근당건강, 한국인삼공사, 암웨이 등 10곳 이상의 기업에 공급해왔다. 체지방 감소 기능성을 인정받은 털부처꽃 추출물도 지난해부터...",
-          "pubDateISO": "2026-12-02T08:58:00+09:00"
         },
         {
           "category": "comp",
@@ -393,41 +404,30 @@
         },
         {
           "category": "ind",
-          "press": "머니투데이",
-          "title": "몸집 키운 마더스제약, IPO 도전…생산 확대·신약 개발로 매출 1兆 목표",
-          "url": "https://www.mt.co.kr/thebio/2026/12/02/2026120213315955752",
-          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005449626?sid=101",
-          "summary": "마더스제약은 2일 서울 여의도 콘래드호텔에서 기자간담회를 열고 △개량신약·복합제 등 제품 다변화 △익산 공장 확대를 통한 생산·위탁생산(CMO) 강화 △일반의약품 출시와 종합병원으로 판매망 확충 △신약...",
-          "pubDateISO": "2026-12-02T14:37:00+09:00",
-          "head": 2
-        },
-        {
-          "category": "ind",
           "press": "조선비즈",
-          "title": "‘매출 2288억’ 마더스제약, 코스닥 상장 추진…최대 348억원 공모",
-          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/02/QRLQ7MXU6VH35BUFZ6RPPJVOUM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001208856?sid=101",
-          "summary": "전문의약품(ETC)과 의약품 위탁생산(CMO) 사업을 기반으로 성장해 온 회사는 상장을 계기로 일반의약품(OTC)과 개량신약, 혁신신약 개발로 사업 영역을 확대할 계획이다. 마더스제약은 2일 서울 여의도...",
-          "pubDateISO": "2026-12-02T13:59:00+09:00",
-          "head": 3
+          "title": "식약처, 의약품 허가·심사에 AI 도입…2028년 전 분야로 확대",
+          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/02/NPJ7K4WNW5CQHNR2NM7V6BUJG4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001208862?sid=105",
+          "summary": "심비는 우선 신약과 제네릭의약품의 품질·동등성 심사에 적용된다. 2027년에는 의약품 안전성·유효성 심사와 바이오의약품 품질 심사로 범위를 넓히고, 2028년에는 의약품 허가·심사 전 분야에 도입할 계획이다....",
+          "pubDateISO": "2026-12-02T14:02:00+09:00"
         },
         {
           "category": "ind",
-          "press": "아시아경제",
-          "title": "오유경 식약처장 \"아파트 10층 높이 신약 심사자료, AI 비서가 검토\"",
-          "url": "https://view.asiae.co.kr/article/2026120216425303973",
-          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005851032?sid=101",
-          "summary": "식약처에 따르면 심비는 올해 신약과 제네릭의약품의 품질·동등성 심사에 먼저 도입된다. 내년에는 안전성·유효성 심사와 바이오의약품 품질 심사로 적용 범위가 넓어지고, 2028년에는 의약품 허가·심사 전 분야에...",
-          "pubDateISO": "2026-12-02T16:42:00+09:00"
+          "press": "뉴시스",
+          "title": "의약품 허가·심사에 AI 투입…식약처, '심비' 가동",
+          "url": "https://www.newsis.com/view/NISX20261202_0003891711",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014357750?sid=102",
+          "summary": "올해 신약과 제네릭의약품(복제약)의 품질 및 동등성 심사를 시작으로 내년에는 안전성·유효성 심사와 바이오의약품 품질 심사에 적용한다. 오는 2028년에는 의약품 허가·심사 전 분야로 확대할 계획이다. 시스템 이용...",
+          "pubDateISO": "2026-12-02T09:19:00+09:00"
         },
         {
-          "category": "ind",
-          "press": "머니투데이",
-          "title": "식약처, 의약품 심사 돕는 AI '심비' 첫 가동…2028년 전 분야 확대",
-          "url": "https://www.mt.co.kr/thebio/2026/12/02/2026120208152032659",
-          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005449345?sid=101",
-          "summary": "식약처는 올해 신약과 제네릭의약품의 품질·동등성 심사를 시작으로 심비의 적용 범위를 단계적으로 확대할 계획이다. 내년에는 의약품 안전성·유효성과 바이오의약품 품질 심사로 확대하고, 2028년에는 의약품 허가...",
-          "pubDateISO": "2026-12-02T08:27:00+09:00"
+          "category": "comp",
+          "press": "매일경제",
+          "title": "바이오포트, 어린 배 추출물 식약처 인정…건기식 원료 사업 확대",
+          "url": "https://www.mk.co.kr/article/12223595",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005771974?sid=101",
+          "summary": "바이오포트는 앞서 근력 개선과 관절 건강 기능성을 인정받은 오미자 추출물을 종근당건강, 한국인삼공사, 암웨이 등 10곳 이상의 기업에 공급해왔다. 체지방 감소 기능성을 인정받은 털부처꽃 추출물도 지난해부터...",
+          "pubDateISO": "2026-12-02T08:58:00+09:00"
         },
         {
           "category": "ind",
@@ -472,17 +472,10 @@
           "naverUrl": "https://n.news.naver.com/mnews/article/003/0014360191?sid=102",
           "summary": "◇처장 ▲통상일정 ◇차장 ▲통상일정",
           "pubDateISO": "2026-12-03T05:01:00+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "연합뉴스",
-          "title": "환영사 하는 오유경 식품의약품안전처장",
-          "url": "https://www.yna.co.kr/view/PYH20261202178000013?input=1196m",
-          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016477121?sid=105",
-          "summary": "오유경 식품의약품안전처장이 2일 충북 청주시 C&V센터에서 열린 의약품 AI 심사 보조시스템 '심비' 개통 기념식에서 환영사를 하고 있다. 2026.12.2 [식품의약품안전처 제공. 재판매 및 DB 금지]",
-          "pubDateISO": "2026-12-02T16:46:00+09:00"
         }
-      ]
+      ],
+      "order": "free",
+      "renotify": "2026-12-02T23:40:34.495Z"
     },
     "mitech": {
       "affiliate": "mitech",
