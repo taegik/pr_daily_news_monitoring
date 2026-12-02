@@ -88,7 +88,6 @@
     .sel-item.over-top::before { top: -2px; } .sel-item.over-bot::after { bottom: -2px; }
     .grip { width: 24px; text-align: center; font-weight: 800; color: var(--muted); cursor: grab; touch-action: none; user-select: none; font-size: 1.1rem; }
     .sel-gh { margin: 14px 0 2px; font-size: .84rem; font-weight: 800; color: var(--ink-2); } .sel-gh small { color: var(--muted); font-weight: 700; }
-    .sel-no { min-width: 20px; text-align: center; font-size: .78rem; font-weight: 800; color: var(--muted); }
     .hl-rank { display: inline-block; padding: 1px 7px; margin-right: 2px; border-radius: 999px; background: rgba(255,176,32,.2); color: #b87900; font-size: .7rem; font-weight: 800; }
     #pubOrder { margin: 2px 0 12px; }
     .sel-empty { padding: 8px 2px; font-size: .78rem; color: var(--muted); }
@@ -394,7 +393,7 @@
       </div>
       <div class="status ok" id="pubQuoteInfo"></div>
 
-      <div class="sub" style="margin:4px 0 6px;"><b>🔢 기사 순서 · ⭐ 헤드라인</b> <small style="color:var(--muted);font-weight:600;">발행 전에 여기서 바로 정할 수 있어요</small></div>
+      <div class="sub" style="margin:4px 0 6px;"><b>🔢 기사 순서 · ⭐ 헤드라인</b> <small style="color:var(--muted);font-weight:600;">헤드라인 → 자사 → 경쟁사 → 업계 · 분류 안에서 순서 변경</small></div>
       <div id="pubOrder"></div>
 
       <!-- 사회공헌(주간 리포트) 전용 입력 -->
@@ -938,7 +937,6 @@
     function closeSheets() { document.querySelectorAll('.sheet.open').forEach(function (s) { s.classList.remove('open'); }); $('scrim').classList.remove('open'); }
     /* 선정 시트: 헤드라인 → 자사 → 경쟁사 → 업계 순으로 묶어 보여줌(= 임직원 화면과 같은 순서) */
     function selGroups(l) {
-      if (!P.isReport(A.aff)) return [{ id: 'all', label: '📰 발행 순서 (위에서부터 임직원 화면에 이 순서로 노출)', items: l }];   // 자유 순서: 분류와 상관없이 정한 순서 그대로
       var g = [{ id: 'head', label: '⭐ 오늘의 헤드라인', items: l.filter(function (a) { return A.head[a._k]; }) }];
       ['own', 'comp', 'ind'].forEach(function (c) { g.push({ id: c, label: L(c), items: l.filter(function (a) { return !A.head[a._k] && catOf(a) === c; }) }); });
       return g;
@@ -952,12 +950,11 @@
       pos.forEach(function (p, m) { ord[p] = n[m]; }); A.order = ord; return true;
     }
     function orderHtml(withClear) {
-      var l = selectedList(), flat = !P.isReport(A.aff);
+      var l = selectedList();
       var nh = Object.keys(A.head).filter(function (k) { return A.sel[k]; }).length, hr = {}, hn = 0;
       l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });
       var h = '<div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
-        (flat ? '<p class="sel-note">손잡이(≡)를 끌거나 ⤒▲▼로 <b>원하는 순서</b>를 정하세요(자사·경쟁사·업계 구분 없이 이 순서 그대로 노출). ☆을 누르면 <b>★ 헤드라인</b>(최대 3건, 현재 ' + nh + '건)이 되어 임직원 화면 맨 위에도 따로 노출돼요. 헤드라인은 자동 지정되지 않으니 직접 골라 주세요.</p>' :
-          '<p class="sel-note">손잡이(≡)를 끌어 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보이고, ☆을 누르면 헤드라인(최대 3건)이 됩니다.</p>');
+        '<p class="sel-note">손잡이(≡)를 끌거나 ⤒▲▼로 <b>같은 분류 안에서</b> 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보여요. ☆을 누르면 <b>★ 헤드라인</b>(최대 3건, 현재 ' + nh + '건)이 되며, 헤드라인은 자동 지정되지 않으니 직접 골라 주세요.</p>';
       selGroups(l).forEach(function (g) {
         if (!g.items.length && g.id !== 'head') return;
         h += '<div class="sel-gh">' + g.label + ' <small>' + g.items.length + (g.id === 'head' ? '/3건' : '건') + '</small></div>';
@@ -965,8 +962,7 @@
         g.items.forEach(function (a, i) {
           var c = catOf(a), isH = !!A.head[a._k], n = g.items.length;
           h += '<div class="sel-item" data-k="' + a._k + '" data-g="' + g.id + '"><span class="grip" aria-label="끌어서 순서 변경" title="끌어서 순서 변경">≡</span>' +
-            (flat ? '<span class="sel-no">' + (i + 1) + '</span>' : '') +
-            (g.id === 'head' || flat ? '<span class="badge badge-' + c + '">' + L(c) + '</span>' : '') +
+            (g.id === 'head' ? '<span class="badge badge-' + c + '">' + L(c) + '</span>' : '') +
             '<div class="t">' + (hr[a._k] ? '<span class="hl-rank">★ 헤드라인 ' + hr[a._k] + '</span> ' : '') + esc(a.title) + '<small>' + esc(a.press) + '</small></div>' +
             '<button class="mini star' + (isH ? ' on' : '') + '" data-star="' + a._k + '" aria-label="헤드라인 지정" aria-pressed="' + isH + '">' + (isH ? '★' : '☆') + '</button>' +
             '<button class="mini" data-mv="top" data-k="' + a._k + '" aria-label="맨 위로" title="맨 위로"' + (i === 0 ? ' disabled' : '') + '>⤒</button>' +
@@ -1114,8 +1110,7 @@
       var l = selectedList(), date = $('pubDate').value.trim(), iso = P.toIso(date);
       var order = { own: 0, comp: 1, ind: 2 }, hr = {}, hn = 0;
       l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });                 // 헤드라인 순번(선정 순서 기준, 최대 3)
-      var free = !P.isReport(A.aff);                                                              // 일반 계열사: 정한 순서 그대로(자유 순서) / 주간 리포트: 분류별 묶음
-      var arts = l.map(function (a, i) { return { a: a, i: i }; }).sort(function (x, y) { return free ? (x.i - y.i) : ((order[catOf(x.a)] - order[catOf(y.a)]) || (x.i - y.i)); }).map(function (x) {
+      var arts = l.map(function (a, i) { return { a: a, i: i }; }).sort(function (x, y) { return (order[catOf(x.a)] - order[catOf(y.a)]) || (x.i - y.i); }).map(function (x) {
         var a = x.a, o = { category: catOf(a), press: a.press, title: a.title, url: a.url };
         if (a.naverUrl) o.naverUrl = a.naverUrl; if (a.summary) o.summary = a.summary; if (a.pubDateISO) o.pubDateISO = a.pubDateISO;
         if (hr[a._k]) o.head = hr[a._k];
@@ -1126,7 +1121,6 @@
         dayLabel: P.dayLabel(iso), scrapeWindow: cfg().cycle + ' · 담당: ' + cfg().manager + ' · 확정 ' + arts.length + '건',
         quote: (quoteOn(iso) || {}).quote || '', author: (quoteOn(iso) || {}).author || '', articles: arts
       };
-      if (free) e.order = 'free';                                                                 // 임직원 화면: 분류 구분 없이 이 순서 그대로 표시
       if (P.isReport(A.aff)) addReport(e, iso);
       return e;
     }
