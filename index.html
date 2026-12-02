@@ -8,6 +8,16 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="뉴스모니터링">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="상상인그룹 뉴스모니터링">
+  <meta property="og:title" content="상상인그룹 데일리 뉴스모니터링">
+  <meta property="og:description" content="계열사 주요 뉴스를 매일 아침 한눈에 확인하세요.">
+  <meta property="og:image" content="https://taegik.github.io/pr_daily_news_monitoring/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>try{var _f=JSON.parse(localStorage.getItem('pr_fs'));if(_f>0.8&&_f<1.5)document.documentElement.style.fontSize=(16*_f)+'px';}catch(e){}</script>
   <title>상상인그룹 계열사 데일리 뉴스모니터링</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
@@ -42,6 +52,16 @@
     .icon-btn { transition: background .15s, transform .1s var(--ease); }
     .icon-btn:active { transform: scale(.92); }
     @media (hover: hover) { .icon-btn:hover { background: var(--brand-50); } }
+    /* 첫 방문 안내 */
+    .tour-slide { text-align: center; padding: 6px 4px 2px; min-height: 190px; }
+    .tour-ico { font-size: 2.6rem; line-height: 1.1; margin: 4px 0 10px; }
+    .tour-slide h3 { margin: 0 0 8px; font-size: 1.1rem; color: var(--ink); }
+    .tour-slide p { margin: 0; font-size: .92rem; color: var(--ink-2); line-height: 1.65; }
+    .tour-dots { display: flex; justify-content: center; gap: 6px; margin: 10px 0 14px; }
+    .tour-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+    .tour-dots i.on { background: var(--brand-700); width: 18px; border-radius: 6px; }
+    .tour-actions { display: flex; gap: 8px; }
+    .tour-actions .btn { flex: 1; }
     /* 홈 화면 추가 안내 배너 */
     .a2hs { display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 14px; background: var(--brand-50); border-bottom: 1px solid var(--brand-100); }
     .a2hs[hidden] { display: none; }
@@ -438,6 +458,17 @@
     <div class="sheet-body" id="trendBody"></div>
   </section>
 
+  <!-- 첫 방문 안내 -->
+  <section class="sheet" id="tourSheet" role="dialog" aria-label="사용 방법">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title">사용 방법</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body">
+      <div id="tourBody"></div>
+      <div class="tour-dots" id="tourDots"></div>
+      <div class="tour-actions"><button class="btn" id="tourSkip">건너뛰기</button><button class="btn btn-primary" id="tourNext">다음</button></div>
+    </div>
+  </section>
+
   <!-- 홈 화면에 추가 안내 -->
   <section class="sheet" id="a2hsSheet" role="dialog" aria-label="홈 화면에 추가">
     <div class="sheet-grip"></div>
@@ -453,10 +484,14 @@
       <button class="btn menu-btn" id="mTrend"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>기사량 추이 · 이슈 보기</button>
       <button class="btn menu-btn" id="mCopy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>오늘 모니터링 텍스트로 복사 (문자·메신저용)</button>
       <button class="btn menu-btn" id="mShare"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>이 화면 링크 공유</button>
+      <button class="btn menu-btn" id="mFeedback"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>기사 제보 · 문의 (담당자에게 메일)</button>
+      <button class="btn menu-btn" id="mTour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>사용 방법 보기</button>
       <button class="btn menu-btn" id="mInstall" hidden><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 8v6M9 11l3 3 3-3"/></svg>홈 화면에 추가</button>
       <p id="iosHint" style="display:none;font-size:.8rem;color:var(--muted);margin:0 0 10px;">iPhone은 Safari 하단의 공유 버튼 ▸ <b>홈 화면에 추가</b>를 눌러 앱처럼 쓸 수 있습니다.</p>
       <div class="set-row"><div><div class="lbl">화면 모드</div><div class="desc">시스템 설정을 따르거나 직접 선택</div></div>
         <div class="seg" id="segTheme"><button data-v="auto">자동</button><button data-v="light">라이트</button><button data-v="dark">다크</button></div></div>
+      <div class="set-row"><div><div class="lbl">글자 크기</div><div class="desc">화면 글자를 크게 또는 작게</div></div>
+        <div class="seg" id="segFs"><button data-v="0.92">작게</button><button data-v="1">보통</button><button data-v="1.15">크게</button><button data-v="1.3">최대</button></div></div>
       <div class="set-row"><div><div class="lbl">기사 링크</div><div class="desc">언론사 원문 또는 네이버 뉴스(있는 경우)</div></div>
         <div class="seg" id="segLink"><button data-v="orig">원문</button><button data-v="naver">네이버</button></div></div>
       <div class="set-row"><div><div class="lbl">읽음 표시 초기화</div><div class="desc">읽은 기사 표시를 모두 지웁니다</div></div>
@@ -530,8 +565,16 @@
         getJson('published_data.json').catch(function () { return null; }),
         getJson('archive/index.json').catch(function () { return null; }),
         getJson('archive/stats.json').catch(function () { return null; }),
-        getJson('quotes.json').catch(function () { return null; })
-      ]).then(function (r) { S.pub = r[0]; S.archive = r[1]; S.stats = r[2]; S.quotes = r[3]; });
+        getJson('quotes.json').catch(function () { return null; }),
+        getJson('holiday_calendar.json').catch(function () { return null; }),
+        getJson('holidays.json').catch(function () { return null; })
+      ]).then(function (r) {
+        S.pub = r[0]; S.archive = r[1]; S.stats = r[2]; S.quotes = r[3];
+        S.holNat = (r[4] && r[4].dates) || {};
+        S.holAdd = {}; S.holRem = {};
+        ((r[5] && r[5].add) || []).forEach(function (d) { S.holAdd[d] = 1; });
+        ((r[5] && r[5].remove) || []).forEach(function (d) { S.holRem[d] = 1; });
+      });
     }
     /* 오늘의 명언: 날짜별 공통 명언(quotes.json) → 발행 당시 저장된 명언 → 기본 문구 순 */
     function quoteFor(iso, e) {
@@ -592,11 +635,16 @@
       return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 ' + P.DAYS[d.getDay()] + '요일';
     }
 
+    function josaEun(w) { var c = String(w || '').charCodeAt(String(w || '').length - 1); return (c < 0xAC00 || c > 0xD7A3 || (c - 0xAC00) % 28 === 0) ? '는' : '은'; }
+    function isOffDay(iso) {
+      if (S.holRem && S.holRem[iso]) return false;
+      return !!((S.holAdd && S.holAdd[iso]) || (S.holNat && S.holNat[iso]));
+    }
     function expectedIso(aff) {
       var now = new Date(), cfg = P.AFFILIATES[aff];
       var d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
       if (now.getHours() < cfg.publishHour) d.setDate(d.getDate() - 1);
-      while (d.getDay() === 0 || d.getDay() === 6) d.setDate(d.getDate() - 1);
+      while (d.getDay() === 0 || d.getDay() === 6 || (!cfg.weeklyDay && isOffDay(P.fmtIso(d)))) d.setDate(d.getDate() - 1);   // 주말·공휴일·회사 휴무일은 발행 예정일에서 제외
       if (cfg.weeklyDay) { while (d.getDay() !== cfg.weeklyDay) d.setDate(d.getDate() - 1); }
       return P.fmtIso(d);
     }
@@ -635,7 +683,7 @@
         if (!lp) {
           html += '<div class="notice warn">' + ICON.clock + '<div>아직 발행된 ' + NOUN(S.aff) + '가 없습니다.</div></div>';
         } else if (lp < exp && S.iso === lp) {
-          html += '<div class="notice warn">' + ICON.clock + '<div>' + esc(P.shortDate(exp)) + '(' + P.dayLabel(exp) + ') ' + NOUN(S.aff) + '는 아직 발행 전입니다.<br>가장 최근 발행: <b>' + esc(P.shortDate(lp)) + '(' + P.dayLabel(lp) + ')</b></div></div>';
+          html += '<div class="notice warn">' + ICON.clock + '<div>' + esc(P.shortDate(exp)) + '(' + P.dayLabel(exp) + ') ' + NOUN(S.aff) + josaEun(NOUN(S.aff)) + ' 아직 발행 전입니다.<br>가장 최근 발행: <b>' + esc(P.shortDate(lp)) + '(' + P.dayLabel(lp) + ')</b></div></div>';
         } else if (lp && S.iso !== lp) {
           html += '<div class="notice info">' + ICON.archive + '<div>지난 기사를 보고 있습니다. <button class="link" id="goLatest">최신으로 이동</button></div></div>';
         }
@@ -1060,11 +1108,38 @@
     $('mClearRead').addEventListener('click', function () { store.set('pr_read', {}); renderList(); P.toast('읽음 표시를 초기화했습니다.'); });
 
     function syncSettings() {
+      var fv = store.get('pr_fs', 1);
+      $('segFs').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.v === +fv); });
       var tp = P.getThemePref();
       $('segTheme').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === tp); });
       var lp = store.get('pr_link', 'orig');
       $('segLink').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === lp); });
     }
+    $('segFs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = +b.dataset.v; store.set('pr_fs', v); document.documentElement.style.fontSize = (16 * v) + 'px'; syncSettings(); });
+    $('mFeedback').addEventListener('click', function () {
+      var cfg = P.AFFILIATES[S.aff] || {}, c = cfg.contact || {};
+      if (!c.email) { P.toast('담당자 메일 정보가 없습니다.'); return; }
+      var body = '문의·제보하실 내용을 아래에 적어주세요.\n(제보하실 기사가 있다면 링크를 함께 붙여 주세요)\n\n\n\n----\n보고 있던 화면: ' + (cfg.name || '') + ' ' + (S.iso || '');
+      location.href = 'mailto:' + c.email + '?subject=' + encodeURIComponent('[뉴스모니터링 문의] ' + (cfg.name || '')) + '&body=' + encodeURIComponent(body);
+    });
+    /* 첫 방문 안내 */
+    var TOUR = [
+      { i: '🏢', t: '우리 회사 뉴스만 골라 봐요', d: '맨 위의 <b>계열사 탭</b>을 눌러 계열사별 기사를 확인하세요.<br>기사는 <b>자사 · 경쟁사 · 업계</b>로 나뉘어 있어요.' },
+      { i: '📅', t: '지난 기사도 다시 볼 수 있어요', d: '<b>지난 기사 보기</b>에서 날짜를 고르면 이전 기사를 볼 수 있어요.<br>기사의 <b>북마크</b>로 저장해 두고 위쪽 북마크 버튼에서 모아 보세요.' },
+      { i: '⚙️', t: '더 편하게 쓰려면', d: '오른쪽 위 <b>⋯ 더보기</b>에서 <b>홈 화면 추가</b>, <b>글자 크기</b>, <b>다크 모드</b>를 설정할 수 있어요.' }
+    ], tourIdx = 0;
+    function renderTour() {
+      var t = TOUR[tourIdx];
+      $('tourBody').innerHTML = '<div class="tour-slide"><div class="tour-ico">' + t.i + '</div><h3>' + t.t + '</h3><p>' + t.d + '</p></div>';
+      $('tourDots').innerHTML = TOUR.map(function (x, i) { return '<i class="' + (i === tourIdx ? 'on' : '') + '"></i>'; }).join('');
+      $('tourNext').textContent = tourIdx === TOUR.length - 1 ? '시작하기' : '다음';
+      $('tourSkip').style.visibility = tourIdx === TOUR.length - 1 ? 'hidden' : 'visible';
+    }
+    function openTour() { tourIdx = 0; renderTour(); store.set('pr_tour_done', 1); showSheet('tourSheet'); }
+    $('tourNext').addEventListener('click', function () { if (tourIdx < TOUR.length - 1) { tourIdx++; renderTour(); } else closeSheets(); });
+    $('tourSkip').addEventListener('click', closeSheets);
+    $('mTour').addEventListener('click', openTour);
+    if (!PREVIEW && !store.get('pr_tour_done', 0)) setTimeout(openTour, 900);
     $('segTheme').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; P.setThemePref(b.dataset.v); syncSettings(); });
     $('segLink').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; store.set('pr_link', b.dataset.v); syncSettings(); renderList(); });
     document.addEventListener('keydown', function (e) {
