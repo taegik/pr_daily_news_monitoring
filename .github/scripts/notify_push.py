@@ -3,15 +3,42 @@
 
 - push 로 실행: 직전 커밋과 비교해 '오늘 날짜로 새로 발행된' 계열사에만 보냅니다(같은 날 재발행·과거 날짜 수정은 제외).
 - 수동 실행(workflow_dispatch): TEST_CORP 에 계열사를 넣으면 그 계열사 구독자에게 시험 알림을 보냅니다.
+- 보내기 전에 실제 사이트에 새 발행 내용이 올라왔는지 확인하고(최대 6분), 확인되면 바로 발송합니다.
 - ONESIGNAL_REST_API_KEY 가 없으면 아무것도 보내지 않고 안내만 남깁니다.
 """
-import json, os, subprocess, sys, urllib.request, urllib.error, datetime
+import json, os, subprocess, sys, time, urllib.request, urllib.error, datetime
 
 APP_ID = os.environ.get('ONESIGNAL_APP_ID', '')
 KEY = os.environ.get('ONESIGNAL_REST_API_KEY', '')
 SITE = os.environ.get('SITE_URL', 'https://taegik.github.io/pr_daily_news_monitoring/')
 BEFORE = os.environ.get('BEFORE_SHA', '')
 TEST_CORP = os.environ.get('TEST_CORP', '').strip()
+
+WAIT_MAX = int(os.environ.get('WAIT_MAX', '360'))      # 사이트 반영을 기다리는 최대 시간(초)
+WAIT_STEP = 10
+
+def live_entries():
+    """실제 사이트(GitHub Pages)에 올라가 있는 published_data.json 의 published 항목."""
+    url = SITE + 'published_data.json?cb=' + str(int(time.time()))
+    req = urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'pr-news-notify'})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode('utf-8')).get('published', {})
+
+def wait_for_site(cur, targets):
+    """새 발행 내용이 사이트에 실제로 반영될 때까지 기다립니다(최대 WAIT_MAX 초). 못 확인해도 알림은 보냅니다."""
+    same = lambda a, b: json.dumps(a, sort_keys=True, ensure_ascii=False) == json.dumps(b, sort_keys=True, ensure_ascii=False)
+    t0 = time.time()
+    while True:
+        try:
+            live = live_entries()
+            pending = [a for a in targets if not same(live.get(a), cur[a])]
+            if not pending:
+                print(f'사이트 반영 확인 완료 ({int(time.time() - t0)}초 대기)'); return True
+        except Exception as e:
+            pending = list(targets); print(f'사이트 확인 중 오류(재시도): {e}')
+        if time.time() - t0 >= WAIT_MAX:
+            print(f'{WAIT_MAX}초 안에 반영을 확인하지 못해 그대로 알림을 보냅니다. 미확인: {", ".join(pending)}'); return False
+        print(f'사이트 반영 대기 중… 미반영: {", ".join(pending)}'); time.sleep(WAIT_STEP)
 
 def kst_today():
     return (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime('%Y.%m.%d')
@@ -77,6 +104,7 @@ def main():
     targets = [a for a, e in cur.items() if e.get('date') == today and (prev.get(a) or {}).get('date') != today]
     if not targets:
         print('오늘 새로 발행된 계열사가 없어 알림을 보내지 않습니다.'); return 0
+    wait_for_site(cur, targets)      # 알림을 눌렀을 때 예전 화면이 보이지 않도록, 사이트에 새 내용이 올라온 뒤에 발송
     for a in targets:
         if not send(a, cur[a]): fails += 1
     return 1 if fails else 0
