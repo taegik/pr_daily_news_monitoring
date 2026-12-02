@@ -62,6 +62,8 @@
     .score.mid { background: var(--warn-bg); color: var(--warn-ink); }
     .score.lo { background: var(--card-2); color: var(--muted); }
     .cand-title { font-size: .96rem; font-weight: 700; line-height: 1.45; text-decoration: none; color: var(--ink); display: block; }
+    .more-iss { margin-top: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line, #dfe6ea); background: #f4f8f9; color: #007f79; font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer; }
+    .cand.fol { margin-left: 18px; border-left: 3px solid #bfe9e6; background: #fafdfd; }
     .cand-sum { margin: 4px 0 0; font-size: .8rem; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
     .tg { font-size: .7rem; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: var(--card-2); color: var(--ink-2); border: 1px solid var(--line); }
@@ -491,7 +493,7 @@
     var A = {
       aff: 'medica', pool: null, kw: {}, pub: null,
       sel: {}, catOv: {}, order: [],          // 현재 계열사의 선정 상태 (key -> true / 분류 덮어쓰기 / 순서)
-      filter: 'all', kwFilter: '', q: '', sort: 'smart', hideDup: true, limit: 40,
+      filter: 'all', kwFilter: '', q: '', sort: 'smart', hideDup: true, limit: 40, openCl: {},
       tab: 'cand', runSel: null, preset: 'auto'     // runSel: 수집 대상 선택 (null = 현재 선택한 구분값 하나)
     };
     var quota = Object.assign({ target: 15, own: 6, comp: 5, press: 2 }, store.get('pr_quota', {}));
@@ -616,18 +618,25 @@
       return { b: b, why: b ? '지난 선정 기사와 유사' : '' };
     }
     var BG = new WeakMap();
-    function markCoverage(list) {                                   // 비슷한 제목을 가진 서로 다른 매체 수 = 같은 이슈의 보도 매체 수
-      list.forEach(function (a) { if (!BG.has(a)) BG.set(a, bigrams(a.title)); });
-      list.forEach(function (a) {
-        if (a._k) return;
-        var ps = {}, lead = true, ta = tierOf(a.press), ia = list.indexOf(a); ps[a.press || ''] = 1;
-        list.forEach(function (b, ib) {
-          if (b === a || jacc(BG.get(a), BG.get(b)) < 0.35) return;
-          ps[b.press || ''] = 1;
-          var tb2 = tierOf(b.press);                                 // 대표 기사 = 같은 이슈 중 언론사 등급이 높고, 같으면 최신
-          if (tb2 < ta || (tb2 === ta && ((b.pubTs || 0) > (a.pubTs || 0) || ((b.pubTs || 0) === (a.pubTs || 0) && ib < ia)))) lead = false;
+    function markCoverage(list) {                                   // 같은 이슈 묶기: 제목이 어느 정도 닮은 기사를 이어 붙여 하나의 묶음으로 (표현이 다른 기사도 연결)
+      var n = list.length, par = [], i, k;
+      for (i = 0; i < n; i++) { par[i] = i; if (!BG.has(list[i])) BG.set(list[i], bigrams(list[i].title)); }
+      function root(x) { while (par[x] !== x) { par[x] = par[par[x]]; x = par[x]; } return x; }
+      for (i = 0; i < n; i++) {
+        if (list[i].manual) continue;
+        for (k = i + 1; k < n; k++) { if (!list[k].manual && jacc(BG.get(list[i]), BG.get(list[k])) >= 0.3) par[root(i)] = root(k); }
+      }
+      var grp = {};
+      for (i = 0; i < n; i++) { if (list[i].manual) { list[i]._cid = ''; list[i]._cov = 1; list[i]._lead = true; continue; } var r = root(i); (grp[r] = grp[r] || []).push(i); }
+      Object.keys(grp).forEach(function (r) {
+        var idx = grp[r], ps = {}, best = idx[0];
+        idx.forEach(function (x) {
+          ps[list[x].press || ''] = 1;
+          var t1 = tierOf(list[x].press), t0 = tierOf(list[best].press);                 // 대표 기사 = 언론사 등급이 높고, 같으면 최신
+          if (t1 < t0 || (t1 === t0 && (list[x].pubTs || 0) > (list[best].pubTs || 0))) best = x;
         });
-        a._cov = Object.keys(ps).length; a._lead = lead;
+        var cov = Object.keys(ps).length;
+        idx.forEach(function (x) { list[x]._cid = idx.length > 1 ? 'c' + r : ''; list[x]._cov = cov; list[x]._lead = (x === best); list[x]._csz = idx.length; });
       });
     }
     function scoreOf(a) {
@@ -666,7 +675,7 @@
     }
     function cands() {
       var list = ((A.pool && A.pool.affiliates && A.pool.affiliates[A.aff] && A.pool.affiliates[A.aff].articles) || []).concat(A.extra || []);
-      if (list.some(function (a) { return !a._k; })) markCoverage(list);
+      if (list.some(function (a) { return !a._k; }) || !list.every(function (a) { return a._cid !== undefined; })) markCoverage(list);
       list.forEach(function (a) { if (!a._k) { a._k = key(a); var m = scoreOf(a); a._score = m.score; a._raw = m.raw; a._tier = m.tier; a._why = m.reasons; } });
       return list;
     }
@@ -715,7 +724,23 @@
         if (A.sort === 'press') return (x._tier - y._tier) || ((x.press || '').localeCompare(y.press || '', 'ko')) || (y._score - x._score);
         return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0));
       });
-      return arr;
+      if (A.filter === 'selected') return arr;
+      var reps = {}, order = [], fol = {};                                   // 같은 이슈 접기: 목록 순서상 가장 앞선 1건만 보이고, 나머지는 '더보기'로 접음
+      arr.forEach(function (a) {
+        a._grp = null;
+        if (!a._cid) { order.push(a); return; }
+        if (!reps[a._cid]) { reps[a._cid] = a; order.push(a); fol[a._cid] = []; } else fol[a._cid].push(a);
+      });
+      var out = [];
+      order.forEach(function (a) {
+        out.push(a);
+        if (!a._cid) return;
+        var f = fol[a._cid], open = !!A.openCl[a._cid], hid = 0;
+        f.forEach(function (x) { if (open || A.sel[x._k]) { x._fol = true; out.push(x); } else hid++; });
+        a._fol = false;
+        if (f.length) a._grp = { hid: hid, open: open, n: f.length };
+      });
+      return out;
     }
     function renderPills() {
       var list = cands(), c = { all: 0, selected: 0, own: 0, comp: 0, ind: 0 };
@@ -737,12 +762,13 @@
       if (a._tier === 1) tags += '<span class="tg">1등급 언론사</span>';
       if (a.source === 'google') tags += '<span class="tg">구글 보조</span>';
       (a._why || []).filter(function (w) { return w !== '주요 언론사' && w !== '직접 추가'; }).slice(0, 2).forEach(function (w) { tags += '<span class="tg reason">' + esc(w) + '</span>'; });
-      return '<div class="cand' + (on ? ' sel' : '') + (a.duplicate ? ' dup' : '') + '" data-k="' + a._k + '" role="checkbox" aria-checked="' + on + '" tabindex="0">' +
+      var gb = (a._grp && (a._grp.open || a._grp.hid)) ? '<button class="more-iss" data-cl="' + a._cid + '">' + (a._grp.open ? '같은 이슈 접기 ▴' : '같은 이슈 ' + a._grp.hid + '건 더보기 ▾') + '</button>' : '';
+      return '<div class="cand' + (on ? ' sel' : '') + (a.duplicate ? ' dup' : '') + (a._fol ? ' fol' : '') + '" data-k="' + a._k + '" role="checkbox" aria-checked="' + on + '" tabindex="0">' +
         '<span class="check">' + CHECK + '</span><div class="cand-main"><div class="cand-top">' +
         '<button class="badge badge-' + cat + ' catbtn" data-cat="' + a._k + '" aria-label="분류 변경">' + L(cat) + ' ⇄</button>' +
         '<span class="press">' + esc(a.press) + '</span><span>' + esc((a.time || '').slice(5)) + '</span><span class="score ' + hi + '">' + a._score + '점</span></div>' +
         '<a class="cand-title" href="' + esc(P.safeUrl(a.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(a.title) + '</a>' +
-        (a.summary ? '<p class="cand-sum">' + esc(a.summary) + '</p>' : '') + (tags ? '<div class="tags">' + tags + '</div>' : '') + '</div></div>';
+        (a.summary ? '<p class="cand-sum">' + esc(a.summary) + '</p>' : '') + (tags ? '<div class="tags">' + tags + '</div>' : '') + gb + '</div></div>';
     }
     function renderList() {
       var arr = filtered(), host = $('candList');
@@ -843,8 +869,13 @@
     function autoSelect() {
       var pool = cands().filter(function (a) { return !a.duplicate; }).slice();
       pool.sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0)); });
-      var kept = [], grams = [];
-      pool.forEach(function (a) {                                  // 유사 기사 제거
+      var kept = [], grams = [], clN = {}, clP = {};
+      pool.forEach(function (a) {                                  // 같은 이슈는 1건만(보도 매체 8곳 이상 초대형 이슈는 다른 매체 1건 더 허용)
+        if (a._cid && !a.manual) {
+          var lim = (a._cov >= 8) ? 2 : 1;
+          if ((clN[a._cid] || 0) >= lim || (clP[a._cid] || {})[a.press || '']) return;
+          clN[a._cid] = (clN[a._cid] || 0) + 1; (clP[a._cid] = clP[a._cid] || {})[a.press || ''] = 1;
+        }
         var g = bigrams(a.title);
         for (var i = 0; i < grams.length; i++) if (jacc(g, grams[i]) >= 0.4) return;
         grams.push(g); kept.push(a);
@@ -1293,7 +1324,7 @@
     /* ═════════ 이벤트 ═════════ */
     document.addEventListener('click', function (ev) {
       var t = ev.target, q = function (s) { return t.closest ? t.closest(s) : null; }, el;
-      if ((el = q('[data-aff]'))) { A.aff = el.dataset.aff; A.filter = 'all'; A.kwFilter = ''; A.limit = 40; renderAff(); syncAffUi(); loadSel(); renderCand(); if (A.tab === 'kw') renderKw(); return; }
+      if ((el = q('[data-aff]'))) { A.aff = el.dataset.aff; A.filter = 'all'; A.kwFilter = ''; A.limit = 40; A.openCl = {}; renderAff(); syncAffUi(); loadSel(); renderCand(); if (A.tab === 'kw') renderKw(); return; }
       if ((el = q('[data-rt]'))) {
         var cur = runTargets(), rk = el.dataset.rt, ri = cur.indexOf(rk);
         if (ri >= 0) cur.splice(ri, 1); else cur.push(rk);
@@ -1307,6 +1338,7 @@
         ev.stopPropagation(); var k = el.dataset.cat, a = cands().filter(function (x) { return x._k === k; })[0]; if (!a) return;
         var cyc = { own: 'comp', comp: 'ind', ind: 'own' }; A.catOv[k] = cyc[catOf(a)]; saveSel(); renderCand(); return;
       }
+      if ((el = q('[data-cl]'))) { ev.stopPropagation(); var ci = el.dataset.cl; A.openCl[ci] = !A.openCl[ci]; renderList(); return; }
       if (q('a.cand-title')) return;
       if ((el = q('.cand'))) { var kk = el.dataset.k; setSel(kk, !A.sel[kk]); renderPills(); renderBar(); el.classList.toggle('sel', !!A.sel[kk]); el.setAttribute('aria-checked', !!A.sel[kk]); if (A.filter === 'selected') renderList(); return; }
       if ((el = q('[data-tab]'))) { setTab(el.dataset.tab); return; }
