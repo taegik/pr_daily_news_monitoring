@@ -5340,27 +5340,47 @@
     "mitech": {
       "scrapedAt": "2026-12-03 07:23:33 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.02 ~ 2026.12.03",
-      "count": 329,
+      "count": 330,
       "articles": [
         {
-          "id": 1796254657031,
-          "category": "ind",
+          "id": 1796255092315,
+          "category": "comp",
           "press": "의사신문",
-          "title": "[병원계 소식] 12월 2일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241365",
+          "title": "[의료기기업계 소식] 12월 2일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241370",
           "pubDateISO": "2026-12-02T16:00:00+09:00",
           "time": "2026.12.02 16:00",
           "pubTs": 1796194800.0,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
-          "srcUrl": "https://is.gd/DsOnG0",
-          "addedTs": 1796254657.026968,
+          "srcUrl": "https://is.gd/PT8zgZ",
+          "addedTs": 1796255092.314297,
           "rank": 999,
           "duplicate": false,
           "selected": false,
-          "summary": "■ 강남세브란스병원, 오는 10일 ‘제2회 리서치 페어’ 개최 연세대 강남세브란스병원(원장 김용욱)이 오는 10일(목) 병원 대강당과 중강당, 회의실 일대에서 ‘제2회 강남세브란스 리서치 페어(Research Fair)’를 개최한다. 강남세브란스병원 연구중심병원과 의생명연구센터가 주관하는 이번 행사는 세미나와 함께 다채로운 부대행사로 이뤄진다.",
-          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241365_115856_293_v150.jpg"
+          "summary": "■ 넥스트바이오메디컬, Medtronic 출신 Drew Logan과 전략 자문 계약 체결넥스트바이오메디컬(대표 이돈행)은 글로벌 의료기기 기업 Medtronic에서 최근까지 영업·마케팅 분야의 리더십을 역임한 Drew Logan과 전략 자문 계약을 체결했다고 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241370_115902_2652_v150.jpg"
+        },
+        {
+          "id": 1796255092314,
+          "category": "ind",
+          "press": "아주경제",
+          "title": "오유경 식약처장 \"AI 기술에 AI로 대응… 가짜 의사 광고부터 신약 심사·마약 감시까지",
+          "url": "https://www.ajunews.com/view/20261202151355587",
+          "pubDateISO": "2026-12-02T16:27:52+09:00",
+          "time": "2026.12.02 16:27",
+          "pubTs": 1796196472.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/kaAsXP",
+          "addedTs": 1796255092.314297,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식품의약품안전처가 인공지능(AI)으로 만든 가짜 의사 광고를 AI로 잡아낸다. 국립과학수사연구원(국과수)이 개발한 딥페이크 감지 모델로 가짜 전문가 광고를 가려내...",
+          "image": "https://image.ajunews.com/content/image/2026/12/02/20261202153816847332.jpg"
         },
         {
           "id": 1796254657029,
@@ -26439,13 +26459,20 @@
     "2026-12-03": 166
   },
   "manualAdd": {
-    "runAt": "2026-12-03 08:40:39 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-03 08:44:52 KST",
+    "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/PhQcb4",
+        "url": "https://is.gd/kaAsXP",
         "ok": true,
-        "title": "[제약업계 소식] 12월 2일",
+        "title": "오유경 식약처장 \"AI 기술에 AI로 대응… 가짜 의사 광고부터 신약 심사·마약 감시까지",
+        "error": "",
+        "press": "아주경제"
+      },
+      {
+        "url": "https://is.gd/PT8zgZ",
+        "ok": true,
+        "title": "[의료기기업계 소식] 12월 2일",
         "error": "",
         "press": "의사신문"
       }
