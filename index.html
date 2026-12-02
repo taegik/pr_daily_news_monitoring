@@ -1409,28 +1409,55 @@
     $('btnPush').addEventListener('click', function () { openPush(); });
     function openPush() {
       renderPush(); showSheet('pushSheet');
-      if (pushSupported()) loadPushSdk().catch(function () {});       // 켜기 버튼을 누르기 전에 미리 준비(허용 창이 바로 뜨도록)
+      if (pushSupported()) loadPushSdk().then(function (OS) { if (!pushBusy) pushSyncList(OS); }).catch(function () {});       // 켜기 버튼을 누르기 전에 미리 준비 + 실제 구독 상태와 맞추기
+    }
+    /* 실제 구독 정보(OneSignal 태그)를 기준으로 화면 상태를 맞춥니다 */
+    var pushBusy = false;
+    function pushRealList(OS) {
+      var t = {};
+      try { t = OS.User.getTags ? OS.User.getTags() : {}; } catch (e) {}
+      return Promise.resolve(t).then(function (tags) {
+        tags = tags || {};
+        return Object.keys(P.AFFILIATES).filter(function (k) { return tags['n_' + k] === '1'; });
+      });
+    }
+    function pushSyncList(OS) {
+      if (Notification.permission !== 'granted') return Promise.resolve();
+      return pushRealList(OS).then(function (list) {
+        var cur = pushAffs();
+        if (list.slice().sort().join() !== cur.slice().sort().join()) { store.set('pr_push_affs', list); renderPush(); updateStart(); }
+      }).catch(function () {});
     }
     function pushToggle(aff, on) {
-      var first = on && !pushAffs().length && !store.get('pr_push_welcome', 0);
+      if (pushBusy) return Promise.resolve();
+      pushBusy = true;
+      $('pushBody').querySelectorAll('input[data-pa]').forEach(function (i) { i.disabled = true; });     // 처리 중에는 다른 스위치를 잠가 꼬임 방지
+      var had = pushAffs().length > 0, OSref = null;
       return loadPushSdk().then(function (OS) {
-        if (!on) { return OS.User.removeTag('n_' + aff).then(function () { return false; }); }
+        OSref = OS;
+        if (!on) { OS.User.removeTag('n_' + aff); return 'off'; }     // v16 태그 함수는 결과를 돌려주지 않는 동기 함수
         var ask = Notification.permission === 'granted' ? Promise.resolve() : Promise.resolve(OS.Notifications.requestPermission());
         return ask.then(function () {
-          if (Notification.permission !== 'granted') return null;
-          return Promise.resolve(OS.User.PushSubscription.optIn()).catch(function () {}).then(function () { return OS.User.addTag('n_' + aff, '1'); }).then(function () { return true; });
+          if (Notification.permission !== 'granted') return 'denied';
+          return Promise.resolve(OS.User.PushSubscription.optIn()).catch(function () {}).then(function () { OS.User.addTag('n_' + aff, '1'); return 'on'; });
         });
       }).then(function (res) {
-        if (res === null) { P.toast('알림이 허용되지 않았어요.'); return; }
-        var l = pushAffs().filter(function (x) { return x !== aff; }); if (res) l.push(aff); store.set('pr_push_affs', l);
-        P.toast(res ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
-        if (res && first) { store.set('pr_push_welcome', 1); setTimeout(pushWelcome, 600); }
-      }).catch(function () { P.toast('알림 설정에 실패했어요. 잠시 후 다시 시도해 주세요.'); }).then(function () { renderPush(); updateStart(); });
+        if (res === 'denied') { P.toast('알림이 허용되지 않았어요.'); return; }
+        return pushRealList(OSref).then(function (list) {
+          store.set('pr_push_affs', list);
+          P.toast(res === 'on' ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
+          if (res === 'on' && !had && !store.get('pr_push_welcome', 0)) { store.set('pr_push_welcome', 1); setTimeout(pushWelcome, 600); }
+        });
+      }).catch(function (e) {
+        try { console.error('push toggle failed', e); } catch (x) {}
+        var why = (e && (e.message || e.name)) ? String(e.message || e.name).slice(0, 40) : '';
+        P.toast('알림 설정에 실패했어요. 잠시 후 다시 시도해 주세요.' + (why ? ' (' + why + ')' : ''));
+      }).then(function () { pushBusy = false; renderPush(); updateStart(); });
     }
     $('mPush').addEventListener('click', function () { openPush(); });
     $('pushBody').addEventListener('change', function (e) { var c = e.target.closest ? e.target.closest('input[data-pa]') : null; if (c) pushToggle(c.dataset.pa, c.checked); });
     if (!PREVIEW && pushSupported()) {
-      if (pushAffs().length && Notification.permission === 'granted') setTimeout(function () { loadPushSdk().catch(function () {}); }, 2500);   // 이미 켠 사람: 구독 상태 유지
+      if (pushAffs().length && Notification.permission === 'granted') setTimeout(function () { loadPushSdk().then(pushSyncList).catch(function () {}); }, 2500);   // 이미 켠 사람: 구독 상태 유지 + 실제 상태와 맞추기
       else if (IS_STANDALONE && Notification.permission === 'default' && !store.get('pr_push_ask', 0) && store.get('pr_tour_done', 0)) setTimeout(function () { store.set('pr_push_ask', 1); openPush(); }, 3500);   // 홈 화면 앱으로 열었을 때 한 번만 안내
     }
 
