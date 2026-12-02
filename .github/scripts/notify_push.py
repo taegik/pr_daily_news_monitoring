@@ -37,7 +37,9 @@ def send(aff, entry, test=False):
     arts = entry.get('articles') or []
     name = entry.get('name') or aff
     title = f"[{label(entry)}] {name} 뉴스모니터링"
-    top = (arts[0].get('title') if arts else '') or ''
+    heads = sorted([a for a in arts if a.get('head')], key=lambda a: a['head'])   # 헤드라인 1순위가 대표 기사
+    lead = heads[0] if heads else (arts[0] if arts else {})
+    top = lead.get('title') or ''
     top = top if len(top) <= 40 else top[:39] + '…'
     body = f"오늘의 주요 기사 {len(arts)}건이 발행되었습니다." + (f"\n{top}" if top else '')
     if test:
