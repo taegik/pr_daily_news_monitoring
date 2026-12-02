@@ -1,0 +1,33 @@
+name: Push Notify (발행 알림)
+
+# 관리자 화면에서 발행(published_data.json 저장)하면, 그 계열사 알림 구독자에게 푸시를 보냅니다.
+# 수동 실행 시 '시험 계열사'를 넣으면 해당 계열사 구독자에게 시험 알림만 보냅니다.
+on:
+  push:
+    branches: [main]
+    paths: ['published_data.json']
+  workflow_dispatch:
+    inputs:
+      test_corp:
+        description: '시험 알림을 보낼 계열사 코드 (예: sangsangin, mitech, synergy, medica, neurobiogen, csr)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: 알림 보내기
+        env:
+          ONESIGNAL_APP_ID: '3d8307b4-dbc8-4071-8a1c-9bf81ba82ae1'
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          BEFORE_SHA: ${{ github.event.before }}
+          TEST_CORP: ${{ github.event.inputs.test_corp }}
+        run: |
+          git fetch --no-tags --depth=2 origin "${BEFORE_SHA:-HEAD^}" 2>/dev/null || true
+          python3 .github/scripts/notify_push.py

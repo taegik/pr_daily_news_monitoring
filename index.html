@@ -323,6 +323,14 @@
     .seg { display: inline-flex; background: var(--bg); border-radius: 12px; padding: 3px; gap: 2px; flex: none; }
     .seg button { border: 0; background: transparent; min-height: 38px; padding: 0 12px; border-radius: 9px; font-weight: 700; font-size: .82rem; color: var(--ink-2); }
     .seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(20,40,50,.12); }
+    .sw { position: relative; width: 46px; height: 28px; flex: none; }
+    .sw input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; z-index: 1; }
+    .sw i { position: absolute; inset: 0; border-radius: 99px; background: #c5ced3; transition: background .2s; }
+    .sw i::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.25); transition: transform .2s; }
+    .sw input:checked + i { background: var(--brand-700); }
+    .sw input:checked + i::after { transform: translateX(18px); }
+    .push-note { font-size: .8rem; color: var(--muted); margin: 0 0 12px; line-height: 1.5; }
+    .push-warn { padding: 12px 14px; border-radius: 14px; background: var(--card-2); font-size: .88rem; line-height: 1.55; margin-bottom: 12px; }
     .menu-btn { width: 100%; justify-content: flex-start; gap: 12px; min-height: 52px; margin-bottom: 8px; border-radius: 16px; transition: background .15s, transform .1s var(--ease); }
     .menu-btn svg { width: 20px; height: 20px; flex: none; stroke: var(--brand-700); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     @media (hover: hover) { .menu-btn:hover { background: var(--card-2); } }
@@ -479,6 +487,12 @@
   </section>
 
   <!-- 더보기 -->
+  <section class="sheet" id="pushSheet" role="dialog" aria-label="새 뉴스 알림">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title">새 뉴스 알림</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body" id="pushBody"></div>
+  </section>
+
   <section class="sheet" id="moreSheet" role="dialog" aria-label="더보기">
     <div class="sheet-grip"></div>
     <div class="sheet-head"><h2 class="sheet-title">더보기</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
@@ -487,6 +501,7 @@
       <button class="btn menu-btn" id="mCopy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>오늘 모니터링 텍스트로 복사 (문자·메신저용)</button>
       <button class="btn menu-btn" id="mShare"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>이 화면 링크 공유</button>
       <button class="btn menu-btn" id="mFeedback"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>기사 제보 · 문의 (담당자에게 메일)</button>
+      <button class="btn menu-btn" id="mPush"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>새 뉴스 알림 받기</button>
       <button class="btn menu-btn" id="mTour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>사용 방법 보기</button>
       <button class="btn menu-btn" id="mInstall" hidden><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M12 8v6M9 11l3 3 3-3"/></svg>홈 화면에 추가</button>
       <p id="iosHint" style="display:none;font-size:.8rem;color:var(--muted);margin:0 0 10px;">iPhone은 Safari 하단의 공유 버튼 ▸ <b>홈 화면에 추가</b>를 눌러 앱처럼 쓸 수 있습니다.</p>
@@ -1247,6 +1262,77 @@
         navigator.serviceWorker.addEventListener('controllerchange', function () { if (had && !done) { done = true; location.reload(); } });
       })();
       window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+
+    /* ───────── 새 뉴스 알림(푸시) ───────── */
+    // 발행되면 구독한 계열사별로 알림이 갑니다. 외부 알림 서비스(OneSignal)는 알림창을 열거나 이미 켠 사람에게만 불러옵니다.
+    var PUSH_APP_ID = '3d8307b4-dbc8-4071-8a1c-9bf81ba82ae1';
+    var PUSH_SDK = 'https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';
+    var pushReady = null;
+    function pushSupported() { return 'Notification' in window && 'serviceWorker' in navigator && 'PushManager' in window && (location.protocol === 'https:' || location.hostname === 'localhost'); }
+    function pushAffs() { var a = store.get('pr_push_affs', []); return Array.isArray(a) ? a : []; }
+    function loadPushSdk() {
+      if (pushReady) return pushReady;
+      pushReady = new Promise(function (resolve, reject) {
+        window.OneSignalDeferred = window.OneSignalDeferred || [];
+        var scope = location.pathname.replace(/[^\/]*$/, '');
+        window.OneSignalDeferred.push(function (OS) {
+          OS.init({ appId: PUSH_APP_ID, serviceWorkerPath: scope.replace(/^\//, '') + 'sw.js', serviceWorkerParam: { scope: scope }, allowLocalhostAsSecureOrigin: true, notifyButton: { enable: false } })
+            .then(function () { resolve(OS); }, reject);
+        });
+        var sc = document.createElement('script'); sc.src = PUSH_SDK; sc.defer = true; sc.onerror = function () { reject(new Error('sdk')); };
+        document.head.appendChild(sc);
+        setTimeout(function () { reject(new Error('timeout')); }, 20000);
+      });
+      pushReady.catch(function () { pushReady = null; });
+      return pushReady;
+    }
+    function renderPush() {
+      var h = '', list = pushAffs();
+      if (!pushSupported()) {
+        if (IS_INAPP) {
+          h = '<div class="push-warn">지금 보고 계신 화면은 앱 안의 브라우저라서 알림을 켤 수 없어요. 기본 브라우저(' + (IS_IOS ? 'Safari' : 'Chrome') + ')로 열어주세요.</div>';
+          if (IS_KAKAO) h += '<button class="btn btn-primary" id="pushExt" style="width:100%;">기본 브라우저로 열기</button>';
+        } else if (IS_IOS && !IS_STANDALONE) {
+          h = '<div class="push-warn">아이폰은 <b>홈 화면에 추가한 앱</b>에서만 알림을 받을 수 있어요. (iOS 16.4 이상)<br>먼저 홈 화면에 추가한 뒤, 그 앱을 열어 다시 켜주세요.</div><button class="btn btn-primary" id="pushA2hs" style="width:100%;">홈 화면에 추가하는 방법 보기</button>';
+        } else h = '<div class="push-warn">이 브라우저에서는 알림을 지원하지 않아요. 최신 Chrome(안드로이드) 또는 홈 화면에 추가한 앱(아이폰)을 이용해 주세요.</div>';
+      } else if (Notification.permission === 'denied') {
+        h = '<div class="push-warn">알림이 <b>차단</b>되어 있어요. 휴대폰(또는 브라우저) 설정에서 이 사이트의 알림을 <b>허용</b>으로 바꾼 뒤 다시 열어주세요.</div>';
+      } else {
+        h = '<p class="push-note">받고 싶은 계열사를 켜면, 그 계열사의 새 뉴스가 발행될 때 알림이 와요. 언제든 끌 수 있어요.</p>';
+        Object.keys(P.AFFILIATES).forEach(function (k) {
+          var on = list.indexOf(k) >= 0 && Notification.permission === 'granted';
+          h += '<div class="set-row"><div><div class="lbl">' + esc(P.AFFILIATES[k].name) + '</div><div class="desc">' + esc(P.AFFILIATES[k].cycle || '') + '</div></div>' +
+            '<label class="sw"><input type="checkbox" data-pa="' + k + '"' + (on ? ' checked' : '') + ' aria-label="' + esc(P.AFFILIATES[k].name) + ' 알림"><i></i></label></div>';
+        });
+      }
+      $('pushBody').innerHTML = h;
+      var ext = $('pushExt'); if (ext) ext.addEventListener('click', function () { location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href); });
+      var ah = $('pushA2hs'); if (ah) ah.addEventListener('click', a2hsGuide);
+    }
+    function openPush() {
+      renderPush(); showSheet('pushSheet');
+      if (pushSupported()) loadPushSdk().catch(function () {});       // 켜기 버튼을 누르기 전에 미리 준비(허용 창이 바로 뜨도록)
+    }
+    function pushToggle(aff, on) {
+      return loadPushSdk().then(function (OS) {
+        if (!on) { return OS.User.removeTag('n_' + aff).then(function () { return false; }); }
+        var ask = Notification.permission === 'granted' ? Promise.resolve() : Promise.resolve(OS.Notifications.requestPermission());
+        return ask.then(function () {
+          if (Notification.permission !== 'granted') return null;
+          return Promise.resolve(OS.User.PushSubscription.optIn()).catch(function () {}).then(function () { return OS.User.addTag('n_' + aff, '1'); }).then(function () { return true; });
+        });
+      }).then(function (res) {
+        if (res === null) { P.toast('알림이 허용되지 않았어요.'); return; }
+        var l = pushAffs().filter(function (x) { return x !== aff; }); if (res) l.push(aff); store.set('pr_push_affs', l);
+        P.toast(res ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
+      }).catch(function () { P.toast('알림 설정에 실패했어요. 잠시 후 다시 시도해 주세요.'); }).then(renderPush);
+    }
+    $('mPush').addEventListener('click', function () { openPush(); });
+    $('pushBody').addEventListener('change', function (e) { var c = e.target.closest ? e.target.closest('input[data-pa]') : null; if (c) pushToggle(c.dataset.pa, c.checked); });
+    if (!PREVIEW && pushSupported()) {
+      if (pushAffs().length && Notification.permission === 'granted') setTimeout(function () { loadPushSdk().catch(function () {}); }, 2500);   // 이미 켠 사람: 구독 상태 유지
+      else if (IS_STANDALONE && Notification.permission === 'default' && !store.get('pr_push_ask', 0) && store.get('pr_tour_done', 0)) setTimeout(function () { store.set('pr_push_ask', 1); openPush(); }, 3500);   // 홈 화면 앱으로 열었을 때 한 번만 안내
     }
 
     /* ───────── 관리자 미리보기 연동 ───────── */
