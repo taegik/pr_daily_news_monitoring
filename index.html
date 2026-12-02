@@ -52,6 +52,8 @@
     .icon-btn { transition: background .15s, transform .1s var(--ease); }
     .icon-btn:active { transform: scale(.92); }
     @media (hover: hover) { .icon-btn:hover { background: var(--brand-50); } }
+    .hot-tag { font-size: .72rem; font-weight: 800; color: #C2410C; background: #FFF1E0; border-radius: 999px; padding: 3px 9px; margin-right: 6px; }
+    [data-theme="dark"] .hot-tag { color: #FDBA74; background: rgba(251, 146, 60, .16); }
     /* 첫 방문 안내 */
     .tour-slide { text-align: center; padding: 6px 4px 2px; min-height: 190px; }
     .tour-ico { font-size: 2.6rem; line-height: 1.1; margin: 4px 0 10px; }
@@ -518,7 +520,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
 
-  <script src="assets/common.js?v=20261130b"></script>
+  <script src="assets/common.js?v=20261202a"></script>
   <script>
   (function () {
     'use strict';
@@ -735,6 +737,32 @@
       }).join('');
     }
 
+    /* ───────── 많이 본 기사(조회 집계) ───────── */
+    function hotOf(k) { return (S.hot && S.hot[k]) || 0; }
+    function trackView(k, a) {
+      if (!P.STATS_URL || PREVIEW) return;
+      var m = store.get('pr_tv', {}), day = P.todayIso(), mk = day + ':' + k;
+      if (m[mk]) return;                                              // 같은 기기에서 같은 기사는 하루 1회만 집계
+      m[mk] = 1; Object.keys(m).forEach(function (x) { if (x.slice(0, 10) !== day) delete m[x]; }); store.set('pr_tv', m);
+      try {
+        fetch(P.STATS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify({ a: S.aff, d: String(S.iso || '').replace(/-/g, ''), k: k, t: (a && a.title || '').slice(0, 80) }) }).catch(function () {});
+      } catch (e) {}
+    }
+    function loadViews() {
+      S.hot = {};
+      if (!P.STATS_URL || PREVIEW || S.wait || !S.iso) return;
+      var aff = S.aff, iso = S.iso;
+      fetch(P.STATS_URL + '?a=' + encodeURIComponent(aff) + '&d=' + String(iso).replace(/-/g, ''), { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (m) {
+          if (S.aff !== aff || S.iso !== iso) return;
+          var min = P.STATS_MIN || 3, top = Object.keys(m || {}).map(function (x) { return [x.replace(/^k/, ''), +m[x] || 0]; })
+            .filter(function (x) { return x[1] >= min; }).sort(function (x, y) { return y[1] - x[1]; }).slice(0, 3);
+          S.hot = {}; top.forEach(function (x) { S.hot[x[0]] = x[1]; });
+          if (top.length) renderList();
+        }).catch(function () {});
+    }
     function cardHtml(a, num) {
       var k = key(a), read = readMap()[k], bm = bmMap()[k];
       var cat = P.CATS[a.category] ? a.category : 'ind';
@@ -749,7 +777,7 @@
         '<div class="card-actions">' +
           '<button class="act" data-share="' + k + '" aria-label="기사 공유">' + ICON.share + '공유</button>' +
           '<button class="act' + (bm ? ' on' : '') + '" data-bm="' + k + '" aria-label="북마크" aria-pressed="' + (!!bm) + '">' + ICON.bm + '북마크</button>' +
-          '<span class="grow"></span>' + (read ? '<span class="read-tag">읽음</span>' : '') +
+          '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 많이 본 기사 · 조회 ' + hotOf(k) + '</span>' : '') + (read ? '<span class="read-tag">읽음</span>' : '') +
         '</div></article>';
     }
 
@@ -870,7 +898,7 @@
       if (!want) { S.loaded = true; S.entry = null; renderAll(); return Promise.resolve(); }
       return loadEntry(aff, want).then(function (e) {
         if (S.aff !== aff || S.iso !== want) return;
-        S.entry = e; S.loaded = true; renderAll();
+        S.entry = e; S.loaded = true; renderAll(); loadViews();
       });
     }
 
@@ -1078,7 +1106,7 @@
       if ((el = q('[data-cat]'))) { S.filter = el.dataset.cat; renderCatTabs(); renderList(); return; }
       if ((el = q('[data-share]'))) { shareArticle(el.dataset.share); return; }
       if ((el = q('[data-bm]'))) { toggleBm(el.dataset.bm); return; }
-      if ((el = q('[data-open]'))) { markRead(el.dataset.open); var c = el.closest('.card'); if (c) { c.classList.add('read'); } return; }
+      if ((el = q('[data-open]'))) { markRead(el.dataset.open); trackView(el.dataset.open, ((S.entry && S.entry.articles) || []).filter(function (x) { return key(x) === el.dataset.open; })[0]); var c = el.closest('.card'); if (c) { c.classList.add('read'); } return; }
       if ((el = q('[data-rmbm]'))) { var m = bmMap(); delete m[el.dataset.rmbm]; store.set('pr_bm', m); renderBookmarks(); renderList(); return; }
       if ((el = q('[data-d]'))) { closeSheets(); go(S.aff, el.dataset.d); return; }
       if (q('[data-close]') || t === $('scrim')) { closeSheets(); return; }
