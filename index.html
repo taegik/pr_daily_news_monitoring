@@ -42,6 +42,22 @@
     .icon-btn { transition: background .15s, transform .1s var(--ease); }
     .icon-btn:active { transform: scale(.92); }
     @media (hover: hover) { .icon-btn:hover { background: var(--brand-50); } }
+    /* 홈 화면 추가 안내 배너 */
+    .a2hs { display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 14px; background: var(--brand-50); border-bottom: 1px solid var(--brand-100); }
+    .a2hs[hidden] { display: none; }
+    .a2hs-ico { font-size: 1.35rem; line-height: 1; flex: none; }
+    .a2hs-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; font-size: .78rem; color: var(--ink-2); line-height: 1.35; }
+    .a2hs-txt b { color: var(--brand-800); font-size: .86rem; font-weight: 800; }
+    .a2hs-go { flex: none; border: 0; border-radius: 999px; padding: 8px 14px; background: var(--brand-700); color: #fff; font-weight: 800; font-size: .82rem; cursor: pointer; }
+    [data-theme="dark"] .a2hs { background: color-mix(in srgb, var(--brand) 14%, var(--card)); border-bottom-color: var(--line); }
+    [data-theme="dark"] .a2hs-txt b { color: var(--brand); }
+    [data-theme="dark"] .a2hs-go { background: var(--brand); color: #05302D; }
+    .a2hs-x { flex: none; border: 0; background: transparent; color: var(--muted); font-size: 1rem; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; }
+    .a2hs-steps { margin: 0; padding: 0; list-style: none; counter-reset: st; display: flex; flex-direction: column; gap: 10px; }
+    .a2hs-steps li { counter-increment: st; display: flex; gap: 10px; align-items: flex-start; font-size: .92rem; line-height: 1.5; }
+    .a2hs-steps li::before { content: counter(st); flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--brand-700); color: #fff; font-weight: 800; font-size: .8rem; display: grid; place-items: center; margin-top: 1px; }
+    .a2hs-note { margin: 14px 0 0; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+    .a2hs-warn { background: var(--warn-bg); color: var(--warn-ink); border-radius: 12px; padding: 10px 12px; font-size: .86rem; font-weight: 700; line-height: 1.5; margin-bottom: 12px; }
     .preview-banner { background: var(--warn-bg); color: var(--warn-ink); text-align: center; font-size: .8rem; font-weight: 800; padding: 6px 12px; }
 
     /* 계열사 탭: 밑줄형 텍스트 탭 */
@@ -349,6 +365,13 @@
     </header>
     <div class="preview-banner" id="previewBanner" hidden>👀 발행 전 미리보기 화면입니다 (임직원에게는 아직 공개되지 않았습니다)</div>
 
+    <div class="a2hs" id="a2hs" hidden role="region" aria-label="홈 화면 추가 안내">
+      <span class="a2hs-ico" aria-hidden="true">📲</span>
+      <div class="a2hs-txt"><b>홈 화면에 추가하면</b><span>뉴스모니터링을 앱처럼 바로 열 수 있어요</span></div>
+      <button class="a2hs-go" id="a2hsGo">추가하기</button>
+      <button class="a2hs-x" id="a2hsX" aria-label="안내 닫기">✕</button>
+    </div>
+
     <nav class="aff-tabs" id="affTabs" aria-label="계열사 선택"></nav>
 
     <section class="hero" id="hero" aria-live="polite">
@@ -413,6 +436,13 @@
     <div class="sheet-grip"></div>
     <div class="sheet-head"><h2 class="sheet-title" id="trendTitle">기사량 추이</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <div class="sheet-body" id="trendBody"></div>
+  </section>
+
+  <!-- 홈 화면에 추가 안내 -->
+  <section class="sheet" id="a2hsSheet" role="dialog" aria-label="홈 화면에 추가">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title">홈 화면에 추가</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body" id="a2hsBody"></div>
   </section>
 
   <!-- 더보기 -->
@@ -779,6 +809,7 @@
     /* ───────── 이동 ───────── */
     function go(aff, iso) {
       S.aff = aff; S.filter = 'all';
+      if (window._prKeepAff) window._prKeepAff(aff);
       var dates = datesFor(aff);
       S.explicit = !!(iso && dates.indexOf(iso) >= 0);
       S.iso = S.explicit ? iso : (dates[0] || '');
@@ -1044,11 +1075,68 @@
     /* ───────── PWA ───────── */
     var deferredPrompt = null;
     window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferredPrompt = e; $('mInstall').hidden = false; });
-    $('mInstall').addEventListener('click', function () {
-      if (!deferredPrompt) return; deferredPrompt.prompt();
-      deferredPrompt.userChoice.finally(function () { deferredPrompt = null; $('mInstall').hidden = true; });
-    });
-    if (/iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone) $('iosHint').style.display = 'block';
+    function firePrompt() {
+      if (!deferredPrompt) return false;
+      var dp = deferredPrompt; dp.prompt();
+      dp.userChoice.then(function (r) { if (r && r.outcome === 'accepted') a2hsDone(); }).finally(function () { deferredPrompt = null; $('mInstall').hidden = true; });
+      return true;
+    }
+    $('mInstall').addEventListener('click', firePrompt);
+    window.addEventListener('appinstalled', function () { a2hsDone(); });
+
+    /* ── 홈 화면 추가 안내(첫 화면 상단 배너 + 기기별 안내창) ── */
+    var UA = navigator.userAgent || '';
+    var IS_IOS = /iphone|ipad|ipod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+    var IS_AND = /android/i.test(UA);
+    var IS_KAKAO = /KAKAOTALK/i.test(UA);
+    var IS_INAPP = IS_KAKAO || /NAVER\(inapp|FBAN|FBAV|Instagram|Line\/|DaumApps|; wv\)/i.test(UA);
+    var IS_STANDALONE = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+    var A2HS_DAYS = 7;
+    function a2hsDone() { store.set('pr_a2hs_done', 1); $('a2hs').hidden = true; closeSheets(); }
+    function a2hsShouldShow() {
+      if (PREVIEW || IS_STANDALONE || !(IS_IOS || IS_AND)) return false;
+      if (store.get('pr_a2hs_done', 0)) return false;
+      var t = store.get('pr_a2hs_x', 0);
+      return !(t && Date.now() - t < A2HS_DAYS * 864e5);
+    }
+    function a2hsGuide() {
+      var h = '';
+      if (IS_INAPP) {
+        h += '<div class="a2hs-warn">지금 보고 계신 화면은 앱 안의 브라우저라서 홈 화면에 추가할 수 없어요. 먼저 ' + (IS_IOS ? 'Safari' : 'Chrome') + '(기본 브라우저)로 열어주세요.</div>';
+        if (IS_KAKAO) h += '<button class="btn btn-primary" id="a2hsExt" style="width:100%;margin-bottom:12px;">기본 브라우저로 열기</button>';
+        h += '<ol class="a2hs-steps"><li><span>오른쪽 아래(또는 위)의 <b>⋮ / 공유</b> 메뉴를 눌러요</span></li><li><span><b>다른 브라우저로 열기</b>를 선택해요</span></li><li><span>열린 화면에서 <b>다시 [추가하기]</b>를 눌러요</span></li></ol>';
+      } else if (IS_IOS) {
+        h += '<ol class="a2hs-steps"><li><span>Safari 하단(또는 위)의 <b>공유 버튼 ⬆︎</b>을 눌러요</span></li><li><span>메뉴를 아래로 내려 <b>홈 화면에 추가</b>를 눌러요</span></li><li><span>오른쪽 위 <b>추가</b>를 누르면 끝!</span></li></ol>' +
+          '<p class="a2hs-note">Safari가 아닌 다른 브라우저라면 Safari로 열어 진행해 주세요. 추가하면 홈 화면의 아이콘으로 바로 열 수 있어요.</p>';
+      } else {
+        h += '<ol class="a2hs-steps"><li><span>브라우저 오른쪽 위 <b>⋮ 메뉴</b>를 눌러요 (삼성 인터넷은 하단 <b>≡</b>)</span></li><li><span><b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 눌러요</span></li><li><span><b>추가(설치)</b>를 누르면 끝!</span></li></ol>' +
+          '<p class="a2hs-note">추가하면 홈 화면의 아이콘으로 바로 열 수 있어요.</p>';
+      }
+      $('a2hsBody').innerHTML = h;
+      var ext = $('a2hsExt');
+      if (ext) ext.addEventListener('click', function () { location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href); });
+      showSheet('a2hsSheet');
+    }
+    if (a2hsShouldShow()) $('a2hs').hidden = false;
+    $('a2hsGo').addEventListener('click', function () { if (!IS_INAPP && firePrompt()) return; a2hsGuide(); });
+    $('a2hsX').addEventListener('click', function () { store.set('pr_a2hs_x', Date.now()); $('a2hs').hidden = true; });
+    /* 홈 화면 앱이 내 계열사로 열리도록: 주소에 계열사를 항상 유지(iPhone은 현재 주소로 추가됨) + iPhone 전용 시작 주소 보정 */
+    var _manifestUrl = null;
+    function keepAffInUrl(aff) {
+      if (PREVIEW) return;
+      try { var u = new URL(location.href); u.searchParams.set('corp', aff); history.replaceState(null, '', u.pathname + u.search + u.hash); } catch (e) {}
+      if (!IS_IOS || !window.Blob || !URL.createObjectURL) return;
+      try {
+        var base = location.origin + location.pathname.replace(/[^\/]*$/, '');
+        var m = { name: '상상인그룹 데일리 뉴스모니터링', short_name: '뉴스모니터링', lang: 'ko', id: base, start_url: base + 'index.html?corp=' + aff, scope: base, display: 'standalone',
+          background_color: '#FFFFFF', theme_color: '#00BBB2', icons: [{ src: base + 'icons/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: base + 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }] };
+        var url = URL.createObjectURL(new Blob([JSON.stringify(m)], { type: 'application/manifest+json' }));
+        var link = document.querySelector('link[rel="manifest"]'); if (link) link.setAttribute('href', url);
+        if (_manifestUrl) URL.revokeObjectURL(_manifestUrl); _manifestUrl = url;
+      } catch (e) {}
+    }
+    window._prKeepAff = keepAffInUrl;
+    if (IS_IOS && !window.navigator.standalone) $('iosHint').style.display = 'block';
     if ('serviceWorker' in navigator && !PREVIEW && (location.protocol === 'https:' || location.hostname === 'localhost')) {
       // 새 버전의 서비스워커가 적용되면 화면을 한 번 자동으로 새로고침해 최신 화면을 보여줍니다.
       (function () {
