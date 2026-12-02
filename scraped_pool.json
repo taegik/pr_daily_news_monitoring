@@ -10959,24 +10959,24 @@
       "count": 323,
       "articles": [
         {
-          "id": 1796254744778,
+          "id": 1796254839073,
           "category": "ind",
           "press": "의사신문",
-          "title": "[의료기기업계 소식] 12월 2일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241370",
+          "title": "[제약업계 소식] 12월 2일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241367",
           "pubDateISO": "2026-12-02T16:00:00+09:00",
           "time": "2026.12.02 16:00",
           "pubTs": 1796194800.0,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
-          "srcUrl": "https://is.gd/PT8zgZ",
-          "addedTs": 1796254744.76996,
+          "srcUrl": "https://is.gd/PhQcb4",
+          "addedTs": 1796254839.073995,
           "rank": 999,
           "duplicate": false,
           "selected": false,
-          "summary": "■ 넥스트바이오메디컬, Medtronic 출신 Drew Logan과 전략 자문 계약 체결넥스트바이오메디컬(대표 이돈행)은 글로벌 의료기기 기업 Medtronic에서 최근까지 영업·마케팅 분야의 리더십을 역임한 Drew Logan과 전략 자문 계약을 체결했다고 밝혔다.",
-          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241370_115902_2652_v150.jpg"
+          "summary": "■한국에자이, 치매생태계세미나 첫 오프라인 개최…치매친화사회 구축 위한 협력 확대한국에자이가 그동안 온라인을 통해 축적해 온 치매 돌봄 분야의 지식과 경험을 현장으로 확장하고, 다양한 분야의 관계자들이 실질적인 해결 방안을 함께 모색하는 자리를 마련했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241367_115874_5525_v150.jpg"
         },
         {
           "id": 1796254744777,
@@ -26439,75 +26439,13 @@
     "2026-12-03": 166
   },
   "manualAdd": {
-    "runAt": "2026-12-03 08:39:04 KST",
+    "runAt": "2026-12-03 08:40:39 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/0YqL5e",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/mNHPpI",
+        "url": "https://is.gd/PhQcb4",
         "ok": true,
-        "title": "美 대중국 견제에 불붙었다⋯\"CDMO 판도 바꾸자\" 전세계 들썩",
-        "error": "",
-        "press": "아이뉴스24"
-      },
-      {
-        "url": "https://is.gd/ryUt3L",
-        "ok": true,
-        "title": "오유경 식약처장 \"바이오의약품 수출제조업 신설…서류 부담 줄인다\"",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/xruhYx",
-        "ok": true,
-        "title": "허가·심사 혁신 속도 내는 식약처…AI 심사보조 시스템 가동",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/Z47QFz",
-        "ok": true,
-        "title": "“중국 바이오 굴기 올라타라“… K-제약ㆍ바이오, ‘차이나 드림’",
-        "error": "",
-        "press": "메디소비자뉴스"
-      },
-      {
-        "url": "https://is.gd/dcJAOK",
-        "ok": true,
-        "title": "셀트리온, 美 직판·현지생산 승부수…두 번째 성장축 만들까",
-        "error": "",
-        "press": "중앙이코노미뉴스"
-      },
-      {
-        "url": "https://is.gd/bfSLjP",
-        "ok": true,
-        "title": "바이오시밀러 임상 완화…득실은",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/iBlnYX",
-        "ok": true,
-        "title": "CSO·AI 마케팅 규제 강화…제약바이오 CP 대응력 높인다",
-        "error": "",
-        "press": "헬스이슈앤뉴스"
-      },
-      {
-        "url": "https://is.gd/F3ZR73",
-        "ok": true,
-        "title": "작년 바이오산업 수출 16조 9,556억 원...무역흑자 12조 원 돌파",
-        "error": "",
-        "press": "약사신문"
-      },
-      {
-        "url": "https://is.gd/PT8zgZ",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 2일",
+        "title": "[제약업계 소식] 12월 2일",
         "error": "",
         "press": "의사신문"
       }
