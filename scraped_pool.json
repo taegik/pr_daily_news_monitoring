@@ -5340,8 +5340,88 @@
     "mitech": {
       "scrapedAt": "2026-12-03 07:23:33 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.02 ~ 2026.12.03",
-      "count": 326,
+      "count": 329,
       "articles": [
+        {
+          "id": 1796254657031,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 2일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241365",
+          "pubDateISO": "2026-12-02T16:00:00+09:00",
+          "time": "2026.12.02 16:00",
+          "pubTs": 1796194800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/DsOnG0",
+          "addedTs": 1796254657.026968,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■ 강남세브란스병원, 오는 10일 ‘제2회 리서치 페어’ 개최 연세대 강남세브란스병원(원장 김용욱)이 오는 10일(목) 병원 대강당과 중강당, 회의실 일대에서 ‘제2회 강남세브란스 리서치 페어(Research Fair)’를 개최한다. 강남세브란스병원 연구중심병원과 의생명연구센터가 주관하는 이번 행사는 세미나와 함께 다채로운 부대행사로 이뤄진다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241365_115856_293_v150.jpg"
+        },
+        {
+          "id": 1796254657029,
+          "category": "comp",
+          "press": "연합뉴스",
+          "title": "원주의료기기산업진흥원, 인도네시아서 109만달러 수출 상담",
+          "url": "https://www.yna.co.kr/view/AKR20261202087900062",
+          "pubDateISO": "2026-12-02T11:08:07+09:00",
+          "time": "2026.12.02 11:08",
+          "pubTs": 1796177287.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/rGwwOX",
+          "addedTs": 1796254657.026968,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "강원 원주의료기기산업진흥원이 인도네시아에서 국내 미용 의료기기 기업의 해외 판로 개척을 지원해 109만달러 규...",
+          "image": "https://img2.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202087900062_01_i_P4.jpg"
+        },
+        {
+          "id": 1796254657028,
+          "category": "comp",
+          "press": "메디칼디바이스",
+          "title": "식약처, 의료기기 허가·심사 성과 공유…내달 10일 종합 업무설명회 개최",
+          "url": "https://www.medtech.co.kr/news/articleView.html?idxno=2369",
+          "pubDateISO": "2026-12-02T07:30:00+09:00",
+          "time": "2026.12.02 07:30",
+          "pubTs": 1796164200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/qWzA6z",
+          "addedTs": 1796254657.026968,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식품의약품안전처(처장 오유경)가 의료기기 허가·심사 분야의 주요 정책과 성과를 공유하고 산업계와의 소통 강화에 나선다.식품의약품안전평가원은 오는 12월 10일 서",
+          "image": "https://cdn.medtech.co.kr/news/photo/202612/2369_2319_945.png"
+        },
+        {
+          "id": 1796254657026,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "동아ST, 메쥬·딥카디오와 AI 심전도 사업 확대",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=423162",
+          "pubDateISO": "2026-12-02T11:04:07+09:00",
+          "time": "2026.12.02 11:04",
+          "pubTs": 1796177047.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/dTcl9b",
+          "addedTs": 1796254657.026968,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "동아에스티가 생체계측 디바이스와 인공지능(AI) 기술을 결합한 디지털 헬스케어 제품 개발에 나선다. 메쥬, 딥카디오와 협력해 심전도 측정부터 AI 기반 분석까지 연계하는 제품과 서비스를 개발하고 국내외 사업화를 추진한다. 동아에스티는 지난달 30일 서울 동대문구 본사에서 메쥬, 딥카디오와 디지털 헬스케어 사업협력을 위한 3자 업무협약(MOU)을 체결했다고",
+          "image": "https://cdn.medipana.com/news/photo/202612/423162_331415_259.jpg"
+        },
         {
           "id": 1796254571368,
           "category": "ind",
@@ -6002,23 +6082,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/215/0001274725?sid=101",
           "summary": "의료영상 AI 기업 아이도트(대표 정재훈)는 자궁경부암 AI 진단 솔루션 '써비레이(Cerviray AI)'가 멕시코 연방위생위험방지위원회(COFEPRIS)로부터 의료기기 등록(Registro Sanitario)을 최종 승인받았다고 밝혔다. 이번...",
-          "rank": 70
-        },
-        {
-          "id": 1796250214026,
-          "category": "comp",
-          "press": "연합뉴스",
-          "title": "원주의료기기산업진흥원, 인도네시아서 109만달러 수출 상담",
-          "url": "https://www.yna.co.kr/view/AKR20261202087900062?input=1195m",
-          "pubDateISO": "2026-12-02T11:08:00+09:00",
-          "time": "2026.12.02 11:08",
-          "pubTs": 1796177280.0,
-          "matchedKw": "초음파장비",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016475876?sid=101",
-          "summary": "현지에서는 무선 초음파 피부 관리기기와 인공지능 두피 분석 기술 등에 관심을 보였다. 상담에서는 제품... 참가 기업들은 현지 대형 미용 전문병원도 방문해 장비 운용 현황과 시장 수요를 살폈다. 이번 행사는...",
           "rank": 70
         },
         {
@@ -26247,57 +26310,49 @@
     "2026-12-03": 166
   },
   "manualAdd": {
-    "runAt": "2026-12-03 08:36:11 KST",
+    "runAt": "2026-12-03 08:37:37 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/vycOBQ",
+        "url": "https://is.gd/dTcl9b",
         "ok": true,
-        "title": "메디인테크, AI 로봇 내시경에 해외 의료진 300명 방문…아시아 의료기관과 공급 협의",
+        "title": "동아ST, 메쥬·딥카디오와 AI 심전도 사업 확대",
         "error": "",
-        "press": "벤처스퀘어"
+        "press": "메디파나뉴스"
       },
       {
-        "url": "https://is.gd/e7BYvH",
-        "ok": true,
-        "title": "심장 속 작은 주머니 막아 뇌졸중 예방⋯FDA, 신형 의료기기 승인",
-        "error": "",
-        "press": "코메디닷컴"
+        "url": "https://is.gd/kaAsXP",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (TimeoutError)"
       },
       {
-        "url": "https://is.gd/BXEVMf",
+        "url": "https://is.gd/qWzA6z",
         "ok": true,
-        "title": "보스턴 사이언티픽, 페넘브라 인수용 30억달러·42억5000만유로 채권 발행",
+        "title": "식약처, 의료기기 허가·심사 성과 공유…내달 10일 종합 업무설명회 개최",
         "error": "",
-        "press": "매일경제"
+        "press": "메디칼디바이스"
       },
       {
-        "url": "https://is.gd/fqBRvD",
+        "url": "https://is.gd/rGwwOX",
         "ok": true,
-        "title": "아임시스템, 자기장 기반 혈관중재시술용 마이크로 의료로봇 'IM_Pathfinder' 개발",
+        "title": "원주의료기기산업진흥원, 인도네시아서 109만달러 수출 상담",
         "error": "",
-        "press": "전자신문"
+        "press": "연합뉴스"
       },
       {
-        "url": "https://is.gd/o3Z6gJ",
+        "url": "https://is.gd/PT8zgZ",
         "ok": true,
-        "title": "KDDW 10년…소화기 분야 글로벌 플랫폼 떴다",
+        "title": "[의료기기업계 소식] 12월 2일",
         "error": "",
-        "press": "의협신문"
+        "press": "의사신문"
       },
       {
-        "url": "https://is.gd/SNmhmS",
+        "url": "https://is.gd/DsOnG0",
         "ok": true,
-        "title": "심전도·맥파로 심박출량 추정하는 AI 의료기기 식약처 제조인증",
+        "title": "[병원계 소식] 12월 2일",
         "error": "",
-        "press": "메디컬프라임 Medical Prime"
-      },
-      {
-        "url": "https://is.gd/Z51IP9",
-        "ok": true,
-        "title": "의료 AI 업계 첫 공동성명… 건보 수가 개선 촉구",
-        "error": "",
-        "press": "조선일보"
+        "press": "의사신문"
       }
     ]
   }
