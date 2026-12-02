@@ -208,6 +208,7 @@
     .section-title { display: flex; align-items: baseline; gap: 8px; margin: 0; font-size: 1.08rem; font-weight: 800; letter-spacing: -.03em; }
     .section-title .badge { padding: 0; background: none; font-size: 1.08rem; color: var(--ink); align-self: baseline; }
     .section-title .badge::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 7px; vertical-align: 3px; background: currentColor; }
+    .section-title .badge-all::before { background: var(--brand); }
     .section-title .badge-own::before { background: var(--own); } .section-title .badge-comp::before { background: var(--comp); } .section-title .badge-ind::before { background: var(--ind); }
     .section-title small { color: var(--muted); font-weight: 600; font-size: .76rem; letter-spacing: -.01em; }
     .section-count { font-family: var(--num); font-size: .8rem; font-weight: 700; color: var(--muted); }
@@ -890,6 +891,11 @@
             return '<a class="hl-item' + (readMap()[k] ? ' read' : '') + '" href="' + esc(P.safeUrl(articleLink(a))) + '" target="_blank" rel="noopener noreferrer" data-open="' + k + '"><span class="hl-n">' + (i + 1) + '</span><div><div class="hl-meta">' + esc(a.press) + ' · ' + P.catLabel(S.aff, cat) + '</div><div class="hl-t">' + esc(a.title) + '</div></div></a>';
           }).join('') + '</section>';
       }
+      if (S.entry && S.entry.order === 'free' && S.filter === 'all') {      // PR팀이 정한 순서 그대로(자사·경쟁사·업계 구분 없이)
+        html += '<section class="section"><div class="section-head"><h2 class="section-title"><span class="badge badge-all">오늘의 기사</span><small>PR팀이 정한 순서예요</small></h2><span class="section-count">' + arts.length + '건</span></div>' +
+          arts.map(function (a) { return cardHtml(a, n++); }).join('') + '</section>';
+        host.innerHTML = html; return;
+      }
       ['own', 'comp', 'ind'].forEach(function (cat) {
         if (S.filter !== 'all' && S.filter !== cat) return;
         var items = arts.filter(function (a) { return (P.CATS[a.category] ? a.category : 'ind') === cat; });
@@ -1058,6 +1064,11 @@
       if (qo.quote) { L.push(qo.quote); if (qo.author) L.push('- ' + qo.author); L.push(''); }
       var hl = (e.articles || []).filter(function (a) { return a.head; }).sort(function (x, y) { return x.head - y.head; });
       if (hl.length) { L.push('[오늘의 헤드라인]'); hl.forEach(function (a) { L.push('★ [' + a.press + '] ' + a.title); }); L.push(''); }
+      if (e.order === 'free') {
+        L.push('[오늘의 기사]');
+        (e.articles || []).forEach(function (a) { L.push('[' + a.press + '] ' + a.title); L.push(articleLink(a)); L.push(''); });
+        return L.join('\n').trim();
+      }
       ['own', 'comp', 'ind'].forEach(function (cat) {
         L.push('[' + P.catLabel(S.aff, cat) + ']');
         var items = (e.articles || []).filter(function (a) { return a.category === cat; });

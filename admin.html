@@ -88,6 +88,9 @@
     .sel-item.over-top::before { top: -2px; } .sel-item.over-bot::after { bottom: -2px; }
     .grip { width: 24px; text-align: center; font-weight: 800; color: var(--muted); cursor: grab; touch-action: none; user-select: none; font-size: 1.1rem; }
     .sel-gh { margin: 14px 0 2px; font-size: .84rem; font-weight: 800; color: var(--ink-2); } .sel-gh small { color: var(--muted); font-weight: 700; }
+    .sel-no { min-width: 20px; text-align: center; font-size: .78rem; font-weight: 800; color: var(--muted); }
+    .hl-rank { display: inline-block; padding: 1px 7px; margin-right: 2px; border-radius: 999px; background: rgba(255,176,32,.2); color: #b87900; font-size: .7rem; font-weight: 800; }
+    #pubOrder { margin: 2px 0 12px; }
     .sel-empty { padding: 8px 2px; font-size: .78rem; color: var(--muted); }
     .sel-note { margin: 0 0 4px; font-size: .78rem; color: var(--muted); line-height: 1.5; }
     .sort-bar { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; } .sort-bar b { font-size: .8rem; margin-right: 2px; }
@@ -390,6 +393,9 @@
           <label class="row" style="margin:8px 0 0;font-size:.86rem;font-weight:800;color:var(--ink);"><input type="checkbox" id="pubReno" style="width:18px;height:18px;"> 🔔 이번 발행도 알림 다시 보내기</label></div>
       </div>
       <div class="status ok" id="pubQuoteInfo"></div>
+
+      <div class="sub" style="margin:4px 0 6px;"><b>🔢 기사 순서 · ⭐ 헤드라인</b> <small style="color:var(--muted);font-weight:600;">발행 전에 여기서 바로 정할 수 있어요</small></div>
+      <div id="pubOrder"></div>
 
       <!-- 사회공헌(주간 리포트) 전용 입력 -->
       <div class="rpt" id="pubReport" hidden>
@@ -816,7 +822,7 @@
       var tg = P.targetOf(A.aff), mn = P.minOf(A.aff), mx = P.maxOf(A.aff);
       $('selCnt').textContent = l.length; $('selCnt').className = '';
       $('selTarget').textContent = tg + ' · 최대 ' + mx;
-      $('selBreak').textContent = L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + (l.length && l.length < mn ? ' · 최소 ' + mn + '건 권장' : '');
+      $('selBreak').textContent = L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + (l.length && l.length < mn ? ' · 최소 ' + mn + '건 권장' : '') + (l.length ? ' · 탭: 순서·★설정' : '');
     }
     function renderCand() { renderPoolStatus(); renderPills(); renderKwBar(); renderList(); renderBar(); }
 
@@ -923,10 +929,8 @@
       if (selectedList().length && !confirm('현재 선정한 기사를 지우고 자동 선정 결과로 바꿀까요?')) return;
       var picked = autoSelect();
       A.sel = {}; A.order = []; A.head = {}; picked.forEach(function (a) { A.sel[a._k] = true; A.order.push(a._k); });
-      var hc = {}, hn = 0;                                           // 헤드라인 제안: 점수 상위 3건, 같은 이슈는 1건만
-      picked.slice().sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)); }).forEach(function (a) { if (hn >= 3 || (a._cid && hc[a._cid])) return; if (a._cid) hc[a._cid] = 1; A.head[a._k] = true; hn++; });
       saveSel(); A.filter = 'selected'; renderCand();
-      P.toast('⚡ ' + picked.length + '건을 자동 선정하고 상위 3건을 헤드라인으로 지정했습니다. 필요하면 수정하세요.', 3500);
+      P.toast('⚡ ' + picked.length + '건을 자동 선정했어요. 헤드라인(★)과 순서는 아래 [선정 목록] 또는 [발행] 창에서 직접 정해 주세요.', 4200);
     });
 
     /* ═════════ 시트 ═════════ */
@@ -934,6 +938,7 @@
     function closeSheets() { document.querySelectorAll('.sheet.open').forEach(function (s) { s.classList.remove('open'); }); $('scrim').classList.remove('open'); }
     /* 선정 시트: 헤드라인 → 자사 → 경쟁사 → 업계 순으로 묶어 보여줌(= 임직원 화면과 같은 순서) */
     function selGroups(l) {
+      if (!P.isReport(A.aff)) return [{ id: 'all', label: '📰 발행 순서 (위에서부터 임직원 화면에 이 순서로 노출)', items: l }];   // 자유 순서: 분류와 상관없이 정한 순서 그대로
       var g = [{ id: 'head', label: '⭐ 오늘의 헤드라인', items: l.filter(function (a) { return A.head[a._k]; }) }];
       ['own', 'comp', 'ind'].forEach(function (c) { g.push({ id: c, label: L(c), items: l.filter(function (a) { return !A.head[a._k] && catOf(a) === c; }) }); });
       return g;
@@ -946,12 +951,13 @@
       var ord = A.order.slice(), pos = []; ord.forEach(function (x, idx) { if (ks.indexOf(x) >= 0) pos.push(idx); });
       pos.forEach(function (p, m) { ord[p] = n[m]; }); A.order = ord; return true;
     }
-    function renderSelSheet() {
-      var l = selectedList(); $('selSheetCnt').textContent = l.length + '건';
-      if (!l.length) { $('selBody').innerHTML = '<div style="padding:30px 0;text-align:center;color:var(--muted);font-weight:600;">선정한 기사가 없습니다.</div>'; return; }
-      var nh = Object.keys(A.head).filter(function (k) { return A.sel[k]; }).length;
+    function orderHtml(withClear) {
+      var l = selectedList(), flat = !P.isReport(A.aff);
+      var nh = Object.keys(A.head).filter(function (k) { return A.sel[k]; }).length, hr = {}, hn = 0;
+      l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });
       var h = '<div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
-        '<p class="sel-note">손잡이(≡)를 끌어 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보이고, ☆을 누르면 헤드라인(최대 3건)이 됩니다.</p>';
+        (flat ? '<p class="sel-note">손잡이(≡)를 끌거나 ⤒▲▼로 <b>원하는 순서</b>를 정하세요(자사·경쟁사·업계 구분 없이 이 순서 그대로 노출). ☆을 누르면 <b>★ 헤드라인</b>(최대 3건, 현재 ' + nh + '건)이 되어 임직원 화면 맨 위에도 따로 노출돼요. 헤드라인은 자동 지정되지 않으니 직접 골라 주세요.</p>' :
+          '<p class="sel-note">손잡이(≡)를 끌어 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보이고, ☆을 누르면 헤드라인(최대 3건)이 됩니다.</p>');
       selGroups(l).forEach(function (g) {
         if (!g.items.length && g.id !== 'head') return;
         h += '<div class="sel-gh">' + g.label + ' <small>' + g.items.length + (g.id === 'head' ? '/3건' : '건') + '</small></div>';
@@ -959,8 +965,9 @@
         g.items.forEach(function (a, i) {
           var c = catOf(a), isH = !!A.head[a._k], n = g.items.length;
           h += '<div class="sel-item" data-k="' + a._k + '" data-g="' + g.id + '"><span class="grip" aria-label="끌어서 순서 변경" title="끌어서 순서 변경">≡</span>' +
-            (g.id === 'head' ? '<span class="badge badge-' + c + '">' + L(c) + '</span>' : '') +
-            '<div class="t">' + esc(a.title) + '<small>' + esc(a.press) + '</small></div>' +
+            (flat ? '<span class="sel-no">' + (i + 1) + '</span>' : '') +
+            (g.id === 'head' || flat ? '<span class="badge badge-' + c + '">' + L(c) + '</span>' : '') +
+            '<div class="t">' + (hr[a._k] ? '<span class="hl-rank">★ 헤드라인 ' + hr[a._k] + '</span> ' : '') + esc(a.title) + '<small>' + esc(a.press) + '</small></div>' +
             '<button class="mini star' + (isH ? ' on' : '') + '" data-star="' + a._k + '" aria-label="헤드라인 지정" aria-pressed="' + isH + '">' + (isH ? '★' : '☆') + '</button>' +
             '<button class="mini" data-mv="top" data-k="' + a._k + '" aria-label="맨 위로" title="맨 위로"' + (i === 0 ? ' disabled' : '') + '>⤒</button>' +
             '<button class="mini" data-mv="up" data-k="' + a._k + '" aria-label="위로"' + (i === 0 ? ' disabled' : '') + '>▲</button>' +
@@ -968,7 +975,13 @@
             '<button class="mini" data-rm="' + a._k + '" aria-label="선정 해제">✕</button></div>';
         });
       });
-      $('selBody').innerHTML = h + '<button class="btn btn-danger" id="clearAll" style="width:100%;margin-top:14px;">전체 해제</button>';
+      return h + (withClear ? '<button class="btn btn-danger" data-clearall style="width:100%;margin-top:14px;">전체 해제</button>' : '');
+    }
+    function renderSelSheet() {                                        // 선정 시트와 발행 창, 두 곳의 순서·헤드라인 목록을 함께 갱신
+      var l = selectedList(); $('selSheetCnt').textContent = l.length + '건';
+      var empty = '<div style="padding:30px 0;text-align:center;color:var(--muted);font-weight:600;">선정한 기사가 없습니다.</div>';
+      $('selBody').innerHTML = l.length ? orderHtml(true) : empty;
+      $('pubOrder').innerHTML = l.length ? orderHtml(false) : empty;
     }
 
     /* ═════════ 명언 (전 계열사 공통 · 날짜별 예약) ═════════ */
@@ -1101,7 +1114,8 @@
       var l = selectedList(), date = $('pubDate').value.trim(), iso = P.toIso(date);
       var order = { own: 0, comp: 1, ind: 2 }, hr = {}, hn = 0;
       l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });                 // 헤드라인 순번(선정 순서 기준, 최대 3)
-      var arts = l.map(function (a, i) { return { a: a, i: i }; }).sort(function (x, y) { return (order[catOf(x.a)] - order[catOf(y.a)]) || (x.i - y.i); }).map(function (x) {
+      var free = !P.isReport(A.aff);                                                              // 일반 계열사: 정한 순서 그대로(자유 순서) / 주간 리포트: 분류별 묶음
+      var arts = l.map(function (a, i) { return { a: a, i: i }; }).sort(function (x, y) { return free ? (x.i - y.i) : ((order[catOf(x.a)] - order[catOf(y.a)]) || (x.i - y.i)); }).map(function (x) {
         var a = x.a, o = { category: catOf(a), press: a.press, title: a.title, url: a.url };
         if (a.naverUrl) o.naverUrl = a.naverUrl; if (a.summary) o.summary = a.summary; if (a.pubDateISO) o.pubDateISO = a.pubDateISO;
         if (hr[a._k]) o.head = hr[a._k];
@@ -1112,6 +1126,7 @@
         dayLabel: P.dayLabel(iso), scrapeWindow: cfg().cycle + ' · 담당: ' + cfg().manager + ' · 확정 ' + arts.length + '건',
         quote: (quoteOn(iso) || {}).quote || '', author: (quoteOn(iso) || {}).author || '', articles: arts
       };
+      if (free) e.order = 'free';                                                                 // 임직원 화면: 분류 구분 없이 이 순서 그대로 표시
       if (P.isReport(A.aff)) addReport(e, iso);
       return e;
     }
@@ -1159,6 +1174,7 @@
       var pe = A.pub && A.pub.published && A.pub.published[A.aff];                                         // 오늘 이미 발행된 계열사면 '알림 다시 보내기' 선택 표시
       $('pubReno').checked = false; $('pubRenoWrap').hidden = !(pe && pe.date === P.toDot(P.todayIso()));
       if (!rep) renderPubQuote();
+      renderSelSheet();
       if (rep) fillReportForm(l);
       showSheet('pubSheet');
     }
@@ -1423,7 +1439,7 @@
         P.toast('정렬했어요. 필요하면 끌어서 더 조정하세요.'); return;
       }
       if ((el = q('[data-mv]'))) { if (moveWithin(el.dataset.k, el.dataset.mv)) { saveSel(); renderSelSheet(); } return; }
-      if (q('#clearAll')) { A.sel = {}; A.order = []; A.head = {}; saveSel(); renderSelSheet(); renderCand(); return; }
+      if (q('[data-clearall]')) { A.sel = {}; A.order = []; A.head = {}; saveSel(); renderSelSheet(); renderCand(); return; }
       if ((el = q('[data-kwdel]'))) { var p = el.dataset.kwdel.split(':'); kwObj()[p[0]].splice(+p[1], 1); renderKw(); return; }
       if ((el = q('[data-theme-pref]'))) { P.setThemePref(el.dataset.themePref); renderSettings(); return; }
       if (q('[data-close]') || t === $('scrim')) { closeSheets(); return; }
