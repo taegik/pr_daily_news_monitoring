@@ -1411,43 +1411,48 @@
       renderPush(); showSheet('pushSheet');
       if (pushSupported()) loadPushSdk().then(function (OS) { if (!pushBusy) pushSyncList(OS); }).catch(function () {});       // 켜기 버튼을 누르기 전에 미리 준비 + 실제 구독 상태와 맞추기
     }
-    /* 실제 구독 정보(OneSignal 태그)를 기준으로 화면 상태를 맞춥니다 */
-    var pushBusy = false;
-    function pushRealList(OS) {
-      var t = {};
-      try { t = OS.User.getTags ? OS.User.getTags() : {}; } catch (e) {}
-      return Promise.resolve(t).then(function (tags) {
-        tags = tags || {};
-        return Object.keys(P.AFFILIATES).filter(function (k) { return tags['n_' + k] === '1'; });
-      });
-    }
+    /* 내가 고른 선택(저장값)이 기준이고, OneSignal 태그는 그에 맞춰 채웁니다(서버 쪽 태그가 빠졌어도 다시 채워짐) */
+    var pushBusy = false, pushReconciled = false;
+    function pushLocalTags(OS) { var t = {}; try { t = (OS.User.getTags && OS.User.getTags()) || {}; } catch (e) {} return t; }
     function pushSyncList(OS) {
-      if (Notification.permission !== 'granted') return Promise.resolve();
-      return pushRealList(OS).then(function (list) {
-        var cur = pushAffs();
-        if (list.slice().sort().join() !== cur.slice().sort().join()) { store.set('pr_push_affs', list); renderPush(); updateStart(); }
-      }).catch(function () {});
+      if (pushReconciled || pushBusy || Notification.permission !== 'granted') return Promise.resolve();
+      pushReconciled = true;
+      try {
+        var list = pushAffs(), tags = pushLocalTags(OS), keys = Object.keys(P.AFFILIATES);
+        if (!list.length) {                       // 저장값이 비어 있는데(데이터 삭제 등) 태그가 남아 있으면 그 선택을 되살림
+          var kept = keys.filter(function (k) { return tags['n_' + k] === '1'; });
+          if (kept.length) { store.set('pr_push_affs', kept); renderPush(); updateStart(); }
+        } else {
+          keys.forEach(function (k) {
+            if (list.indexOf(k) >= 0) { if (tags['n_' + k] !== '1') OS.User.addTag('n_' + k, '1'); }
+            else if (tags['n_' + k] === '1') OS.User.removeTag('n_' + k);
+          });
+        }
+      } catch (e) {}
+      return Promise.resolve();
     }
     function pushToggle(aff, on) {
       if (pushBusy) return Promise.resolve();
       pushBusy = true;
       $('pushBody').querySelectorAll('input[data-pa]').forEach(function (i) { i.disabled = true; });     // 처리 중에는 다른 스위치를 잠가 꼬임 방지
-      var had = pushAffs().length > 0, OSref = null;
+      var had = pushAffs().length > 0;
       return loadPushSdk().then(function (OS) {
-        OSref = OS;
         if (!on) { OS.User.removeTag('n_' + aff); return 'off'; }     // v16 태그 함수는 결과를 돌려주지 않는 동기 함수
         var ask = Notification.permission === 'granted' ? Promise.resolve() : Promise.resolve(OS.Notifications.requestPermission());
         return ask.then(function () {
           if (Notification.permission !== 'granted') return 'denied';
-          return Promise.resolve(OS.User.PushSubscription.optIn()).catch(function () {}).then(function () { OS.User.addTag('n_' + aff, '1'); return 'on'; });
+          return Promise.resolve(OS.User.PushSubscription.optIn()).catch(function () {}).then(function () {
+            OS.User.addTag('n_' + aff, '1');
+            pushAffs().forEach(function (k) { if (k !== aff) OS.User.addTag('n_' + k, '1'); });    // 이미 켠 다른 계열사 태그도 함께 다시 확인
+            return 'on';
+          });
         });
       }).then(function (res) {
         if (res === 'denied') { P.toast('알림이 허용되지 않았어요.'); return; }
-        return pushRealList(OSref).then(function (list) {
-          store.set('pr_push_affs', list);
-          P.toast(res === 'on' ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
-          if (res === 'on' && !had && !store.get('pr_push_welcome', 0)) { store.set('pr_push_welcome', 1); setTimeout(pushWelcome, 600); }
-        });
+        var l = pushAffs().filter(function (x) { return x !== aff; }); if (res === 'on') l.push(aff);
+        store.set('pr_push_affs', l);
+        P.toast(res === 'on' ? '🔔 ' + P.AFFILIATES[aff].name + ' 알림을 켰어요.' : P.AFFILIATES[aff].name + ' 알림을 껐어요.');
+        if (res === 'on' && !had && !store.get('pr_push_welcome', 0)) { store.set('pr_push_welcome', 1); setTimeout(pushWelcome, 600); }
       }).catch(function (e) {
         try { console.error('push toggle failed', e); } catch (x) {}
         var why = (e && (e.message || e.name)) ? String(e.message || e.name).slice(0, 40) : '';
