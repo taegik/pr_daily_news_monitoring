@@ -13,5 +13,5 @@
 
 ## 운영 메모
 - 정식 오픈 2026-12-07, 베타 학습 데이터(`published_data.json`의 `learn`)는 12/6 00:10(KST)에 `reset_learning.yml`이 자동 삭제.
-- 알림(OneSignal)은 `published_data.json` 변경 push 시, 사이트에 새 내용이 반영된 것을 확인한 뒤(최대 6분 대기) 발송.
+- 알림(OneSignal)은 하루 첫 발행 때 자동 발송(재발행은 관리자 발행창의 "알림 다시 보내기" 체크 시 `entry.renotify`로 신호). 사이트에 새 내용이 반영된 것을 확인한 뒤(최대 6분 대기) 발송.
 - 관리자 비밀번호·토큰·API 키를 파일·채팅에 적지 않습니다.

@@ -2,6 +2,7 @@
 """발행되면 해당 계열사 알림 구독자에게 푸시(OneSignal)를 보냅니다.
 
 - push 로 실행: 직전 커밋과 비교해 '오늘 날짜로 새로 발행된' 계열사에만 보냅니다(같은 날 재발행·과거 날짜 수정은 제외).
+  단, 관리자가 재발행 때 '알림 다시 보내기'를 체크하면(entry.renotify 값이 바뀜) 재발행도 보냅니다.
 - 수동 실행(workflow_dispatch): TEST_CORP 에 계열사를 넣으면 그 계열사 구독자에게 시험 알림을 보냅니다.
 - 보내기 전에 실제 사이트에 새 발행 내용이 올라왔는지 확인하고(최대 6분), 확인되면 바로 발송합니다.
 - ONESIGNAL_REST_API_KEY 가 없으면 아무것도 보내지 않고 안내만 남깁니다.
@@ -101,7 +102,10 @@ def main():
             print(f'알 수 없는 계열사: {TEST_CORP}'); return 1
         return 0 if send(TEST_CORP, cur[TEST_CORP], test=True) else 1
     prev, today, fails = load_prev(), kst_today(), 0
-    targets = [a for a, e in cur.items() if e.get('date') == today and (prev.get(a) or {}).get('date') != today]
+    def is_new(a, e):      # 하루 첫 발행이거나, 관리자가 '알림 다시 보내기'를 체크한 재발행(renotify 값이 바뀜)
+        p = prev.get(a) or {}
+        return e.get('date') == today and (p.get('date') != today or (e.get('renotify') and e.get('renotify') != p.get('renotify')))
+    targets = [a for a, e in cur.items() if is_new(a, e)]
     if not targets:
         print('오늘 새로 발행된 계열사가 없어 알림을 보내지 않습니다.'); return 0
     wait_for_site(cur, targets)      # 알림을 눌렀을 때 예전 화면이 보이지 않도록, 사이트에 새 내용이 올라온 뒤에 발송

@@ -385,6 +385,10 @@
     <div class="sheet-body">
       <div class="status ok" id="pubSummary"></div>
       <div class="field"><label>발행일</label><input class="input" id="pubDate" placeholder="YYYY.MM.DD"></div>
+      <div class="status warn" id="pubRenoWrap" hidden>
+        <div class="grow"><b>오늘 이미 발행된 계열사입니다 (재발행).</b><br>임직원 알림은 하루 첫 발행에만 자동으로 나갑니다.
+          <label class="row" style="margin:8px 0 0;font-size:.86rem;font-weight:800;color:var(--ink);"><input type="checkbox" id="pubReno" style="width:18px;height:18px;"> 🔔 이번 발행도 알림 다시 보내기</label></div>
+      </div>
       <div class="status ok" id="pubQuoteInfo"></div>
 
       <!-- 사회공헌(주간 리포트) 전용 입력 -->
@@ -1152,6 +1156,8 @@
       $('pubSummary').className = 'status ' + (warn ? 'warn' : 'ok');
       $('pubSummary').innerHTML = '<div class="grow"><b>' + esc(cfg().name) + '</b> · ' + l.length + '건' + warn + '<br>' + L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + '</div>';
       $('pubReport').hidden = !rep; $('pubQuoteInfo').hidden = rep;
+      var pe = A.pub && A.pub.published && A.pub.published[A.aff];                                         // 오늘 이미 발행된 계열사면 '알림 다시 보내기' 선택 표시
+      $('pubReno').checked = false; $('pubRenoWrap').hidden = !(pe && pe.date === P.toDot(P.todayIso()));
       if (!rep) renderPubQuote();
       if (rep) fillReportForm(l);
       showSheet('pubSheet');
@@ -1193,6 +1199,8 @@
       if (!rep && !e.quote && !confirm('이 날짜(' + e.date + ')에 등록된 명언이 없습니다.\n[명언] 탭에서 먼저 등록하면 모든 계열사에 공통 적용됩니다.\n\n명언 없이(기본 문구로) 발행할까요?')) return;
       if (e.date !== P.toDot(P.todayIso()) && !confirm('발행일이 오늘(' + P.toDot(P.todayIso()) + ')이 아닌 ' + e.date + ' 입니다. 계속할까요?')) return;
       if (e.articles.length > P.maxOf(A.aff)) { P.toast('⚠️ 최대 ' + P.maxOf(A.aff) + '건까지 발행할 수 있습니다. 기사를 줄여주세요.'); return; }
+      var reno = !$('pubRenoWrap').hidden && $('pubReno').checked;                           // 재발행 + 알림 다시 보내기 체크
+      if (reno) e.renotify = new Date().toISOString();                                       // 알림 발송 신호(값이 바뀌면 알림 발송)
       var btn = $('btnDoPublish'); btn.disabled = true; btn.textContent = '⏳ 발행 중…';
       try {
         var out = await updateJson('published_data.json', function (cur) {     // 저장 직전 최신 파일을 읽어 내 계열사 부분만 갱신 (충돌 시 자동 재시도)
@@ -1221,7 +1229,7 @@
         var pubJson = out.json;
         A.pub = pubJson;
         store.set('pr_pub_date_' + P.todayIso(), e.date);
-        closeSheets(); P.toast('🚀 [' + e.name + '] 발행 완료! 지난 기사 보관은 약 1분 뒤 반영됩니다.', 4200);
+        closeSheets(); P.toast('🚀 [' + e.name + '] 발행 완료! ' + (reno ? '사이트 반영 확인 후 알림이 발송됩니다.' : '지난 기사 보관은 약 1분 뒤 반영됩니다.'), 4200);
         renderCand();
         openShare(e, '🚀 발행 완료 · 공유 문구');
       } catch (x) { P.toast('❌ 발행 오류: ' + x.message, 4200); }
