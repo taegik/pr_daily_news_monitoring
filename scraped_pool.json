@@ -5318,8 +5318,48 @@
     "mitech": {
       "scrapedAt": "2026-12-04 07:35:16 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.03 ~ 2026.12.04",
-      "count": 339,
+      "count": 341,
       "articles": [
+        {
+          "id": 1796341275266,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 3일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241378",
+          "pubDateISO": "2026-12-03T16:00:00+09:00",
+          "time": "2026.12.03 16:00",
+          "pubTs": 1796281200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/IZK7a0",
+          "addedTs": 1796341275.265032,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■가천대 길병원-인천광역시, 몽골 심장병 환아 4명에 건강한 심장 선물가천대 길병원(원장 김우경)이 몽골 심장병 어린이 4명을 초청해 수술하고 2일 병실에서 건강 회복을 축하하는 행사를 개최했다.이번에 초청돼 수술을 받은 몽골 환아들은 칭사나(7), 아티웅투드(1), 간치멕(19), 만라이바야르(9) 등 4명이다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241378_115931_3248_v150.jpg"
+        },
+        {
+          "id": 1796341275265,
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "의사 대신 판단하는 의료로봇…美 FDA, 자율·원격수술 규제 논의",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=423245",
+          "pubDateISO": "2026-12-03T09:32:29+09:00",
+          "time": "2026.12.03 09:32",
+          "pubTs": 1796257949.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/YnfiaC",
+          "addedTs": 1796341275.265032,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "의료진의 조작에 따라 움직이던 의료로봇이 스스로 판단하고 의료행위를 수행하는 방향으로 진화하면서 미국 식품의약국(FDA)이 새로운 규제 논의에 나섰다. 원격수술과 자율형 의료로봇의 기술 발전에 맞춰 안전성과 유효성을 평가하기 위한 논의다. FDA 산하 의료기기·방사선보건센터(CDRH)는 2~3일(현지시간) 자율 기능 또는 원격조작 기능을 갖춘 의료로봇의 유",
+          "image": "https://cdn.medipana.com/news/photo/202612/423245_331518_3044.jpg"
+        },
         {
           "id": 1796340998453,
           "category": "ind",
@@ -21624,77 +21664,22 @@
     "2026-12-04": 192
   },
   "manualAdd": {
-    "runAt": "2026-12-04 08:36:38 KST",
+    "runAt": "2026-12-04 08:41:15 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/ywql7e",
+        "url": "https://is.gd/YnfiaC",
         "ok": true,
-        "title": "올림푸스한국, 서울특별시서울의료원과 '서울의료원 건강증진센터 위내시경 구매' 계약 체결",
-        "error": "",
-        "press": "비즈페이퍼"
-      },
-      {
-        "url": "https://is.gd/Qivl6T",
-        "ok": true,
-        "title": "위내시경 받아도 놓치기 십상 … AI 썼더니 희귀암 진단율 '쑥'",
-        "error": "",
-        "press": "뉴데일리"
-      },
-      {
-        "url": "https://is.gd/Fznsn7",
-        "ok": true,
-        "title": "치아교정장치서 담도 스텐트까지…그래피 연구진, 바이오협회장상",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/sUEjCK",
-        "ok": true,
-        "title": "식약처, 내년 예산 8850억원 역대 최대…AI 허가·심사 확대·수출 지원 강화",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/a3rXab",
-        "ok": true,
-        "title": "체외진단기기 GMP 중복심사 없앤다…혁신제품 우선심사도 신설",
+        "title": "의사 대신 판단하는 의료로봇…美 FDA, 자율·원격수술 규제 논의",
         "error": "",
         "press": "메디파나뉴스"
       },
       {
-        "url": "https://is.gd/iJGR8k",
+        "url": "https://is.gd/IZK7a0",
         "ok": true,
-        "title": "내년 복지부 예산 153.3조, 의료기기 국제인증센터 확대",
+        "title": "[병원계 소식] 12월 3일",
         "error": "",
-        "press": "의료기기뉴스라인"
-      },
-      {
-        "url": "https://is.gd/aPH9Li",
-        "ok": true,
-        "title": "원주 의료기기 산업 인공지능 전환 본격화…내년 국비 확보",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/1VLFNV",
-        "ok": true,
-        "title": "\"낮은 보상=혁신 위축\" 의료 AI 61곳, 건보 정식 등재 앞두고 한목소리",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/EsQbc1",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/L8hfpI",
-        "ok": true,
-        "title": "[RSNA 결산] 영상장비만 팔던 시대는 끝났다…의료 AI 동맹 확산",
-        "error": "",
-        "press": "메디파나뉴스"
+        "press": "의사신문"
       }
     ]
   }
