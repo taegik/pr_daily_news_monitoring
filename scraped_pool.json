@@ -152,8 +152,29 @@
     "sangsangin": {
       "scrapedAt": "2026-12-04 07:35:16 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.03 ~ 2026.12.04",
-      "count": 303,
+      "count": 304,
       "articles": [
+        {
+          "id": 1796340401565,
+          "category": "ind",
+          "press": "매일경제",
+          "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
+          "url": "https://n.news.naver.com/article/009/0005773185",
+          "pubDateISO": "2026-12-04T08:26:41.565222+09:00",
+          "time": "2026.12.04 08:26",
+          "pubTs": 1796340401.565222,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/article/009/0005773185",
+          "addedTs": 1796340401.565222,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "GPU임대 네오클라우드 美람다 지난해 3월 시리즈D 투자 ‘대박’ AI보안·무인시스템 투자처 발굴 신한투자증권이 미국 인공지능(AI) 인프라 기업 투자로 1년 만에 투자금의 두 배가량을 회수했다. 이 회사는 데이터센",
+          "image": "https://imgnews.pstatic.net/image/009/2026/12/04/0005773185_001_20261204055709316.png?type=w800",
+          "naverUrl": "https://n.news.naver.com/article/009/0005773185"
+        },
         {
           "id": 1796252919272,
           "category": "ind",
@@ -21474,15 +21495,15 @@
     "2026-12-04": 192
   },
   "manualAdd": {
-    "runAt": "2026-12-04 08:00:10 KST",
-    "affiliate": "medica",
+    "runAt": "2026-12-04 08:26:41 KST",
+    "affiliate": "sangsangin",
     "items": [
       {
-        "url": "https://url.kr/9425q5",
+        "url": "https://n.news.naver.com/article/009/0005773185",
         "ok": true,
-        "title": "식약처, 마약류 감시 역량 강화…오남용 통합감시체계 가동 대비",
+        "title": "[단독] “1년만에 136억, 100% 먹었습니다”…신한증권 ‘행운의 투자’ 뭐길래",
         "error": "",
-        "press": "약사공론"
+        "press": "매일경제"
       }
     ]
   }
