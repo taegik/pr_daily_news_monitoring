@@ -29,10 +29,7 @@
                      contact: { name: '박한솔', rank: '대리', role: 'PR팀 / IR', mobile: '010-6701-8003', email: '1solp.1001@gmail.com' } },
       medica:      { name: '메디카코리아',    manager: 'PR팀', cycle: '매일 오전 9시~9시반', publishHour: 9,
                      quote: '나는 실패한 것이 아니다. 단지 효과가 없는 1만 가지 방법을 발견했을 뿐이다.', author: '토머스 에디슨',
-                     contact: { name: '김태기', rank: '과장', role: 'PR팀 / EX', mobile: '010-9065-6685', email: 'sioll@naver.com' } },
-      neurobiogen: { name: '뉴로바이오젠',    title: '뉴로바이오젠 위클리 모니터링', manager: 'PR팀', cycle: '주 1회 (매주 금요일)', publishHour: 9, weeklyDay: 5,
-                     quote: '과학의 진보는 불가능해 보이는 질문을 던지는 데서 시작된다.', author: '알베르트 아인슈타인',
-                     contact: { name: '김성목', rank: '대리', role: 'PR팀 / BC', mobile: '010-9340-2068', email: 'sungmok2068@naver.com' } }
+                     contact: { name: '김태기', rank: '과장', role: 'PR팀 / EX', mobile: '010-9065-6685', email: 'sioll@naver.com' } }
     },
     // ── 담당자 서명(임직원 화면 맨 하단) 공통 주소 ──────────────────────────
     CONTACT_ADDRESS: { text: '서울특별시 영등포구 여의대로 108', detail: '파크원 타워1 49층' },
@@ -126,7 +123,6 @@
     mitech:     [{ label: '의료기기 이슈', w: 4, re: '식약처|허가|승인|의료기기|MDR|FDA|수출|수주|공급계약|임상' }],
     synergy:    [{ label: '바이오·연구 이슈', w: 4, re: '식약처|허가|승인|의료기기|바이오|수출|수주|공급계약|임상|연구' }],
     medica:     [{ label: '제약 이슈', w: 4, re: '약가|허가|임상|제네릭|개량신약|급여|식약처|품목허가|리베이트' }],
-    neurobiogen:[{ label: '신약 이슈', w: 4, re: '임상|치매|알츠하이머|비만|신약|기술이전|라이선스|FDA|허가' }],
     // 관심도가 낮은 기사(감점): 부고·운세·사진·장 마감 시황 등
     LOW: '운세|부고|별세|부음|화촉|\\[게시판\\]|\\[알림\\]|\\[사진\\]|\\[영상\\]|\\[마감\\]|\\[개장\\]|주간\\s?일정|오늘의\\s?(뉴스|증시|운세)',
     LOW_PENALTY: 12,

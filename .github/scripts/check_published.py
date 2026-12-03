@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """발행 누락 점검: 오늘 발행되어야 하는 계열사 중 아직 발행되지 않은 곳을 찾습니다.
 - 매일 발행: 평일(공휴일·회사 휴무일 제외) 오늘 날짜로 발행되어 있어야 함
-- 주간 발행(뉴로바이오젠): 금요일(공휴일 제외)에 발행되어 있어야 함
+- 주간 발행 계열사: 현재 없음
 - START_DATE(환경변수) 이전에는 점검하지 않음 (베타 기간 알림 방지)
 사용: check_published.py [YYYY-MM-DD]   (날짜를 생략하면 한국 시간 오늘)
 결과: missing.md(이슈 본문) 작성, GITHUB_OUTPUT 에 missing=건수 기록
@@ -9,10 +9,9 @@
 import datetime, json, os, sys
 from zoneinfo import ZoneInfo
 
-NAMES = {'sangsangin': '상상인', 'mitech': '엠아이텍', 'synergy': '시너지이노베이션', 'medica': '메디카코리아',
-         'neurobiogen': '뉴로바이오젠(위클리)'}
+NAMES = {'sangsangin': '상상인', 'mitech': '엠아이텍', 'synergy': '시너지이노베이션', 'medica': '메디카코리아'}
 DAILY = ['sangsangin', 'mitech', 'synergy', 'medica']
-WEEKLY = ['neurobiogen']
+WEEKLY = []
 
 
 def load(path, default):

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       affiliate:
-        description: '수집 대상 (all, 또는 쉼표로 여러 개: sangsangin,mitech,synergy,medica,neurobiogen)'
+        description: '수집 대상 (all, 또는 쉼표로 여러 개: sangsangin,mitech,synergy,medica)'
         required: false
         default: 'all'
       start_date:
