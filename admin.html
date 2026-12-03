@@ -157,6 +157,15 @@
     .st-hit { flex: none; font-weight: 800; color: var(--danger); font-size: .86rem; }
     .st-c { display: inline-block; padding: 0 6px; border-radius: 6px; font-weight: 800; font-size: .7rem; }
     .st-c.own { background: var(--own-bg); color: var(--own); } .st-c.comp { background: var(--comp-bg); color: var(--comp); } .st-c.ind { background: var(--ind-bg); color: var(--ind); }
+      .ord-link { color: inherit; text-decoration: none; }
+    .ord-link:hover, .ord-link:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+    .seen-mark { display: none; margin-right: 4px; color: var(--ok, #1a9b5b); font-weight: 800; }
+    .sel-item.seen .seen-mark { display: inline; }
+    .sel-item.seen .ord-link { color: var(--muted); }
+    .seen-bar { margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; background: var(--card-2); font-size: .8rem; font-weight: 700; color: var(--ink-2); }
+    .seen-bar b { color: var(--brand-700); }
+    .seen-bar.done { background: var(--ok-bg, #e3f6ec); color: var(--ok, #1a9b5b); }
+    .seen-bar.done b { color: inherit; }
   </style>
 </head>
 <body>
@@ -992,11 +1001,25 @@
       var ord = A.order.slice(), pos = []; ord.forEach(function (x, idx) { if (ks.indexOf(x) >= 0) pos.push(idx); });
       pos.forEach(function (p, m) { ord[p] = n[m]; }); A.order = ord; return true;
     }
+    function seenText(l) {                                              // 최종 확인 현황: 제목을 눌러 연 기사 수
+      var n = l.filter(function (a) { return A.seen && A.seen[a._k]; }).length;
+      return (l.length && n === l.length ? '✅ 모든 기사를 확인했어요 (' + n + '/' + l.length + '건)' : '🔎 확인 <b>' + n + '</b>/' + l.length + '건 · 제목을 누르면 기사가 새 탭에서 열리고 ✔가 표시돼요');
+    }
+    function updateSeen(k) {
+      var l = selectedList(), done = l.length && l.every(function (a) { return A.seen[a._k]; });
+      document.querySelectorAll('.sel-item[data-k="' + k + '"]').forEach(function (el) { el.classList.add('seen'); });
+      document.querySelectorAll('[data-seenbar]').forEach(function (el) { el.innerHTML = seenText(l); el.classList.toggle('done', !!done); });
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-open]'); if (!a) return;
+      A.seen = A.seen || {}; A.seen[a.dataset.open] = 1; updateSeen(a.dataset.open);
+    });
     function orderHtml(withClear) {
       var l = selectedList();
       var nh = Object.keys(A.head).filter(function (k) { return A.sel[k]; }).length, hr = {}, hn = 0;
       l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });
-      var h = '<div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
+      A.seen = A.seen || {};
+      var h = '<div class="seen-bar" data-seenbar>' + seenText(l) + '</div><div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
         '<p class="sel-note">손잡이(≡)를 끌거나 ⤒▲▼로 <b>같은 분류 안에서</b> 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보여요. ☆을 누르면 <b>★ 헤드라인</b>(최대 3건, 현재 ' + nh + '건)이 되며, 헤드라인은 자동 지정되지 않으니 직접 골라 주세요.</p>';
       selGroups(l).forEach(function (g) {
         if (!g.items.length && g.id !== 'head') return;
@@ -1004,9 +1027,9 @@
         if (!g.items.length) h += '<div class="sel-empty">☆을 눌러 헤드라인으로 지정하면 임직원 화면 맨 위에 노출돼요.</div>';
         g.items.forEach(function (a, i) {
           var c = catOf(a), isH = !!A.head[a._k], n = g.items.length;
-          h += '<div class="sel-item" data-k="' + a._k + '" data-g="' + g.id + '"><span class="grip" aria-label="끌어서 순서 변경" title="끌어서 순서 변경">≡</span>' +
+          h += '<div class="sel-item' + (A.seen[a._k] ? ' seen' : '') + '" data-k="' + a._k + '" data-g="' + g.id + '"><span class="grip" aria-label="끌어서 순서 변경" title="끌어서 순서 변경">≡</span>' +
             (g.id === 'head' ? '<span class="badge badge-' + c + '">' + L(c) + '</span>' : '') +
-            '<div class="t">' + (hr[a._k] ? '<span class="hl-rank">★ 헤드라인 ' + hr[a._k] + '</span> ' : '') + esc(a.title) + '<small>' + esc(a.press) + '</small></div>' +
+            '<div class="t">' + (hr[a._k] ? '<span class="hl-rank">★ 헤드라인 ' + hr[a._k] + '</span> ' : '') + '<span class="seen-mark" aria-hidden="true">✔</span><a class="ord-link" data-open="' + a._k + '" href="' + esc(P.safeUrl(a.realUrl || a.url)) + '" target="_blank" rel="noopener noreferrer" title="기사 열기(새 탭)">' + esc(a.title) + '</a><small>' + esc(a.press) + '</small></div>' +
             '<button class="mini star' + (isH ? ' on' : '') + '" data-star="' + a._k + '" aria-label="헤드라인 지정" aria-pressed="' + isH + '">' + (isH ? '★' : '☆') + '</button>' +
             '<button class="mini" data-mv="top" data-k="' + a._k + '" aria-label="맨 위로" title="맨 위로"' + (i === 0 ? ' disabled' : '') + '>⤒</button>' +
             '<button class="mini" data-mv="up" data-k="' + a._k + '" aria-label="위로"' + (i === 0 ? ' disabled' : '') + '>▲</button>' +
