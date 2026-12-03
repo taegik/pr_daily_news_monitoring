@@ -34,9 +34,9 @@ INDEX_FILE = os.path.join(ARCHIVE_DIR, 'index.json')
 SEARCH_FILE = os.path.join(ARCHIVE_DIR, 'search.json')
 RETENTION_DAYS = 90
 POOL_CAP_PER_AFFILIATE = 300
-AFFILIATE_ORDER = ['sangsangin', 'mitech', 'synergy', 'medica', 'neurobiogen', 'csr']
+AFFILIATE_ORDER = ['sangsangin', 'mitech', 'synergy', 'medica', 'neurobiogen']
 # 주 1회 발행하는 구분값: 기본 수집 기간이 '최근 7일', 일별 통계(급증 배지)에서는 제외
-WEEKLY_AFFILIATES = {'neurobiogen', 'csr'}
+WEEKLY_AFFILIATES = {'neurobiogen'}
 
 DAILY_AFFILIATES = ['sangsangin', 'mitech', 'synergy', 'medica']   # 매 영업일 발행
 CUTOFF_HOUR = 6            # 예약(자동) 실행 시의 종료 시각. 현재는 예약 실행을 쓰지 않아 수동 실행에는 영향이 없습니다.
@@ -308,14 +308,8 @@ def normalize_keywords(entry):
     return out
 
 
-# keywords.json 에 아직 없는 구분값(사회공헌)은 아래 기본 키워드로 수집합니다. (관리자 ▸ 키워드 탭에서 저장하면 keywords.json 이 우선)
-DEFAULT_KEYWORDS = {
-    'csr': {
-        'own': ['휠체어', '이동권', '자립지원', '조직문화 사회공헌', '임직원 참여 사회공헌'],
-        'comp': ['비즈니스 기반 사회공헌', '지역사회 사회공헌', 'IT 사회공헌', '의료 사회공헌'],
-        'ind': ['사회공헌', 'CSR', '소셜임팩트', '임직원 봉사활동', 'ESG 사회공헌', '사회적가치'],
-    }
-}
+# keywords.json 에 아직 없는 구분값의 기본 키워드 (현재 없음)
+DEFAULT_KEYWORDS = {}
 
 
 def load_keywords(pool_data):
@@ -618,7 +612,7 @@ def auto_window(aff_key, now_dt, hol, scheduled):
     """자동 수집 기간
     - 매일 발행(상상인·엠아이텍·시너지이노베이션·메디카코리아): 직전 영업일 00:00 ~ 오늘 오전 6시 30분
       (화: 월 00:00~화 06:30 / 월: 금 00:00~월 06:30 / 연휴 다음 영업일: 연휴 직전 영업일 00:00부터)
-    - 주 1회 발행(뉴로바이오젠·사회공헌): 지난주 같은 요일 00:00 ~ 오늘 오전 6시 30분 (금요일 실행 시 지난 금요일~이번 금요일 6시 30분)
+    - 주 1회 발행(뉴로바이오젠): 지난주 같은 요일 00:00 ~ 오늘 오전 6시 30분 (금요일 실행 시 지난 금요일~이번 금요일 6시 30분)
     - 수동 실행은 끝 시각만 '지금'으로 합니다.
     """
     today = now_dt.date()
@@ -664,8 +658,8 @@ def get_date_bounds(now_dt, start_str, end_str):
 
 def resolve_targets(target, schedule, now_dt, available, hol=None):
     """수집 대상 결정
-    - target: 'all' 이거나, 쉼표로 구분한 계열사 키 목록 (예: 'sangsangin,mitech' / 'neurobiogen' / 'csr')
-    - 'all' 이고 자동 실행(schedule)이면: 영업일마다 매일 발행 4곳 + (그 주의 마지막 영업일이면) 뉴로바이오젠·사회공헌
+    - target: 'all' 이거나, 쉼표로 구분한 계열사 키 목록 (예: 'sangsangin,mitech' / 'neurobiogen')
+    - 'all' 이고 자동 실행(schedule)이면: 영업일마다 매일 발행 4곳 + (그 주의 마지막 영업일이면) 뉴로바이오젠
     - 'all' 이고 수동 실행이면 전체
     """
     raw = (target or 'all').strip()

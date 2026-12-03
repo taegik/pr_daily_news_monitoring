@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       test_corp:
-        description: '시험 알림을 보낼 계열사 코드 (예: sangsangin, mitech, synergy, medica, neurobiogen, csr)'
+        description: '시험 알림을 보낼 계열사 코드 (예: sangsangin, mitech, synergy, medica, neurobiogen)'
         required: true
 
 permissions:

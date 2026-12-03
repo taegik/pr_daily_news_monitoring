@@ -231,7 +231,7 @@
           <h3>🔎 수집 안내 · 직접 실행</h3>
           <div class="rules">
             <div><b>수집 방식</b><br>자동 수집은 사용하지 않습니다. 메인 관리자가 아래 <b>[수집 실행]</b>에서 직접 실행합니다.</div>
-            <div><b>기간을 비워 두면(기본)</b><br>매일 발행 4곳은 <b>직전 영업일 00:00 ~ 지금</b>, 위클리 2곳(뉴로바이오젠·사회공헌)은 <b>최근 7일</b> 기사를 모읍니다.</div>
+            <div><b>기간을 비워 두면(기본)</b><br>매일 발행 4곳은 <b>직전 영업일 00:00 ~ 지금</b>, 위클리 1곳(뉴로바이오젠)은 <b>최근 7일</b> 기사를 모읍니다.</div>
             <div><b>쉬는 날</b><br>주말·공휴일(대체공휴일 포함)·회사 휴무일은 영업일 계산에서 빠집니다. (예: 월요일 수집 → 금요일 00:00부터)</div>
             <div><b>중복</b><br>이미 발행한 기사는 후보에서 자동 제외됩니다.</div>
           </div>
@@ -251,10 +251,9 @@
               <button class="chip" data-tp="weekday">매일 발행 4곳</button>
               <button class="chip" data-tp="all">전체</button>
               <button class="chip" data-tp="neurobiogen">뉴로바이오젠만</button>
-              <button class="chip" data-tp="csr">사회공헌만</button>
               <button class="chip" data-tp="cur">현재 선택한 구분값만</button>
             </div>
-            <p class="hint" style="margin:8px 0 0;">여러 곳을 눌러 함께 선택할 수 있습니다. 뉴로바이오젠·사회공헌은 주 1회(금요일) 발행이라 따로 골라 수집할 수 있습니다.</p>
+            <p class="hint" style="margin:8px 0 0;">여러 곳을 눌러 함께 선택할 수 있습니다. 뉴로바이오젠은 주 1회(금요일) 발행이라 따로 골라 수집할 수 있습니다.</p>
           </div>
           <div class="grid2">
             <div class="field"><label>시작일</label><input class="input" type="date" id="dStart"></div>
@@ -352,7 +351,7 @@
         </div>
         <div class="box">
           <h3>⚡ 자동 선정 기준</h3>
-          <p class="hint">[자동 선정]을 누르면 이 기준으로 추천 순위 상위 기사를 균형 있게 고릅니다(언론사당 최대 2건, 유사 기사 제외). 사회공헌 리포트는 별도 기준(총 9건, 구분당 3건)이 적용됩니다.</p>
+          <p class="hint">[자동 선정]을 누르면 이 기준으로 추천 순위 상위 기사를 균형 있게 고릅니다(언론사당 최대 2건, 유사 기사 제외).</p>
           <div class="grid2">
             <div class="field"><label>목표 건수</label><input class="input" type="number" id="qTarget" min="5" max="30"></div>
             <div class="field"><label>자사 최대</label><input class="input" type="number" id="qOwn" min="0" max="30"></div>
@@ -1326,7 +1325,7 @@
     }
     function renderRangeHint() {
       var s = $('dStart').value, e = $('dEnd').value, h = $('rangeHint'), t = runTargets();
-      if (!s && !e) { h.textContent = '기간을 비워 두면(기본) 매일 발행 대상은 직전 영업일 00:00 ~ 지금(주말·휴일은 건너뜀), 주간 발행 대상(뉴로바이오젠·사회공헌)은 최근 7일을 수집합니다.'; return; }
+      if (!s && !e) { h.textContent = '기간을 비워 두면(기본) 매일 발행 대상은 직전 영업일 00:00 ~ 지금(주말·휴일은 건너뜀), 주간 발행 대상(뉴로바이오젠)은 최근 7일을 수집합니다.'; return; }
       var msg = '선택한 기간(' + P.toDot(s || '?') + ' ~ ' + P.toDot(e || '?') + ')이 선택한 모든 대상에 똑같이 적용됩니다.';
       if (t.some(function (k) { return P.isWeekly(k); }) && s && e && P.parseIso(e) - P.parseIso(s) < 6 * 864e5) msg += ' 주간 발행 대상은 7일 이상 권장합니다.';
       h.textContent = msg;

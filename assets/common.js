@@ -32,20 +32,7 @@
                      contact: { name: '김태기', rank: '과장', role: 'PR팀 / EX', mobile: '010-9065-6685', email: 'sioll@naver.com' } },
       neurobiogen: { name: '뉴로바이오젠',    title: '뉴로바이오젠 위클리 모니터링', manager: 'PR팀', cycle: '주 1회 (매주 금요일)', publishHour: 9, weeklyDay: 5,
                      quote: '과학의 진보는 불가능해 보이는 질문을 던지는 데서 시작된다.', author: '알베르트 아인슈타인',
-                     contact: { name: '김성목', rank: '대리', role: 'PR팀 / BC', mobile: '010-9340-2068', email: 'sungmok2068@naver.com' } },
-      // 사회공헌: 계열사가 아니라 '주간 리포트' 형태의 구분값입니다 (매주 금요일 발행).
-      // type: 'report' 이면 임직원 화면이 주간 리포트 레이아웃(키워드·금주의 코멘트·섹션·종합 인사이트)으로 바뀝니다.
-      csr:         { name: '사회공헌',        type: 'report', title: '사회공헌 위클리 모니터링', manager: 'PR팀 사회공헌담당',
-                     cycle: '주 1회 (매주 금요일)', publishHour: 9, weeklyDay: 5,
-                     target: 9, min: 6, quota: { target: 9, own: 3, comp: 3, ind: 3, press: 2 },
-                     quote: '', author: '',
-                     catLabels: { own: 'SI 고정', comp: 'Weekly SI', ind: 'CSR 트렌드' },
-                     catDescs:  { own: '상상인 SI 고정 키워드', comp: 'CSR 트렌드 관련 비고정 키워드', ind: '사회공헌 전반 동향' },
-                     sectionTitles: { own: 'SI 고정 키워드 이슈', comp: 'Weekly SI 키워드 이슈', ind: '사회공헌 트렌드' },
-                     fixedKeywords: ['휠체어', '이동성', '자립지원', '조직문화', '임직원참여'],
-                     weeklyKeywords: ['비즈니스기반', '지역사회', 'IT사회공헌', '의료사회공헌'],
-                     closing: '회사와 사회를 위한 따뜻한 마음에 언제나 귀기울입니다.\n사회공헌활동에 많은 관심과 다양한 의견 부탁 드립니다.',
-                     contact: { name: '권현우', rank: '과장', role: 'PR팀 / SI', mobile: '010-4728-4484', email: 'khyunwoo4@hanmail.net' } }
+                     contact: { name: '김성목', rank: '대리', role: 'PR팀 / BC', mobile: '010-9340-2068', email: 'sungmok2068@naver.com' } }
     },
     // ── 담당자 서명(임직원 화면 맨 하단) 공통 주소 ──────────────────────────
     CONTACT_ADDRESS: { text: '서울특별시 영등포구 여의대로 108', detail: '파크원 타워1 49층' },
@@ -54,14 +41,8 @@
       comp: { label: '경쟁사', desc: '주요 경쟁사 동향' },
       ind:  { label: '업계',   desc: '정책·규제·산업 전반' }
     },
-    // keywords.json 에 없는 구분값의 기본 검색 키워드 (관리자 ▸ 키워드 탭에서 저장하면 keywords.json 이 우선)
-    DEFAULT_KW: {
-      csr: {
-        own: ['휠체어', '이동권', '자립지원', '조직문화 사회공헌', '임직원 참여 사회공헌'],
-        comp: ['비즈니스 기반 사회공헌', '지역사회 사회공헌', 'IT 사회공헌', '의료 사회공헌'],
-        ind: ['사회공헌', 'CSR', '소셜임팩트', '임직원 봉사활동', 'ESG 사회공헌', '사회적가치']
-      }
-    },
+    // keywords.json 에 없는 구분값의 기본 검색 키워드 (현재 없음: 모든 계열사는 keywords.json 사용)
+    DEFAULT_KW: {},
     DAYS: ['일', '월', '화', '수', '목', '금', '토'],
     TARGET_COUNT: 15,      // 권장(추천) 건수
     MIN_COUNT: 10,
@@ -146,7 +127,6 @@
     synergy:    [{ label: '바이오·연구 이슈', w: 4, re: '식약처|허가|승인|의료기기|바이오|수출|수주|공급계약|임상|연구' }],
     medica:     [{ label: '제약 이슈', w: 4, re: '약가|허가|임상|제네릭|개량신약|급여|식약처|품목허가|리베이트' }],
     neurobiogen:[{ label: '신약 이슈', w: 4, re: '임상|치매|알츠하이머|비만|신약|기술이전|라이선스|FDA|허가' }],
-    csr:        [{ label: '사회공헌 이슈', w: 4, re: '사회공헌|ESG|기부|봉사|후원|지속가능|상생|나눔|기탁' }],
     // 관심도가 낮은 기사(감점): 부고·운세·사진·장 마감 시황 등
     LOW: '운세|부고|별세|부음|화촉|\\[게시판\\]|\\[알림\\]|\\[사진\\]|\\[영상\\]|\\[마감\\]|\\[개장\\]|주간\\s?일정|오늘의\\s?(뉴스|증시|운세)',
     LOW_PENALTY: 12,
