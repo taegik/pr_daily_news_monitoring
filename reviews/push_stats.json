@@ -1,0 +1,60 @@
+{
+ "updatedAt": "2026-12-03 12:50",
+ "subscribers": {
+  "total": 0,
+  "by": {}
+ },
+ "subsError": "",
+ "notifications": [
+  {
+   "id": "00b2420e-ed46-49d1-8ef8-b9106bb2c8c4",
+   "aff": "synergy",
+   "at": "2026-12-03 09:34",
+   "title": "[12/3(목)] 시너지이노베이션 뉴스모니터링",
+   "ok": 4,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  },
+  {
+   "id": "f3b926ce-d1bc-4dbf-8f98-c410ee771e73",
+   "aff": "mitech",
+   "at": "2026-12-03 08:55",
+   "title": "[12/3(목)] 엠아이텍 뉴스모니터링",
+   "ok": 4,
+   "fail": 0,
+   "click": 1,
+   "left": 0
+  },
+  {
+   "id": "f7badc2d-74f8-4c1b-b3c3-2813ffb31de0",
+   "aff": "medica",
+   "at": "2026-12-03 08:41",
+   "title": "[12/3(목)] 메디카코리아 뉴스모니터링",
+   "ok": 4,
+   "fail": 0,
+   "click": 1,
+   "left": 0
+  },
+  {
+   "id": "9f46232b-6625-4641-8cf8-23ecc84d79f4",
+   "aff": "sangsangin",
+   "at": "2026-12-03 07:55",
+   "title": "[12/3(목)] 상상인 뉴스모니터링",
+   "ok": 3,
+   "fail": 1,
+   "click": 1,
+   "left": 0
+  },
+  {
+   "id": "b80cf55f-e8a8-4f42-84ac-6c33d998c418",
+   "aff": "medica",
+   "at": "2026-12-03 07:44",
+   "title": "[12/3(목)] 메디카코리아 뉴스모니터링",
+   "ok": 3,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  }
+ ]
+}
