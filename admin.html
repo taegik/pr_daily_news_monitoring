@@ -1202,6 +1202,27 @@
       try { await navigator.clipboard.writeText(t); return true; } catch (x) {}
       try { var ta = $('shareText'); ta.focus(); ta.select(); return document.execCommand('copy'); } catch (y) { return false; }
     }
+    /* ═════════ 주간 리뷰용 일일 스냅샷: 발행할 때 후보·점수·자동선정·최종선정을 reviews/data 에 저장(사이트에는 공개되지 않음) ═════════ */
+    function buildSnapshot(e) {
+      var cl = cands().filter(function (a) { return !a.duplicate; }), auto = [];
+      try { auto = autoSelect().map(function (a) { return a._k; }); } catch (x) {}
+      var fin = selectedList().map(function (a) { return a._k; }), keep = {};
+      fin.concat(auto).forEach(function (k) { keep[k] = 1; });
+      var top = cl.slice().sort(function (x, y) { return (y._score || 0) - (x._score || 0); }).slice(0, 150).map(function (a) { return a._k; });
+      top.forEach(function (k) { keep[k] = 1; });
+      var item = function (a) { return { k: a._k, t: a.title, p: a.press || '', c: catOf(a), s: Math.round((a._score || 0) * 10) / 10, kw: a.matchedKw || '', why: (a._why || []).slice(0, 4), cid: a._cid || '', cov: a._cov || 0, m: a.manual ? 1 : 0 }; };
+      var L = A.pub && A.pub.learn && A.pub.learn[A.aff];
+      return { v: 1, aff: A.aff, name: e.name, date: e.date, savedAt: new Date().toISOString(), nCand: cl.length, learnN: (L && L.n) || 0,
+        cands: cl.filter(function (a) { return keep[a._k]; }).map(item), auto: auto, final: fin, head: fin.filter(function (k) { return A.head[k]; }).slice(0, 3) };
+    }
+    async function snapshotReview(e) {
+      var snap = buildSnapshot(e), iso = P.toIso(e.date);
+      await updateJson('reviews/data/' + iso + '_' + A.aff + '.json', function (cur) {
+        snap.rev = cur ? (cur.rev || 1) + 1 : 1;                                   // 같은 날 재발행이면 최초 발행 때의 자동선정·최종선정을 first 에 보관
+        if (cur) snap.first = cur.first || { auto: cur.auto, final: cur.final, head: cur.head };
+        return snap;
+      }, 'review: ' + e.name + ' snapshot (' + e.date + ') [skip ci]');
+    }
     async function doPublish() {
       var e = buildEntry();
       if (!/^\d{4}\.\d{2}\.\d{2}$/.test(e.date)) { P.toast('⚠️ 발행일을 YYYY.MM.DD 형식으로 입력해주세요.'); return; }
@@ -1238,6 +1259,7 @@
         }, 'publish: ' + e.name + ' daily news (' + e.date + ')');
         var pubJson = out.json;
         A.pub = pubJson;
+        snapshotReview(e).catch(function (x) { try { console.warn('review snapshot failed', x); } catch (y) {} });   // 실패해도 발행에는 영향 없음
         store.set('pr_pub_date_' + P.todayIso(), e.date);
         closeSheets(); P.toast('🚀 [' + e.name + '] 발행 완료! ' + (reno ? '사이트 반영 확인 후 알림이 발송됩니다.' : '지난 기사 보관은 약 1분 뒤 반영됩니다.'), 4200);
         renderCand();

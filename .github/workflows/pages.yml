@@ -6,6 +6,7 @@ name: Deploy Employee Site (GitHub Pages)
 on:
   push:
     branches: [main]
+    paths-ignore: ['reviews/**']      # 주간 리뷰용 스냅샷만 바뀐 커밋은 사이트를 다시 배포하지 않음
   # 수집/아카이브 커밋은 [skip ci] 라 push 로는 배포가 안 되므로, 해당 작업이 끝나면 배포
   workflow_run:
     workflows: ['Daily News Scrape', 'Archive Published News', 'Reset Learning Data (학습 데이터 초기화)']
@@ -36,7 +37,7 @@ jobs:
       - name: Build site
         run: |
           mkdir -p _site
-          rsync -a ./ _site/ --exclude '.git' --exclude '.github' --exclude '_site'
+          rsync -a ./ _site/ --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'reviews'
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
