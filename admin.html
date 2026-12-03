@@ -1597,14 +1597,16 @@
       if (!pu) {
         h += stBox('🔔 알림 성과', stNone('아직 집계 파일이 없습니다. 아래 버튼을 눌러 처음 한 번 만들어 주세요. (1분 정도 걸립니다)') + pbtn);
       } else {
-        var sb = (pu.subscribers && pu.subscribers.by) || {};
+        var sb = (pu.subscribers && pu.subscribers.by) || {}, lastOk = {}, estTotal = 0;
+        (pu.notifications || []).forEach(function (n) { if (lastOk[n.aff] == null) lastOk[n.aff] = n.ok; });       // 알림 목록은 최신순: 계열사별 가장 최근 도착 수
+        Object.keys(lastOk).forEach(function (k) { estTotal += lastOk[k]; });
         var rowsN = affKeys.map(function (k) {
           var ns = notes.filter(function (n) { return n.aff === k; }), ok = ns.reduce(function (s, n) { return s + n.ok; }, 0), fl = ns.reduce(function (s, n) { return s + n.fail; }, 0), ck = ns.reduce(function (s, n) { return s + n.click; }, 0);
-          return [esc(stName(k)), pu.subscribers ? stNum(sb[k] || 0) + '대' : '–', ns.length + '회', stNum(ok), stNum(fl), stNum(ck), stPct(ck, ok)];
+          return [esc(stName(k)), pu.subscribers ? stNum(sb[k] || 0) + '대' : (lastOk[k] != null ? stNum(lastOk[k]) + '대' : '–'), ns.length + '회', stNum(ok), stNum(fl), stNum(ck), stPct(ck, ok)];
         });
-        h += stBox('🔔 알림 성과', (pu.subscribers ? '<div class="st-tiles" style="margin-bottom:10px;">' + stTile('알림 받는 기기', stNum(pu.subscribers.total) + '대', '전체 합계') + '</div>' : '') +
+        h += stBox('🔔 알림 성과', '<div class="st-tiles" style="margin-bottom:10px;">' + stTile('알림 받는 기기', stNum(pu.subscribers ? pu.subscribers.total : estTotal) + '대', pu.subscribers ? '전체 합계' : '계열사별 최근 도착 수 합계') + '</div>' +
           stTable(['계열사', '구독', '발송', '도착', '실패', '열람', '열람률'], rowsN) +
-          '<p class="hint" style="margin:8px 0 0;">마지막 집계 ' + esc(pu.updatedAt || '-') + ' (자동: 매일 09:20·18:20)' + (pu.subsError && !pu.subscribers ? ' · 구독 기기 수 조회는 현재 지원되지 않아 표시하지 못했습니다.' : '') + '</p>' + pbtn,
+          '<p class="hint" style="margin:8px 0 0;">마지막 집계 ' + esc(pu.updatedAt || '-') + ' (자동: 매일 09:20·18:20)' + (pu.subscribers ? '' : ' · 구독 기기 수는 계열사별 가장 최근 알림이 도착한 기기 수로 표시합니다.') + '</p>' + pbtn,
           '도착 = 알림이 기기에 전달된 수, 열람 = 알림을 눌러 사이트를 연 수입니다. (시험 발송은 제외 · 열람은 시간이 지나며 늘어납니다)');
       }
       $('stBody').innerHTML = h;

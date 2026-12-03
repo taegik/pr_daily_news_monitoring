@@ -63,6 +63,7 @@ def subscribers():
                     if k.startswith('n_') and str(v) == '1': by[k[2:]] = by.get(k[2:], 0) + 1
             offset += len(pl)
             if len(pl) < 300: break
+        if total == 0: return None, '구독 기기 목록이 비어 있어(조회 방식 미지원) 최근 발송 도착 수로 대신합니다'
         return {'total': total, 'by': by}, ''
     except Exception as e:
         return None, str(e)[:200]
