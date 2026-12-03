@@ -799,7 +799,17 @@
       m[mk] = 1; Object.keys(m).forEach(function (x) { if (x.slice(0, 10) !== day) delete m[x]; }); store.set('pr_tv', m);
       try {
         fetch(P.STATS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify({ a: S.aff, d: String(S.iso || '').replace(/-/g, ''), k: k, t: (a && a.title || '').slice(0, 80) }) }).catch(function () {});
+          body: JSON.stringify({ a: S.aff, d: String(S.iso || '').replace(/-/g, ''), k: k, t: (a && a.title || '').slice(0, 80), c: (a && a.category) || '', p: (a && a.press || '').slice(0, 20),
+            o: a ? (((S.entry && S.entry.articles) || []).indexOf(a) + 1) : 0 }) }).catch(function () {});
+      } catch (e) {}
+    }
+    function trackVisit() {                                           // 사이트를 연 기기 수: 기기당 하루 1회, 개인 정보 없이 (일자·계열사)만 기록
+      if (!P.STATS_URL || PREVIEW) return;
+      var day = P.todayIso(); if (store.get('pr_tvisit', '') === day) return;
+      store.set('pr_tvisit', day);
+      try {
+        fetch(P.STATS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+          body: JSON.stringify({ ev: 'visit', a: S.aff, d: day.replace(/-/g, '') }) }).catch(function () {});
       } catch (e) {}
     }
     function loadViews() {
@@ -951,7 +961,7 @@
       S.explicit = !!(iso && dates.indexOf(iso) >= 0);
       S.iso = S.explicit ? iso : (dates[0] || '');
       S.wait = isWaiting(aff, S.explicit);
-      if (S.wait) { S.entry = null; S.loaded = true; renderAll(); return Promise.resolve(); }   // 안내 화면: 기사 데이터를 불러오지 않음
+      if (S.wait) { S.entry = null; S.loaded = true; renderAll(); trackVisit(); return Promise.resolve(); }   // 안내 화면: 기사 데이터를 불러오지 않음
       S.entry = null; S.loaded = false;
       renderAll();
       $('list').innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
@@ -959,7 +969,7 @@
       if (!want) { S.loaded = true; S.entry = null; renderAll(); return Promise.resolve(); }
       return loadEntry(aff, want).then(function (e) {
         if (S.aff !== aff || S.iso !== want) return;
-        S.entry = e; S.loaded = true; renderAll(); loadViews();
+        S.entry = e; S.loaded = true; renderAll(); loadViews(); trackVisit();
       });
     }
 

@@ -1,0 +1,36 @@
+name: Push Stats (알림 성과 집계)
+
+# 알림이 몇 대에 도착했고 몇 번 눌렸는지 모아 reviews/push_stats.json 에 저장합니다. (관리자 화면 [📈 통계]에서 사용)
+# 하루 두 번(한국 시간 09:20, 18:20) 자동 실행되며, 관리자 화면의 [새로 고침]으로도 실행됩니다.
+on:
+  schedule:
+    - cron: '20 0,9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: 알림 성과 모으기
+        env:
+          ONESIGNAL_APP_ID: '3d8307b4-dbc8-4071-8a1c-9bf81ba82ae1'
+          ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+        run: python3 .github/scripts/push_stats.py
+      - name: 저장소에 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reviews/push_stats.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
+          git commit -m "stats: 알림 성과 갱신 [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 4; done
+          exit 1

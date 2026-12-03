@@ -19,7 +19,7 @@
     .aff-row { display: flex; gap: 8px; padding: 0 16px 10px; overflow-x: auto; scrollbar-width: none; max-width: 760px; margin: 0 auto; }
     .aff-row::-webkit-scrollbar { display: none; }
     .tabs { display: flex; max-width: 760px; margin: 0 auto; padding: 0 8px; }
-    .tab { flex: 1; min-height: 46px; border: 0; background: transparent; font-weight: 800; font-size: .9rem; color: var(--muted); border-bottom: 3px solid transparent; }
+    .tab { flex: 1; min-height: 46px; border: 0; background: transparent; font-weight: 800; font-size: .84rem; white-space: nowrap; padding: 0 2px; color: var(--muted); border-bottom: 3px solid transparent; }
     .tab[aria-selected="true"] { color: var(--brand-700); border-bottom-color: var(--brand); }
     [data-theme="dark"] .tab[aria-selected="true"] { color: var(--brand); }
     .panel { padding: 14px 16px; }
@@ -128,6 +128,35 @@
     .rpt textarea.textarea { min-height: 60px; }
     .rules > div { font-size: .82rem; line-height: 1.55; color: var(--ink-2); padding: 8px 0; border-top: 1px solid var(--line); }
     .rules > div:first-child { border-top: 0; padding-top: 2px; }
+      .st-tiles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px; }
+    .st-tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; box-shadow: var(--shadow-sm); }
+    .st-tile span { display: block; font-size: .76rem; color: var(--muted); font-weight: 700; }
+    .st-tile b { display: block; font-size: 1.35rem; font-weight: 800; color: var(--ink); margin: 2px 0; }
+    .st-tile em { font-style: normal; font-size: .72rem; color: var(--ink-2); }
+    .st-sub { margin: 14px 0 4px; font-size: .8rem; font-weight: 800; color: var(--ink-2); }
+    .st-row { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: .84rem; }
+    .st-row:last-child { border-bottom: 0; }
+    .st-d { width: 76px; flex: none; font-weight: 700; color: var(--ink-2); }
+    .st-n, .st-n2 { flex: none; font-size: .78rem; color: var(--ink); font-weight: 700; text-align: right; }
+    .st-n { min-width: 66px; } .st-n2 { color: var(--muted); font-weight: 600; min-width: 62px; }
+    .st-bar { flex: 1; height: 10px; background: var(--card-2); border-radius: 6px; overflow: hidden; display: flex; min-width: 40px; }
+    .st-bar i { display: block; height: 100%; background: var(--brand); }
+    .st-bar i.own { background: var(--own); } .st-bar i.comp { background: var(--comp); } .st-bar i.ind { background: var(--ind); }
+    .st-mini { min-width: 70px; }
+    .st-wrap { overflow-x: auto; }
+    .st-tbl { width: 100%; border-collapse: collapse; font-size: .8rem; }
+    .st-tbl th, .st-tbl td { padding: 7px 5px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    .st-tbl th { color: var(--muted); font-weight: 700; font-size: .74rem; }
+    .st-tbl th:first-child, .st-tbl td:first-child { text-align: left; font-weight: 700; }
+    .st-art { display: flex; align-items: flex-start; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .st-art:last-child { border-bottom: 0; }
+    .st-art .grow { flex: 1; min-width: 0; }
+    .st-rk { flex: none; width: 24px; height: 24px; border-radius: 50%; background: var(--brand-50); color: var(--brand-700); font-weight: 800; font-size: .78rem; display: flex; align-items: center; justify-content: center; }
+    .st-t { font-size: .88rem; font-weight: 700; line-height: 1.4; }
+    .st-m { font-size: .74rem; color: var(--muted); margin-top: 2px; line-height: 1.5; }
+    .st-hit { flex: none; font-weight: 800; color: var(--danger); font-size: .86rem; }
+    .st-c { display: inline-block; padding: 0 6px; border-radius: 6px; font-weight: 800; font-size: .7rem; }
+    .st-c.own { background: var(--own-bg); color: var(--own); } .st-c.comp { background: var(--comp-bg); color: var(--comp); } .st-c.ind { background: var(--ind-bg); color: var(--ind); }
   </style>
 </head>
 <body>
@@ -173,6 +202,7 @@
         <button class="tab" role="tab" data-tab="collect" aria-selected="false">수집</button>
         <button class="tab" role="tab" data-tab="kw" aria-selected="false">키워드</button>
         <button class="tab" role="tab" data-tab="quote" aria-selected="false">명언</button>
+        <button class="tab" role="tab" data-tab="stats" aria-selected="false">통계</button>
         <button class="tab" role="tab" data-tab="set" aria-selected="false">설정</button>
       </div>
     </div>
@@ -294,6 +324,20 @@
           <div id="qList"></div>
           <button class="btn" id="qPastToggle" style="width:100%;margin-top:8px;" hidden>지난 명언 보기</button>
         </div>
+      </section>
+
+      <!-- 통계 -->
+      <section class="panel" id="p-stats" hidden>
+        <div class="box">
+          <h3>📈 통계 <small style="color:var(--muted);font-weight:700;">임직원 반응 · 발행 현황 · 알림 성과</small></h3>
+          <div class="pills wrap">
+            <button class="chip" data-stp="7" aria-pressed="true">최근 7일</button>
+            <button class="chip" data-stp="14" aria-pressed="false">14일</button>
+            <button class="chip" data-stp="30" aria-pressed="false">30일</button>
+            <button class="chip" id="btnStRefresh">🔄 새로 고침</button>
+          </div>
+        </div>
+        <div id="stBody"></div>
       </section>
 
       <!-- 설정 -->
@@ -1389,12 +1433,209 @@
       var tp = P.getThemePref(); document.querySelectorAll('[data-theme-pref]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.themePref === tp); });
     }
 
+    /* ═════════ 📈 통계 (임직원 화면 반응 · 발행 현황 · 알림 성과) ═════════ */
+    var ST = { days: 7, aff: '', busy: false, d: null };
+    var ST_CAT = { own: '자사', comp: '경쟁사', ind: '업계' };
+    function stIso(n) { return P.addDays(P.todayIso(), -n); }
+    function stDow(iso) { var d = P.parseIso(iso); return d ? '일월화수목금토'.charAt(d.getDay()) : ''; }
+    function stNum(n) { return (n == null || isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR'); }
+    function stPct(a, b) { return b > 0 ? Math.round(a / b * 100) + '%' : '–'; }
+    function stName(k) { return (P.AFFILIATES[k] || {}).name || k; }
+    function stSleep(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
+    function stMd(ymd) { ymd = String(ymd || ''); return ymd.length === 8 ? ymd.slice(4, 6) + '.' + ymd.slice(6) : ymd; }
+
+    async function stPublished(since) {                       // 발행 기록: 아카이브(90일 보관) + 오늘 발행분
+      var out = {}, idx = null;
+      try { idx = await fetch('archive/index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }); } catch (e) {}
+      var dates = {};
+      if (idx && idx.dates) Object.keys(idx.dates).forEach(function (a) { (idx.dates[a] || []).forEach(function (d) { if (d >= since) dates[d] = 1; }); });
+      var files = await Promise.all(Object.keys(dates).sort().slice(-31).map(function (d) {
+        return fetch('archive/' + d + '.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      }));
+      function add(a, date, e) {
+        out[a + '|' + date] = { aff: a, date: date, arts: ((e && e.articles) || []).map(function (x) { return { c: x.category || 'ind', p: x.press || '' }; }) };
+      }
+      files.forEach(function (f) { if (f && f.affiliates) Object.keys(f.affiliates).forEach(function (a) { add(a, f.date, f.affiliates[a]); }); });
+      var pj = (A.pub && A.pub.published) || {};
+      Object.keys(pj).forEach(function (a) { var iso = P.toIso(pj[a].date); if (iso >= since) add(a, iso, pj[a]); });
+      return Object.keys(out).map(function (k) { return out[k]; });
+    }
+    async function stSnaps(since) {                           // 자동 선정 vs 최종 선정 (reviews/data 스냅샷)
+      var g = gh(); if (!g.token) return null;
+      var r = await ghFetch('/repos/' + g.repo + '/contents/reviews/data?ref=main&_=' + Date.now(), { cache: 'no-store' });
+      if (r.status === 404) return [];
+      if (!r.ok) throw new Error(r.status);
+      var names = (await r.json()).filter(function (f) { return /^\d{4}-\d{2}-\d{2}_\w+\.json$/.test(f.name) && f.name.slice(0, 10) >= since; }).slice(-80);
+      return (await Promise.all(names.map(function (f) { return readJson('reviews/data/' + f.name).catch(function () { return null; }); }))).filter(Boolean);
+    }
+    function stViews() {
+      if (!P.STATS_URL) return Promise.resolve(null);
+      return fetch(P.STATS_URL + (P.STATS_URL.indexOf('?') < 0 ? '?' : '&') + 'mode=report&days=' + ST.days, { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { return j && j.ok ? j : { err: 'old' }; })
+        .catch(function () { return { err: 'net' }; });
+    }
+    async function loadStats() {
+      if (ST.busy) { ST.again = true; return; } ST.busy = true;
+      document.querySelectorAll('[data-stp]').forEach(function (b) { b.setAttribute('aria-pressed', +b.dataset.stp === ST.days); });
+      $('stBody').innerHTML = '<div class="status warn">⏳ 통계를 불러오는 중…</div>';
+      var since = stIso(ST.days - 1);
+      try {
+        var R = await Promise.all([stPublished(since).catch(function () { return null; }), stSnaps(since).catch(function () { return null; }),
+          readJson('reviews/push_stats.json').catch(function () { return null; }), stViews()]);
+        ST.d = { since: since, pub: R[0], snaps: R[1], push: R[2], views: R[3] };
+      } finally { ST.busy = false; }
+      renderStats();
+      if (ST.again) { ST.again = false; loadStats(); }
+    }
+    function stBox(title, body, hint) { return '<div class="box"><h3>' + title + '</h3>' + (hint ? '<p class="hint">' + hint + '</p>' : '') + body + '</div>'; }
+    function stTile(label, val, sub) { return '<div class="st-tile"><span>' + label + '</span><b>' + val + '</b>' + (sub ? '<em>' + sub + '</em>' : '') + '</div>'; }
+    function stTable(head, rows) {
+      return '<div class="st-wrap"><table class="st-tbl"><thead><tr>' + head.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead><tbody>' +
+        rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + c + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>';
+    }
+    function stNone(msg) { return '<p class="hint" style="margin:0;">' + msg + '</p>'; }
+    function renderStats() {
+      var D = ST.d; if (!D) return;
+      var pubs = (D.pub || []).filter(function (e) { return e.date >= D.since && e.date <= P.todayIso(); });
+      var V = D.views && D.views.ok ? D.views : null, affKeys = Object.keys(P.AFFILIATES), h = '';
+      var pubTotal = pubs.reduce(function (s, e) { return s + e.arts.length; }, 0);
+      var notes = ((D.push && D.push.notifications) || []).filter(function (n) { return n.at.slice(0, 10) >= D.since; });
+      var nOk = notes.reduce(function (s, n) { return s + n.ok; }, 0), nClick = notes.reduce(function (s, n) { return s + n.click; }, 0);
+
+      // 0) 요약
+      h += '<div class="st-tiles">' +
+        stTile('발행 기사', stNum(pubTotal) + '건', pubs.length + '회 발행') +
+        stTile('기사 조회', V ? stNum(V.views.total) + '회' : '–', V ? '임직원이 기사를 연 횟수' : '집계 꺼짐') +
+        stTile('방문 기기', V ? stNum(V.visits.total) + '대' : '–', V ? '기기당 하루 1회 · 합계' : '집계 꺼짐') +
+        stTile('알림 열람률', stPct(nClick, nOk), notes.length ? '도착 ' + stNum(nOk) + ' · 열람 ' + stNum(nClick) : '집계 전') + '</div>';
+
+      // 1) 조회·방문 (구글 시트 집계)
+      if (!P.STATS_URL) {
+        h += stBox('👀 조회수 · 방문자', '<div class="status warn"><div class="grow">조회수·방문자 집계가 아직 꺼져 있습니다.<br><span style="font-weight:500;">구글 시트 연결 방법은 SETUP.md의 <b>조회·방문 집계 켜기</b>를 따라 하시고, 만들어진 주소를 알려 주시면 Claude가 연결해 드립니다.</span></div></div>');
+      } else if (!V) {
+        h += stBox('👀 조회수 · 방문자', '<div class="status bad"><div class="grow">' + (D.views && D.views.err === 'old'
+          ? '집계 스크립트가 예전 버전입니다. <b>tools/views-counter.gs</b> 의 새 코드로 바꾸고 <b>배포 ▸ 배포 관리 ▸ 새 버전</b>으로 다시 배포해 주세요. (주소는 그대로)'
+          : '집계 주소에 연결하지 못했습니다. 잠시 뒤 다시 시도하거나 주소 설정을 확인해 주세요.') + '</div></div>');
+      } else {
+        var maxV = 1, rowsD = [];
+        for (var i = ST.days - 1; i >= 0; i--) {
+          var iso = stIso(i), y = iso.replace(/-/g, ''), vv = (V.visits.byDay[y] || {}).n || 0, vw = V.views.byDay[y] || 0;
+          rowsD.push({ iso: iso, v: vv, w: vw }); if (vv > maxV) maxV = vv;
+        }
+        h += stBox('📅 일별 방문 · 조회', rowsD.map(function (r) {
+          return '<div class="st-row"><span class="st-d">' + r.iso.slice(5).replace('-', '.') + '(' + stDow(r.iso) + ')</span><div class="st-bar"><i style="width:' + Math.round(r.v / maxV * 100) + '%"></i></div>' +
+            '<span class="st-n">방문 ' + stNum(r.v) + '</span><span class="st-n2">조회 ' + stNum(r.w) + '</span></div>';
+        }).join(''), '방문 = 그날 사이트를 연 기기 수(기기당 하루 1회), 조회 = 기사를 눌러 연 횟수(기기·기사당 하루 1회)입니다. 이름·메일 등 개인 정보는 저장하지 않습니다.');
+
+        // TOP 기사 + 계열사 선택
+        var topAll = V.top || [], top = topAll.filter(function (x) { return !ST.aff || x.a === ST.aff; });
+        var sel = '<select class="select" id="stAff" style="width:auto;min-height:38px;margin-bottom:8px;" aria-label="계열사"><option value="">전체 계열사</option>' +
+          affKeys.map(function (k) { return '<option value="' + k + '"' + (ST.aff === k ? ' selected' : '') + '>' + esc(stName(k)) + '</option>'; }).join('') + '</select>';
+        h += stBox('🔥 많이 본 기사 TOP 10', sel + (top.length ? top.slice(0, 10).map(function (x, i2) {
+          return '<div class="st-art"><span class="st-rk">' + (i2 + 1) + '</span><div class="grow"><div class="st-t">' + esc(x.t || '(제목 없음)') + '</div>' +
+            '<div class="st-m">' + esc(stName(x.a)) + ' · ' + stMd(x.d) + ' 발행' + (x.c ? ' · <span class="st-c ' + esc(x.c) + '">' + esc(ST_CAT[x.c] || x.c) + '</span>' : '') + (x.p ? ' · ' + esc(x.p) : '') + (x.o ? ' · ' + x.o + '번째 기사' : '') + '</div></div>' +
+            '<span class="st-hit">' + stNum(x.n) + '회</span></div>';
+        }).join('') : stNone('이 기간에 조회된 기사가 아직 없습니다.')));
+
+        // 분류·순서·언론사별 조회 (선택한 계열사 기준)
+        var slots = { own: 0, comp: 0, ind: 0 }, posSlots = [0, 0, 0], pv = { own: 0, comp: 0, ind: 0 }, posV = [0, 0, 0], pressV = {};
+        pubs.filter(function (e) { return !ST.aff || e.aff === ST.aff; }).forEach(function (e) {
+          e.arts.forEach(function (a, i3) { if (slots[a.c] != null) slots[a.c]++; posSlots[i3 < 3 ? 0 : i3 < 7 ? 1 : 2]++; });
+        });
+        top.forEach(function (x) {
+          if (pv[x.c] != null) pv[x.c] += x.n;
+          if (x.o) posV[x.o <= 3 ? 0 : x.o <= 7 ? 1 : 2] += x.n;
+          if (x.p) pressV[x.p] = (pressV[x.p] || 0) + x.n;
+        });
+        var avg = function (v, s) { return s ? (Math.round(v / s * 10) / 10) : 0; }, avgT = function (v, s) { return s ? avg(v, s) + '회' : '–'; };
+        var maxA = Math.max(1, avg(pv.own, slots.own), avg(pv.comp, slots.comp), avg(pv.ind, slots.ind), avg(posV[0], posSlots[0]), avg(posV[1], posSlots[1]), avg(posV[2], posSlots[2]));
+        var line = function (label, v, s, cls) {
+          return '<div class="st-row"><span class="st-d">' + label + '</span><div class="st-bar"><i class="' + (cls || '') + '" style="width:' + Math.round(avg(v, s) / maxA * 100) + '%"></i></div><span class="st-n">건당 ' + avgT(v, s) + '</span><span class="st-n2">' + stNum(v) + '회/' + stNum(s) + '건</span></div>';
+        };
+        var pr = Object.keys(pressV).sort(function (a, b) { return pressV[b] - pressV[a]; }).slice(0, 5);
+        h += stBox('🧭 어떤 기사가 더 읽히나 <small style="color:var(--muted);font-weight:700;">' + (ST.aff ? esc(stName(ST.aff)) : '전체') + '</small>',
+          '<div class="st-sub">분류별</div>' + ['own', 'comp', 'ind'].map(function (c) { return line(ST_CAT[c], pv[c], slots[c], c); }).join('') +
+          '<div class="st-sub">기사 위치별 (발행 목록 안의 순서)</div>' + line('1~3번째', posV[0], posSlots[0]) + line('4~7번째', posV[1], posSlots[1]) + line('8번째~', posV[2], posSlots[2]) +
+          '<div class="st-sub">언론사별 조회 TOP 5</div>' + (pr.length ? pr.map(function (p) { return '<div class="st-row"><span class="st-d" style="flex:1">' + esc(p) + '</span><span class="st-n2">' + stNum(pressV[p]) + '회</span></div>'; }).join('') : stNone('아직 데이터가 없습니다.')),
+          '건당 평균 = 조회 수 ÷ 발행 건수. 위쪽 기사가 더 읽히는지, 어느 분류·언론사가 반응이 좋은지 가늠하는 용도입니다. (계열사 선택은 위 TOP 10과 같이 바뀝니다)');
+      }
+
+      // 2) 발행 현황
+      if (D.pub) {
+        var rowsP = affKeys.map(function (k) {
+          var es = pubs.filter(function (e) { return e.aff === k; }), c = { own: 0, comp: 0, ind: 0 }, t = 0;
+          es.forEach(function (e) { e.arts.forEach(function (a) { t++; if (c[a.c] != null) c[a.c]++; }); });
+          var bar = t ? '<div class="st-bar st-mini"><i class="own" style="width:' + c.own / t * 100 + '%"></i><i class="comp" style="width:' + c.comp / t * 100 + '%"></i><i class="ind" style="width:' + c.ind / t * 100 + '%"></i></div>' : '';
+          return [esc(stName(k)), es.length + '회', t + '건', t ? c.own + ' / ' + c.comp + ' / ' + c.ind : '–', bar];
+        });
+        var pc = {}; pubs.forEach(function (e) { e.arts.forEach(function (a) { if (a.p) pc[a.p] = (pc[a.p] || 0) + 1; }); });
+        var pt = Object.keys(pc).sort(function (a, b) { return pc[b] - pc[a]; }).slice(0, 8);
+        h += stBox('📰 발행 현황', stTable(['계열사', '발행', '기사', '자사/경쟁/업계', '비율'], rowsP) +
+          '<div class="st-sub">많이 발행한 언론사 TOP 8</div>' + (pt.length ? pt.map(function (p) { return '<div class="st-row"><span class="st-d" style="flex:1">' + esc(p) + '</span><span class="st-n2">' + pc[p] + '건 (' + stPct(pc[p], pubTotal) + ')</span></div>'; }).join('') : stNone('이 기간에 발행한 기록이 없습니다.')),
+          '막대 색: <span class="st-c own">자사</span> <span class="st-c comp">경쟁사</span> <span class="st-c ind">업계</span>');
+      }
+
+      // 3) 자동 선정 적중률
+      var sn = D.snaps;
+      if (sn === null) h += stBox('🤖 자동 선정 적중률', stNone('GitHub 토큰을 등록하면 볼 수 있습니다.'));
+      else {
+        var rowsS = affKeys.map(function (k) {
+          var ss = sn.filter(function (s) { return s.aff === k; }), fin = 0, hit = 0, add = 0, rm = 0;
+          ss.forEach(function (s) {
+            var b = s.first || s, au = {}, fn = {}; (b.auto || []).forEach(function (x) { au[x] = 1; }); (b.final || []).forEach(function (x) { fn[x] = 1; });
+            Object.keys(fn).forEach(function (x) { fin++; if (au[x]) hit++; else add++; }); Object.keys(au).forEach(function (x) { if (!fn[x]) rm++; });
+          });
+          return [esc(stName(k)), ss.length + '일', ss.length ? stPct(hit, fin) : '–', ss.length ? add + '건' : '–', ss.length ? rm + '건' : '–'];
+        });
+        h += stBox('🤖 자동 선정 적중률', sn.length ? stTable(['계열사', '기록', '적중률', '직접 추가', '제외'], rowsS) : stNone('아직 기록이 없습니다. 발행할 때마다 자동으로 쌓입니다.'),
+          '적중률 = 첫 발행 때 최종 선정 기사 중 자동 선정과 겹친 비율입니다. 높을수록 자동 선정이 담당자 판단과 비슷하다는 뜻입니다. 직접 추가 = 담당자가 새로 넣은 기사, 제외 = 자동 선정에서 뺀 기사.');
+      }
+
+      // 4) 알림 성과
+      var pu = D.push, pbtn = '<button class="btn btn-sm" id="btnStPush" style="margin-top:10px;">🔄 알림 성과 갱신</button>';
+      if (!pu) {
+        h += stBox('🔔 알림 성과', stNone('아직 집계 파일이 없습니다. 아래 버튼을 눌러 처음 한 번 만들어 주세요. (1분 정도 걸립니다)') + pbtn);
+      } else {
+        var sb = (pu.subscribers && pu.subscribers.by) || {};
+        var rowsN = affKeys.map(function (k) {
+          var ns = notes.filter(function (n) { return n.aff === k; }), ok = ns.reduce(function (s, n) { return s + n.ok; }, 0), fl = ns.reduce(function (s, n) { return s + n.fail; }, 0), ck = ns.reduce(function (s, n) { return s + n.click; }, 0);
+          return [esc(stName(k)), pu.subscribers ? stNum(sb[k] || 0) + '대' : '–', ns.length + '회', stNum(ok), stNum(fl), stNum(ck), stPct(ck, ok)];
+        });
+        h += stBox('🔔 알림 성과', (pu.subscribers ? '<div class="st-tiles" style="margin-bottom:10px;">' + stTile('알림 받는 기기', stNum(pu.subscribers.total) + '대', '전체 합계') + '</div>' : '') +
+          stTable(['계열사', '구독', '발송', '도착', '실패', '열람', '열람률'], rowsN) +
+          '<p class="hint" style="margin:8px 0 0;">마지막 집계 ' + esc(pu.updatedAt || '-') + ' (자동: 매일 09:20·18:20)' + (pu.subsError && !pu.subscribers ? ' · 구독 기기 수 조회는 현재 지원되지 않아 표시하지 못했습니다.' : '') + '</p>' + pbtn,
+          '도착 = 알림이 기기에 전달된 수, 열람 = 알림을 눌러 사이트를 연 수입니다. (시험 발송은 제외 · 열람은 시간이 지나며 늘어납니다)');
+      }
+      $('stBody').innerHTML = h;
+    }
+    async function refreshPushStats() {
+      var g = gh(); if (!g.token) { P.toast('🔑 먼저 [설정]에서 GitHub 토큰을 등록해주세요.'); return; }
+      var b = $('btnStPush'); if (b) { b.disabled = true; b.textContent = '⏳ 집계 중… (1분 정도)'; }
+      var since = Date.now() - 8000;
+      try {
+        var r = await ghFetch('/repos/' + g.repo + '/actions/workflows/push_stats.yml/dispatches', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main' }) });
+        if (!r.ok) throw new Error(r.status === 404 ? '알림 성과 집계 파일(push_stats.yml)을 찾지 못했습니다.' : (r.status === 401 || r.status === 403) ? '토큰에 Actions 실행 권한이 필요합니다.' : '실행 실패 (' + r.status + ')');
+        var w = null;
+        for (var i = 0; i < 40 && !(w && w.status === 'completed'); i++) {
+          await stSleep(4000);
+          var rr = await ghFetch('/repos/' + g.repo + '/actions/workflows/push_stats.yml/runs?event=workflow_dispatch&per_page=3'); if (!rr.ok) continue;
+          w = ((await rr.json()).workflow_runs || []).filter(function (x) { return new Date(x.created_at).getTime() >= since; })[0] || null;
+        }
+        if (!(w && w.status === 'completed')) P.toast('⏳ 아직 집계 중입니다. 잠시 뒤 다시 열어 주세요.', 3600);
+        else if (w.conclusion !== 'success') P.toast('⚠️ 알림 성과 집계에 실패했습니다. (GitHub Actions 확인)', 4200);
+        else P.toast('✅ 알림 성과를 갱신했습니다.');
+      } catch (e) { P.toast('⚠️ ' + e.message, 4200); }
+      ST.busy = false; await loadStats();
+    }
+
     /* ═════════ 탭 / 로딩 ═════════ */
     function setTab(t) {
       A.tab = t;
       document.querySelectorAll('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t); });
-      ['cand', 'collect', 'kw', 'quote', 'set'].forEach(function (x) { $('p-' + x).hidden = x !== t; });
+      ['cand', 'collect', 'kw', 'quote', 'stats', 'set'].forEach(function (x) { $('p-' + x).hidden = x !== t; });
       if (t === 'collect') { renderAutoInfo(); renderMainLock(); renderRunTargets(); renderDiag(); loadRuns(); }
+      if (t === 'stats') loadStats();
       if (t === 'kw') renderKw();
       if (t === 'quote') renderQuotes();
       if (t === 'set') renderSettings();
@@ -1435,6 +1676,9 @@
       if (q('a.cand-title')) return;
       if ((el = q('.cand'))) { var kk = el.dataset.k; setSel(kk, !A.sel[kk]); renderPills(); renderBar(); el.classList.toggle('sel', !!A.sel[kk]); el.setAttribute('aria-checked', !!A.sel[kk]); if (A.filter === 'selected') renderList(); return; }
       if ((el = q('[data-tab]'))) { setTab(el.dataset.tab); return; }
+      if ((el = q('[data-stp]'))) { ST.days = +el.dataset.stp; loadStats(); return; }
+      if (q('#btnStRefresh')) { loadStats(); return; }
+      if (q('#btnStPush')) { refreshPushStats(); return; }
       if ((el = q('[data-preset]'))) { setPreset(el.dataset.preset); return; }
       if ((el = q('[data-rm]'))) { setSel(el.dataset.rm, false); renderSelSheet(); renderCand(); return; }
       if ((el = q('[data-star]'))) {
@@ -1486,6 +1730,7 @@
       if (e.key === 'Escape') closeSheets();
     });
     $('q').addEventListener('input', function (e) { A.q = e.target.value.trim(); A.limit = 40; renderList(); });
+    document.addEventListener('change', function (e) { if (e.target && e.target.id === 'stAff') { ST.aff = e.target.value; renderStats(); } });
     $('sort').addEventListener('change', function (e) { A.sort = e.target.value; renderList(); });
     $('hideDup').addEventListener('change', function (e) { A.hideDup = e.target.checked; renderCand(); });
     $('more').addEventListener('click', function () { A.limit += 40; renderList(); });
