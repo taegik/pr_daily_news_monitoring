@@ -345,7 +345,10 @@
     .seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(20,40,50,.12); }
     .badge-hl { background: rgba(255,176,32,.18); color: #b87900; }
     .hl-tag { font-size: .68rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; background: rgba(255,176,32,.18); color: #b87900; }
-    .hl-item { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px; margin-bottom: 8px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid #e0a100; color: inherit; text-decoration: none; }
+    .hl-item { margin-bottom: 8px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid #e0a100; color: inherit; }
+    .hl-link { display: flex; gap: 12px; align-items: flex-start; padding: 13px 14px 4px; color: inherit; text-decoration: none; }
+    .hl-actions { display: flex; align-items: center; gap: 2px; padding: 0 8px 6px 10px; }
+    .hl-actions .grow { flex: 1; }
     .hl-item.read { opacity: .65; }
     .hl-n { flex: none; width: 24px; height: 24px; border-radius: 50%; background: #e0a100; color: #fff; font-weight: 800; font-size: .8rem; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
     .hl-meta { font-size: .76rem; color: var(--muted); font-weight: 700; margin-bottom: 2px; }
@@ -897,7 +900,11 @@
         html += '<section class="section hl-sec"><div class="section-head"><h2 class="section-title"><span class="badge badge-hl">★ 헤드라인</span><small>오늘 가장 눈여겨볼 기사</small></h2><span class="section-count">' + hls.length + '건</span></div>' +
           hls.map(function (a, i) {
             var k = key(a), cat = P.CATS[a.category] ? a.category : 'ind';
-            return '<a class="hl-item' + (readMap()[k] ? ' read' : '') + '" href="' + esc(P.safeUrl(articleLink(a))) + '" target="_blank" rel="noopener noreferrer" data-open="' + k + '"><span class="hl-n">' + (i + 1) + '</span><div><div class="hl-meta">' + esc(a.press) + ' · ' + P.catLabel(S.aff, cat) + '</div><div class="hl-t">' + esc(a.title) + '</div></div></a>';
+            var bm = bmMap()[k];
+            return '<div class="hl-item' + (readMap()[k] ? ' read' : '') + '"><a class="hl-link" href="' + esc(P.safeUrl(articleLink(a))) + '" target="_blank" rel="noopener noreferrer" data-open="' + k + '"><span class="hl-n">' + (i + 1) + '</span><div><div class="hl-meta">' + esc(a.press) + ' · ' + P.catLabel(S.aff, cat) + '</div><div class="hl-t">' + esc(a.title) + '</div></div></a>' +
+              '<div class="hl-actions"><button class="act" data-share="' + k + '" aria-label="기사 공유">' + ICON.share + '공유</button>' +
+              '<button class="act' + (bm ? ' on' : '') + '" data-bm="' + k + '" aria-label="북마크" aria-pressed="' + (!!bm) + '">' + ICON.bm + '북마크</button>' +
+              '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 조회 ' + hotOf(k) + '</span>' : '') + '</div></div>';
           }).join('') + '</section>';
       }
       ['own', 'comp', 'ind'].forEach(function (cat) {
@@ -1179,7 +1186,7 @@
       if ((el = q('[data-cat]'))) { S.filter = el.dataset.cat; renderCatTabs(); renderList(); return; }
       if ((el = q('[data-share]'))) { shareArticle(el.dataset.share); return; }
       if ((el = q('[data-bm]'))) { toggleBm(el.dataset.bm); return; }
-      if ((el = q('[data-open]'))) { markRead(el.dataset.open); trackView(el.dataset.open, ((S.entry && S.entry.articles) || []).filter(function (x) { return key(x) === el.dataset.open; })[0]); var c = el.closest('.card'); if (c) { c.classList.add('read'); } return; }
+      if ((el = q('[data-open]'))) { markRead(el.dataset.open); trackView(el.dataset.open, ((S.entry && S.entry.articles) || []).filter(function (x) { return key(x) === el.dataset.open; })[0]); var c = el.closest('.card, .hl-item'); if (c) { c.classList.add('read'); } return; }
       if ((el = q('[data-rmbm]'))) { var m = bmMap(); delete m[el.dataset.rmbm]; store.set('pr_bm', m); renderBookmarks(); renderList(); return; }
       if ((el = q('[data-d]'))) { closeSheets(); go(S.aff, el.dataset.d); return; }
       if (q('[data-close]') || t === $('scrim')) { closeSheets(); return; }
