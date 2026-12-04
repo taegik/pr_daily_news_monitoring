@@ -1017,7 +1017,7 @@
       var nh = Object.keys(A.head).filter(function (k) { return A.sel[k]; }).length, hr = {}, hn = 0;
       l.forEach(function (a) { if (A.head[a._k] && hn < 3) hr[a._k] = ++hn; });
       A.seen = A.seen || {};
-      var h = '<button class="btn btn-sm" data-copyreview style="width:100%;margin-bottom:8px;">📋 선정 기사 텍스트 복사 (단톡방·메일용)</button><div class="seen-bar" data-seenbar>' + seenText(l) + '</div><div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
+      var h = '<div class="row" style="gap:6px;margin-bottom:8px;flex-wrap:nowrap;"><button class="btn btn-sm" data-copyreview style="flex:1;">📋 선정 기사 텍스트 복사 (단톡방·메일용)</button><button class="chip" data-shortlink aria-pressed="' + shortOn() + '" title="켜면 기사 링크를 짧은 주소(is.gd)로 바꿔 복사해요">🔗 링크 줄이기</button></div><div class="seen-bar" data-seenbar>' + seenText(l) + '</div><div class="sort-bar"><b>한 번에 정렬</b><button class="chip" data-sortsel="score">점수순</button><button class="chip" data-sortsel="latest">최신순</button><button class="chip" data-sortsel="press">언론사순</button></div>' +
         '<p class="sel-note">손잡이(≡)를 끌거나 ⤒▲▼로 <b>같은 분류 안에서</b> 순서를 바꿔요. 임직원 화면은 <b>헤드라인 → 자사 → 경쟁사 → 업계</b> 순서로 보여요. ☆을 누르면 <b>★ 헤드라인</b>(최대 3건, 현재 ' + nh + '건)이 되며, 헤드라인은 자동 지정되지 않으니 직접 골라 주세요.</p>';
       selGroups(l).forEach(function (g) {
         if (!g.items.length && g.id !== 'head') return;
@@ -1221,7 +1221,32 @@
       e.quote = cq; e.author = $('rcAuthor').value.trim();
     }
     /* ═════════ 발행 전 검토용 텍스트 복사 (선정한 기사를 단톡방·메일에 붙여넣어 팀원과 최종 확인) ═════════ */
-    function buildReviewText() {
+    function shortOn() { return store.get('pr_short_on', '0') === '1'; }
+    function cleanUrl(u) {                                              // 광고 추적 꼬리표(utm_*, fbclid, gclid, ref=naver)만 제거. 바뀔 게 없으면 원본 그대로
+      try {
+        var x = new URL(u), del = [];
+        x.searchParams.forEach(function (v, k) { if (/^utm_/i.test(k) || k === 'fbclid' || k === 'gclid' || (k === 'ref' && v === 'naver')) del.push(k); });
+        if (!del.length) return u;
+        del.forEach(function (k) { x.searchParams.delete(k); }); return x.toString();
+      } catch (e) { return u; }
+    }
+    async function shortenOne(u) {                                      // is.gd 단축(키 불필요). 실패하면 null. 한 번 만든 링크는 기기에 저장해 재사용
+      var cache = store.get('pr_short_cache', {}) || {}; if (cache[u]) return cache[u];
+      var ctl = new AbortController(), tm = setTimeout(function () { ctl.abort(); }, 6000);
+      try {
+        var r = await fetch('https://is.gd/create.php?format=json&url=' + encodeURIComponent(u), { signal: ctl.signal });
+        var j = await r.json(); if (!j || !j.shorturl) return null;
+        cache = store.get('pr_short_cache', {}) || {};                    // 동시에 여러 건이 저장되므로 저장 직전에 다시 읽어 덮어쓰기 방지
+        if (Object.keys(cache).length > 300) cache = {}; cache[u] = j.shorturl; store.set('pr_short_cache', cache); return j.shorturl;
+      } catch (e) { return null; } finally { clearTimeout(tm); }
+    }
+    async function shortenAll(list) {                                   // 동시에 3건씩. 실패한 기사는 꼬리표만 뺀 긴 링크 유지
+      var map = {}, ok = 0, i = 0;
+      async function worker() { while (i < list.length) { var a = list[i++], u = cleanUrl(P.safeUrl(a.realUrl || a.url)), sh = await shortenOne(u); if (sh) ok++; map[a._k] = sh || u; } }
+      await Promise.all([worker(), worker(), worker()]);
+      return { map: map, ok: ok, total: list.length };
+    }
+    function buildReviewText(urlMap) {
       var l = selectedList(), groups = selGroups(l), n = 0, num = {}, nums = [];
       groups.forEach(function (g) { g.items.forEach(function (a) { num[a._k] = ++n; nums.push(a); }); });
       var iso = P.toIso($('pubDate').value) || P.todayIso(); if (!P.parseIso(iso)) iso = P.todayIso();
@@ -1251,7 +1276,7 @@
         out.push('', g.id === 'head' ? '★ 헤드라인' : g.label + ' (' + g.items.length + '건)');
         g.items.forEach(function (a) {
           out.push(num[a._k] + '. ' + (seen[a._k] ? '☑' : '☐') + ' [' + (a.press || '') + '] ' + String(a.title || '').replace(/\s+/g, ' ').trim());
-          out.push('   ' + P.safeUrl(a.realUrl || a.url));
+          out.push('   ' + ((urlMap && urlMap[a._k]) || cleanUrl(P.safeUrl(a.realUrl || a.url))));
           if (sim[a._k]) out.push('   ⚠ ' + sim[a._k].join('·') + '번과 같은 이슈로 보여요');
         });
       });
@@ -1266,9 +1291,26 @@
       } catch (y) { return false; }
     }
     async function copyReview() {
-      if (!selectedList().length) { P.toast('⚠️ 선정한 기사가 없어요.'); return; }
-      var r = buildReviewText(), ok = await copyPlain(r.text);
-      P.toast(ok ? '✅ 선정한 ' + selectedList().length + '건을 복사했어요. 단톡방·메일에 붙여넣으세요.' + (r.warn ? ' (⚠ 점검 항목 ' + r.warn + '개 포함)' : '') : '⚠️ 복사하지 못했어요. 브라우저의 복사 권한을 확인해 주세요.', 3800);
+      var l = selectedList(); if (!l.length) { P.toast('⚠️ 선정한 기사가 없어요.'); return; }
+      var st = { warn: 0, ok: 0, total: 0, short: shortOn() };
+      var p = (async function () {
+        var um = null;
+        if (st.short) { P.toast('🔗 링크를 줄이는 중이에요… (최대 몇 초)', 8000); var r = await shortenAll(l); um = r.map; st.ok = r.ok; st.total = r.total; }
+        var b = buildReviewText(um); st.warn = b.warn; return b.text;
+      })();
+      var ok = false, text = '';
+      try {                                                            // 사파리 등: 누른 직후의 복사 권한을 유지하려고 '약속(Promise)' 상태로 복사 요청
+        if (st.short && window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+          await navigator.clipboard.write([new ClipboardItem({ 'text/plain': p.then(function (t) { return new Blob([t], { type: 'text/plain' }); }) })]); ok = true;
+        }
+      } catch (e) { ok = false; }
+      text = await p;
+      if (!ok) ok = await copyPlain(text);
+      if (!ok) { $('shareTitle').textContent = '검토용 텍스트'; $('shareText').value = text; showSheet('shareSheet'); P.toast('⚠️ 자동 복사가 막혀 창을 열었어요. [문구 복사]를 눌러 주세요.', 4000); return; }
+      var msg = '✅ 선정한 ' + l.length + '건을 복사했어요. 단톡방·메일에 붙여넣으세요.';
+      if (st.short) msg += st.ok === st.total ? ' (링크 ' + st.ok + '건 단축)' : ' (링크 ' + st.ok + '/' + st.total + '건 단축, 나머지는 긴 링크)';
+      if (st.warn) msg += ' (⚠ 점검 항목 ' + st.warn + '개 포함)';
+      P.toast(msg, 4200);
     }
     function openPublish() {
       var l = selectedList(); if (!l.length) { P.toast('⚠️ 최소 1건 이상의 기사를 선정해주세요.'); return; }
@@ -1772,6 +1814,7 @@
       }
       if ((el = q('[data-mv]'))) { if (moveWithin(el.dataset.k, el.dataset.mv)) { saveSel(); renderSelSheet(); } return; }
       if (q('[data-copyreview]')) { copyReview(); return; }
+      if (q('[data-shortlink]')) { store.set('pr_short_on', shortOn() ? '0' : '1'); renderSelSheet(); P.toast(shortOn() ? '🔗 링크 줄이기 켬 — 복사할 때 짧은 주소(is.gd)로 바꿔요.' : '링크 줄이기 끔 — 긴 링크(추적 꼬리표만 제거)로 복사해요.', 2600); return; }
       if (q('[data-clearall]')) { A.sel = {}; A.order = []; A.head = {}; saveSel(); renderSelSheet(); renderCand(); return; }
       if ((el = q('[data-kwdel]'))) { var p = el.dataset.kwdel.split(':'); kwObj()[p[0]].splice(+p[1], 1); renderKw(); return; }
       if ((el = q('[data-theme-pref]'))) { P.setThemePref(el.dataset.themePref); renderSettings(); return; }
