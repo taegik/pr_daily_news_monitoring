@@ -5260,8 +5260,68 @@
     "mitech": {
       "scrapedAt": "2026-12-07 05:46:39 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.04 ~ 2026.12.07",
-      "count": 320,
+      "count": 323,
       "articles": [
+        {
+          "id": 1796600686156,
+          "category": "ind",
+          "press": "에너지경제신문",
+          "title": "그래피 김훈 수석연구원, 한국바이오협회장상 수상…의료소재 연구 공로",
+          "url": "https://www.ekn.kr/web/view.php?key=20261207020429399",
+          "pubDateISO": "2026-12-07T08:00:00+09:00",
+          "time": "2026.12.07 08:00",
+          "pubTs": 1796598000.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.ekn.kr/web/view.php?key=20261207020429399",
+          "addedTs": 1796600686.154103,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "세계 최초로 직접 3D프린팅 기반 형상기억 투명교정장치(Shape Memory Aligner, SMA)를 상용화한 국내 의료기기 및 바이오소재 벤처기업 그래피의 김훈 수석연구원이..",
+          "image": "https://www.ekn.kr/mnt/file/202612/news-p.v1.20261207.f3d3ccfa54f6423ea5e77b3d8904fcf0_R.png"
+        },
+        {
+          "id": 1796600686155,
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "차세대 인공판막 ‘사피엔3’ 등장…경쟁 치열 전망",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943372",
+          "pubDateISO": "2026-12-07T08:44:46.154103+09:00",
+          "time": "2026.12.07 08:44",
+          "pubTs": 1796600686.154103,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://dailymedi.com/news/news_view.php?wr_id=943372",
+          "addedTs": 1796600686.154103,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "﻿﻿﻿﻿경피적 대동맥판막삽입술(TAVI) 치료 관심이 시술 이후까지 고려하는 ‘평생 관리’로 넓혀지고 있다. 특히 판막 석회화를 억제하는 새 인공판막 등장으로 인공판막 시장 경쟁도 새 국면을 맞았다. 6일 의료기기 업계에 따르면 에드워즈라이프사이언시스코리아의 풍선확장형 인공판막 ‘사피엔3 울트라 레질리아’가 12월 1일부터 건강보험 급여를 적용받았다.",
+          "image": "https://dailymedi.com/img/d_logo.jpg"
+        },
+        {
+          "id": 1796600686154,
+          "category": "ind",
+          "press": "의학신문",
+          "title": "한국 부정맥학계, APHRS 통해 美·유럽 학회 연구 파트너 입지 굳혀",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3016117",
+          "pubDateISO": "2026-12-07T06:00:00+09:00",
+          "time": "2026.12.07 06:00",
+          "pubTs": 1796590800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.bosa.co.kr/news/articleView.html?idxno=3016117",
+          "addedTs": 1796600686.154103,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[의학신문·일간보사=정광성 기자] 국내 부정맥학계가 부산에서 열린 아시아태평양부정맥학회(APHRS) 국제학술대회를 계기로 미국·유럽 학계의 공동연구 파트너로서 입",
+          "image": "https://cdn.bosa.co.kr/news/photo/202611/3016117_417011_3250.jpg"
+        },
         {
           "id": 1796599925904,
           "category": "comp",
@@ -21203,15 +21263,29 @@
     "2026-12-07": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-07 08:32:05 KST",
+    "runAt": "2026-12-07 08:44:46 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/34DSIH",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3016117",
         "ok": true,
-        "title": "세운메디칼, 中서 십이지장 스텐트 수입·유통·사용 잠정 중단",
+        "title": "한국 부정맥학계, APHRS 통해 美·유럽 학회 연구 파트너 입지 굳혀",
         "error": "",
-        "press": "메디코파마"
+        "press": "의학신문"
+      },
+      {
+        "url": "https://dailymedi.com/news/news_view.php?wr_id=943372",
+        "ok": true,
+        "title": "차세대 인공판막 ‘사피엔3’ 등장…경쟁 치열 전망",
+        "error": "",
+        "press": "데일리메디"
+      },
+      {
+        "url": "https://www.ekn.kr/web/view.php?key=20261207020429399",
+        "ok": true,
+        "title": "그래피 김훈 수석연구원, 한국바이오협회장상 수상…의료소재 연구 공로",
+        "error": "",
+        "press": "에너지경제신문"
       }
     ]
   }
