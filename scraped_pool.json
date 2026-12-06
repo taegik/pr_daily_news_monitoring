@@ -5263,6 +5263,26 @@
       "count": 320,
       "articles": [
         {
+          "id": 1796599925904,
+          "category": "comp",
+          "press": "메디코파마",
+          "title": "세운메디칼, 中서 십이지장 스텐트 수입·유통·사용 잠정 중단",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70807",
+          "pubDateISO": "2026-12-05T08:20:00+09:00",
+          "time": "2026.12.05 08:20",
+          "pubTs": 1796426400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/34DSIH",
+          "addedTs": 1796599925.904928,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[메디코파마뉴스=정재노 기자] 중국 당국이 국내 의료기기 업체 세운메디칼의 십이지장용 스텐트에 대해 수입·유통·사용 잠정 중단 조치를 내렸다. 해당 제품이 중국 현지 병원의 의료기기 집중구매 관련 제품 명단에 포함된 지 약 일주일 만이다.5일 국가약품감독관리국(NMPA)의 공고에 따르",
+          "image": "https://cdn.medicopharma.co.kr/news/thumbnail/202612/70807_49405_824_v150.jpg"
+        },
+        {
           "id": 1796599063553,
           "category": "comp",
           "press": "의사신문",
@@ -5441,26 +5461,6 @@
           "selected": false,
           "summary": "루닛(대표 서범석)은 마이크로소프트(MS)와 공동 개발한 ‘파운데이션 모델 서비스(FMS)’가 MS 마켓플레이스(Microsoft Marketplace)에서 판매를 시작했다고 지난 3일 밝혔다.MS 마켓플레이스는 기업 고객이 클라우드 솔루션과 애플리케이션 등을 검색하고 구매할 수 있는 통합 온라인 플랫폼이다.",
           "image": "https://cdn.kmdianews.com/news/thumbnail/202612/71659_86153_1223_v150.jpg"
-        },
-        {
-          "id": 1796599063544,
-          "category": "comp",
-          "press": "메디코파마",
-          "title": "세운메디칼, 中서 십이지장 스텐트 수입·유통·사용 잠정 중단",
-          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70807",
-          "pubDateISO": "2026-12-05T08:20:00+09:00",
-          "time": "2026.12.05 08:20",
-          "pubTs": 1796426400.0,
-          "matchedKw": "",
-          "source": "manual",
-          "manual": true,
-          "srcUrl": "https://is.gd/34DSIH",
-          "addedTs": 1796599063.544335,
-          "rank": 999,
-          "duplicate": false,
-          "selected": false,
-          "summary": "[메디코파마뉴스=정재노 기자] 중국 당국이 국내 의료기기 업체 세운메디칼의 십이지장용 스텐트에 대해 수입·유통·사용 잠정 중단 조치를 내렸다. 해당 제품이 중국 현지 병원의 의료기기 집중구매 관련 제품 명단에 포함된 지 약 일주일 만이다.5일 국가약품감독관리국(NMPA)의 공고에 따르",
-          "image": "https://cdn.medicopharma.co.kr/news/thumbnail/202612/70807_49405_824_v150.jpg"
         },
         {
           "id": 1796341275266,
@@ -21203,78 +21203,15 @@
     "2026-12-07": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-07 08:18:33 KST",
-    "affiliate": "medica",
+    "runAt": "2026-12-07 08:32:05 KST",
+    "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/vGiIfW",
+        "url": "https://is.gd/34DSIH",
         "ok": true,
-        "title": "바이넥스, 獨 머크와 전략적 제휴…싱가포르 안전성 시험 인프라 활용",
-        "error": "",
-        "press": "PRESS9"
-      },
-      {
-        "url": "https://is.gd/pLmWFt",
-        "ok": true,
-        "title": "[약업신문]“바이오 원부자재 95% 수입 의존…규제 장벽 낮은 소부장부터 국산화”",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/xM1trP",
-        "ok": true,
-        "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 완제 위탁생산",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/bvtlJt",
-        "ok": true,
-        "title": "비티젠, 111억 규모 의약품 위탁생산 계약…올해 누적 계약금 617억",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/GFJ6Em",
-        "ok": true,
-        "title": "롯데바이오 파트너 알보텍, 美 바이오시밀러 3종 허가…특허 분쟁 변수",
+        "title": "세운메디칼, 中서 십이지장 스텐트 수입·유통·사용 잠정 중단",
         "error": "",
         "press": "메디코파마"
-      },
-      {
-        "url": "https://is.gd/4C62n8",
-        "ok": true,
-        "title": "차바이오그룹, 세포치료제 개발 전주기 공략…'K-Cell' 승부수",
-        "error": "",
-        "press": "뉴스핌"
-      },
-      {
-        "url": "https://is.gd/DROrmU",
-        "ok": true,
-        "title": "동물시험 대안 '오가노이드'…이대목동병원, 평가모델 개발",
-        "error": "",
-        "press": "메디파나뉴스"
-      },
-      {
-        "url": "https://is.gd/RLnrma",
-        "ok": true,
-        "title": "[COVER STORY① OVERVIEW]‘대체’에서 ‘표준’으로 부상… 신약개발 문법 바꾼 NAMs",
-        "error": "",
-        "press": "한국경제"
-      },
-      {
-        "url": "https://is.gd/58CGio",
-        "ok": true,
-        "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/T9gc65",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 4일",
-        "error": "",
-        "press": "의사신문"
       }
     ]
   }
