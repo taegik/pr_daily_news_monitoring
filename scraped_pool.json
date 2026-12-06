@@ -10818,8 +10818,68 @@
     "synergy": {
       "scrapedAt": "2026-12-07 05:46:39 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.04 ~ 2026.12.07",
-      "count": 310,
+      "count": 313,
       "articles": [
+        {
+          "id": 1796600774019,
+          "category": "comp",
+          "press": "의학신문",
+          "title": "일, 교토대-시마즈제작소, iPS세포 배양액 공동개발 착수",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018088",
+          "pubDateISO": "2026-12-07T06:00:00+09:00",
+          "time": "2026.12.07 06:00",
+          "pubTs": 1796590800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.bosa.co.kr/news/articleView.html?idxno=3018088",
+          "addedTs": 1796600774.017537,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[의학신문·일간보사=정우용 기자] 일본 교토대 iPS세포연구소(CiRA)와 시마즈제작소는 지난 2일 재생의료에 이용되는 인공다능성줄기세포(iPS세포) 분화에 적합",
+          "image": "https://www.bosa.co.kr/image/logo/snslogotrans_20251212052521.png"
+        },
+        {
+          "id": 1796600774018,
+          "category": "ind",
+          "press": "청년의사",
+          "title": "오유경 처장이 꼽은 올해 성과 '240일 허가'…내년엔 디지털융합의약품",
+          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045256",
+          "pubDateISO": "2026-12-07T06:23:12+09:00",
+          "time": "2026.12.07 06:23",
+          "pubTs": 1796592192.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045256",
+          "addedTs": 1796600774.017537,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식품의약품안전처 오유경 처장이 올해 대표 정책 성과로 '240일 허가·심사 과정 개편안'을 꼽았다. 내 주요 과제로는 디지털융합의약품 허가·심사 체계 구축과 위탁개발생산(CDMO) 특별법의 안착을 제시했다.오 처장은 지난 4일 충북 오송에서 열린 식약처 출입 전문지 기자단과의 간담회에서 올해 주요 성과와 내년 과제에 대해 이같이 밝혔다.",
+          "image": "https://cdn.docdocdoc.co.kr/news/thumbnail/202612/3045256_3049347_2655_v150.jpg"
+        },
+        {
+          "id": 1796600774017,
+          "category": "comp",
+          "press": "메디코파마",
+          "title": "바이넥스, 독일 머크와 손잡고 '생산+안전성시험' 통합…글로벌 CDMO 시장 공략",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70809",
+          "pubDateISO": "2026-12-07T07:00:00+09:00",
+          "time": "2026.12.07 07:00",
+          "pubTs": 1796594400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70809",
+          "addedTs": 1796600774.017537,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[메디코파마뉴스=정재노 기자] 바이넥스가 독일 머크(Merck KGaA)의 글로벌 바이오안전성 시험망을 활용해 바이오의약품 위탁개발생산(CDMO) 사업을 확대한다. 자체 제조시설에 머크의 시험 인프라를 연계해 해외 고객사의 개발부터 생산, 품질검증까지 지원하는 구조다. 특히 오송공장",
+          "image": "https://cdn.medicopharma.co.kr/news/thumbnail/202612/70809_49407_5818_v150.jpg"
+        },
         {
           "id": 1796341805964,
           "category": "ind",
@@ -21263,29 +21323,29 @@
     "2026-12-07": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-07 08:44:46 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-07 08:46:14 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3016117",
+        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70809",
         "ok": true,
-        "title": "한국 부정맥학계, APHRS 통해 美·유럽 학회 연구 파트너 입지 굳혀",
+        "title": "바이넥스, 독일 머크와 손잡고 '생산+안전성시험' 통합…글로벌 CDMO 시장 공략",
+        "error": "",
+        "press": "메디코파마"
+      },
+      {
+        "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045256",
+        "ok": true,
+        "title": "오유경 처장이 꼽은 올해 성과 '240일 허가'…내년엔 디지털융합의약품",
+        "error": "",
+        "press": "청년의사"
+      },
+      {
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018088",
+        "ok": true,
+        "title": "일, 교토대-시마즈제작소, iPS세포 배양액 공동개발 착수",
         "error": "",
         "press": "의학신문"
-      },
-      {
-        "url": "https://dailymedi.com/news/news_view.php?wr_id=943372",
-        "ok": true,
-        "title": "차세대 인공판막 ‘사피엔3’ 등장…경쟁 치열 전망",
-        "error": "",
-        "press": "데일리메디"
-      },
-      {
-        "url": "https://www.ekn.kr/web/view.php?key=20261207020429399",
-        "ok": true,
-        "title": "그래피 김훈 수석연구원, 한국바이오협회장상 수상…의료소재 연구 공로",
-        "error": "",
-        "press": "에너지경제신문"
       }
     ]
   }
