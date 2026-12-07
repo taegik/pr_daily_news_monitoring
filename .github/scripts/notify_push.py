@@ -4,7 +4,7 @@
 - push 로 실행: 직전 커밋과 비교해 '오늘 날짜로 새로 발행된' 계열사에만 보냅니다(같은 날 재발행·과거 날짜 수정은 제외).
   단, 관리자가 재발행 때 '알림 다시 보내기'를 체크하면(entry.renotify 값이 바뀜) 재발행도 보냅니다.
 - 수동 실행(workflow_dispatch): TEST_CORP 에 계열사를 넣으면 그 계열사 구독자에게 시험 알림을 보냅니다.
-- 보내기 전에 실제 사이트에 새 발행 내용이 올라왔는지 확인하고(최대 6분), 확인되면 바로 발송합니다.
+- 보내기 전에 실제 사이트에 새 발행 내용이 올라왔는지 확인하고, 3분 안에 안 올라오면 사이트 배포를 한 번 다시 실행한 뒤 4분 더 기다립니다. 확인되면 바로 발송합니다.
 - ONESIGNAL_REST_API_KEY 가 없으면 아무것도 보내지 않고 안내만 남깁니다.
 """
 import json, os, subprocess, sys, time, urllib.request, urllib.error, datetime
@@ -15,7 +15,8 @@ SITE = os.environ.get('SITE_URL', 'https://taegik.github.io/pr_daily_news_monito
 BEFORE = os.environ.get('BEFORE_SHA', '')
 TEST_CORP = os.environ.get('TEST_CORP', '').strip()
 
-WAIT_MAX = int(os.environ.get('WAIT_MAX', '360'))      # 사이트 반영을 기다리는 최대 시간(초)
+WAIT_FIRST = int(os.environ.get('WAIT_FIRST', '180'))   # 1차: 사이트 반영을 기다리는 시간(초). 보통 1분 안에 끝납니다.
+WAIT_RETRY = int(os.environ.get('WAIT_RETRY', '240'))   # 2차: 사이트 배포를 다시 실행한 뒤 더 기다리는 시간(초)
 WAIT_STEP = 10
 
 def live_entries():
@@ -25,8 +26,8 @@ def live_entries():
     with urllib.request.urlopen(req, timeout=20) as r:
         return json.loads(r.read().decode('utf-8')).get('published', {})
 
-def wait_for_site(cur, targets):
-    """새 발행 내용이 사이트에 실제로 반영될 때까지 기다립니다(최대 WAIT_MAX 초). 못 확인해도 알림은 보냅니다."""
+def poll_site(cur, targets, limit):
+    """limit 초 동안 사이트 반영을 확인합니다. 반영 안 된 계열사 목록을 돌려줍니다(빈 목록 = 모두 반영)."""
     same = lambda a, b: json.dumps(a, sort_keys=True, ensure_ascii=False) == json.dumps(b, sort_keys=True, ensure_ascii=False)
     t0 = time.time()
     while True:
@@ -34,12 +35,44 @@ def wait_for_site(cur, targets):
             live = live_entries()
             pending = [a for a in targets if not same(live.get(a), cur[a])]
             if not pending:
-                print(f'사이트 반영 확인 완료 ({int(time.time() - t0)}초 대기)'); return True
+                print(f'사이트 반영 확인 완료 ({int(time.time() - t0)}초 대기)'); return []
         except Exception as e:
             pending = list(targets); print(f'사이트 확인 중 오류(재시도): {e}')
-        if time.time() - t0 >= WAIT_MAX:
-            print(f'{WAIT_MAX}초 안에 반영을 확인하지 못해 그대로 알림을 보냅니다. 미확인: {", ".join(pending)}'); return False
+        if time.time() - t0 >= limit:
+            return pending
         print(f'사이트 반영 대기 중… 미반영: {", ".join(pending)}'); time.sleep(WAIT_STEP)
+
+def request_redeploy():
+    """사이트 배포(pages.yml)를 한 번 다시 실행합니다. (GitHub 일시 오류로 배포가 실패한 경우 대비)"""
+    token, repo = os.environ.get('GITHUB_TOKEN', ''), os.environ.get('GITHUB_REPOSITORY', '')
+    if not token or not repo:
+        print('배포 재실행 요청에 필요한 토큰/저장소 정보가 없어 건너뜁니다.'); return False
+    req = urllib.request.Request(f'https://api.github.com/repos/{repo}/actions/workflows/pages.yml/dispatches',
+                                 data=json.dumps({'ref': 'main'}).encode('utf-8'), method='POST',
+                                 headers={'Authorization': f'Bearer {token}', 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'pr-news-notify'})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            print(f'사이트 배포 재실행을 요청했습니다 (HTTP {r.status}).'); return True
+    except urllib.error.HTTPError as e:
+        print(f'배포 재실행 요청 실패 HTTP {e.code}: {e.read().decode("utf-8", "ignore")[:200]}')
+    except Exception as e:
+        print(f'배포 재실행 요청 실패: {e}')
+    return False
+
+def wait_for_site(cur, targets):
+    """새 발행 내용이 사이트에 실제로 반영될 때까지 기다립니다.
+    1차 대기(WAIT_FIRST) 안에 반영되지 않으면 사이트 배포를 한 번 다시 실행하고 2차 대기(WAIT_RETRY).
+    그래도 확인하지 못하면 알림을 보냅니다(알림이 아예 안 가는 것보다 낫다고 판단)."""
+    pending = poll_site(cur, targets, WAIT_FIRST)
+    if not pending:
+        return True
+    print(f'{WAIT_FIRST}초 안에 반영되지 않았습니다 → 사이트 배포를 다시 실행합니다. 미반영: {", ".join(pending)}')
+    request_redeploy()
+    pending = poll_site(cur, pending, WAIT_RETRY)
+    if not pending:
+        return True
+    print(f'재배포 후에도 반영을 확인하지 못해 그대로 알림을 보냅니다. 미확인: {", ".join(pending)}')
+    return False
 
 def kst_today():
     return (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).strftime('%Y.%m.%d')

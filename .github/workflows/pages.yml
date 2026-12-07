@@ -25,10 +25,9 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    continue-on-error: true
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,8 +39,6 @@ jobs:
           rsync -a ./ _site/ --exclude '.git' --exclude '.github' --exclude '_site' --exclude 'reviews'
           touch _site/.nojekyll
 
-      - uses: actions/configure-pages@v5
-
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -52,3 +49,21 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true            # 실패하면 아래에서 한 번 더 시도
+
+      # GitHub 쪽 일시 오류(2026-12-07 'Server Error')로 배포가 실패하면 30초 뒤 한 번 더 시도합니다.
+      - name: Retry wait
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      # 두 번 다 실패하면 이 실행을 '실패(빨간색)'로 남겨 GitHub 실패 알림이 가게 합니다. (관리자 화면의 [다시 배포]로 재실행 가능)
+      - name: Fail loudly if not deployed
+        if: steps.deployment.outcome == 'failure' && steps.retry.outcome != 'success'
+        run: |
+          echo "::error::Pages 배포가 두 번 모두 실패했습니다. 관리자 화면 [다시 배포] 또는 Actions 에서 이 워크플로를 다시 실행해 주세요."
+          exit 1

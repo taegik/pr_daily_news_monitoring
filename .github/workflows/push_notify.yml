@@ -14,11 +14,12 @@ on:
 
 permissions:
   contents: read
+  actions: write        # 사이트 배포(pages.yml)가 실패했을 때 다시 실행 요청하기 위해 필요
 
 jobs:
   notify:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,6 +28,7 @@ jobs:
         env:
           ONESIGNAL_APP_ID: '3d8307b4-dbc8-4071-8a1c-9bf81ba82ae1'
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BEFORE_SHA: ${{ github.event.before }}
           TEST_CORP: ${{ github.event.inputs.test_corp }}
         run: |
