@@ -1,8 +1,18 @@
 {
- "updatedAt": "2026-12-07 17:15",
+ "updatedAt": "2026-12-08 07:52",
  "subscribers": null,
  "subsError": "구독 기기 목록이 비어 있어(조회 방식 미지원) 최근 발송 도착 수로 대신합니다",
  "notifications": [
+  {
+   "id": "cde09138-649a-4de2-b42b-0d2fa2e2a7bc",
+   "aff": "medica",
+   "at": "2026-12-08 07:51",
+   "title": "[12/8(화)] 메디카코리아 뉴스모니터링",
+   "ok": 9,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  },
   {
    "id": "972f1f18-76fa-46f1-a49a-eeaabfe63213",
    "aff": "synergy",
