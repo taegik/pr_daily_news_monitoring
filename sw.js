@@ -1,5 +1,5 @@
 /* 임직원 페이지 오프라인/빠른 로딩용 서비스워커 (관리자 페이지와 데이터 JSON은 항상 최신을 우선) */
-const VERSION = 'pr-news-v23';
+const VERSION = 'pr-news-v24';
 // 새 뉴스 알림(OneSignal): 외부 스크립트를 못 불러와도 아래 캐시 기능은 그대로 동작하도록 예외 처리
 try { importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js'); } catch (e) {}
 

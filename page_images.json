@@ -1,0 +1,13 @@
+{
+  "_설명": "특정 기사에 신문 지면 이미지를 붙입니다. 계열사(affiliate)·발행일(date)이 같은 발행분에서, 기사 주소에 match 글자가 들어 있는 기사 카드 아래에 표시됩니다. 지면 이미지는 assets/pages/ 에 둡니다.",
+  "items": [
+    {
+      "affiliate": "sangsangin",
+      "date": "2026.12.08",
+      "match": "202612071822361362",
+      "thumb": "assets/pages/2026-12-08-sangsangin-thumb.jpg",
+      "full": "assets/pages/2026-12-08-sangsangin-full.jpg",
+      "label": "파이낸셜뉴스 12/8(화) 28면"
+    }
+  ]
+}
