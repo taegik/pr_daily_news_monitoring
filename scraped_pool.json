@@ -5242,8 +5242,128 @@
     "mitech": {
       "scrapedAt": "2026-12-08 05:55:00 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.07 ~ 2026.12.08",
-      "count": 318,
+      "count": 321,
       "articles": [
+        {
+          "id": 1796687579278,
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "응급·산모 등 고위험 출혈 환자 생명선 ‘공급 중단’ 위기",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943437",
+          "pubDateISO": "2026-12-08T08:52:59.273357+09:00",
+          "time": "2026.12.08 08:52",
+          "pubTs": 1796687579.273357,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://dailymedi.com/news/news_view.php?wr_id=943437",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "﻿﻿[단독] 응급 및 산모 등 고위험 출혈 환자의 생명을 구하는 혈관색전술용 마이크로 코일 ‘콘체르토(concerto)’가 내년 초 국내 공급 중단 위기에 놓이면서 의료 현장 우려가 커지고 있다.",
+          "image": "https://dailymedi.com/img/d_logo.jpg"
+        },
+        {
+          "id": 1796687579277,
+          "category": "ind",
+          "press": "동아일보",
+          "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+          "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+          "pubDateISO": "2026-12-08T04:30:00+09:00",
+          "time": "2026.12.08 04:30",
+          "pubTs": 1796671800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "국내 1위 배터리 기업 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 15개 공장 가동을 일제히 중단했다. 국내 대기업이 해킹 여파로 글로벌 생산라인 전체를 멈춰 세운 것은 사상 처음이다. 사이버 공격이 개인정보 유출을 넘어 제조 핵심 현장까지 덮치면서 산업계 전…",
+          "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159426.1.jpg"
+        },
+        {
+          "id": 1796687579276,
+          "category": "ind",
+          "press": "뉴스핌",
+          "title": "\"남 일 아니다\" 주요 외신들, LG엔솔 해킹 사태 앞다퉈 보도",
+          "url": "https://www.newspim.com/news/view/20261207000980",
+          "pubDateISO": "2026-12-07T16:22:00+09:00",
+          "time": "2026.12.07 16:22",
+          "pubTs": 1796628120.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.newspim.com/news/view/20261207000980",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[서울=뉴스핌] 최원진 기자= LG에너지솔루션이 사이버 공격으로 국내외 전 생산거점의 가동을 일시 중단하면서 주요 외신들도 일제히 긴급 타전하며 파장을 주시하고 있다. 단순 정보 유출을 넘어 인공지능(AI) 시대 제조업 공급망 전체를 멈춰 세울 수 있는 중대 보안 위협",
+          "image": "https://img.newspim.com/news/2026/12/01/261201altiokztptt_189_tc.jpg"
+        },
+        {
+          "id": 1796687579275,
+          "category": "comp",
+          "press": "메디칼업저버",
+          "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
+          "url": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
+          "pubDateISO": "2026-12-08T05:58:29+09:00",
+          "time": "2026.12.08 05:58",
+          "pubTs": 1796677109.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "차세대 영상 기기 시장을 둘러싼 글로벌 기업들의 경쟁이 점점 더 치열해지면서 이에 대한 핵심 부품 시장도 빠르게 변화하고 있다.대표적인 분야가 영상 기기의 성능을",
+          "image": "https://cdn.monews.co.kr/news/photo/202612/416107_220226_5246.png"
+        },
+        {
+          "id": 1796687579274,
+          "category": "comp",
+          "press": "바이오타임즈",
+          "title": "[인터뷰] 中 이노소닉스 청페이펑 회장 “압전 소재부터 초음파 트랜스듀서까지…한국 의료기기 시장 진출 추진”",
+          "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36766",
+          "pubDateISO": "2026-12-07T16:56:34+09:00",
+          "time": "2026.12.07 16:56",
+          "pubTs": 1796630194.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.biotimes.co.kr/news/articleView.html?idxno=36766",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[바이오타임즈] 중국 초음파 기술 기업 이노소닉스(Innosonics)가 한국 의료기기 시장 진출을 추진한다. 압전 소재 연구개발부터 초음파 트랜스듀서 설계와 제",
+          "image": "https://cdn.biotimes.co.kr/news/photo/202612/36766_48261_4817.png"
+        },
+        {
+          "id": 1796687579273,
+          "category": "comp",
+          "press": "메디컬타임즈",
+          "title": "[메디칼타임즈] AI 초음파 시대와도 의사의 눈과 해석은 여전히 중요",
+          "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172387&ref=naverpc",
+          "pubDateISO": "2026-12-08T08:52:59.273357+09:00",
+          "time": "2026.12.08 08:52",
+          "pubTs": 1796687579.273357,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172387&ref=naverpc",
+          "addedTs": 1796687579.273357,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[메디칼타임즈=김민건 기자]\"놓치지 않고 보는 것, 해석하는 게 어려워요.\"",
+          "image": "https://pds.medicaltimes.com/Thumnail/20261207/1796608489.jpg"
+        },
         {
           "id": 1796687328908,
           "category": "ind",
@@ -5869,23 +5989,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/020/0003768103?sid=101",
           "summary": "인공지능(AI)과 양자컴퓨터의 발전으로 인해 기존 암호체계가 무력화되는 시점이 빨라질 수 있다는 우려가... 과기정통부와 한국인터넷진흥원(KISA)은 지난해 의료, 에너지, 행정 등 3개 분야, 올해 통신, 금융, 교통, 국방...",
-          "rank": 60
-        },
-        {
-          "id": 1796676900250,
-          "category": "comp",
-          "press": "동아일보",
-          "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
-          "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
-          "pubDateISO": "2026-12-08T04:32:00+09:00",
-          "time": "2026.12.08 04:32",
-          "pubTs": 1796671920.0,
-          "matchedKw": "의료기기",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003768075?sid=101",
-          "summary": "올해 8월엔 미국 의료기기 업체 보스턴사이언티픽이 해킹으로 생산 및 출하를 중단했다. 공격 주체와 수법조차 규명되지 않아 우려도 크다. 특히 반도체, 정유·석유화학, 제철 등 24시간 가동이 필수인 주력 수출...",
           "rank": 60
         },
         {
@@ -9648,22 +9751,6 @@
           "rank": 50
         },
         {
-          "id": 1796676900207,
-          "category": "comp",
-          "press": "메디컬타임즈",
-          "title": "\"AI 초음파 시대와도 의사의 눈과 해석은 여전히 중요\"",
-          "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172387&ref=naverpc",
-          "pubDateISO": "2026-12-07T11:56:00+09:00",
-          "time": "2026.12.07 11:56",
-          "pubTs": 1796612160.0,
-          "matchedKw": "초음파장비",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "summary": "오른쪽 사진은 장비 화면과 조작부를 가까이서 촬영한 모습이다.GE헬스케어는 초음파 장비 '로직(LOGIQ)'에 탑재한 간 지방량 정량평가 기술(UGFF)을 소개했다. 자기공명영상(MRI) 기반 간 지방분율 측정값을 참조해 초음파로...",
-          "rank": 50
-        },
-        {
           "id": 1796676900483,
           "category": "comp",
           "press": "의학신문",
@@ -10290,22 +10377,6 @@
           "naverUrl": "https://n.news.naver.com/mnews/article/030/0003493789?sid=104",
           "summary": "의사의 권유로 초음파 검사를 진행한 데 이어 추가 CT 검사까지 이뤄졌다. 검사 결과 오른쪽 신장뿐 아니라 간과 폐에서도 여러 개의 종양이 확인됐다. 조직 검사에서는 소아 신장암의 일종인 신장모세포종 4기 진단이...",
           "rank": 43
-        },
-        {
-          "id": 1796676900558,
-          "category": "comp",
-          "press": "데일리메디",
-          "title": "응급·산모 등 고위험 출혈 환자 생명선 '공급 중단' 위기",
-          "url": "https://dailymedi.com/news/news_view.php?wr_id=943437",
-          "pubDateISO": "2026-12-08T05:52:00+09:00",
-          "time": "2026.12.08 05:52",
-          "pubTs": 1796676720.0,
-          "matchedKw": "보스턴사이언티픽",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "summary": "국내에 등록된 말초혈관 코일은 3종 안팎이지만, 실제로는 99% 이상 메드트로닉 '콘체르토'와 보스턴사이언티픽 '인터락(Interlock)' 두 제품이다. 사용 비율은 대략 7대 3 정도다. 하지만 인터락이 콘체르토 자리를 온전히...",
-          "rank": 40
         },
         {
           "id": 1796676900607,
@@ -21085,78 +21156,50 @@
     "2026-12-08": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-08 08:48:48 KST",
+    "runAt": "2026-12-08 08:52:59 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/jDNNQP",
+        "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172387&ref=naverpc",
         "ok": true,
-        "title": "넥스트바이오메디컬, '인천 미래혁신기업상' 선정",
+        "title": "[메디칼타임즈] AI 초음파 시대와도 의사의 눈과 해석은 여전히 중요",
+        "error": "",
+        "press": "메디컬타임즈"
+      },
+      {
+        "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36766",
+        "ok": true,
+        "title": "[인터뷰] 中 이노소닉스 청페이펑 회장 “압전 소재부터 초음파 트랜스듀서까지…한국 의료기기 시장 진출 추진”",
+        "error": "",
+        "press": "바이오타임즈"
+      },
+      {
+        "url": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
+        "ok": true,
+        "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
+        "error": "",
+        "press": "메디칼업저버"
+      },
+      {
+        "url": "https://www.newspim.com/news/view/20261207000980",
+        "ok": true,
+        "title": "\"남 일 아니다\" 주요 외신들, LG엔솔 해킹 사태 앞다퉈 보도",
         "error": "",
         "press": "뉴스핌"
       },
       {
-        "url": "https://is.gd/WxxLbH",
+        "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
         "ok": true,
-        "title": "씨어스, 88억달러 美 심전도 검사 시장 공략…의료 AI 서비스 사업 확대",
+        "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
         "error": "",
-        "press": "이데일리"
+        "press": "동아일보"
       },
       {
-        "url": "https://is.gd/OADgYD",
+        "url": "https://dailymedi.com/news/news_view.php?wr_id=943437",
         "ok": true,
-        "title": "의료 AI사 코어라인소프트, ‘인공지능 신뢰성 인증’ 획득",
+        "title": "응급·산모 등 고위험 출혈 환자 생명선 ‘공급 중단’ 위기",
         "error": "",
-        "press": "조선일보"
-      },
-      {
-        "url": "https://is.gd/ppL8li",
-        "ok": true,
-        "title": "제이엘케이, 독자 영상분석 기술로 차세대 의료 AI 경쟁력 강화",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/77tfLL",
-        "ok": true,
-        "title": "시야인사이트, 유럽 기업 2곳과 업무협약…글로벌 시장 공략",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/2QgYMC",
-        "ok": true,
-        "title": "\"美 병실 공략\"…로킷헬스케어, 의료AI 확대한다",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/Je4gjR",
-        "ok": true,
-        "title": "시지메드텍, '1000만불 수출의 탑' 수상…해외 실적 성장세",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/GwuaWt",
-        "ok": true,
-        "title": "\"청진기가 의사의 귀라면 초음파는 눈\" … AI 만나 달라지는 진료실",
-        "error": "",
-        "press": "뉴데일리"
-      },
-      {
-        "url": "https://is.gd/YhN1Ya",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 7일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/2HsuwI",
-        "ok": true,
-        "title": "[병원계 소식] 12월 7일",
-        "error": "",
-        "press": "의사신문"
+        "press": "데일리메디"
       }
     ]
   }
