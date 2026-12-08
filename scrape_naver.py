@@ -160,6 +160,128 @@ def normalize_title(title):
     return re.sub(r'[^가-힣a-zA-Z0-9]', '', t).lower()
 
 
+# ---------------------------------------------------------------------------
+# 과거 발행 중복 판정 (제목 완전일치 · 기사 주소 · 비슷한 제목)
+#  - exact : 이전에 발행한 기사와 제목이 같음 (history)
+#  - url   : 제목이 달라도 기사 주소(네이버 기사 번호 포함)가 같음
+#  - sim   : 최근 SIM_DAYS일 안에 발행한 기사와 제목이 많이 닮음 (글자 2개 조합 겹침 비율 ≥ SIM_THRESHOLD)
+#  관리자 화면(admin.html)의 pastMatch 와 같은 기준을 씁니다. 기준을 바꾸면 양쪽을 같이 고치세요.
+# ---------------------------------------------------------------------------
+SIM_THRESHOLD = 0.4        # 엄격: 제목이 40% 이상 겹치면 '유사'
+SIM_DAYS = 7               # 유사 제목 비교 기간(일)
+SIM_MIN_GRAMS = 4          # 너무 짧은 제목(글자 조합 4개 미만)은 유사 비교 제외
+_TRACK_PARAMS = {'fbclid', 'gclid', 'ref', 'division', 'from', 'src', 'source', 'ocid', 'cmpid', 'mod'}
+
+
+def url_keys(*urls):
+    """기사 주소에서 같은 기사인지 비교할 열쇠를 만듭니다. 추적용 꼬리표와 도메인 앞 www/m 은 무시"""
+    keys = set()
+    for u in urls:
+        if not u:
+            continue
+        try:
+            p = urllib.parse.urlparse(str(u).strip())
+        except Exception:
+            continue
+        host = re.sub(r'^(www|m|mobile)\.', '', (p.netloc or '').lower())
+        if not host:
+            continue
+        path = (p.path or '').rstrip('/')
+        qs = urllib.parse.parse_qs(p.query)
+        if host in ('n.news.naver.com', 'news.naver.com', 'm.news.naver.com'):
+            m = re.search(r'/(?:mnews/)?article/(\d+)/(\d+)', path)
+            if m:
+                keys.add(f'naver:{m.group(1)}/{m.group(2)}')
+                continue
+            if qs.get('oid') and qs.get('aid'):
+                keys.add(f"naver:{qs['oid'][0]}/{qs['aid'][0]}")
+                continue
+        q = sorted((k, v[0]) for k, v in qs.items() if k.lower() not in _TRACK_PARAMS and not k.lower().startswith('utm_'))
+        if not path and not q:
+            continue                       # 첫 화면 주소 등은 기사 구분이 안 되므로 제외
+        keys.add(host + path + ('?' + urllib.parse.urlencode(q) if q else ''))
+    return keys
+
+
+def _bigrams(norm):
+    return {norm[i:i + 2] for i in range(len(norm) - 1)}
+
+
+def _jaccard(a, b):
+    if not a or not b:
+        return 0.0
+    n = len(a & b)
+    return n / (len(a) + len(b) - n)
+
+
+class PastRef:
+    """과거 발행 기사 참조: history(제목 목록) + 최근 발행분(published_data.json) + archive/*.json"""
+
+    def __init__(self, history_set, entries, now_dt):
+        self.history = set(history_set or [])
+        self.by_norm, self.by_url, self.recent = {}, {}, []
+        today = now_dt.date()
+        for date, title, urls in entries:
+            norm = normalize_title(title)
+            if not norm:
+                continue
+            self.by_norm.setdefault(norm, (date, title))
+            for k in url_keys(*urls):
+                self.by_url.setdefault(k, (date, title))
+            try:
+                age = (today - datetime.strptime(date, '%Y-%m-%d').date()).days
+            except Exception:
+                age = 0
+            if age <= SIM_DAYS:
+                g = _bigrams(norm)
+                if len(g) >= SIM_MIN_GRAMS:
+                    self.recent.append((date, title, g))
+
+    def match(self, title, urls=()):
+        """과거 발행과 겹치면 {'kind','date','title','score'} 를, 아니면 None 을 돌려줍니다"""
+        norm = normalize_title(title)
+        if norm and (norm in self.history or norm in self.by_norm):
+            d, t = self.by_norm.get(norm, ('', ''))
+            return {'kind': 'exact', 'date': d, 'title': t, 'score': 1.0}
+        for k in url_keys(*urls):
+            if k in self.by_url:
+                d, t = self.by_url[k]
+                return {'kind': 'url', 'date': d, 'title': t, 'score': 1.0}
+        g = _bigrams(norm)
+        if len(g) >= SIM_MIN_GRAMS:
+            best = None
+            for d, t, g2 in self.recent:
+                s = _jaccard(g, g2)
+                if s >= SIM_THRESHOLD and (best is None or s > best['score']):
+                    best = {'kind': 'sim', 'date': d, 'title': t, 'score': round(s, 2)}
+            if best:
+                return best
+        return None
+
+
+def load_past_ref(pub_data, aff, history_set, now_dt):
+    """계열사의 과거 발행 기사(제목·주소·날짜)를 모아 PastRef 를 만듭니다"""
+    entries, seen = [], set()
+
+    def add(date, e):
+        for a in (e or {}).get('articles', []) or []:
+            title = a.get('title', '')
+            key = (date, title)
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            entries.append((date, title, [a.get('url'), a.get('naverUrl'), a.get('realUrl')]))
+
+    pj = (pub_data.get('published') or {}).get(aff)
+    if pj and pj.get('date'):
+        add(str(pj['date']).replace('.', '-'), pj)
+    for path in sorted(glob.glob(os.path.join(ARCHIVE_DIR, '????-??-??.json'))):
+        d = os.path.basename(path)[:10]
+        f = load_json(path, {})
+        add(d, (f.get('affiliates') or {}).get(aff))
+    return PastRef(history_set, entries, now_dt)
+
+
 def search_original_url_by_title(title, press=""):
     """구글 뉴스 암호화 링크 해석이 막혔을 때 기사 제목으로 다음(Daum) 뉴스 검색에서 원본 URL 역추적"""
     clean_t = re.sub(r'\[[^\]]*\]', ' ', title or '')
@@ -686,7 +808,7 @@ def resolve_targets(target, schedule, now_dt, available, hol=None):
 # ---------------------------------------------------------------------------
 # 수집 (scrape)
 # ---------------------------------------------------------------------------
-def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, now_dt, history_set, diag):
+def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, now_dt, history_set, diag, past=None):
     all_kws = []
     for g in ('own', 'comp', 'ind'):
         all_kws.extend(kw_groups[g])
@@ -768,6 +890,12 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
             if norm in history_set:          # 이미 발행했던 기사는 후보에서 제외
                 diag['dupExcluded'] = diag.get('dupExcluded', 0) + 1
                 continue
+            pm = past.match(title, (orig_link, naver_link)) if past else None
+            if pm and pm['kind'] in ('exact', 'url'):     # 제목이 달라도 같은 기사(주소 일치)면 제외
+                diag['dupExcluded'] = diag.get('dupExcluded', 0) + 1
+                if pm['kind'] == 'url':
+                    diag['dupUrlExcluded'] = diag.get('dupUrlExcluded', 0) + 1
+                continue
 
             seq += 1
             press_name = item.get('customPress') or extract_press(orig_link)
@@ -789,6 +917,9 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
                 art["naverUrl"] = naver_link
             if desc:
                 art["summary"] = desc[:200]
+            if pm and pm['kind'] == 'sim':                # 과거 발행과 비슷한 기사: 후보에는 남기되 표시해 자동 선정에서 뺌
+                art["simPast"] = {"date": pm['date'], "title": pm['title'], "score": pm['score']}
+                diag['simFlagged'] = diag.get('simFlagged', 0) + 1
             collected.append(art)
         time.sleep(0.05)
 
@@ -877,14 +1008,16 @@ def run_scrape():
             a_start, a_end, a_label = auto_window(aff_key, now_dt, hol, scheduled)
         windows[aff_key] = a_label
         log(f"[INFO] {aff_key} 수집 기간: {a_label}")
+        hist_set = set(history_map.get(aff_key, []))
+        past = load_past_ref(pub_data, aff_key, hist_set, now_dt)
         collected, total_found = collect_for_affiliate(
             aff_key, all_keywords[aff_key], naver, state, a_start, a_end, now_dt,
-            set(history_map.get(aff_key, [])), diag)
+            hist_set, diag, past)
         n_naver = sum(1 for a in collected if a.get('source') == 'naver')
         n_google = len(collected) - n_naver
         used = f"NAVER API {n_naver}건 / Google 보조 {n_google}건"
         # 관리자가 URL로 직접 추가한 기사(최근 3일)는 재수집해도 후보에 남겨 둡니다
-        kept_manual = keep_recent_manual((affiliates_out.get(aff_key) or {}).get('articles', []), now_dt, collected)
+        kept_manual = keep_recent_manual((affiliates_out.get(aff_key) or {}).get('articles', []), now_dt, collected, past)
         if kept_manual:
             collected = kept_manual + collected
         affiliates_out[aff_key] = {
@@ -899,7 +1032,7 @@ def run_scrape():
             warn(f"{aff_key}: 수집된 기사가 0건입니다.")
         if not explicit_range and aff_key not in WEEKLY_AFFILIATES:
             update_stats(stats, now_dt.strftime('%Y-%m-%d'), aff_key, collected)
-        log(f"  → 이미 발행한 기사 제외 누계: {diag.get('dupExcluded', 0)}건")
+        log(f"  → 이미 발행한 기사 제외 누계: {diag.get('dupExcluded', 0)}건 (주소 일치 {diag.get('dupUrlExcluded', 0)}건) / 비슷한 제목 표시 누계: {diag.get('simFlagged', 0)}건")
 
     pool_data["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')
     pool_data["keywords"] = {k: v for k, v in all_keywords.items()}
@@ -940,13 +1073,26 @@ MANUAL_KEEP_DAYS = 3
 MAX_MANUAL_URLS = 10
 
 
-def keep_recent_manual(old_articles, now_dt, new_articles):
-    """이전 풀에서 직접 추가한(manual) 기사 중 최근 N일 이내인 것만 남기고, 새로 수집된 기사와 제목이 겹치면 제외"""
+def apply_past_flags(art, past):
+    """기사에 과거 발행 표시(duplicate / simPast)를 새로 매깁니다. 직접 추가한 기사가 나중에 발행된 경우 등을 반영"""
+    art.pop('simPast', None)
+    pm = past.match(art.get('title', ''), (art.get('url'), art.get('naverUrl'), art.get('srcUrl'))) if past else None
+    art['duplicate'] = bool(pm and pm['kind'] in ('exact', 'url'))
+    if pm and pm['kind'] == 'sim':
+        art['simPast'] = {"date": pm['date'], "title": pm['title'], "score": pm['score']}
+    return pm
+
+
+def keep_recent_manual(old_articles, now_dt, new_articles, past=None):
+    """이전 풀에서 직접 추가한(manual) 기사 중 최근 N일 이내인 것만 남기고, 새로 수집된 기사와 제목이 겹치면 제외.
+    남기는 기사는 과거 발행과 다시 대조해 '중복'·'유사' 표시를 새로 매깁니다(어제 발행한 기사가 되살아나지 않도록)."""
     cutoff = now_dt.timestamp() - MANUAL_KEEP_DAYS * 86400
     have = {normalize_title(a.get('title', '')) for a in new_articles}
     out = []
     for a in old_articles or []:
         if a.get('manual') and a.get('addedTs', 0) >= cutoff and normalize_title(a.get('title', '')) not in have:
+            if past:
+                apply_past_flags(a, past)
             out.append(a)
     return out
 
@@ -1139,6 +1285,7 @@ def run_add_urls():
 
     kw_groups = all_keywords[aff]
     history_set = set(pub_data.get('history', {}).get(aff, []))
+    past = load_past_ref(pub_data, aff, history_set, now_dt)
     bucket = pool_data.setdefault('affiliates', {}).setdefault(aff, {"scrapedAt": "", "count": 0, "articles": []})
     articles = bucket.setdefault('articles', [])
     results, added = [], 0
@@ -1155,8 +1302,9 @@ def run_add_urls():
                 "pubDateISO": meta['pub_dt'].isoformat(), "time": meta['pub_dt'].strftime('%Y.%m.%d %H:%M'),
                 "pubTs": meta['pub_dt'].timestamp(), "matchedKw": "", "source": "manual", "manual": True,
                 "srcUrl": url, "addedTs": now_dt.timestamp(), "rank": 999,
-                "duplicate": bool(norm) and norm in history_set, "selected": False,
+                "duplicate": False, "selected": False,
             }
+            apply_past_flags(art, past)
             if meta['summary']:
                 art["summary"] = meta['summary']
             if meta['image']:

@@ -49,6 +49,9 @@
     .cand { display: flex; gap: 12px; background: var(--card); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 12px 12px 12px 12px; margin-bottom: 8px; cursor: pointer; }
     .cand.sel { border-color: var(--brand); background: color-mix(in srgb, var(--brand-50) 60%, var(--card)); }
     .cand.dup { opacity: .6; }
+    .pw { padding: 10px 2px; border-bottom: 1px solid var(--line); font-size: .88rem; line-height: 1.45; }
+    .pw .pw-t { font-weight: 800; color: var(--ink); word-break: keep-all; }
+    .pw .pw-s { color: var(--muted); font-size: .8rem; margin-top: 3px; word-break: keep-all; }
     .check { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--line); flex: none; margin-top: 2px; display: inline-flex; align-items: center; justify-content: center; color: transparent; background: var(--card); }
     .cand.sel .check { background: var(--brand-700); border-color: var(--brand-700); color: #fff; }
     [data-theme="dark"] .cand.sel .check { background: var(--brand); border-color: var(--brand); color: #05302D; }
@@ -233,7 +236,7 @@
             <option value="smart">추천순</option><option value="latest">최신순</option><option value="press">언론사순</option>
           </select>
         </div>
-        <label class="row" style="margin:10px 2px 0;font-size:.84rem;font-weight:700;color:var(--ink-2);"><input type="checkbox" id="hideDup" checked style="width:18px;height:18px;"> 과거 발행과 중복된 기사 숨기기</label>
+        <label class="row" style="margin:10px 2px 0;font-size:.84rem;font-weight:700;color:var(--ink-2);"><input type="checkbox" id="hideDup" checked style="width:18px;height:18px;"> 과거 발행과 중복·유사한 기사 숨기기 <span id="hideDupN" style="color:var(--muted);font-weight:700;"></span></label>
         <button class="btn" id="btnAddUrl" style="width:100%;margin-top:10px;">🔗 URL로 기사 직접 추가</button>
         <div class="kwbar" id="kwbar"></div>
         <div id="candList" style="margin-top:8px;"></div>
@@ -495,6 +498,21 @@
     </div>
   </section>
 
+  <!-- 발행 직전: 과거 발행과 겹치는 기사 확인 -->
+  <section class="sheet" id="pastSheet" role="dialog" aria-label="과거 발행 기사 확인">
+    <div class="sheet-grip"></div>
+    <div class="sheet-head"><h2 class="sheet-title">⚠️ 과거에 낸 기사와 겹쳐요</h2><button class="icon-btn" data-close aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="sheet-body">
+      <div class="status warn" id="pastSum"></div>
+      <div id="pastList"></div>
+      <div class="row" style="margin-top:12px;">
+        <button class="btn grow" id="pastBack">← 돌아가기</button>
+        <button class="btn btn-primary grow" id="pastDrop">겹치는 기사 빼고 발행</button>
+      </div>
+      <button class="btn btn-soft" id="pastGo" style="width:100%;margin-top:8px;">그대로 발행</button>
+    </div>
+  </section>
+
   <!-- 공유 문구 -->
   <section class="sheet" id="shareSheet" role="dialog" aria-label="공유 문구">
     <div class="sheet-grip"></div>
@@ -571,7 +589,7 @@
     var A = {
       aff: 'medica', pool: null, kw: {}, pub: null,
       sel: {}, catOv: {}, order: [],          // 현재 계열사의 선정 상태 (key -> true / 분류 덮어쓰기 / 순서)
-      filter: 'all', kwFilter: '', q: '', sort: 'smart', hideDup: true, limit: 40, openCl: {}, head: {},
+      filter: 'all', kwFilter: '', q: '', sort: 'smart', hideDup: true, limit: 40, openCl: {}, head: {}, refVer: 1, arch: [], refs: null,
       tab: 'cand', runSel: null, preset: 'auto'     // runSel: 수집 대상 선택 (null = 현재 선택한 구분값 하나)
     };
     var quota = Object.assign({ target: 15, own: 6, comp: 5, press: 2 }, store.get('pr_quota', {}));
@@ -759,6 +777,89 @@
       if (a.pubTs) { var h = Math.max(0, (Date.now() / 1000 - a.pubTs) / 3600); rec = Math.max(0, Math.round(10 - h * 0.15)); if (h < 12) reasons.push('최신'); }
       var raw = ps + ks + qb + nb + rec; return { score: Math.max(10, Math.min(99, raw)), raw: raw, tier: tier, reasons: reasons };
     }
+    /* ═════════ 과거 발행 대조 (제목 완전일치 · 기사 주소 · 비슷한 제목) — scrape_naver.py 의 PastRef 와 같은 기준 ═════════ */
+    var SIM = { th: 0.4, days: 7, minGrams: 4 };                   // 엄격: 제목이 40% 이상 겹치면 '유사', 최근 7일 발행분과 비교
+    var TRACKQ = { fbclid: 1, gclid: 1, ref: 1, division: 1, from: 1, src: 1, source: 1, ocid: 1, cmpid: 1, mod: 1 };
+    function urlKeys(urls) {
+      var out = {};
+      (urls || []).forEach(function (u) {
+        if (!u) return; var p; try { p = new URL(String(u).trim()); } catch (x) { return; }
+        var host = p.hostname.toLowerCase().replace(/^(www|m|mobile)\./, ''); if (!host) return;
+        var path = p.pathname.replace(/\/+$/, ''), m;
+        if (host === 'n.news.naver.com' || host === 'news.naver.com') {
+          m = path.match(/\/(?:mnews\/)?article\/(\d+)\/(\d+)/);
+          if (m) { out['naver:' + m[1] + '/' + m[2]] = 1; return; }
+          if (p.searchParams.get('oid') && p.searchParams.get('aid')) { out['naver:' + p.searchParams.get('oid') + '/' + p.searchParams.get('aid')] = 1; return; }
+        }
+        var q = []; p.searchParams.forEach(function (v, k) { var kl = k.toLowerCase(); if (!TRACKQ[kl] && kl.indexOf('utm_') !== 0) q.push([k, v]); });
+        q.sort(function (a, b) { return a[0] < b[0] ? -1 : (a[0] > b[0] ? 1 : 0); });
+        if (!path && !q.length) return;                              // 첫 화면 주소 등은 기사 구분이 안 되므로 제외
+        out[host + path + (q.length ? '?' + q.map(function (x) { return x[0] + '=' + x[1]; }).join('&') : '')] = 1;
+      });
+      return Object.keys(out);
+    }
+    function dayAge(iso) { var t = Date.parse(iso + 'T00:00:00+09:00'), n = Date.parse(P.todayIso() + 'T00:00:00+09:00'); return isFinite(t) ? Math.round((n - t) / 86400000) : 0; }
+    /* 계열사별 참조 데이터: history(제목) + 최근 발행분 + 지난 기사(archive). exceptIso 날짜의 발행분은 '자기 자신'이라 제외 */
+    function buildRef(aff, exceptIso) {
+      var ref = { hist: {}, byNorm: {}, byUrl: {}, recent: [], today: {} }, seen = {};
+      var pub = A.pub || {}, pj = pub.published && pub.published[aff];
+      ((pub.history && pub.history[aff]) || []).forEach(function (h) { ref.hist[h] = 1; });
+      function add(date, e) {
+        ((e && e.articles) || []).forEach(function (a) {
+          var norm = P.normTitle(a.title), sk = date + '|' + norm; if (!norm || seen[sk]) return; seen[sk] = 1;
+          if (date === exceptIso) { ref.today[norm] = 1; urlKeys([a.url, a.naverUrl, a.realUrl]).forEach(function (k) { ref.today[k] = 1; }); return; }   // 오늘 발행분: 비교에서 제외(재발행 때 자기 자신과 겹치지 않도록)
+          var rec = { date: date, title: a.title };
+          if (!ref.byNorm[norm]) ref.byNorm[norm] = rec;
+          urlKeys([a.url, a.naverUrl, a.realUrl]).forEach(function (k) { if (!ref.byUrl[k]) ref.byUrl[k] = rec; });
+          if (dayAge(date) <= SIM.days) { var g = bigrams(a.title); if (Object.keys(g).length >= SIM.minGrams) ref.recent.push({ date: date, title: a.title, g: g }); }
+        });
+      }
+      if (pj && pj.date) add(P.toIso(pj.date), pj);
+      (A.arch || []).forEach(function (f) { var e = f && f.affiliates && f.affiliates[aff]; if (e && f.date) add(f.date, e); });
+      Object.keys(ref.today).forEach(function (k) { if (ref.hist[k] && !ref.byNorm[k]) delete ref.hist[k]; });   // 오늘 발행분 제목은 history 에도 들어 있으므로, 더 이전에 낸 적이 없으면 제외
+      return ref;
+    }
+    function pastRef(exceptIso) {
+      exceptIso = exceptIso || P.todayIso();
+      var ck = A.aff + '|' + exceptIso;
+      if (!A.refs || A.refs.ver !== A.refVer) A.refs = { ver: A.refVer };
+      return A.refs[ck] || (A.refs[ck] = buildRef(A.aff, exceptIso));
+    }
+    function bumpRef() { A.refVer = (A.refVer || 0) + 1; }
+    /* 반환: null 또는 { kind: 'exact' | 'url' | 'sim', date, title, score } */
+    function pastMatch(a, ref) {
+      var norm = P.normTitle(a.title);
+      if (norm && (ref.hist[norm] || ref.byNorm[norm])) { var h = ref.byNorm[norm] || {}; return { kind: 'exact', date: h.date || '', title: h.title || '', score: 1 }; }
+      var ks = urlKeys([a.url, a.naverUrl, a.srcUrl]);
+      for (var i = 0; i < ks.length; i++) if (ref.byUrl[ks[i]]) return { kind: 'url', date: ref.byUrl[ks[i]].date, title: ref.byUrl[ks[i]].title, score: 1 };
+      var g = bigrams(a.title); if (Object.keys(g).length < SIM.minGrams) return null;
+      var best = null; ref.recent.forEach(function (r) { var sc = jacc(g, r.g); if (sc >= SIM.th && (!best || sc > best.score)) best = { kind: 'sim', date: r.date, title: r.title, score: Math.round(sc * 100) / 100 }; });
+      return best;
+    }
+    function isSelfToday(a, ref) { var ks = urlKeys([a.url, a.naverUrl, a.srcUrl]).concat([P.normTitle(a.title)]); return ks.some(function (k) { return ref.today[k]; }); }
+    function evalPast(a) {                                          // 지금 시점 기준으로 다시 판정 (수집 때 매겨 둔 표시도 참고)
+      var ref = pastRef(), live = pastMatch(a, ref);
+      if (live) return live;
+      if (isSelfToday(a, ref)) return null;                         // 오늘 발행분과 같은 기사는 중복으로 보지 않음
+      if (a.duplicate) return { kind: 'exact', date: '', title: '', score: 1 };
+      if (a.simPast) return { kind: 'sim', date: a.simPast.date || '', title: a.simPast.title || '', score: a.simPast.score || 0 };
+      return null;
+    }
+    function pd(a) { if (a._pdv !== A.refVer) { a._pd = evalPast(a); a._pdv = A.refVer; } return a._pd; }
+    function pdMd(d) { return d && d.length >= 10 ? d.slice(5, 7) + '/' + d.slice(8, 10) : ''; }
+    function pdTag(m) {
+      if (!m) return '';
+      var md = pdMd(m.date), tip = m.title ? ' title="' + esc((md ? md + ' 발행: ' : '') + m.title) + '"' : '';
+      if (m.kind === 'sim') return '<span class="tg warn"' + tip + '>과거 발행과 유사' + (md ? ' ' + md : '') + ' · ' + Math.round(m.score * 100) + '%</span>';
+      return '<span class="tg warn"' + tip + '>과거 발행과 중복' + (md ? ' ' + md : '') + (m.kind === 'url' ? ' · 같은 주소' : '') + '</span>';
+    }
+    async function loadPastArchive() {                              // 지난 기사(archive) 최근 14일치를 읽어 대조 자료로 씀 (실패해도 history·최근 발행분으로 계속 동작)
+      var idx = null; try { idx = await readJson('archive/index.json'); } catch (e) {}
+      var dates = {}; if (idx && idx.dates) Object.keys(idx.dates).forEach(function (a) { (idx.dates[a] || []).forEach(function (d) { if (dayAge(d) <= 14) dates[d] = 1; }); });
+      var files = await Promise.all(Object.keys(dates).sort().slice(-14).map(function (d) { return readJson('archive/' + d + '.json').catch(function () { return null; }); }));
+      A.arch = files.filter(function (f) { return f && f.affiliates; }); bumpRef();
+      try { renderCand(); } catch (x) {}
+    }
     function cands() {
       var list = ((A.pool && A.pool.affiliates && A.pool.affiliates[A.aff] && A.pool.affiliates[A.aff].articles) || []).concat(A.extra || []);
       if (list.some(function (a) { return !a._k; }) || !list.every(function (a) { return a._cid !== undefined; })) markCoverage(list);
@@ -798,7 +899,7 @@
     function filtered() {
       var q = A.q.toLowerCase(), dup = A.hideDup;
       var arr = cands().filter(function (a) {
-        if (dup && a.duplicate && !a.manual && !A.sel[a._k]) return false;
+        if (dup && pd(a) && !A.sel[a._k]) return false;
         if (A.filter === 'selected' && !A.sel[a._k]) return false;
         if (A.filter !== 'all' && A.filter !== 'selected' && catOf(a) !== A.filter) return false;
         if (A.kwFilter && !((a.matchedKw || '') === A.kwFilter || (a.title || '').toLowerCase().indexOf(A.kwFilter.toLowerCase()) >= 0)) return false;
@@ -829,13 +930,14 @@
       return out;
     }
     function renderPills() {
-      var list = cands(), c = { all: 0, selected: 0, own: 0, comp: 0, ind: 0 };
-      list.forEach(function (a) { if (A.hideDup && a.duplicate && !a.manual && !A.sel[a._k]) return; c.all++; if (A.sel[a._k]) c.selected++; c[catOf(a)]++; });
+      var list = cands(), c = { all: 0, selected: 0, own: 0, comp: 0, ind: 0 }, hid = 0;
+      list.forEach(function (a) { if (pd(a) && !A.sel[a._k]) hid++; if (A.hideDup && pd(a) && !A.sel[a._k]) return; c.all++; if (A.sel[a._k]) c.selected++; c[catOf(a)]++; });
+      $('hideDupN').textContent = hid ? (A.hideDup ? '(' + hid + '건 숨김)' : '(' + hid + '건 표시 중)') : '';
       var defs = [['all', '전체'], ['selected', '선택됨'], ['own', L('own')], ['comp', L('comp')], ['ind', L('ind')]];
       $('catPills').innerHTML = defs.map(function (d) { return '<button class="chip" data-f="' + d[0] + '" aria-pressed="' + (A.filter === d[0]) + '">' + d[1] + ' ' + c[d[0]] + '</button>'; }).join('');
     }
     function renderKwBar() {
-      var cnt = {}; cands().forEach(function (a) { if (A.hideDup && a.duplicate && !a.manual && !A.sel[a._k]) return; if (a.matchedKw) cnt[a.matchedKw] = (cnt[a.matchedKw] || 0) + 1; });
+      var cnt = {}; cands().forEach(function (a) { if (A.hideDup && pd(a) && !A.sel[a._k]) return; if (a.matchedKw) cnt[a.matchedKw] = (cnt[a.matchedKw] || 0) + 1; });
       var ks = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; }).slice(0, 24);
       $('kwbar').innerHTML = ks.map(function (k) { return '<button class="kw' + (A.kwFilter === k ? ' active' : '') + '" data-kwf="' + esc(k) + '">#' + esc(k) + ' <span class="c">' + cnt[k] + '</span></button>'; }).join('');
     }
@@ -843,13 +945,13 @@
       var cat = catOf(a), on = !!A.sel[a._k], hi = a._score >= 80 ? 'hi' : (a._score >= 65 ? 'mid' : 'lo');
       var tags = '';
       if (a.manual) tags += '<span class="tg">🔗 직접 추가</span>';
-      if (a.duplicate) tags += '<span class="tg warn">과거 발행과 중복</span>';
+      if (pd(a)) tags += pdTag(pd(a));
       if (a.matchedKw) tags += '<span class="tg">#' + esc(a.matchedKw) + '</span>';
       if (a._tier === 1) tags += '<span class="tg">1등급 언론사</span>';
       if (a.source === 'google') tags += '<span class="tg">구글 보조</span>';
       (a._why || []).filter(function (w) { return w !== '주요 언론사' && w !== '직접 추가'; }).slice(0, 2).forEach(function (w) { tags += '<span class="tg reason">' + esc(w) + '</span>'; });
       var gb = (a._grp && (a._grp.open || a._grp.hid)) ? '<button class="more-iss" data-cl="' + a._cid + '">' + (a._grp.open ? '같은 이슈 접기 ▴' : '같은 이슈 ' + a._grp.hid + '건 더보기 ▾') + '</button>' : '';
-      return '<div class="cand' + (on ? ' sel' : '') + (a.duplicate ? ' dup' : '') + (a._fol ? ' fol' : '') + '" data-k="' + a._k + '" role="checkbox" aria-checked="' + on + '" tabindex="0">' +
+      return '<div class="cand' + (on ? ' sel' : '') + (pd(a) ? ' dup' : '') + (a._fol ? ' fol' : '') + '" data-k="' + a._k + '" role="checkbox" aria-checked="' + on + '" tabindex="0">' +
         '<span class="check">' + CHECK + '</span><div class="cand-main"><div class="cand-top">' +
         '<button class="badge badge-' + cat + ' catbtn" data-cat="' + a._k + '" aria-label="분류 변경">' + L(cat) + ' ⇄</button>' +
         '<span class="press">' + esc(a.press) + '</span><span>' + esc((a.time || '').slice(5)) + '</span><span class="score ' + hi + '">' + a._score + '점</span></div>' +
@@ -953,7 +1055,7 @@
     function bigrams(t) { var s = P.normTitle(t), o = {}; for (var i = 0; i < s.length - 1; i++) o[s.substr(i, 2)] = 1; return o; }
     function jacc(a, b) { var ka = Object.keys(a), n = 0; ka.forEach(function (k) { if (b[k]) n++; }); var u = ka.length + Object.keys(b).length - n; return u ? n / u : 0; }
     function autoSelect() {
-      var pool = cands().filter(function (a) { return !a.duplicate; }).slice();
+      var pool = cands().filter(function (a) { return !pd(a); }).slice();
       pool.sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0)); });
       var kept = [], grams = [], clN = {}, clP = {};
       pool.forEach(function (a) {                                  // 같은 이슈는 1건만(보도 매체 8곳 이상 초대형 이슈는 다른 매체 1건 더 허용)
@@ -1367,7 +1469,7 @@
     }
     /* ═════════ 주간 리뷰용 일일 스냅샷: 발행할 때 후보·점수·자동선정·최종선정을 reviews/data 에 저장(사이트에는 공개되지 않음) ═════════ */
     function buildSnapshot(e) {
-      var cl = cands().filter(function (a) { return !a.duplicate; }), auto = [];
+      var cl = cands().filter(function (a) { return !pd(a); }), auto = [];
       try { auto = autoSelect().map(function (a) { return a._k; }); } catch (x) {}
       var fin = selectedList().map(function (a) { return a._k; }), keep = {};
       fin.concat(auto).forEach(function (k) { keep[k] = 1; });
@@ -1419,13 +1521,40 @@
       } catch (x) { reflShow('<span>❌ 다시 배포하지 못했어요: ' + esc(x.message) + ' <a href="' + actionsUrl() + '" target="_blank" rel="noopener noreferrer">GitHub에서 직접 실행</a></span>', 'bad'); return; }
       watchReflect(e, { limit: 240 });
     }
-    async function doPublish() {
+    /* ═════════ 발행 직전: 과거에 발행했거나 비슷한 기사 확인 ═════════ */
+    var PW = { hits: [] };
+    function pastHits(e) {
+      var ref = pastRef(P.toIso(e.date)), out = [];
+      e.articles.forEach(function (x) { var m = pastMatch(x, ref); if (m) out.push({ k: key(x), a: x, m: m }); });
+      return out;
+    }
+    function showPastWarn(e, hits) {
+      PW.hits = hits;
+      var ex = hits.filter(function (h) { return h.m.kind !== 'sim'; }).length, sm = hits.length - ex;
+      $('pastSum').innerHTML = '<div class="grow"><b>선정한 ' + e.articles.length + '건 중 ' + hits.length + '건</b>이 이미 발행했거나 비슷한 기사예요.<br>' + (ex ? '같은 기사 ' + ex + '건' : '') + (ex && sm ? ' · ' : '') + (sm ? '비슷한 기사 ' + sm + '건' : '') + '</div>';
+      $('pastList').innerHTML = hits.map(function (h) {
+        var m = h.m, md = pdMd(m.date);
+        return '<div class="pw"><div class="pw-t">' + pdTag(m) + ' ' + esc(h.a.title) + '</div>' + (m.title ? '<div class="pw-s">' + (md ? md + ' 발행: ' : '이전 발행: ') + esc(m.title) + '</div>' : '') + '</div>';
+      }).join('');
+      $('pastDrop').textContent = '겹치는 ' + hits.length + '건 빼고 발행';
+      showSheet('pastSheet');
+    }
+    async function pastDropGo() {
+      var date = $('pubDate').value, reno = $('pubReno').checked;
+      PW.hits.forEach(function (h) { if (A.sel[h.k]) setSel(h.k, false); });
+      renderCand();
+      if (!selectedList().length) { closeSheets(); P.toast('⚠️ 겹치는 기사를 빼고 나니 남은 기사가 없어 발행하지 않았어요.', 4200); return; }
+      openPublish(); $('pubDate').value = date; if (!$('pubRenoWrap').hidden) $('pubReno').checked = reno;     // 발행 창을 다시 열되 입력한 날짜·알림 선택은 유지
+      await doPublish(true);
+    }
+    async function doPublish(skipPast) {
       var e = buildEntry();
       if (!/^\d{4}\.\d{2}\.\d{2}$/.test(e.date)) { P.toast('⚠️ 발행일을 YYYY.MM.DD 형식으로 입력해주세요.'); return; }
       var rep = P.isReport(A.aff), tg = P.targetOf(A.aff);
       if (!rep && !e.quote && !confirm('이 날짜(' + e.date + ')에 등록된 명언이 없습니다.\n[명언] 탭에서 먼저 등록하면 모든 계열사에 공통 적용됩니다.\n\n명언 없이(기본 문구로) 발행할까요?')) return;
       if (e.date !== P.toDot(P.todayIso()) && !confirm('발행일이 오늘(' + P.toDot(P.todayIso()) + ')이 아닌 ' + e.date + ' 입니다. 계속할까요?')) return;
       if (e.articles.length > P.maxOf(A.aff)) { P.toast('⚠️ 최대 ' + P.maxOf(A.aff) + '건까지 발행할 수 있습니다. 기사를 줄여주세요.'); return; }
+      if (skipPast !== true) { var hits = pastHits(e); if (hits.length) { showPastWarn(e, hits); return; } }     // 과거 발행과 겹치는 기사가 있으면 확인창
       var reno = !$('pubRenoWrap').hidden && $('pubReno').checked;                           // 재발행 + 알림 다시 보내기 체크
       if (reno) e.renotify = new Date().toISOString();                                       // 알림 발송 신호(값이 바뀌면 알림 발송)
       var btn = $('btnDoPublish'); btn.disabled = true; btn.textContent = '⏳ 발행 중…';
@@ -1456,7 +1585,7 @@
           return pubJson;
         }, 'publish: ' + e.name + ' daily news (' + e.date + ')');
         var pubJson = out.json;
-        A.pub = pubJson;
+        A.pub = pubJson; bumpRef();
         snapshotReview(e).catch(function (x) { try { console.warn('review snapshot failed', x); } catch (y) {} });   // 실패해도 발행에는 영향 없음
         store.set('pr_pub_date_' + P.todayIso(), e.date);
         closeSheets(); P.toast('🚀 [' + e.name + '] 발행 완료! ' + (unchanged ? '내용이 이전 발행과 같아 변경은 없어요. ' : '') + (reno ? '사이트 반영 확인 후 알림이 발송됩니다.' : '지난 기사 보관은 약 1분 뒤 반영됩니다.'), 4200);
@@ -1807,7 +1936,7 @@
       var res = await Promise.all([readJson('keywords.json').catch(function () { return null; }), readJson('published_data.json').catch(function () { return null; }), readJson('quotes.json').catch(function () { return null; })]);
       A.kw = res[0] || {}; A.pub = res[1]; A.quotes = qNorm(res[2]);
       var q = new URLSearchParams(location.search).get('corp'); if (q && P.AFFILIATES[q]) A.aff = q;
-      renderAff(); syncAffUi(); await loadPool();
+      renderAff(); syncAffUi(); await loadPool(); loadPastArchive();
       if (!A.kw[A.aff] && A.pool && A.pool.keywords) A.kw = A.pool.keywords;
       Object.keys(P.DEFAULT_KW || {}).forEach(function (k) { if (!A.kw[k]) A.kw[k] = JSON.parse(JSON.stringify(P.DEFAULT_KW[k])); });
     }
@@ -1903,7 +2032,10 @@
     });
     $('btnShareCopy').addEventListener('click', async function () { P.toast((await copyText($('shareText').value)) ? '✅ 복사했습니다. 단톡방·메일에 붙여넣으세요.' : '⚠️ 복사하지 못했습니다. 문구를 길게 눌러 직접 복사해 주세요.', 3000); });
     $('btnPreview').addEventListener('click', openPreview);
-    $('btnDoPublish').addEventListener('click', doPublish);
+    $('btnDoPublish').addEventListener('click', function () { doPublish(); });
+    $('pastBack').addEventListener('click', function () { showSheet('pubSheet'); });
+    $('pastGo').addEventListener('click', function () { showSheet('pubSheet'); doPublish(true); });
+    $('pastDrop').addEventListener('click', pastDropGo);
     $('btnRun').addEventListener('click', runScrape);
     ['dStart', 'dEnd'].forEach(function (id) { $(id).addEventListener('input', function () { A.preset = ''; document.querySelectorAll('[data-preset]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); renderRangeHint(); }); });
     $('pubReport').addEventListener('input', saveRptDraft);
