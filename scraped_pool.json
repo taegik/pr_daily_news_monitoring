@@ -21470,15 +21470,14 @@
     "2026-12-09": 325
   },
   "manualAdd": {
-    "runAt": "2026-12-08 09:02:14 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-09 08:16:29 KST",
+    "affiliate": "medica",
     "items": [
       {
-        "url": "https://www.biospectator.com/news/view/30632",
-        "ok": true,
-        "title": "Vetter파마, EU·美 생산시설 확충..\"임상제조역량 강화\"",
-        "error": "",
-        "press": "바이오스펙테이터"
+        "url": "https://n.news.naver.com/mnews/article/009/0005775107?sid=101",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (IncompleteRead)"
       }
     ]
   }
