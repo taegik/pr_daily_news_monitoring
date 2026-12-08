@@ -10736,8 +10736,168 @@
     "synergy": {
       "scrapedAt": "2026-12-08 05:55:00 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.07 ~ 2026.12.08",
-      "count": 312,
+      "count": 317,
       "articles": [
+        {
+          "id": 1796687982906,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 7일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241433",
+          "pubDateISO": "2026-12-07T16:00:00+09:00",
+          "time": "2026.12.07 16:00",
+          "pubTs": 1796626800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/XIkA3S",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■대웅제약, ‘브이올렛’ 마스터 클래스 첫 개최…맞춤형 지방 관리 전략 공유대웅제약(대표이사 박성수·이창재)은 지난 5~6일 서울 웨스틴조선호텔에서 국내 의료진 40여명이 참석한 가운데 ‘제1회 브이올렛 마스터 클래스(1st V-OLET MASTER CLASS IN SEOUL, 이하 VMC)’를 개최했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241433_116126_1751_v150.jpg"
+        },
+        {
+          "id": 1796687982904,
+          "category": "ind",
+          "press": "전자신문",
+          "title": "대전시, 바이오산업 기술수출 6조4000억 '역대 최대'…연구개발 넘어 생산거점 도약",
+          "url": "https://www.etnews.com/20261207000125",
+          "pubDateISO": "2026-12-07T21:00:00+09:00",
+          "time": "2026.12.07 21:00",
+          "pubTs": 1796644800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/2dQzxu",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "대전 바이오산업이 역대 최대 기술수출 실적과 글로벌 기업 대규모 투자에 힘입어 세계 바이오산업 중심도시를 향한 도약에 속도를 내고 있다. 대전시는 7일 호텔ICC에서 지역 바이오산업의 주요 성과를 공유하고 미래 발전 방향과 협력 의지를 다지는 '2026년 바이오인의 밤'을 성황리에 개최했다.",
+          "image": "https://img.etnews.com/news/article/2026/12/07/news-p.v1.20261207.0e0b5bb7c2274433bd1e601aa1683bed_P1.jpg"
+        },
+        {
+          "id": 1796687982903,
+          "category": "ind",
+          "press": "전자신문",
+          "title": "충북 글로벌 혁신특구 입셀, 중기부 장관상·日 시장진출 지원기업 선정",
+          "url": "https://www.etnews.com/20261207000410",
+          "pubDateISO": "2026-12-07T16:09:34+09:00",
+          "time": "2026.12.07 16:09",
+          "pubTs": 1796627374.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/Rwy1jI",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "충북 첨단재생바이오 글로벌 혁신특구가 일본 현지실증을 기반으로 특구기업의 글로벌 임상 진입과 해외시장 진출 성과를 창출하고 있다. 충북테크노파크는 글로벌 혁신특구 해외실증 참여기업 입셀(대표 주지현)이 '2026 규제자유특구 IR-DAY'에서 최우수상인 중소벤처기업부 장관상을 수상했다고 7일 밝혔다.",
+          "image": "https://img.etnews.com/news/article/2025/12/29/news-p.v1.20251229.9ac748cab5a24abba5da1c7146c0e7e2_P1.jpg"
+        },
+        {
+          "id": 1796687982902,
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]범부처재생의료사업단, 2030년 품목허가 3건 정조준",
+          "url": "https://www.yakup.com/news/index.html?mode=view&nid=336190",
+          "pubDateISO": "2026-12-08T08:59:42.897725+09:00",
+          "time": "2026.12.08 08:59",
+          "pubTs": 1796687982.897725,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/LHcuL6",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "(왼쪽부터) 김용수 R&amp;D운영기획본부장, 박장환 단장, 김지연 R&amp;D사업화지원본부장이 기자단과 질의응답을 진행하고 있다. ©약업신문=김홍식 기자국내 재생의료 연구개발(R&amp;D)의 컨트롤타워인 범부처...",
+          "image": "https://www.yakup.com/data/editor/news/202612/HQloVorz.jpg"
+        },
+        {
+          "id": 1796687982901,
+          "category": "ind",
+          "press": "biobookmedia",
+          "title": "셀트리온, 자체 제형 기술 임상 입증…제형 변경 CDMO 신호탄",
+          "url": "https://www.biobookmedia.com/articles/10296",
+          "pubDateISO": "2026-12-07T10:04:00+09:00",
+          "time": "2026.12.07 10:04",
+          "pubTs": 1796605440.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/sUaLgn",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "셀트리온, 자체 히알루로니다제 플랫폼 임상 1상 공개 외부 기술 의존 없이 제형 변경 CDMO 진출 기반 마련",
+          "image": "https://assets.biobook.co.kr/media/public/a9a4fb081b312d4d471233ca49db0ef8e8e8f83f4ae666e471b2e51e0b3b5239.png"
+        },
+        {
+          "id": 1796687982899,
+          "category": "ind",
+          "press": "이투데이",
+          "title": "공장 짓고 인수하고⋯글로벌 CDMO 생산시설 확보전",
+          "url": "https://www.etoday.co.kr/news/view/2657145",
+          "pubDateISO": "2026-12-08T05:00:00+09:00",
+          "time": "2026.12.08 05:00",
+          "pubTs": 1796673600.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/R2Ns11",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "삼성바이오로직스, 공장 증설·해외 기업 인수 병행론자, 美 거점 확대…우시바이오, 60만 리터 확보각국 정부도 바이오의약품 CDMO 육성 정책 펴 (그래",
+          "image": "https://img.etoday.co.kr/pto_db/2026/12/20261207170013_2429757_655_222.jpg"
+        },
+        {
+          "id": 1796687982898,
+          "category": "ind",
+          "press": "healthcaren",
+          "title": "바이오의약품 개발해도 생산할 곳이 없다?...CDMO 확보난 갈수록 심화 - 헬스케어N - 헬스조선,헬스케어엔",
+          "url": "https://m.healthcaren.com/news/news_article_yong.jsp?mn_idx=586453",
+          "pubDateISO": "2026-12-08T08:59:42.897725+09:00",
+          "time": "2026.12.08 08:59",
+          "pubTs": 1796687982.897725,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/tbiQfx",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "삼성바이오로직스 인천 송도 4공장. 회사는 올해 3분기 송도 1~4공장을 완전 가동했다. [사진=삼성바이오로직스 제공][헬스코리아뉴스 / 이창용] 바이오의약품을 대신 생산해 줄 공",
+          "image": "https://m.healthcaren.com/images/logo.png"
+        },
+        {
+          "id": 1796687982897,
+          "category": "comp",
+          "press": "이뉴스투데이",
+          "title": "‘K-세포배양 배지’ 국산화로 미래 연다… 의성군, 첨단재생의료 거점 도약",
+          "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2501362",
+          "pubDateISO": "2026-12-07T14:20:00+09:00",
+          "time": "2026.12.07 14:20",
+          "pubTs": 1796620800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/Q8vTum",
+          "addedTs": 1796687982.897725,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[이뉴스투데이 대구경북취재본부 손철규 기자] 대한민국 세포배양 산업의 핵심 거점으로 자리매김한 경북 의성군이 해외 의존도가 높은 세포배양 핵심 소재(배지)의 완전 국산화를 넘어, 이를 첨단재생 세포치료 실증 분야와 직결시키는 고부가가치 바이오소재 산업 고도화에 본격 나섰다.의성군(군수",
+          "image": "https://cdn.enewstoday.co.kr/news/thumbnail/202612/2501362_1349286_99_v150.jpg"
+        },
         {
           "id": 1796601519322,
           "category": "ind",
@@ -14087,23 +14247,6 @@
           "rank": 46
         },
         {
-          "id": 1796676900142,
-          "category": "comp",
-          "press": "전자신문",
-          "title": "대전시, 바이오산업 기술수출 6조4000억 '역대 최대'…연구개발 넘어 생...",
-          "url": "https://www.etnews.com/20261207000125",
-          "pubDateISO": "2026-12-07T21:01:00+09:00",
-          "time": "2026.12.07 21:01",
-          "pubTs": 1796644860.0,
-          "matchedKw": "머크",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/030/0003494228?sid=102",
-          "summary": "글로벌 바이오기업 머크가 4300억원을 투자한 둔곡지구 바이오프로세싱 생산센터가 문을 열었고, 코스닥 시가총액 1위 기업인 알테오젠으로부터 2532억원 규모의 생산공장 신설 투자를 유치했다. 이는 대전 바이오산업이...",
-          "rank": 43
-        },
-        {
           "id": 1796676900305,
           "category": "comp",
           "press": "전자신문",
@@ -14169,23 +14312,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/030/0003494173?sid=105",
           "summary": "독일 사이버보안·루마니아 의료기기 유통기업과 사업화 협력 AI 의료 소프트웨어 ‘디지센스’ 기술 고도화·해외 진출 추진 디지털 헬스케어 전문기업 시야인사이트가 유럽 기업과 협력해 인공지능(AI) 의료...",
-          "rank": 43
-        },
-        {
-          "id": 1796676900452,
-          "category": "ind",
-          "press": "전자신문",
-          "title": "충북 글로벌 혁신특구 입셀, 중기부 장관상·日 시장진출 지원기업 선정",
-          "url": "https://www.etnews.com/20261207000410",
-          "pubDateISO": "2026-12-07T16:10:00+09:00",
-          "time": "2026.12.07 16:10",
-          "pubTs": 1796627400.0,
-          "matchedKw": "의료기기",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/030/0003494161?sid=102",
-          "summary": "선정기업에는 일본 의약품의료기기종합기구(PMDA) 인허가 및 약가 등재 전략 관련 전문가 멘토링과 현지 주요 제약사, 위탁개발생산기업(CDMO), 임상시험수탁기관(CRO), 투자기관 등과의 네트워킹 기회를 제공한다....",
           "rank": 43
         },
         {
@@ -14320,22 +14446,6 @@
           "duplicate": false,
           "selected": false,
           "summary": "이에 보건복지부는 10월 30일 클립 결찰술을 신의료기술 평가결과에 반영해 평가유예 목록에서 삭제했으며, 이어 11월 급여목록을 개정해 기존 결찰술의 상대가치점수를 적용하고 클립 비용은 별도로 인정하기로 했다....",
-          "rank": 40
-        },
-        {
-          "id": 1796676900135,
-          "category": "comp",
-          "press": "이투데이",
-          "title": "공장 짓고 인수하고⋯글로벌 CDMO 생산시설 확보전",
-          "url": "https://www.etoday.co.kr/news/view/2657145",
-          "pubDateISO": "2026-12-08T05:00:00+09:00",
-          "time": "2026.12.08 05:00",
-          "pubTs": 1796673600.0,
-          "matchedKw": "머크",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "summary": "론자는 지난달 3일 독일 머크의 미국 CDMO 생산시설 5곳을 인수하는 최종 계약을 체결했다. 인수 금액은 수억 유로 규모로 거래는 내년 중반 마무리될 예정이다. 거래가 완료되면 론자의 미국 내 CDMO 생산 거점은 기존...",
           "rank": 40
         },
         {
@@ -21156,50 +21266,77 @@
     "2026-12-08": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-08 08:52:59 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-08 08:59:42 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172387&ref=naverpc",
+        "url": "https://is.gd/Q8vTum",
         "ok": true,
-        "title": "[메디칼타임즈] AI 초음파 시대와도 의사의 눈과 해석은 여전히 중요",
+        "title": "‘K-세포배양 배지’ 국산화로 미래 연다… 의성군, 첨단재생의료 거점 도약",
         "error": "",
-        "press": "메디컬타임즈"
+        "press": "이뉴스투데이"
       },
       {
-        "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36766",
+        "url": "https://is.gd/tbiQfx",
         "ok": true,
-        "title": "[인터뷰] 中 이노소닉스 청페이펑 회장 “압전 소재부터 초음파 트랜스듀서까지…한국 의료기기 시장 진출 추진”",
+        "title": "바이오의약품 개발해도 생산할 곳이 없다?...CDMO 확보난 갈수록 심화 - 헬스케어N - 헬스조선,헬스케어엔",
         "error": "",
-        "press": "바이오타임즈"
+        "press": "healthcaren"
       },
       {
-        "url": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
+        "url": "https://is.gd/R2Ns11",
         "ok": true,
-        "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
+        "title": "공장 짓고 인수하고⋯글로벌 CDMO 생산시설 확보전",
         "error": "",
-        "press": "메디칼업저버"
+        "press": "이투데이"
       },
       {
-        "url": "https://www.newspim.com/news/view/20261207000980",
-        "ok": true,
-        "title": "\"남 일 아니다\" 주요 외신들, LG엔솔 해킹 사태 앞다퉈 보도",
-        "error": "",
-        "press": "뉴스핌"
+        "url": "https://is.gd/a0UV16",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 404) — 접근이 제한된 사이트일 수 있습니다."
       },
       {
-        "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+        "url": "https://is.gd/sUaLgn",
         "ok": true,
-        "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+        "title": "셀트리온, 자체 제형 기술 임상 입증…제형 변경 CDMO 신호탄",
         "error": "",
-        "press": "동아일보"
+        "press": "biobookmedia"
       },
       {
-        "url": "https://dailymedi.com/news/news_view.php?wr_id=943437",
+        "url": "https://is.gd/LHcuL6",
         "ok": true,
-        "title": "응급·산모 등 고위험 출혈 환자 생명선 ‘공급 중단’ 위기",
+        "title": "[약업신문]범부처재생의료사업단, 2030년 품목허가 3건 정조준",
         "error": "",
-        "press": "데일리메디"
+        "press": "약업신문"
+      },
+      {
+        "url": "https://is.gd/Rwy1jI",
+        "ok": true,
+        "title": "충북 글로벌 혁신특구 입셀, 중기부 장관상·日 시장진출 지원기업 선정",
+        "error": "",
+        "press": "전자신문"
+      },
+      {
+        "url": "https://is.gd/2dQzxu",
+        "ok": true,
+        "title": "대전시, 바이오산업 기술수출 6조4000억 '역대 최대'…연구개발 넘어 생산거점 도약",
+        "error": "",
+        "press": "전자신문"
+      },
+      {
+        "url": "https://is.gd/YhN1Ya",
+        "ok": true,
+        "title": "[의료기기업계 소식] 12월 7일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/XIkA3S",
+        "ok": true,
+        "title": "[제약업계 소식] 12월 7일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   }
