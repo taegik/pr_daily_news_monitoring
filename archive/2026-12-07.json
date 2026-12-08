@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-07",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.07",
+      "quote": "우리의 가장 큰 약점은 포기하는 데 있다. 성공하는 가장 확실한 방법은 언제나 한 번 더 시도하는 것이다.",
+      "author": "토머스 에디슨",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "SBS",
+          "title": "증시 조정에 저축은행 실적 '뚝'…상위 10곳 3분기 순익 73%↓",
+          "url": "https://biz.sbs.co.kr/article_hub/20000351021?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000547826?sid=101",
+          "summary": "상위 10개사 중 7곳(교보SBI·OK·한국투자·웰컴·다올·신한·DB)의 당기순이익이 줄었고, 특히 대형 4개사... 경우 수신 관리나 금융당국 규제 영향이 덜한 대출 운용 등을 검토해야 하는 상황\"이라고 전했습니다.",
+          "pubDateISO": "2026-12-06T09:31:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "동아일보",
+          "title": "금융자산 10억이상 부자, 작년 처음 50만명 넘겨… “증시 덕분”",
+          "url": "https://www.donga.com/news/Economy/article/all/20261206/135151355/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003767760?sid=101",
+          "summary": "대신 증권사 비중은 36.9%로 5.1%포인트 올랐다. 총자산에서 주식이 차지하는 비중(9.9%)은 예·적금(8.1%)을 앞질렀다. 지난해 금융투자로 수익을 냈다는 응답은 56.4%로 21.5%포인트 늘었고, 주식으로 수익을 봤다는...",
+          "pubDateISO": "2026-12-07T00:32:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선일보",
+          "title": "국내 주요 저축은행 3분기 순이익 73% 급감…조달비용 부담·증시 조정 ...",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/06/D2UTUAC5RZEORAK3JOCRRNXEQY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004013675?sid=101",
+          "summary": "(교보SBI·OK·한국투자·웰컴·다올·신한·DB)의 순이익이 뒷걸음질 쳤으며, 애큐온·하나·JT친애 등 3곳이 흑자 전환에 성공했으나 대형사들의 실적 부진을 메우기에는 역부족이었다. 실적 하락의 주원인은 유가증권...",
+          "pubDateISO": "2026-12-06T09:40:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "[단독] 5대 금융그룹 \"증안펀드 증권사 부담 확대하라\"...증권사 \"건전성...",
+          "url": "https://www.fnnews.com/news/202612061624558262",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005614902?sid=101",
+          "summary": "현재 증권업계는 이익 기준으로 한국투자증권, 미래에셋증권이 상위 1·2위를 달리고 있으며, NH투자·키움·삼성증권·KB·메리츠증권·하나·대신증권 등이 10위권에 포진해 있다. 5대 금융지주그룹 계열 증권사는 KB·하나...",
+          "pubDateISO": "2026-12-06T17:57:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "금융위 1급 인사 '물꼬'…국장 승진·금감원 수부 인사 검증 착수",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01485846645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006420841?sid=101",
+          "summary": "금융당국 사정에 밝은 한 관계자는 “검증에 2~3주 정도 소요된다”면서 “현재 파견 나가 있는 국장급 인사들이 금융위로 돌아오는 내년 1~2월 시점과 맞물려 인사가 진행될 수 있다”고 말했다. 국장 승진 인사로 일부...",
+          "pubDateISO": "2026-12-06T13:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "금융위, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+          "url": "https://biz.sbs.co.kr/article_hub/20000351019?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000547824?sid=101",
+          "summary": "가상자산 거래소에서 해킹 사고가 잇따르자 금융당국이 입·출금 거래가 적은 가상자산사업자에게 이용자 자산의 100%를 인터넷과 분리된 '콜드월렛'에 보관하는 방안을 적극 검토하도록 했습니다. 올해 말까지 한시적으로...",
+          "pubDateISO": "2026-12-06T09:23:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "금감원·경기도특사경, 대부중개사이트 점검…등록증 위조·DB 불법거래...",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896757",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014365993?sid=101",
+          "summary": "5일 금융당국에 따르면 금감원은 지난 8월 31일부터 10월 30일까지 대부중개사이트에 대한 단독 점검과 경기도 소재 대부중개사이트를 대상으로 한 경기도 특사경과의 공동점검을 병행했다. 이후 공동점검 과정에서...",
+          "pubDateISO": "2026-12-06T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "구다이글로벌, IPO 밸류 변화 조짐…'10조→6조' 가능성",
+          "url": "https://www.mt.co.kr/stock/2026/12/07/2026120417325459229",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005451279?sid=101",
+          "summary": "6일 투자은행(IB) 업계에 따르면 구다이글로벌의 상장예비심사 결과가 해를 넘길 것이란 관측이 나온다.... IB업계 한 관계자는 \"구다이글로벌이 10조원의 기업가치를 온전히 책정받기가 쉽지는 않은 상황\"이라며...",
+          "pubDateISO": "2026-12-06T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "‘기대반 우려반’ 출발, 김용범의 자본시장 개혁팀",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/06/BVRHETVLTFAOTP5VOQDSCSA6XA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004013739?sid=101",
+          "summary": "이 대통령은 지난달 29일 그에게 한국거래소 이사장을 권했지만 그가 고사했다고 밝혔다. 1989년 대한생명 증권부에서 일을 시작해 스위스계 CSFB에서 채권 트레이딩을 맡았다. 2001년 38세에 삼성투신운용(현...",
+          "pubDateISO": "2026-12-06T18:13:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "경영권 분쟁에 주가 뛰자…CB·EB 투자자들 ‘방긋’ [시그널]",
+          "url": "https://www.sedaily.com/article/20123229?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004689945?sid=101",
+          "summary": "6일 투자은행(IB) 업계에 따르면 코스닥 상장사 메타바이오메드가 2024년 발행한 8회차 CB 중 약 6만 4786주에... IB 업계 관계자는 “경영권 분쟁은 판도에 따라 주가가 크게 출렁일 수 있는 데다 전환 물량이 한 번에...",
+          "pubDateISO": "2026-12-06T20:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "금융위 사무처장 채웠지만…당국 '도미노 인사' 해 넘기나",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896297",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014364442?sid=101",
+          "summary": "다만 수석부원장 후임 인선은 금감원장 제청과 금융위 임명, 고위직 인사 검증 절차에 시간이 걸리는 데다... 금감원은 내부 국·실장급 정기 인사를 이르면 다음 주 중 단행하고 후속 임원 인사를 진행하되, 금융위 1급...",
+          "pubDateISO": "2026-12-04T15:23:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "서울서 100억 빌려주면 105억?… 수도권 저축은행 속앓이",
+          "url": "https://www.mt.co.kr/finance/2026/12/06/2026120414562831237",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005451295?sid=101",
+          "summary": "금융당국이 추진하는 포용금융 추진에도 차질이 예상된다는 지적이 나온다. 앞서 금융위는 저축은행이 시중은행으로부터 돈을 빌려 중저신용자에 연 10%대 금리로 대출해주는 '온렌딩'을 발표했다. 예대율이 100% 근접한...",
+          "pubDateISO": "2026-12-06T13:39:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "K의료기기 美 판로…PEF가 뚫었다[시그널]",
+          "url": "https://www.sedaily.com/article/20123294?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004689888?sid=101",
+          "summary": "6일 투자은행(IB) 업계에 따르면 뛰어난 기술력을 갖추고도 판로 개척에 막혀 내수에 머물던 국내 기업들이 PEF의 경영·컨설팅 역량을 발판 삼아 실적을 대폭 끌어올리는 사례가 곳곳에서 포착되고 있다. 자본력과...",
+          "pubDateISO": "2026-12-06T17:45:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "\"코스피 반등하려면 순환매 필수\"... 신용융자 줄고 고객예탁금 증가",
+          "url": "https://www.fnnews.com/news/202612061806357255",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005614913?sid=101",
+          "summary": "6일 한국거래소에 따르면 지난 4일 급락장에서는 대형주(-5.22%)와 함께 중형주(-3.16%)와 소형주(-2.06%)도 동반 하락했다. 유가증권시장 하락 종목은 759개로 상승 종목(상한가 포함 128개)의 약 6배였다. 같은 날 외국인 수급도...",
+          "pubDateISO": "2026-12-06T18:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "李 대통령 'IR 활성화' 주문에…코스닥 '年 1회 의무화' 추진",
+          "url": "https://www.newsis.com/view/NISX20261206_0003897461",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014365981?sid=101",
+          "summary": "6일 금융투자업계에 따르면 한국거래소는 내년 1월 중 코스닥 상장사의 IR 의무화 방안과 관련해 상장기업과 투자자 등 시장 참여자들의 의견을 듣는 공청회를 여는 방안을 검토할 것으로 전해졌다. 현행 상장 규정에...",
+          "pubDateISO": "2026-12-06T11:58:00+09:00"
+        }
+      ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.07",
+      "quote": "우리의 가장 큰 약점은 포기하는 데 있다. 성공하는 가장 확실한 방법은 언제나 한 번 더 시도하는 것이다.",
+      "author": "토머스 에디슨",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "메디코파마",
+          "title": "세운메디칼, 中서 십이지장 스텐트 수입·유통·사용 잠정 중단",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70807",
+          "summary": "[메디코파마뉴스=정재노 기자] 중국 당국이 국내 의료기기 업체 세운메디칼의 십이지장용 스텐트에 대해 수입·유통·사용 잠정 중단 조치를 내렸다. 해당 제품이 중국 현지 병원의 의료기기 집중구매 관련 제품 명단에 포함된 지 약 일주일 만이다.5일 국가약품감독관리국(NMPA)의 공고에 따르",
+          "pubDateISO": "2026-12-05T08:20:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "뉴데일리",
+          "title": "[현장] 간종양 찾아내고 로봇 수술 돕는다 … AI 만난 초음파의 진화",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/06/2026120650074.html",
+          "summary": "\"과거에는 초음파로 장기의 모양을 관찰한다는 개념이 강했다면 최근에는 비침습적인 정밀 진단 도구로 진화했습니다. 환자의 검사 부담을 줄이고 합병증 발생 위험을 예측하는 것은 물론 맞춤형 치료의 기반이 될 수도 있죠.",
+          "pubDateISO": "2026-12-07T00:45:22+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "차세대 인공판막 ‘사피엔3’ 등장…경쟁 치열 전망",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943372",
+          "summary": "﻿﻿﻿﻿경피적 대동맥판막삽입술(TAVI) 치료 관심이 시술 이후까지 고려하는 ‘평생 관리’로 넓혀지고 있다. 특히 판막 석회화를 억제하는 새 인공판막 등장으로 인공판막 시장 경쟁도 새 국면을 맞았다. 6일 의료기기 업계에 따르면 에드워즈라이프사이언시스코리아의 풍선확장형 인공판막 ‘사피엔3 울트라 레질리아’가 12월 1일부터 건강보험 급여를 적용받았다.",
+          "pubDateISO": "2026-12-07T08:44:46.154103+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의학신문",
+          "title": "싱가포르선 임상·인허가, 인도선 유통망 정조준…K-헬스케어 현지 안착 ‘청신호’",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018082",
+          "summary": "[의학신문·일간보사=오인규 기자] 국내 의료기기·디지털헬스케어 기업들의 해외 시장 공략이 일회성 전시 참가나 단기 네트워킹에서 벗어나, 현지 의료진 검증과 대형",
+          "pubDateISO": "2026-12-04T09:09:29+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "AI 버블론 제기 속 의료AI ‘대형 투자’ 주목",
+          "url": "https://www.dailymedi.com/news/news_view.php?wr_id=943185",
+          "summary": "﻿﻿﻿﻿﻿﻿인공지능(AI) 기업의 고평가 논란이 확산하고 있는 가운데 국내 의료AI 기업들이 잇따라 대규모 자금 유치에 성공하며 주목받고 있다.6일 업계에 따르면 최근 AI 기업 수익성에 대한 우려와 기업공개(IPO) 시장 위축 등으로 스타트업 투자시장 관망세가 짙어지고 있다.",
+          "pubDateISO": "2026-12-07T08:17:43.544335+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "\"눈 사진으로 건강 본다\"…의료AI 기업들 '혈투'",
+          "url": "https://www.newsis.com/view/NISX20261204_0003896483",
+          "summary": "[서울=뉴시스]송종호 기자 = 눈을 촬영한 사진으로 실명을 일으킬 수 있는 안질환의 이상 소견을 찾아내고 심혈관질환의 발생 위험까지 평가하는 의료 인공지능(AI)이 주목받고 있다. 국내 의료AI 기업들은 안저 영상의 활용 범위를 넓히는 동시에 해외 인허가 획득과 국내 의료기관 공급 등을 통해 시장 선점에 나서고 있다.",
+          "pubDateISO": "2026-12-06T06:44:24+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의료기기뉴스라인",
+          "title": "헬스리안, 12유도 웨어러블 심전계 식약처 제조인증 획득",
+          "url": "http://www.kmdianews.com/news/articleView.html?idxno=71663",
+          "summary": "헬스리안(대표 노태환)은 12유도 웨어러블 심전계 ‘카디오(Cardio) EM’이 식품의약품안전처로부터 2등급 의료기기 제조인증을 획득했다고 4일 밝혔다.이번 인증으로 헬스리안은 병원 검사실과 병상뿐 아니라 구급현장, 도서산간 지역 등 12유도 심전도 측정이 필요한 다양한 의료 현장에 Cardio EM을 공급할 수 있는 기반을 마련했다.",
+          "pubDateISO": "2026-12-04T14:44:50+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "팜뉴스",
+          "title": "큐렉소, 의료로봇 수출 2000만 달러…대통령 표창 수상",
+          "url": "https://www.pharmnews.com/news/articleView.html?idxno=308638",
+          "summary": "[팜뉴스=우정민 기자] 의료로봇 기업 큐렉소가 최근 1년간 2000만 달러의 수출 실적을 기록했다. 큐렉소는 제63회 무역의 날 기념식에서 ‘2000만불 수출의",
+          "pubDateISO": "2026-12-04T14:50:19+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헬스포커스뉴스",
+          "title": "동아ST, 메쥬ᆞ딥카디오와 AI 심전도 기반 디지털헬스케어 공동 개발",
+          "url": "https://www.healthfocus.co.kr/news/articleView.html?idxno=210538",
+          "summary": "동아에스티가 메쥬, 딥카디오와 손잡고 인공지능(AI) 기반 심전도 분석 기술을 활용한 디지털 헬스케어 사업 확대에 나선다.동아에스티는 지난 30일 서울 동대문구 본사에서 메쥬, 딥카디오와 디지털 헬스케어 사업협력을 위한 3자 업무협약(MOU)을 체결했다고 3일 밝혔다.이번 협약은 3사",
+          "pubDateISO": "2026-12-04T12:31:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의료기기뉴스라인",
+          "title": "루닛, MS 마켓플레이스서 의료 AI 플랫폼 판매 개시",
+          "url": "http://www.kmdianews.com/news/articleView.html?idxno=71659",
+          "summary": "루닛(대표 서범석)은 마이크로소프트(MS)와 공동 개발한 ‘파운데이션 모델 서비스(FMS)’가 MS 마켓플레이스(Microsoft Marketplace)에서 판매를 시작했다고 지난 3일 밝혔다.MS 마켓플레이스는 기업 고객이 클라우드 솔루션과 애플리케이션 등을 검색하고 구매할 수 있는 통합 온라인 플랫폼이다.",
+          "pubDateISO": "2026-12-04T13:30:12+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "[바이오사이언스] 식약처 신속심사로 4년간 혁신의약품 62개 허가",
+          "url": "https://www.yna.co.kr/view/AKR20261204154300017?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016481995?sid=101",
+          "summary": "5일 식약처 식품의약품안전평가원이 발간한 'GIFT 성과브리프'에 따르면 2022년 9월 GIFT 도입 이후 올해... 식약처 관계자는 \"앞으로도 환자와 의료 현장의 목소리를 반영해 중증·희귀질환 환자에게 필요한 치료제가...",
+          "pubDateISO": "2026-12-05T10:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 4일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241422",
+          "summary": "■ 딥노이드, 세계 최고 권위 AI 학회 ‘NeurIPS’서 2년 연속 인정딥노이드(대표 최우식)는 세계적 권위의 AI 학회 ‘NeurIPS(Neural Information Processing Systems) 2026’에 자사 연구팀의 논문 3편이 채택됐다고 4일 밝혔다.",
+          "pubDateISO": "2026-12-04T16:00:00+09:00"
+        }
+      ]
+    },
+    "synergy": {
+      "name": "시너지이노베이션",
+      "manager": "PR팀",
+      "date": "2026.12.07",
+      "quote": "우리의 가장 큰 약점은 포기하는 데 있다. 성공하는 가장 확실한 방법은 언제나 한 번 더 시도하는 것이다.",
+      "author": "토머스 에디슨",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "PRESS9",
+          "title": "바이넥스, 獨 머크와 전략적 제휴…싱가포르 안전성 시험 인프라 활용",
+          "url": "http://www.press9.kr/news/articleView.html?idxno=87718",
+          "summary": "[프레스나인] 바이넥스가 독일 머크와 전략적 제휴를 맺고 바이오의약품 위탁개발생산(CDMO) 서비스 영역을 확대한다. 싱가포르를 비롯한 머크의 글로벌 바이오안전성 시험 인프라를 활용해 해외 고객사의 개발 및 상업생산 지원 역량을 강화한다는 전략이다.",
+          "pubDateISO": "2026-12-06T10:02:35+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "뉴스핌",
+          "title": "차바이오그룹, 세포치료제 개발 전주기 공략…'K-Cell' 승부수",
+          "url": "https://np.newspim.com/news/view/20261206000093",
+          "summary": "[서울=뉴스핌] 양태훈 기자 = 차바이오그룹이 질환별로 치료제 개발에 적합한 원료세포를 확보하고, 미국의 생산시설과 국내 병원의 초기 임상 역량을 연결하는 사업 구상을 내놨다. 세포·유전자치료제(CGT) 개발에 필요한 원료 확보부터 생산, 임상시험까지 연계",
+          "pubDateISO": "2026-12-06T14:46:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "메디코파마",
+          "title": "롯데바이오 파트너 알보텍, 美 바이오시밀러 3종 허가…특허 분쟁 변수",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70806",
+          "summary": "[메디코파마뉴스=정재노 기자] 롯데바이오로직스와 원료의약품 생산계약을 맺은 아이슬란드 바이오시밀러 기업 알보텍(Alvotech)이 미국에서 바이오시밀러 3종의 허가를 동시에 획득했다. 미국 판매는 테바와 닥터레디스가 나눠 맡는다. 골리무맙 바이오시밀러는 제조공정 특허 가처분으로 판매에",
+          "pubDateISO": "2026-12-05T07:50:20+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]“바이오 원부자재 95% 수입 의존…규제 장벽 낮은 소부장부터 국산화”",
+          "url": "https://www.yakup.com/news/index.html?mode=view&nid=336185",
+          "summary": "글로벌데이터 박효진 이사가 ‘한국 바이오경제 전망 세미나’에서 발표하고 있다.©약업신문=권혁진 기자글로벌데이터 박효진 이사.©약업신문=권혁진 기자국내 바이오의약품 기업들이 생산설비를 잇달아 확충하고 ...",
+          "pubDateISO": "2026-12-07T08:58:39.313109+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 완제 위탁생산",
+          "url": "https://www.yna.co.kr/view/AKR20261204145600017",
+          "summary": "삼성바이오로직스[207940]가 알테오젠[196170]의 아일리아 바이오시밀러인 '아이럭스비'의 완제의약품을 ...",
+          "pubDateISO": "2026-12-05T07:00:02+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "비티젠, 111억 규모 의약품 위탁생산 계약…올해 누적 계약금 617억",
+          "url": "https://www.mt.co.kr/thebio/2026/12/04/2026120416340970947",
+          "summary": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠이 100억원 이상의 글로벌 의약품 위탁생산 계약을 체결했다. 이번 계약으로 올해 공시한 위탁생산 누적 계약금액은 총 617억원으로 늘어났다.",
+          "pubDateISO": "2026-12-04T16:52:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "동물시험 대안 '오가노이드'…이대목동병원, 평가모델 개발",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=423418",
+          "summary": "동물시험을 대체할 수 있는 비임상 평가기술에 대한 관심이 높아지면서 인체 조직의 특성을 반영한 오가노이드 기반 평가모델 개발에 의료기관과 바이오기업이 협력한다. 이대목동병원 유로진 유효성평가센터는 지난 3일 포도테라퓨틱스와 오가노이드 기반 비임상 평가모델 개발을 위한 업무협약(MOU)을 체결했다. 협약식에는 김청수 유로진 유효성평가센터장과 김영주 부센터장,",
+          "pubDateISO": "2026-12-04T17:27:31+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의학신문",
+          "title": "일, 교토대-시마즈제작소, iPS세포 배양액 공동개발 착수",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018088",
+          "summary": "[의학신문·일간보사=정우용 기자] 일본 교토대 iPS세포연구소(CiRA)와 시마즈제작소는 지난 2일 재생의료에 이용되는 인공다능성줄기세포(iPS세포) 분화에 적합",
+          "pubDateISO": "2026-12-07T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
+          "url": "https://www.etnews.com/20261204000168",
+          "summary": "헬스케어 업계가 위탁생산과 단일 생산기지 의존 구조에서 벗어나 의료기기·장비 제조 인프라 확충에 속도를 내고 있다. 6일 관련업계에 따르면 GC녹십자웰빙·시지바이오·제이브이엠은 각각 메디컬 에스테틱 생산 내재화, 원료·완제품 수직계열화, 중국 현지 거점 가동 등을 통해 원가 경쟁력과 글로벌 시장 대응력을 강화하고 있다.",
+          "pubDateISO": "2026-12-06T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 4일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241422",
+          "summary": "■ 딥노이드, 세계 최고 권위 AI 학회 ‘NeurIPS’서 2년 연속 인정딥노이드(대표 최우식)는 세계적 권위의 AI 학회 ‘NeurIPS(Neural Information Processing Systems) 2026’에 자사 연구팀의 논문 3편이 채택됐다고 4일 밝혔다.",
+          "pubDateISO": "2026-12-04T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "청년의사",
+          "title": "오유경 처장이 꼽은 올해 성과 '240일 허가'…내년엔 디지털융합의약품",
+          "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045256",
+          "summary": "식품의약품안전처 오유경 처장이 올해 대표 정책 성과로 '240일 허가·심사 과정 개편안'을 꼽았다. 내 주요 과제로는 디지털융합의약품 허가·심사 체계 구축과 위탁개발생산(CDMO) 특별법의 안착을 제시했다.오 처장은 지난 4일 충북 오송에서 열린 식약처 출입 전문지 기자단과의 간담회에서 올해 주요 성과와 내년 과제에 대해 이같이 밝혔다.",
+          "pubDateISO": "2026-12-07T06:23:12+09:00",
+          "head": 3
+        }
+      ]
+    },
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.07",
+      "quote": "우리의 가장 큰 약점은 포기하는 데 있다. 성공하는 가장 확실한 방법은 언제나 한 번 더 시도하는 것이다.",
+      "author": "토머스 에디슨",
+      "articles": [
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 4일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241422",
+          "summary": "■ 딥노이드, 세계 최고 권위 AI 학회 ‘NeurIPS’서 2년 연속 인정딥노이드(대표 최우식)는 세계적 권위의 AI 학회 ‘NeurIPS(Neural Information Processing Systems) 2026’에 자사 연구팀의 논문 3편이 채택됐다고 4일 밝혔다.",
+          "pubDateISO": "2026-12-04T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "헬스케어 업계, 제조 경쟁력 강화 박차…자체 공장·해외 거점 잇단 구축",
+          "url": "https://www.etnews.com/20261204000168",
+          "summary": "헬스케어 업계가 위탁생산과 단일 생산기지 의존 구조에서 벗어나 의료기기·장비 제조 인프라 확충에 속도를 내고 있다. 6일 관련업계에 따르면 GC녹십자웰빙·시지바이오·제이브이엠은 각각 메디컬 에스테틱 생산 내재화, 원료·완제품 수직계열화, 중국 현지 거점 가동 등을 통해 원가 경쟁력과 글로벌 시장 대응력을 강화하고 있다.",
+          "pubDateISO": "2026-12-06T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "[COVER STORY① OVERVIEW]‘대체’에서 ‘표준’으로 부상… 신약개발 문법 바꾼 NAMs",
+          "url": "https://www.hankyung.com/article/202611308276i",
+          "summary": "[COVER STORY① OVERVIEW]‘대체’에서 ‘표준’으로 부상… 신약개발 문법 바꾼 NAMs, 글 박정태 K-오가노이드 컨소시엄 회장",
+          "pubDateISO": "2026-12-04T11:40:21+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "동물시험 대안 '오가노이드'…이대목동병원, 평가모델 개발",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=423418",
+          "summary": "동물시험을 대체할 수 있는 비임상 평가기술에 대한 관심이 높아지면서 인체 조직의 특성을 반영한 오가노이드 기반 평가모델 개발에 의료기관과 바이오기업이 협력한다. 이대목동병원 유로진 유효성평가센터는 지난 3일 포도테라퓨틱스와 오가노이드 기반 비임상 평가모델 개발을 위한 업무협약(MOU)을 체결했다. 협약식에는 김청수 유로진 유효성평가센터장과 김영주 부센터장,",
+          "pubDateISO": "2026-12-04T17:27:31+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스핌",
+          "title": "차바이오그룹, 세포치료제 개발 전주기 공략…'K-Cell' 승부수",
+          "url": "https://np.newspim.com/news/view/20261206000093",
+          "summary": "[서울=뉴스핌] 양태훈 기자 = 차바이오그룹이 질환별로 치료제 개발에 적합한 원료세포를 확보하고, 미국의 생산시설과 국내 병원의 초기 임상 역량을 연결하는 사업 구상을 내놨다. 세포·유전자치료제(CGT) 개발에 필요한 원료 확보부터 생산, 임상시험까지 연계",
+          "pubDateISO": "2026-12-06T14:46:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디코파마",
+          "title": "롯데바이오 파트너 알보텍, 美 바이오시밀러 3종 허가…특허 분쟁 변수",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70806",
+          "summary": "[메디코파마뉴스=정재노 기자] 롯데바이오로직스와 원료의약품 생산계약을 맺은 아이슬란드 바이오시밀러 기업 알보텍(Alvotech)이 미국에서 바이오시밀러 3종의 허가를 동시에 획득했다. 미국 판매는 테바와 닥터레디스가 나눠 맡는다. 골리무맙 바이오시밀러는 제조공정 특허 가처분으로 판매에",
+          "pubDateISO": "2026-12-05T07:50:20+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "비티젠, 111억 규모 의약품 위탁생산 계약…올해 누적 계약금 617억",
+          "url": "https://www.mt.co.kr/thebio/2026/12/04/2026120416340970947",
+          "summary": "동아쏘시오그룹의 바이오의약품 위탁생산(CMO) 전문기업 비티젠이 100억원 이상의 글로벌 의약품 위탁생산 계약을 체결했다. 이번 계약으로 올해 공시한 위탁생산 누적 계약금액은 총 617억원으로 늘어났다.",
+          "pubDateISO": "2026-12-04T16:52:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 완제 위탁생산",
+          "url": "https://www.yna.co.kr/view/AKR20261204145600017",
+          "summary": "삼성바이오로직스[207940]가 알테오젠[196170]의 아일리아 바이오시밀러인 '아이럭스비'의 완제의약품을 ...",
+          "pubDateISO": "2026-12-05T07:00:02+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]“바이오 원부자재 95% 수입 의존…규제 장벽 낮은 소부장부터 국산화”",
+          "url": "https://www.yakup.com/news/index.html?mode=view&nid=336185",
+          "summary": "글로벌데이터 박효진 이사가 ‘한국 바이오경제 전망 세미나’에서 발표하고 있다.©약업신문=권혁진 기자글로벌데이터 박효진 이사.©약업신문=권혁진 기자국내 바이오의약품 기업들이 생산설비를 잇달아 확충하고 ...",
+          "pubDateISO": "2026-12-07T08:18:33.027153+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "PRESS9",
+          "title": "바이넥스, 獨 머크와 전략적 제휴…싱가포르 안전성 시험 인프라 활용",
+          "url": "http://www.press9.kr/news/articleView.html?idxno=87718",
+          "summary": "[프레스나인] 바이넥스가 독일 머크와 전략적 제휴를 맺고 바이오의약품 위탁개발생산(CDMO) 서비스 영역을 확대한다. 싱가포르를 비롯한 머크의 글로벌 바이오안전성 시험 인프라를 활용해 해외 고객사의 개발 및 상업생산 지원 역량을 강화한다는 전략이다.",
+          "pubDateISO": "2026-12-06T10:02:35+09:00"
+        }
+      ]
+    }
+  }
+}

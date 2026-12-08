@@ -29,6 +29,7 @@ jobs:
       - name: Build archive (image/summary enrich + 90-day retention)
         env:
           RUN_MODE: archive
+          SKIP_ENRICH: '1'      # 기사 대표 이미지 보강은 끔(현재 화면 모양 유지). 켜려면 이 줄을 지우세요.
         run: python scrape_naver.py
 
       - name: Commit and push archive
