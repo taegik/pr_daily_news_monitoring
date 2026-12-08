@@ -10736,8 +10736,28 @@
     "synergy": {
       "scrapedAt": "2026-12-08 05:55:00 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.07 ~ 2026.12.08",
-      "count": 317,
+      "count": 318,
       "articles": [
+        {
+          "id": 1796688134597,
+          "category": "ind",
+          "press": "바이오스펙테이터",
+          "title": "Vetter파마, EU·美 생산시설 확충..\"임상제조역량 강화\"",
+          "url": "https://www.biospectator.com/news/view/30632",
+          "pubDateISO": "2026-12-08T09:02:14.597003+09:00",
+          "time": "2026.12.08 09:02",
+          "pubTs": 1796688134.597003,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.biospectator.com/news/view/30632",
+          "addedTs": 1796688134.597003,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "▲일리노이주 데스 플레인스에 위치한 베터(Vetter) 건설현장의 현재 사진.(출처=베터 공식 홈페이지) 글로벌 의약품 위탁개발생산기업(CDMO)인 베터파마(Vetter Pharma International GmbH",
+          "image": "https://img.etoday.co.kr/pto_db/2026/12/20261207115308_2429460_1199_632.jpg"
+        },
         {
           "id": 1796687982906,
           "category": "ind",
@@ -21266,77 +21286,15 @@
     "2026-12-08": 168
   },
   "manualAdd": {
-    "runAt": "2026-12-08 08:59:42 KST",
+    "runAt": "2026-12-08 09:02:14 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/Q8vTum",
+        "url": "https://www.biospectator.com/news/view/30632",
         "ok": true,
-        "title": "‘K-세포배양 배지’ 국산화로 미래 연다… 의성군, 첨단재생의료 거점 도약",
+        "title": "Vetter파마, EU·美 생산시설 확충..\"임상제조역량 강화\"",
         "error": "",
-        "press": "이뉴스투데이"
-      },
-      {
-        "url": "https://is.gd/tbiQfx",
-        "ok": true,
-        "title": "바이오의약품 개발해도 생산할 곳이 없다?...CDMO 확보난 갈수록 심화 - 헬스케어N - 헬스조선,헬스케어엔",
-        "error": "",
-        "press": "healthcaren"
-      },
-      {
-        "url": "https://is.gd/R2Ns11",
-        "ok": true,
-        "title": "공장 짓고 인수하고⋯글로벌 CDMO 생산시설 확보전",
-        "error": "",
-        "press": "이투데이"
-      },
-      {
-        "url": "https://is.gd/a0UV16",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 404) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/sUaLgn",
-        "ok": true,
-        "title": "셀트리온, 자체 제형 기술 임상 입증…제형 변경 CDMO 신호탄",
-        "error": "",
-        "press": "biobookmedia"
-      },
-      {
-        "url": "https://is.gd/LHcuL6",
-        "ok": true,
-        "title": "[약업신문]범부처재생의료사업단, 2030년 품목허가 3건 정조준",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/Rwy1jI",
-        "ok": true,
-        "title": "충북 글로벌 혁신특구 입셀, 중기부 장관상·日 시장진출 지원기업 선정",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/2dQzxu",
-        "ok": true,
-        "title": "대전시, 바이오산업 기술수출 6조4000억 '역대 최대'…연구개발 넘어 생산거점 도약",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/YhN1Ya",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 7일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/XIkA3S",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 7일",
-        "error": "",
-        "press": "의사신문"
+        "press": "바이오스펙테이터"
       }
     ]
   }
