@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-09",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.09",
+      "quote": "잘한 것은 말이 아니라 행동으로 보여주는 것이다.",
+      "author": "벤저민 프랭클린",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "저축은행, 30곳 자체 채무조정 '0'… OK·교보SBI가 거의 다했네",
+          "url": "https://n.news.naver.com/article/008/0005452312",
+          "summary": "저축은행의 개인 연체채권 채무조정 첫 성적표가 확연하게 갈렸다. 79개 저축은행 중 30곳은 올해 상반기 개인 연체채권 채무조정 실적이 없었다. 업계 상위 저축은행 두 곳이 전체 채무조정의 3분의 2를 담당했다. 선제적 채무조정보다는 연체채권을 매각하는 관행은 여전했다.",
+          "pubDateISO": "2026-12-09T08:09:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "대전환위, 다올·유진 M&A 소액주주 지분까지 '100% 인수' 제안 가닥",
+          "url": "https://n.news.naver.com/article/421/0009334055",
+          "summary": "유진투자증권(001200)의 다올투자증권(030210) 인수와 관련해 자본시장대전환위원회(대전환위)가 소액주주 지분을 포함한 100% 인수를 요구하는 방향으로 의견을 모으고 있는 것으로 알려졌다. 이 경우 인수대금이 대폭 증가하기 때문에 이병철 다올금융그룹 회장의 경영권 프리미엄 조정이 불가피할 전망이다. 인수 가격을 둘러싼 양측의 이견이 커질 경우 거래 ",
+          "pubDateISO": "2026-12-09T08:09:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "\"임직원·회사 함께 기부\"…유진투자증권, 서울 중구서 자원봉사 표창 ...",
+          "url": "https://www.fnnews.com/news/202612081337298233",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005615933?sid=101",
+          "summary": "유진투자증권이 10년 넘게 지역 아동복지시설을 후원해 온 공로로 서울 중구로부터 표창을 받았다. 8일 금융투자업계에 따르면 유진투자증권은 지난 4일 서울 중구 충무아트센터에서 열린 '2026 중구자원봉사 아우름...",
+          "pubDateISO": "2026-12-08T13:51:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "[단독]공장 멈춘 LG엔솔, KB손보에 500억 사이버보험 가입",
+          "url": "https://www.sedaily.com/article/20124276?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004690715?sid=101",
+          "summary": "한화투자증권에 따르면 LG에너지솔루션의 15개 공장 전체의 하루 매출은 약 1048억 원으로 추정된다. 사흘 내내 공장이 ‘셧다운’됐다고 가정하면 매출 손실만 3144억 원에 이른다. 보험 업계의 한 관계자는 “특약 구조에...",
+          "pubDateISO": "2026-12-08T17:44:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+          "url": "https://www.yna.co.kr/view/AKR20261208185400002?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016487634?sid=101",
+          "summary": "첫 해킹 사고가 발생한 신한은행을 포함해 KB국민·하나·BNK부산은행 등 은행 4개사와 한양증권·대신증권·미래에셋자산운용 등 금융투자 5개사, 미래에셋생명 등 보험 3개사가 포함됐다. 이밖에 예가람·웰컴 등 저축은행...",
+          "pubDateISO": "2026-12-08T20:59:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "내년부터 ELS 팔 때 수익보다 손실구조 먼저 설명해야",
+          "url": "https://www.donga.com/news/Economy/article/all/20261208/135164539/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003768317?sid=101",
+          "summary": "금융위원회와 금융감독원은 이 같은 내용을 담은 ‘투자성 상품 설명 가이드라인’을 마련했다고 8일 밝혔다. 은행연합회와 금융투자협회 자율규제로 도입해 내년 1분기(1∼3월) 중 시행한다. 가이드라인에 따르면...",
+          "pubDateISO": "2026-12-09T00:32:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "'해킹 과징금 매출 3%' 전금법 개정안 또 보류…금융위 설명 듣고 재논...",
+          "url": "https://www.news1.kr/finance/general-finance/6380219",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009333764?sid=101",
+          "summary": "전자금융거래법 제21조 제2항(안전성 확보 의무)을 위반하지 않고 제21조 제1항(선량한 관리자의 주의 의무)만 위반한 경우에도 과징금을 부과한 사례가 있는지 등도 질문으로 제기됐다. 핵심 쟁점 중 하나는 과징금 면책...",
+          "pubDateISO": "2026-12-08T18:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "KAI, 시너지IB투자와 MOU 체결…항공우주 혁신기업 육성",
+          "url": "https://www.mt.co.kr/industry/2026/12/08/2026120816563617405",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005452517?sid=101",
+          "summary": "시너지IB투자와 '지속가능한 산업 생태계 조성을 위한 항공우주 오픈이노베이션 프로그램 업무협약'을... KAI가 AI(인공지능)·시뮬레이션 등 산업 현장에 필요한 기술 수요를 제시하면 시너지IB투자는 자체...",
+          "pubDateISO": "2026-12-08T18:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "[단독] ‘농슬라’로 떴던 대동, M&A 매물로 나왔다 [시그널]",
+          "url": "https://www.sedaily.com/article/20124216?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004690705?sid=101",
+          "summary": "8일 투자은행(IB) 업계에 따르면 코스피 상장사 대동의 김준식 회장 등 최대주주 측이 경영권 매각에... IB 업계 관계자는 “국내 농기계 기업 중 자체적으로 엔진 개발 역량을 갖춘 곳은 드물다”며 “이슈가...",
+          "pubDateISO": "2026-12-08T17:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "이찬진 금감원장, 포용금융실 3년 만에 다시 만든다…연말 부서장 승진...",
+          "url": "https://view.asiae.co.kr/article/2026120811000513713",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005853397?sid=101",
+          "summary": "윤석헌 전 금감원장은 2019년 서민·중소기업지원실을 포용금융실로 재편하고 관련 인력을 확충했다. 이복현 전 금감원장 재임 시절인 2023년에는 조직개편을 통해 포용금융실과 신용감독국이 금융안정지원국으로...",
+          "pubDateISO": "2026-12-08T11:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "'중복 담보 의혹' 테크메이트대부 공동 고발 검토…대부업권 자금줄 비...",
+          "url": "https://www.news1.kr/finance/general-finance/6379916",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009333652?sid=101",
+          "summary": "중복 담보 의혹과 관련된 저축은행 등 제2금융권의 분위기도 비슷하다. 저축은행 관계자는 \"사실상 신용과 신뢰로 거래해 왔는데 십수년간 근무한 직원도 이런 일은 처음이라며 당황하는 기색이 역력하다\"며 \"중복 여부를...",
+          "pubDateISO": "2026-12-08T17:29:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "금감원, 삼성증권 현장점검…해킹대응TF 첫 대상",
+          "url": "https://biz.sbs.co.kr/article_hub/20000351533?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000548279?sid=101",
+          "summary": "오늘(8일) 금융투자업계에 따르면 금감원 '금융권 해킹 사고 대응 및 긴급 점검반' 태스크포스(TF)는... 삼성증권은 금감원 현장점검을 앞두고 지난 4일 공지를 통해 정보 유출 고객 전원에게 인당 3만 원의 지원금을 이달...",
+          "pubDateISO": "2026-12-08T17:50:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "[단독] ESG 공시 의무화법 소위 통과…6년 연속 인증기관 이용 땐 금융위...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02945446645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006422036?sid=100",
+          "summary": "이와 관련해 여야는 금융위원회가 법 시행 이후 지속가능성 공시 운영 현황과 관련 산업 현실, 기업의 준비... 특히 여야는 기업이 6년 연속 같은 인증기관을 자율적으로 선정한 경우 공정성 확보를 위해 금융위가...",
+          "pubDateISO": "2026-12-08T13:50:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "내년 국고채 219.8조 발행…상반기에 최대 60% 배정(종합)",
+          "url": "https://www.newsis.com/view/NISX20261208_0003900945",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014371209?sid=101",
+          "summary": "이 부총리는 WGBI 편입 이후 연기금과 중앙은행 등 해외 투자자의 유입이 확대됐다고 평가했다. 원화와 국고채의 국제적 활용을 늘릴 수 있도록 FTSE 러셀과 런던거래소그룹(LSEG)의 협조를 요청했다. 바셋 CEO는 한국...",
+          "pubDateISO": "2026-12-08T19:11:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "주가누르기 방지법 국회통과…지주사들, 일제히 양봉으로 화답",
+          "url": "https://www.mk.co.kr/article/12229304",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005775180?sid=101",
+          "summary": "오너 3세 승계가 대체로 마무리된 대기업집단보다 아직 승계가 완료되지 않은 중소형 저PBR 지주사에 주목해야 한다는 분석도 나온다. 안영준 키움증권 연구원은 “아직 상속이 완료되지 않은 중소 지주사는 개정안의...",
+          "pubDateISO": "2026-12-08T21:39:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "美 금리 인상 확실… “채권 투자, 단기채 위주로 해야”",
+          "url": "https://www.chosun.com/economy/money/2026/12/09/R3OHDTZLYNGZBOUINWWS4O7R7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004014210?sid=101",
+          "summary": "한국은행은 지난달 기준금리를 연 3.25%로 올린 데다 위험 자산 투자 심리가 채권 시장의 매수세에 제동을 걸고 있기 때문이다. 코스피의 반등 가능성도 채권시장에는 부담이다. 실제로 코스피가 지난달 25일부터 이달...",
+          "pubDateISO": "2026-12-09T00:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "티슈진 임상 잇단 실패에 코오롱 경영권도 ‘흔들’",
+          "url": "https://www.sedaily.com/article/20124335?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004690766?sid=101",
+          "summary": "8일 금융감독원 전자공시시스템에 따르면 이 명예회장은 지난달 17일 제출한 코오롱 주식 대량보유상황보고서에서 보유 주식 534만 1257주(39.84%)를 담보로 총 665억 원을 대출받았다고 공시했다. 올 3분기 말 기준...",
+          "pubDateISO": "2026-12-08T18:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "‘50%+1주’ 의무공개매수제 다시 고치나, 그대로 가나",
+          "url": "https://www.donga.com/news/Economy/article/all/20261208/135164547/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003768313?sid=101",
+          "summary": "금융 당국과 국회 정무위원회 일각에선 의무공개매수제 비율 등을 변경하는 수정 입법에 신중한 태도를 보인 만큼 앞으로 논의 과정에서 논란이 더 커질 수 있다. 더불어민주당 오기형 의원은 8일 국회에서 열린...",
+          "pubDateISO": "2026-12-09T00:32:00+09:00"
+        }
+      ]
+    }
+  }
+}
