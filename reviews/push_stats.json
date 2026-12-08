@@ -1,8 +1,28 @@
 {
- "updatedAt": "2026-12-08 19:57",
+ "updatedAt": "2026-12-09 08:23",
  "subscribers": null,
  "subsError": "구독 기기 목록이 비어 있어(조회 방식 미지원) 최근 발송 도착 수로 대신합니다",
  "notifications": [
+  {
+   "id": "1eb5e726-94cc-402c-a8bc-7f076891c39b",
+   "aff": "medica",
+   "at": "2026-12-09 08:21",
+   "title": "[12/9(수)] 메디카코리아 뉴스모니터링",
+   "ok": 10,
+   "fail": 0,
+   "click": 1,
+   "left": 0
+  },
+  {
+   "id": "3f4003e6-58f3-4ae5-a73a-4f7756f629f4",
+   "aff": "sangsangin",
+   "at": "2026-12-09 08:14",
+   "title": "[12/9(수)] 상상인 뉴스모니터링",
+   "ok": 14,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  },
   {
    "id": "6734a877-86e5-40a5-b7c6-78eb9171fece",
    "aff": "synergy",
