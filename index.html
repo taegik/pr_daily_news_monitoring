@@ -881,7 +881,7 @@
         '<div class="card-actions">' +
           '<button class="act" data-share="' + k + '" aria-label="기사 공유">' + ICON.share + '공유</button>' +
           '<button class="act' + (bm ? ' on' : '') + '" data-bm="' + k + '" aria-label="북마크" aria-pressed="' + (!!bm) + '">' + ICON.bm + '북마크</button>' +
-          '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 많이 본 기사 · 조회 ' + hotOf(k) + '</span>' : '') + (read ? '<span class="read-tag">읽음</span>' : '') +
+          '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 많이 본 기사</span>' : '') + (read ? '<span class="read-tag">읽음</span>' : '') +
         '</div></article>';
     }
 
@@ -942,7 +942,7 @@
             return '<div class="hl-item' + (readMap()[k] ? ' read' : '') + '"><a class="hl-link" href="' + esc(P.safeUrl(articleLink(a))) + '" target="_blank" rel="noopener noreferrer" data-open="' + k + '"><span class="hl-n">' + (i + 1) + '</span><div><div class="hl-meta">' + esc(a.press) + ' · ' + P.catLabel(S.aff, cat) + '</div><div class="hl-t">' + esc(a.title) + '</div></div></a>' + pageThumbHtml(a) +
               '<div class="hl-actions"><button class="act" data-share="' + k + '" aria-label="기사 공유">' + ICON.share + '공유</button>' +
               '<button class="act' + (bm ? ' on' : '') + '" data-bm="' + k + '" aria-label="북마크" aria-pressed="' + (!!bm) + '">' + ICON.bm + '북마크</button>' +
-              '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 조회 ' + hotOf(k) + '</span>' : '') + '</div></div>';
+              '<span class="grow"></span>' + (hotOf(k) ? '<span class="hot-tag">🔥 많이 본 기사</span>' : '') + '</div></div>';
           }).join('') + '</section>';
       }
       ['own', 'comp', 'ind'].forEach(function (cat) {
