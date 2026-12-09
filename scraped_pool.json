@@ -11204,8 +11204,128 @@
     "synergy": {
       "scrapedAt": "2026-12-10 07:30:17 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.09 ~ 2026.12.10",
-      "count": 330,
+      "count": 336,
       "articles": [
+        {
+          "id": 1796859155154,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 9일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241511",
+          "pubDateISO": "2026-12-09T16:00:00+09:00",
+          "time": "2026.12.09 16:00",
+          "pubTs": 1796799600.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/020K0Q",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■아이진, 한국비엠아이서 50억원 투자 유치…차세대 CAR-T 항암제 개발 본격화아이진(대표이사 최석근)은 최대주주인 한국비엠아이가 참여하는 50억원 규모의 제3자 배정 유상증자를 결정하고 체내 직접 생성형(in-vivo) CAR-T 치료제 개발에 착수한다고 지난 8일 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241511_116405_3151_v150.jpg"
+        },
+        {
+          "id": 1796859155152,
+          "category": "ind",
+          "press": "대구광역신문",
+          "title": "큐롬바이오사이언스와 임상 의약품 생산 MOU",
+          "url": "http://newsy.kr/news/view.php?no=43994",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00",
+          "time": "2026.12.10 08:32",
+          "pubTs": 1796859155.146274,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/PkosiT",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "큐롬바이오사이언스와 임상 의약품 생산 MOU / 대구광역신문, 정치 경제 사회 문화 스포츠 분야 시사 보도 논평 대구,경북발전에 기여",
+          "image": "http://newsy.kr/data/news/2612/360x231/d58ae5734ed005b028578d807bb8bbaa_VhA7kbaR.jpg"
+        },
+        {
+          "id": 1796859155151,
+          "category": "ind",
+          "press": "한국경제",
+          "title": "\"블록버스터 신약 찾아라\"…K바이오 수장들 제주 집결",
+          "url": "https://www.hankyung.com/article/2026120999931",
+          "pubDateISO": "2026-12-09T18:04:48+09:00",
+          "time": "2026.12.09 18:04",
+          "pubTs": 1796807088.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/qwNJRr",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "\"블록버스터 신약 찾아라\"…K바이오 수장들 제주 집결, 내년 2월 한경바이오인사이트 포럼",
+          "image": "https://img.hankyung.com/photo/202612/99.11487229.1.jpg"
+        },
+        {
+          "id": 1796859155150,
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]아이진,한국비엠아이 50억원 유증..체내 직접 생성형 CAR-T 치료제 개발",
+          "url": "https://www.yakup.com/news/index.html?cat=all&cat2=&cat3=&mode=view&nid=336349",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00",
+          "time": "2026.12.10 08:32",
+          "pubTs": 1796859155.146274,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/NYMChg",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "아이진(대표이사 최석근)은 12월 8일 최대주주인 한국비엠아이가 참여하는 50억 원 규모 제3자 배정 유상증자를 결정하고, 이를 통해 차세대 유전자·세포치료제인 ‘체내 직접 생성형(in-vivo) CAR-T 치료제’ 개발...",
+          "image": "https://www.yakup.com/data/editor/news/202612/OiJLWdS7UmFKuX76.jpg"
+        },
+        {
+          "id": 1796859155147,
+          "category": "ind",
+          "press": "시대신문",
+          "title": "차바이오, 바이오벤처 직접 키운다",
+          "url": "https://www.sidae.com/article/2026120909045911239",
+          "pubDateISO": "2026-12-09T10:29:51+09:00",
+          "time": "2026.12.09 10:29",
+          "pubTs": 1796779791.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/MyoA2T",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "차바이오그룹이 바이오 복합시설 CGB 착공 4년여 만에 사업화에 나선다. 오픈이노베이션센터를 시작으로 그룹의 연구개발·임상·생산 인프라를 외부 기업에 개방한다. 직접 지분투자와 펀드 조성, 공동개발 등을 검토해 바이오벤처의 성장을 그룹의 사업 기회로 연결한다는 구상이다.",
+          "image": "https://menu.sidae.com/moneyweek/thumb/2026/12/09/00/2026120909045911239_1.jpg"
+        },
+        {
+          "id": 1796859155146,
+          "category": "ind",
+          "press": "forpressrelease",
+          "title": "Ajinomoto CELLiST Korea Opens ‘CELLiST Solution Center India’ in Ahmedabad",
+          "url": "https://www.forpressrelease.com/forpressrelease/640043/13/ajinomoto-cellist-korea-opens-cellist-solution-center-india-in-ahmedabad",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00",
+          "time": "2026.12.10 08:32",
+          "pubTs": 1796859155.146274,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/F1J1qc",
+          "addedTs": 1796859155.146274,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "Ajinomoto CELLiST Korea, a specialized company in cell culture media, has announced the opening of ‘CSC India’ in Ahmedabad, India.",
+          "image": "https://www.forpressrelease.com/uploaded_files/news_img/CELLiST_Solution_Center_India_jpg_ico500-2_thumb.jpg"
+        },
         {
           "id": 1796774227234,
           "category": "ind",
@@ -22120,43 +22240,55 @@
     "2026-12-10": 178
   },
   "manualAdd": {
-    "runAt": "2026-12-10 08:24:57 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-10 08:32:35 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/sFbNUw",
+        "url": "https://is.gd/F1J1qc",
         "ok": true,
-        "title": "대한외과학회, 인튜이티브서지컬코리아와 외과 전공의 로봇수술 교육 활성화 업무협약 체결",
+        "title": "Ajinomoto CELLiST Korea Opens ‘CELLiST Solution Center India’ in Ahmedabad",
         "error": "",
-        "press": "의사신문"
+        "press": "forpressrelease"
       },
       {
-        "url": "https://is.gd/peZpY1",
+        "url": "https://is.gd/MyoA2T",
         "ok": true,
-        "title": "신기술 의료기기 신속심사부터 사이버보안까지 … 식약처, 업계와 허가 기준 공유",
+        "title": "차바이오, 바이오벤처 직접 키운다",
         "error": "",
-        "press": "뉴데일리"
+        "press": "시대신문"
       },
       {
-        "url": "https://is.gd/Y9F4TF",
-        "ok": true,
-        "title": "마이크로봇 메디컬, 인도 첫 특허 획득..글로벌 등록특허 47건 확대",
-        "error": "",
-        "press": "매일경제"
+        "url": "https://is.gd/P0ypZh",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
       },
       {
-        "url": "https://is.gd/ITLYbb",
-        "ok": true,
-        "title": "에스테팜, ‘1000만불 수출의 탑’ 수상…유럽·중동·아시아 시장 공략 확대",
-        "error": "",
-        "press": "(주) 서울경제티브이"
+        "url": "https://is.gd/ejV69u",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
       },
       {
-        "url": "https://is.gd/KveeDR",
+        "url": "https://is.gd/NYMChg",
         "ok": true,
-        "title": "[메디칼타임즈] 보스톤사이언티픽 색전코일 매각…국내 허가 제품 포함",
+        "title": "[약업신문]아이진,한국비엠아이 50억원 유증..체내 직접 생성형 CAR-T 치료제 개발",
         "error": "",
-        "press": "메디칼타임즈"
+        "press": "약업신문"
+      },
+      {
+        "url": "https://is.gd/qwNJRr",
+        "ok": true,
+        "title": "\"블록버스터 신약 찾아라\"…K바이오 수장들 제주 집결",
+        "error": "",
+        "press": "한국경제"
+      },
+      {
+        "url": "https://is.gd/PkosiT",
+        "ok": true,
+        "title": "큐롬바이오사이언스와 임상 의약품 생산 MOU",
+        "error": "",
+        "press": "대구광역신문"
       },
       {
         "url": "https://is.gd/9ScHil",
@@ -22166,9 +22298,9 @@
         "press": "의사신문"
       },
       {
-        "url": "https://is.gd/4hCGg6",
+        "url": "https://is.gd/020K0Q",
         "ok": true,
-        "title": "[병원계 소식] 12월 9일",
+        "title": "[제약업계 소식] 12월 9일",
         "error": "",
         "press": "의사신문"
       }
