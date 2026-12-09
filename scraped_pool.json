@@ -5233,8 +5233,28 @@
     "mitech": {
       "scrapedAt": "2026-12-09 08:05:01 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.08 ~ 2026.12.09",
-      "count": 333,
+      "count": 334,
       "articles": [
+        {
+          "id": 1796774590807,
+          "category": "comp",
+          "press": "로봇신문",
+          "title": "美 메드트로닉, ‘휴고’ 수술로봇로 FDA 승인",
+          "url": "https://www.irobotnews.com/news/articleView.html?idxno=50002",
+          "pubDateISO": "2026-12-08T12:05:26+09:00",
+          "time": "2026.12.08 12:05",
+          "pubTs": 1796699126.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.irobotnews.com/news/articleView.html?idxno=50002",
+          "addedTs": 1796774590.807124,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "메드트로닉(Medtronic)이 휴고 로봇 보조 수술 시스템으로 미국식품의약청(FDA)의 일반외과 시술 사용 승인을 받았다고 더로봇리포트가 최근 보도했다.이 회사",
+          "image": "https://cdn.irobotnews.com/news/photo/202612/50002_106303_258.jpg"
+        },
         {
           "id": 1796773390712,
           "category": "ind",
@@ -21766,77 +21786,15 @@
     "2026-12-09": 325
   },
   "manualAdd": {
-    "runAt": "2026-12-09 08:57:07 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-09 09:03:10 KST",
+    "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/W8HLFF",
+        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50002",
         "ok": true,
-        "title": "유한화학, 원료의약품 수출 쾌거…“글로벌 CDMO 될것”",
+        "title": "美 메드트로닉, ‘휴고’ 수술로봇로 FDA 승인",
         "error": "",
-        "press": "메트로신문"
-      },
-      {
-        "url": "https://is.gd/ckC4lR",
-        "ok": true,
-        "title": "\"침샘 오가노이드 치료제 기술 확보\" 장기 넘어선 재생치료제 플랫폼 가능성 열려",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/ljHGkh",
-        "ok": true,
-        "title": "입셀, VC 10곳 홀렸다… '뮤콘' 앞세워 2028년 상장 정조준",
-        "error": "",
-        "press": "코리아스타트업포스트"
-      },
-      {
-        "url": "https://is.gd/JU4GQS",
-        "ok": true,
-        "title": "\"등록 안 해도 혜택 그대로\"…CDMO 특별법 간판 제도, 누가 쓰나",
-        "error": "",
-        "press": "녹색경제신문"
-      },
-      {
-        "url": "https://is.gd/zyLb92",
-        "ok": true,
-        "title": "[약업신문]세포바이오, ‘2026 대한민국 세계일류기업 경진대회’ 최우수상",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/cNqMQd",
-        "ok": true,
-        "title": "[COVER STORY④ MARKET]오가노이드가 만드는 신약개발의 혁신, 표준화와 신뢰도 제고에 미래 달렸다",
-        "error": "",
-        "press": "한국경제"
-      },
-      {
-        "url": "https://is.gd/mB3aPJ",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/gW9UH2",
-        "ok": true,
-        "title": "South Korea sets out cultivated meat scale-up plans after seven-year research program | PPTI News",
-        "error": "",
-        "press": "proteinproductiontechnology"
-      },
-      {
-        "url": "https://is.gd/DSJNTe",
-        "ok": true,
-        "title": "[약업신문]상장 제약·바이오사 3Q 누적 평균 매출 코스피 6273억원, 코스닥 1627억원",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/zhqkDa",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 8일",
-        "error": "",
-        "press": "의사신문"
+        "press": "로봇신문"
       }
     ]
   }
