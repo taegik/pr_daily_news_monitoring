@@ -3,7 +3,7 @@
   "aff": "synergy",
   "name": "시너지이노베이션",
   "date": "2026.12.10",
-  "savedAt": "2026-12-09T23:39:32.896Z",
+  "savedAt": "2026-12-09T23:41:18.135Z",
   "nCand": 312,
   "learnN": 4,
   "cands": [
@@ -2520,6 +2520,41 @@
     "dy3so1",
     "i6fez5"
   ],
-  "head": [],
-  "rev": 1
+  "head": [
+    "1md5r31"
+  ],
+  "rev": 2,
+  "first": {
+    "auto": [
+      "124hbkq",
+      "1md5r31",
+      "1y3qm3f",
+      "4kc03",
+      "5oolqw",
+      "1be091d",
+      "1gxa5s",
+      "1kdrslb",
+      "cv449j",
+      "i6fez5",
+      "1aijsvv",
+      "1c98445",
+      "33pakh",
+      "w0m0aj",
+      "18uxr0i"
+    ],
+    "final": [
+      "hs0yaq",
+      "1aijsvv",
+      "33pakh",
+      "w0m0aj",
+      "q1di9a",
+      "vtwheu",
+      "1gxa5s",
+      "1md5r31",
+      "1kdrslb",
+      "dy3so1",
+      "i6fez5"
+    ],
+    "head": []
+  }
 }
