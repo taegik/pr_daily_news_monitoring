@@ -715,9 +715,15 @@
     }
 
     /* ───────── 렌더링 ───────── */
+    /* 임직원 화면의 계열사 노출 순서 (탭·알림 설정). 목록에 없는 계열사는 뒤에 붙음 */
+    var AFF_ORDER = ['sangsangin', 'synergy', 'mitech', 'medica'];
+    function affKeys() {
+      var all = Object.keys(P.AFFILIATES);
+      return AFF_ORDER.filter(function (k) { return all.indexOf(k) >= 0; }).concat(all.filter(function (k) { return AFF_ORDER.indexOf(k) < 0; }));
+    }
     function renderAffTabs() {
       var html = '';
-      Object.keys(P.AFFILIATES).forEach(function (k) {
+      affKeys().forEach(function (k) {
         var leaf = P.isReport(k) ? ICON.leaf : '';
         html += '<button class="chip" data-aff="' + k + '" aria-pressed="' + (k === S.aff) + '">' + leaf + esc(P.AFFILIATES[k].name) + '</button>';
       });
@@ -1405,7 +1411,7 @@
         h = '<div class="push-warn">알림이 <b>차단</b>되어 있어요. 휴대폰(또는 브라우저) 설정에서 이 사이트의 알림을 <b>허용</b>으로 바꾼 뒤 다시 열어주세요.</div>';
       } else {
         h = '<p class="push-note">받고 싶은 계열사를 켜면, 그 계열사의 새 뉴스가 발행될 때 알림이 와요. 언제든 끌 수 있어요.</p>';
-        Object.keys(P.AFFILIATES).forEach(function (k) {
+        affKeys().forEach(function (k) {
           var on = list.indexOf(k) >= 0 && Notification.permission === 'granted';
           h += '<div class="set-row"><div><div class="lbl">' + esc(P.AFFILIATES[k].name) + '</div></div>' +
             '<label class="sw"><input type="checkbox" data-pa="' + k + '"' + (on ? ' checked' : '') + ' aria-label="' + esc(P.AFFILIATES[k].name) + ' 알림"><i></i></label></div>';
