@@ -5240,8 +5240,128 @@
     "mitech": {
       "scrapedAt": "2026-12-10 07:30:17 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.09 ~ 2026.12.10",
-      "count": 338,
+      "count": 344,
       "articles": [
+        {
+          "id": 1796858697490,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 9일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241491",
+          "pubDateISO": "2026-12-09T16:00:00+09:00",
+          "time": "2026.12.09 16:00",
+          "pubTs": 1796799600.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/4hCGg6",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "■치료가 끝나도 돌봄은 계속되어야···보라매병원, 시민공감응급실 심포지엄 개최서울대병원운영 서울특별시보라매병원(원장 송경준)은 지난 3일 병원 진리관 대강당에서 ‘2026 시민공감응급실 심포지엄’을 개최했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241491_116334_2957_v150.jpg"
+        },
+        {
+          "id": 1796858697488,
+          "category": "comp",
+          "press": "메디칼타임즈",
+          "title": "[메디칼타임즈] 보스톤사이언티픽 색전코일 매각…국내 허가 제품 포함",
+          "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172456",
+          "pubDateISO": "2026-12-10T08:24:57.484882+09:00",
+          "time": "2026.12.10 08:24",
+          "pubTs": 1796858697.484882,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/KveeDR",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[메디칼타임즈=이한수 기자] 페넘브라 인수를 추진 중인 보스톤사이언티픽이 경쟁당국 심사 과정에서 말초혈관 색전코일 사업을 메리트메디칼에 매각하기로 했다. 매각 대상에는 한국법인이 수입허가를 받은 보텍스(VortX)와 인터락(INTERLOCK) 계열 제품도 포함됐다.",
+          "image": "https://pds.medicaltimes.com/Thumnail/20261209/1796778249.png"
+        },
+        {
+          "id": 1796858697487,
+          "category": "ind",
+          "press": "(주) 서울경제티브이",
+          "title": "에스테팜, ‘1000만불 수출의 탑’ 수상…유럽·중동·아시아 시장 공략 확대",
+          "url": "https://www.sentv.co.kr/article/view/sentv202612090095",
+          "pubDateISO": "2026-12-10T08:24:57.484882+09:00",
+          "time": "2026.12.10 08:24",
+          "pubTs": 1796858697.484882,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ITLYbb",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "미용 의료기기 기업 에스테팜은 지난 4일 서울 강남구 삼성동 코엑스에서 열린 ‘제63회 무역의 날’ 기념식에서 ‘1000만불 수출의 탑’을",
+          "image": "https://www.sentv.co.kr/data/sentv/image/2026/12/09/sentv20261209000103.png"
+        },
+        {
+          "id": 1796858697486,
+          "category": "ind",
+          "press": "매일경제",
+          "title": "마이크로봇 메디컬, 인도 첫 특허 획득..글로벌 등록특허 47건 확대",
+          "url": "https://www.mk.co.kr/news/stock/12230398",
+          "pubDateISO": "2026-12-09T22:31:52+09:00",
+          "time": "2026.12.09 22:31",
+          "pubTs": 1796823112.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/Y9F4TF",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "인도 첫 특허 획득, 일본 리버티 관련 5번째 특허 글로벌 등록특허 47건, 북미 21건에 심사 중 47건 2027년 매출 381만 달러 전망, 적자 지속 예상",
+          "image": "https://static.mk.co.kr/facebook_mknews.jpg"
+        },
+        {
+          "id": 1796858697485,
+          "category": "comp",
+          "press": "뉴데일리",
+          "title": "신기술 의료기기 신속심사부터 사이버보안까지 … 식약처, 업계와 허가 기준 공유",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950348.html",
+          "pubDateISO": "2026-12-09T16:33:41+09:00",
+          "time": "2026.12.09 16:33",
+          "pubTs": 1796801621.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/peZpY1",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "식품의약품안전처가 신기술 의료기기의 신속 허가·심사절차와 실사용증거(RWE) 활용, 사이버보안평가 등 주요 심사 기준을 의료기기업계에 안내한다. 의료기기 기술이 발전하면서 기존 심사체계에서 고려해야 할 사항도 다양해진 데 따른 것이다. 산업계와 올해 심사 개선사항을 공유하고 내년 중점적으로 논의할 과제도 선정할 계획이다.",
+          "image": "https://image.newdaily.co.kr/site/data/img/2026/12/09/2026120950348_0.jpg?u=20261209163341"
+        },
+        {
+          "id": 1796858697484,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "대한외과학회, 인튜이티브서지컬코리아와 외과 전공의 로봇수술 교육 활성화 업무협약 체결",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241510",
+          "pubDateISO": "2026-12-09T15:12:43+09:00",
+          "time": "2026.12.09 15:12",
+          "pubTs": 1796796763.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/sFbNUw",
+          "addedTs": 1796858697.484882,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "대한외과학회(이사장 박도중 서울의대 교수)는 글로벌 로봇수술 시스템 기업 인튜이티브서지컬코리아와 외과 전공의 로봇수술 교육의 발전 및 체계적인 교육 프로그램 구축을 위한 업무협약(MOU)을 체결했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241510_116402_120_v150.jpg"
+        },
         {
           "id": 1796774590807,
           "category": "comp",
@@ -22000,15 +22120,57 @@
     "2026-12-10": 178
   },
   "manualAdd": {
-    "runAt": "2026-12-09 09:03:10 KST",
+    "runAt": "2026-12-10 08:24:57 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50002",
+        "url": "https://is.gd/sFbNUw",
         "ok": true,
-        "title": "美 메드트로닉, ‘휴고’ 수술로봇로 FDA 승인",
+        "title": "대한외과학회, 인튜이티브서지컬코리아와 외과 전공의 로봇수술 교육 활성화 업무협약 체결",
         "error": "",
-        "press": "로봇신문"
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/peZpY1",
+        "ok": true,
+        "title": "신기술 의료기기 신속심사부터 사이버보안까지 … 식약처, 업계와 허가 기준 공유",
+        "error": "",
+        "press": "뉴데일리"
+      },
+      {
+        "url": "https://is.gd/Y9F4TF",
+        "ok": true,
+        "title": "마이크로봇 메디컬, 인도 첫 특허 획득..글로벌 등록특허 47건 확대",
+        "error": "",
+        "press": "매일경제"
+      },
+      {
+        "url": "https://is.gd/ITLYbb",
+        "ok": true,
+        "title": "에스테팜, ‘1000만불 수출의 탑’ 수상…유럽·중동·아시아 시장 공략 확대",
+        "error": "",
+        "press": "(주) 서울경제티브이"
+      },
+      {
+        "url": "https://is.gd/KveeDR",
+        "ok": true,
+        "title": "[메디칼타임즈] 보스톤사이언티픽 색전코일 매각…국내 허가 제품 포함",
+        "error": "",
+        "press": "메디칼타임즈"
+      },
+      {
+        "url": "https://is.gd/9ScHil",
+        "ok": true,
+        "title": "[의료기기업계 소식] 12월 9일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/4hCGg6",
+        "ok": true,
+        "title": "[병원계 소식] 12월 9일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   }
