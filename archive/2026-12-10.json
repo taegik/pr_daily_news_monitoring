@@ -288,6 +288,104 @@
           "pubDateISO": "2026-12-09T21:44:00+09:00"
         }
       ]
+    },
+    "synergy": {
+      "name": "시너지이노베이션",
+      "manager": "PR팀",
+      "date": "2026.12.10",
+      "quote": "불가능해 보이는 일도 이루어지고 나면 언제나 가능했던 일이 된다",
+      "author": "넬슨 만델라",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "forpressrelease",
+          "title": "Ajinomoto CELLiST Korea Opens ‘CELLiST Solution Center India’ in Ahmedabad",
+          "url": "https://www.forpressrelease.com/forpressrelease/640043/13/ajinomoto-cellist-korea-opens-cellist-solution-center-india-in-ahmedabad",
+          "summary": "Ajinomoto CELLiST Korea, a specialized company in cell culture media, has announced the opening of ‘CSC India’ in Ahmedabad, India.",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "콜레라 이어 결핵 백신…유바이오로직스, 덴마크 SSI와 제조 협력",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01915526645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006422446?sid=105",
+          "summary": "제3공장에는 2000ℓ 규모의 미생물 및 동물세포 배양시설과 완제의약품 생산라인 등이 들어설 예정이다. 회사는 장티푸스·수막구균 백신 완제와 대상포진·호흡기세포융합바이러스(RSV)·결핵 백신 원액 등을 생산...",
+          "pubDateISO": "2026-12-09T08:17:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "시대신문",
+          "title": "차바이오, 바이오벤처 직접 키운다",
+          "url": "https://www.sidae.com/article/2026120909045911239",
+          "summary": "차바이오그룹이 바이오 복합시설 CGB 착공 4년여 만에 사업화에 나선다. 오픈이노베이션센터를 시작으로 그룹의 연구개발·임상·생산 인프라를 외부 기업에 개방한다. 직접 지분투자와 펀드 조성, 공동개발 등을 검토해 바이오벤처의 성장을 그룹의 사업 기회로 연결한다는 구상이다.",
+          "pubDateISO": "2026-12-09T10:29:51+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "쿠키뉴스",
+          "title": "5공장 가동에 펩타이드 더한 삼성바이오로직스…“내년 수주 회복 주목”",
+          "url": "https://www.kukinews.com/article/view/kuk202612090065",
+          "summary": "삼성바이오로직스가 내년 송도 5공장의 항체의약품 상업생산을 본격화하고 펩타이드 의약품 위탁개발생산(CDMO)으로 사업을 넓힌다. 증권가에서는 생산 확대에 힘입어 기존 사업의 매출이 6조원을 넘을 것으로 전망하면서, 신규 수주 회복과 6공장 착공 시점을 주요 변수로 꼽았다.",
+          "pubDateISO": "2026-12-09T08:35:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "코오롱티슈진, 1000억원 유상증자…TG-C 추가 임상 추진",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6381027",
+          "summary": "(서울=뉴스1) 김정은 기자 = 코오롱티슈진(950160)은 골관절염 세포유전자치료제 'TG-C'의 후속 개발을 위해 1000억 원 규모의 유상증자를 결정했다고 9일 밝혔다. 최대주주인 코오롱이 전액 참여해 개발 자금을 지원한다.",
+          "pubDateISO": "2026-12-09T08:35:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "오송첨복, '과기정통부 안전관리 우수연구실' 인증",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943496",
+          "summary": "﻿﻿﻿﻿오송첨단의료산업진흥재단은 신약개발지원센터 세포주배지팀의 세포주개발연구실 등 3개... KBIOHealth 신약개발지원센터 세포주배지팀은 바이오의약품 생산에 필수적인 고효율 생산세포주 개발과 세포배양...",
+          "pubDateISO": "2026-12-09T17:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디컬투데이",
+          "title": "뇌전증 RNA 치료 후보 1회 투여…동물모델서 발작 빈도 89% 감소",
+          "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630311",
+          "summary": "배양 세포에서 표적이 줄어든 결과를 바탕으로 실제 환자에서도 약물이 표적에 작용하는지, 발작 감소로 이어지는지를 인체시험에서 확인해야 한다. 발작 빈도와 발작 관련 사망의 감소 폭은 전임상 동물모델에서...",
+          "pubDateISO": "2026-12-09T19:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "대구광역신문",
+          "title": "큐롬바이오사이언스와 임상 의약품 생산 MOU",
+          "url": "http://newsy.kr/news/view.php?no=43994",
+          "summary": "큐롬바이오사이언스와 임상 의약품 생산 MOU / 대구광역신문, 정치 경제 사회 문화 스포츠 분야 시사 보도 논평 대구,경북발전에 기여",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]아이진,한국비엠아이 50억원 유증..체내 직접 생성형 CAR-T 치료제 개발",
+          "url": "https://www.yakup.com/news/index.html?cat=all&cat2=&cat3=&mode=view&nid=336349",
+          "summary": "아이진(대표이사 최석근)은 12월 8일 최대주주인 한국비엠아이가 참여하는 50억 원 규모 제3자 배정 유상증자를 결정하고, 이를 통해 차세대 유전자·세포치료제인 ‘체내 직접 생성형(in-vivo) CAR-T 치료제’ 개발...",
+          "pubDateISO": "2026-12-10T08:32:35.146274+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 9일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241507",
+          "summary": "마이허브(대표 양혁)는 지난 8일 개최된 ‘대한민국 ICT 공로자 시상식’에서 의료현장의 디지털 전환과 의료 AI 산업 발전에 기여한 공로를 인정받아 디지털 공헌 부문 특별상을 수상했다고 9일 밝혔다.",
+          "pubDateISO": "2026-12-09T08:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 9일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241511",
+          "summary": "■아이진, 한국비엠아이서 50억원 투자 유치…차세대 CAR-T 항암제 개발 본격화아이진(대표이사 최석근)은 최대주주인 한국비엠아이가 참여하는 50억원 규모의 제3자 배정 유상증자를 결정하고 체내 직접 생성형(in-vivo) CAR-T 치료제 개발에 착수한다고 지난 8일 밝혔다.",
+          "pubDateISO": "2026-12-09T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
