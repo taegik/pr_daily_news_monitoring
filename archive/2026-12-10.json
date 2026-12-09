@@ -141,6 +141,153 @@
           "pubDateISO": "2026-12-09T04:00:00+09:00"
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.10",
+      "quote": "불가능해 보이는 일도 이루어지고 나면 언제나 가능했던 일이 된다",
+      "author": "넬슨 만델라",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "TV조선",
+          "title": "입금 한도 없애고, 금리 더 높게…카카오뱅크, 파킹통장 운영 방식 개편",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990163.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/448/0000656281?sid=101",
+          "summary": "카카오뱅크가 파킹통장 이용 편의성을 높이기 위해 운영 방식을 개편한다. 9일 카카오뱅크는, 내일부터 카카오뱅크의 파킹통장인 ‘세이프박스’의 이용 편의성을 높이기 위해 서비스 디자인 및 운영 방식을 새롭게...",
+          "pubDateISO": "2026-12-09T14:27:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "인터넷은행 직원 생산성 시중은행의 1.5배",
+          "url": "https://www.hankyung.com/article/2026120901071",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005363882?sid=101",
+          "summary": "올해 3분기 누적 기준으로 카카오·케이·토스뱅크 3사의 1인당 충당금 적립 전 이익은 평균 4억6600만원이었다. 국민·신한·하나·우리·농협은행 5개 은행 평균(3억1100만원)의 1.49배다. 인터넷은행과...",
+          "pubDateISO": "2026-12-09T17:57:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "외부감사인 선임절차 위반에 감사인 지정 2년 새 3.4배…금감원, 주의 당...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01640006645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006423118?sid=101",
+          "summary": "외부감사인 선임기한이나 절차를 위반해 금융당국으로부터 감사인을 지정받은 기업이 2년 새 3배 이상 늘어난 것으로 나타났다. 금융당국은 내년도 외부감사인 선임 시기가 다가옴에 따라 기업들에 회사 유형별...",
+          "pubDateISO": "2026-12-10T07:14:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "금감원, 사모펀드 직접 운용 증권사 내부통제 강화…투자자 보호 초점",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02958566645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006422667?sid=101",
+          "summary": "금감원 관계자는 “컨설팅 검사 결과를 토대로 설명자료와 가이드라인을 배포하는 등 금융투자회사의 자율적인 내부통제 개선을 지원할 계획”이라고 말했다. 금융감독원 전경.(사진=이데일리 DB)",
+          "pubDateISO": "2026-12-09T12:02:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "[단독] ‘AI 안경’ 적발하고도 넉 달 뭉갠 금융위… 그사이 무방비 금...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/09/TIU3KJHT75BCZM4BBZAITLXKF4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001210534?sid=101",
+          "summary": "국가자격시험과 공공기관 채용시험의 부정행위 방지 대책이 잇따르는 가운데 금융투자 관련 민간자격시험에 대해서도 금융당국이 보다 적극적으로 관리·감독에 나서야 한다는 지적이 나온다. 시험 시행기관으로부터...",
+          "pubDateISO": "2026-12-09T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "공정위, '퇴직연금 수익률 담합 의혹' 증권사 6곳 현장조사",
+          "url": "https://www.mt.co.kr/economy/2026/12/09/2026120919001257884",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005453189?sid=101",
+          "summary": "금융감독원 퇴직연금 비교공시에 따르면 올해 3분기(7~9월) 기준 확정급여형(DB) 예금성 원리금 보장 퇴직연금 수익률은 △NH투자증권 3.57% △삼성증권 3.22% △신한투자증권 3.18% △KB증권 3.11% △미래에셋증권 2.94...",
+          "pubDateISO": "2026-12-09T19:11:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한겨레",
+          "title": "‘주가 누르기 이제 끝?’…저PBR·지주사 이틀간 최대 20% 상승",
+          "url": "https://www.hani.co.kr/arti/economy/finance/1291270.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/028/0002836125?sid=101",
+          "summary": "이경연 대신증권 연구원은 “업종 내에서 피비알 순위가 낮은 기업일수록 주주환원에 나서도록 경쟁하게 만드는 구조”라고 분석했다. 최근 자본시장 대전환위가 출범해 ‘최대주주 프리미엄’에 본격 문제제기를 한...",
+          "pubDateISO": "2026-12-09T18:18:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "TF 가동에도 전 금융권 해킹 확산…금감원 IT 보안 인력 '비상'",
+          "url": "https://www.newsis.com/view/NISX20261209_0003901952",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014372813?sid=101",
+          "summary": "이지민 김민수 기자 = 은행, 증권사, 보험사에 이어 카드사까지 금융권 전반으로 해킹 사고가 번지면서 금융당국의 대응 부담도 커지고 있다. 금융감독원은 최근 타 부서 인력 10명을 긴급 투입해 IT 보안 긴급 점검반을...",
+          "pubDateISO": "2026-12-09T14:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "김성식 예보 사장 \"2027년 말·2028년 초 금융위기 가능성 대비해야\"",
+          "url": "https://www.fnnews.com/news/202612091357282473",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005616635?sid=101",
+          "summary": "다만 예보는 구체적인 목표액과 예금보험료율은 금융당국 및 금융업권과의 협의를 거쳐 결정할 방침이다. 예보는 지난해 9월 예금보호한도가 5000만원에서 1억원으로 상향된 데다 내년 말 예금보험기금채권상환기금과...",
+          "pubDateISO": "2026-12-09T14:29:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "법사위 통과한 금감원 민생특사경… 이르면 내년 3월 말 출범",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/09/QOEN6ABS3REQDCDU6DYQWZ45DQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001210400?sid=101",
+          "summary": "금감원 관계자는 “소위에서 시행일을 공포 후 3개월로 부칙에 명시했고, 이번에 올라간 법안에 공통으로... 금감원은 지금까지 불법 사금융 피해 신고 센터에 접수된 사건을 경찰에 수사 의뢰하는 데 그쳤으나 법이...",
+          "pubDateISO": "2026-12-09T10:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "[단독]고금리에 내 집 지키기 벅차다…캠코 주담대 채무조정 ‘역대 최...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04195126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006422933?sid=101",
+          "summary": "집계에는 은행과 제2금융권 취급분이 모두 포함된다. 제2금융권과 지방은행이 취급한 주담대가 상당 부분을 차지했다. 금융권 관계자는 “수도권 외곽이나 지방에서 집값이 떨어지고 매수자도 구하기 어려워지면...",
+          "pubDateISO": "2026-12-09T17:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+          "url": "https://www.mk.co.kr/article/12230264",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005775747?sid=101",
+          "summary": "15일 제2차 공공기관 지방 이전 방안을 발표한다. 2차 공공기관 이전을 통해 이재명 대통령이 강조해온... 금융감독원과 국책은행 3사(IBK기업은행·한국산업은행·한국수출입은행)는 서울에 남을 가능성이 큰 것으로...",
+          "pubDateISO": "2026-12-09T18:19:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "투자자에 회삿돈 건네 유상증자…증선위, 선샤인푸드 전 대표 등 고발",
+          "url": "https://www.sedaily.com/article/20124850?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691212?sid=101",
+          "summary": "상장폐지를 피하기 위해 투자자에게 회사 자금을 건네 그 돈으로 유상증자에 참여하게 한 혐의로 선샤인푸드(옛 디딤·디딤이앤에프) 전 대표이사 등이 금융 당국에 적발됐다. 9일 서울경제신문 취재를 종합하면...",
+          "pubDateISO": "2026-12-09T18:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "주가 하락에…CB·우선주 자금조달 비상등",
+          "url": "https://www.hankyung.com/article/2026120999871",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005363862?sid=101",
+          "summary": "9일 투자은행(IB)업계에 따르면 지난 6월 LIG D&A는 디인베스트먼트와 IMM인베스트먼트가 조성하는... IB업계 관계자는 “자본시장을 통한 자금 조달이 쉽지 않은 분위기”라며 “일반 회사채와 은행 차입 중심으로...",
+          "pubDateISO": "2026-12-09T17:47:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "'매각 무산' 국책銀 보험 자회사, 결국 합친다",
+          "url": "https://www.fnnews.com/news/202612092143253299",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005616930?sid=101",
+          "summary": "한국산업은행과 IBK기업은행이 KDB생명(옛 금호생명)과 IBK연금보험의 합병을 검토 중인 것으로 확인됐다. 기업은행의 완전자회사인 IBK연금보험이 KDB생명을 흡수합병하고, 산업은행은 합병 신주를 받아 통합법인의...",
+          "pubDateISO": "2026-12-09T21:44:00+09:00"
+        }
+      ]
     }
   }
 }
