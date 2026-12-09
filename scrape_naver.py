@@ -76,7 +76,7 @@ DOMAIN_PRESS_MAP = {
     'dailypharm.com': '데일리팜', 'medipana.com': '메디파나뉴스', 'newsmp.com': '의약뉴스',
     'bosa.co.kr': '의학신문', 'kpanews.co.kr': '약사공론', 'yakup.com': '약업신문',
     'hitnews.co.kr': '히트뉴스', 'biospectator.com': '바이오스펙테이터', 'docdocdoc.co.kr': '청년의사',
-    'dailymedi.com': '데일리메디', 'medicaltimes.com': '메디컬타임즈', 'rapportian.com': '라포르시안',
+    'dailymedi.com': '데일리메디', 'medicaltimes.com': '메디칼타임즈', 'rapportian.com': '라포르시안',
     'bokuennews.com': '보건뉴스', 'skyedaily.com': '스카이데일리', 'ceoscoredaily.com': 'CEO스코어데일리',
     'sisajournal-e.com': '시사저널e', 'asiatime.co.kr': '아시아타임즈', 'tf.co.kr': '더팩트',
     'm-i.kr': '매일일보', 'thebell.co.kr': '더벨', 'zdnet.co.kr': '지디넷코리아', 'bloter.net': '블로터',
@@ -85,6 +85,7 @@ DOMAIN_PRESS_MAP = {
     'viva100.com': '브릿지경제', 'metroseoul.co.kr': '메트로신문', 'bizwatch.co.kr': '비즈워치',
     'fntimes.com': '한국금융', 'ebn.co.kr': 'EBN', 'dnews.co.kr': '대한경제', 'kukinews.com': '쿠키뉴스',
     'medigatenews.com': '메디게이트뉴스', 'pharmnews.com': '팜뉴스', 'hellodd.com': '헬로티',
+    'mdtoday.co.kr': '메디컬투데이', 'hidoc.co.kr': '하이닥', 'kormedi.com': '코메디닷컴', 'health.chosun.com': '헬스조선',
 }
 
 PRESS_TIER_1 = [
@@ -98,7 +99,9 @@ PRESS_TIER_2 = [
     "데일리팜", "메디파나뉴스", "의약뉴스", "의학신문", "약사공론", "약업신문",
     "히트뉴스", "바이오스펙테이터", "청년의사", "데일리메디", "메디컬타임즈", "라포르시안", "보건뉴스",
     "전자신문", "디지털타임스", "아이뉴스24", "지디넷코리아", "블로터", "더벨", "인베스트조선",
-    "시사저널e", "비즈니스포스트", "CEO스코어데일리", "이투데이", "아시아투데이", "브릿지경제", "메트로신문"
+    "시사저널e", "비즈니스포스트", "CEO스코어데일리", "이투데이", "아시아투데이", "브릿지경제", "메트로신문",
+    # 한국모니터링 선정 매체·발행 이력 기준으로 추가한 보건·의약·바이오 전문 매체
+    "메디컬투데이", "메디코파마", "헬스코리아뉴스", "팜뉴스", "하이닥", "메디칼타임즈", "더바이오", "프레스나인", "메디포뉴스", "메디팜스투데이", "메디소비자뉴스", "e헬스통신", "아이알팜", "의료기기뉴스라인", "메디팜헬스", "코메디닷컴", "헬스조선", "메디게이트뉴스", "더파마", "병원신문", "의사신문", "바이오타임즈", "헬스포커스뉴스", "메디칼업저버"
 ]
 
 UA_HEADER = {
