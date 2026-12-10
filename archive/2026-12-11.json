@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-11",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.11",
+      "quote": "내가 멀리 볼 수 있었다면, 그것은 거인들의 어깨 위에 서 있었기 때문이다.",
+      "author": "아이작 뉴턴",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "실적 체력 키우는 유한양행…신약 성과는 내년 이후 주목",
+          "url": "https://www.fnnews.com/news/202612100822443039",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005617007?sid=101",
+          "summary": "유한양행이 의약품과 헬스케어 사업을 중심으로 본업의 수익성을 끌어올리고 있지만, 레이저티닙 로열티... 10일 현대차증권은 유한양행에 대한 투자의견 '매수'와 목표주가 11만원을 유지했다. 전날 종가 7만9200원...",
+          "pubDateISO": "2026-12-10T08:26:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "동국제약, 내년 화장품 수출 2500억 전망…더마 브랜드로 재평가-하나",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01744966645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006423128?sid=101",
+          "summary": "하나증권은 10일 동국제약(086450)에 대해 화장품 수출 고성장과 글로벌 유통채널 확대에 힘입어 K뷰티 대표 더마 코스메틱 기업으로서 기업가치 재평가가 이뤄질 것으로 전망했다. 투자의견 ‘매수’를 유지하고...",
+          "pubDateISO": "2026-12-10T07:44:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "헤럴드경제",
+          "title": "대웅제약 당뇨병 치료제 ‘엔블로’…아프리카 시장도 뚫었다",
+          "url": "https://biz.heraldcorp.com/article/10965296?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002735167?sid=101",
+          "summary": "국산 36호 신약인 대웅제약의 당뇨병 치료제 ‘엔블로(성분명 이나보글리플로진·사진)’가 가파른 글로벌 영토 확장세에 탄탄한 후속 학술 근거까지 뒷받침하며 시장 입지를 넓히고 있다. 대웅제약은 이탈리아...",
+          "pubDateISO": "2026-12-10T11:12:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "아시아경제",
+          "title": "대봉엘에스, 국내 기관 IR서 화장품 소재·개량신약 경영전략 공개",
+          "url": "https://view.asiae.co.kr/article/2026121008410660482",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005854434?sid=101",
+          "summary": "화장품·의약·바이오 소재 전문 기업 대봉엘에스가 공동개발 화장품 소재를 상용화하고 개량신약 기술이전에 박차를 가한다. 대봉엘에스는 지난 7일과 9일 유진투자증권과 KB증권 주관으로 열린 국내 기관투자자 대상...",
+          "pubDateISO": "2026-12-10T08:41:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "듀켐바이오 파킨슨병 진단제, 대만 품목허가 신청 준비…2028년 상용화 ...",
+          "url": "https://www.mk.co.kr/article/12230612",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005775860?sid=101",
+          "summary": "PPhBio는 지난 1일 현지 기자간담회에서 파킨슨병 진단제를 알츠하이머병 진단제, 위탁개발생산(CDMO) 사업과 함께 내년 핵심 성장동력으로 꼽았다. 듀켐바이오는 지난해 3월 PPhBio와 2035년 3월까지 유효한 18F-FP-CIT...",
+          "pubDateISO": "2026-12-10T09:01:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "서울경제",
+          "title": "JW신약, 탈모 치료제 이어 모발 관리 확대…피부·모발학회서 ‘듀크레...",
+          "url": "https://www.sedaily.com/article/20125120?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691463?sid=103",
+          "summary": "JW신약(067290)이 탈모 치료제에 이어 두피·모발 관리 시장으로 사업을 넓히고 있다. 프랑스 피에르파브르의... 경구용 탈모 치료제를 판매하고 있다. 2024년에는 아시아에서 처음으로 듀크레이 네옵타이드 엑스퍼트를...",
+          "pubDateISO": "2026-12-10T12:19:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "데일리메디",
+          "title": "펩트론 전략 주목…月 1회 비만약 8mg '단회 투여'",
+          "url": "https://dailymedi.com/news/news_view.php?wr_id=943570",
+          "summary": "﻿﻿﻿ 월 1회 투여하는 장기지속형 비만치료제 개발 경쟁이 투여주기 연장을 넘어 초기 투여 용량과 증량기간 단축으로 확대되고 있다. 펩트론이 개발 중인 장기지속형 세마글루타이드 제제 ‘PT403’가 임상...",
+          "pubDateISO": "2026-12-11T07:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "일주일에 한 번도 많다…'월 1회' 비만약 개발 경쟁",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382742",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009339258?sid=103",
+          "summary": "국내 기업들도 도전장…'약효 오래 유지하는 기술' 주목 국내에서도 대웅제약과 유한양행, 삼성바이오에피스 등 주요 제약·바이오 기업들이 장기지속형 약물전달 기술을 보유한 바이오텍과 손잡고 비만치료제 개발에...",
+          "pubDateISO": "2026-12-11T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "‘빅5’ 제약사 매출 10兆 시대 코앞…“연구개발 투자로 질적 도약해야...",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/11/4CVOW3UTIBFXXFNG6V4VGR7GDY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001210932?sid=101",
+          "summary": "11일 금융정보업체 에프앤가이드에 따르면 유한양행, 한미약품, 종근당, GC녹십자, 대웅제약의 올해 연결... 해외서​ 웃는 유한양행…위고비 주춤하는 종근당 유한양행은 올해 매출 2조3455억원, 영업이익 1380억원을...",
+          "pubDateISO": "2026-12-11T07:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "'마운자로'보다 더 센 비만약 온다…릴리, 내년 美 허가 신청",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6382130",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009336890?sid=103",
+          "summary": "글로벌 제약사 일라이 릴리가 비만치료제 '마운자로'(성분명 터제파타이드)보다 뛰어난 체중 감량 효과를 보인 차세대 신약의 상용화에 속도를 낸다. 이중작용제를 넘어 삼중작용제의 등장이 가시화하면서 '위고비'와...",
+          "pubDateISO": "2026-12-10T09:39:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "[바이오e종목] 식욕 억제 넘어 내장 지방 감소…비만약 개발 갈 길 먼 올...",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/10/JKA6DHT66BHBFPRIWD7F6RS5IU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001210611?sid=101",
+          "summary": "애로우헤드는 지난 3일(현지 시각) 비만 치료제 후보 물질 임상 1·2상 중간 결과를 발표했다. 2형 당뇨가 있는 비만 환자에게 자사 후보 물질과 터제파타이드(마운자로)를 함께 투여하고 24주가 지나자 내장 지방이 평균 32...",
+          "pubDateISO": "2026-12-10T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "코메디닷컴",
+          "title": "화이자 개발 우선순위서 밀린 경구 비만약…디앤디파마텍, 다시 살릴 수...",
+          "url": "https://kormedi.com/?p=2922871",
+          "naverUrl": "https://n.news.naver.com/mnews/article/296/0000108448?sid=101",
+          "summary": "디앤디파마텍이 경구용 비만치료제 후보물질의 기술이전 계약 해지에 나서면서 위기설이 불거졌다. 글로벌 제약사 화이자의 개발 우선순위 조정으로 후보물질 개발이 중단된 데 따른 것이다. 그러나 국내 제약...",
+          "pubDateISO": "2026-12-10T19:13:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "체외진단기기, WHO 인증 임상자료로 국내 허가 받는다",
+          "url": "https://view.asiae.co.kr/article/2026121016284178010",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005854856?sid=101",
+          "summary": "10일 식품의약품안전처는 체외진단의료기기 기업의 부담을 덜고 우수한 제품의 신속한 시장 진입과 수출을 지원하기 위해 '체외진단의료기기 허가·신고·심사 등에 관한 규정' 고시를 개정해 시행한다고 밝혔다. 우선...",
+          "pubDateISO": "2026-12-10T16:28:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "AI 신약 개발 ‘패권 전쟁’…구글·오픈AI·앤트로픽 3파전",
+          "url": "https://www.sedaily.com/article/20125046?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691412?sid=101",
+          "summary": "구글 포문 연 AI 신약 시장…오픈AI·앤트로픽 가세 핵심 요약: 다리오 아모데이 앤트로픽 CEO가 “AI가 10년 안에 암과 알츠하이머를 치료할 것”이라고 전망하며 AI 바이오 패권 경쟁이 불붙었다. 구글 딥마인드는...",
+          "pubDateISO": "2026-12-10T10:30:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "[미리보는 이데일리 신문]美 중국차 15년 봉쇄 韓 골든타임 얻었다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04703526645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006423723?sid=101",
+          "summary": "···무리한 지방 이전 반대” -에이티넘인베스트먼트, 1조 펀드 결성···국내 VC 역대 최대 △산업 -“규제 리스크, 선제 대응이 관건···내년 약가 인하 충격 최소화해야” -“기초과학, 신종 바이러스 막을 방패” -SKT...",
+          "pubDateISO": "2026-12-10T22:08:00+09:00"
+        }
+      ],
+      "plus": [
+        {
+          "cat": "life",
+          "press": "파이낸셜뉴스",
+          "title": "\"입사 6개월 딱 채우자마자 육아휴직\"…하루 3~4시간 자며 버틴 카페 사...",
+          "url": "https://www.fnnews.com/news/202612101623036049",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005617652?sid=102",
+          "summary": "소규모 개인 카페를 운영하는 자영업자가 입사 6개월 차 직원의 육아휴직과 이어진 퇴사 과정에서 극심한 인력난과 업무 과부하를 겪었다는 사연을 공개해 온라인상에서 공감을 얻고 있다. 현행 제도가 보장하는...",
+          "pubDateISO": "2026-12-11T05:10:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "한국경제",
+          "title": "\"900만원 넣으면 148만원 돌려받는다\"…직장인 몰린 이곳 [연말정산의 고...",
+          "url": "https://www.hankyung.com/article/2026120245746",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005364494?sid=101",
+          "summary": "연말정산은 내년 1월에 하지만, 환급액은 올해 12월 31일 사실상 결정됩니다. 연금계좌 납입, 혼인신고, 기부, 카드 사용 조절처럼 연내에 끝내야 효과를 보는 항목이 적지 않아서입니다. 올해 남은 시간을 잘 쓰면.",
+          "pubDateISO": "2026-12-10T21:58:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "채널A",
+          "title": "한준호 “육아휴직 수당 반납…불법인지 몰랐다”",
+          "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563938",
+          "naverUrl": "https://n.news.naver.com/mnews/article/449/0000370349?sid=100",
+          "summary": "육아휴직 중 유학, 불법인지 몰랐다며 수당을 반납하겠다고 했습니다. 싱가포르 비하발언도 사과했는데, 여당 소속 위원장, 다른 나라에도 사과를 유도했습니다. 김민곤 기자입니다. [기자] 육아휴직 기간에 유학 가면 안.",
+          "pubDateISO": "2026-12-10T19:35:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "매일경제",
+          "title": "알테오젠·리가켐이 픽한 '토르' \"암세포 굶겨 죽이는 신약 개발\"",
+          "url": "https://www.mk.co.kr/article/12231188",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005776228?sid=105",
+          "summary": "그 기전을 정확하게 차단하면 암세포를 치료할 수 있습니다.\" 송민호 토르테라퓨틱스 대표(사진)는 최근 매일경제와 만나 기존 항암제와는 전혀 다른 방식의 신약을 개발하고 있다며 이같이 말했다. 암세포를 직접...",
+          "pubDateISO": "2026-12-10T17:18:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "파이낸셜뉴스",
+          "title": "강원도, 바이오특화단지 전략 점검…AI 신약개발 대응 모색",
+          "url": "https://www.fnnews.com/news/202612101605327019",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005617424?sid=102",
+          "summary": "인공지능 신약개발에서 해법을 찾았다. 10일 강원도에 따르면 2026 강원 첨단바이오 클러스터 미래전략 포럼이... 석차옥 서울대 교수는 인공지능이 신약개발 방식을 어떻게 바꾸고 있는지 설명하고 강원도가 정책적으로.",
+          "pubDateISO": "2026-12-10T16:08:00+09:00"
+        }
+      ]
+    }
+  }
+}
