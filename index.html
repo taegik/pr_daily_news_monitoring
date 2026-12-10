@@ -204,7 +204,7 @@
 
     /* 섹션 / 기사 카드 */
     .section { padding: 10px 16px 0; }
-    .plus-sec { margin: 22px 16px 6px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+    .plus-sec { margin: 12px 16px 2px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
     .plus-sec > summary { list-style: none; display: flex; align-items: baseline; gap: 8px; padding: 14px 16px; cursor: pointer; }
     .plus-sec > summary::-webkit-details-marker { display: none; }
     .plus-sec > summary::after { content: "▾"; margin-left: 4px; color: var(--muted); font-size: .9rem; transition: transform .2s; }
@@ -953,7 +953,7 @@
         host.innerHTML = '<div class="state">' + (S.iso ? '해당 날짜에 발행된 기사가 없습니다.' : '발행된 ' + NOUN(S.aff) + '가 아직 없습니다.<br>PR팀이 발행하면 이곳에 표시됩니다.') + '</div>';
         return;
       }
-      var html = '', n = 1;
+      var html = plusHtml(), n = 1;                                   // 오늘의 플러스(접이식)는 목록 맨 위
       var hls = arts.filter(function (a) { return a.head; }).sort(function (x, y) { return x.head - y.head; });
       if (hls.length && S.filter === 'all') {                       // 오늘의 헤드라인(분류와 관계없이 맨 위)
         html += '<section class="section hl-sec"><div class="section-head"><h2 class="section-title"><span class="badge badge-hl">★ 헤드라인</span><small>오늘 가장 눈여겨볼 기사</small></h2><span class="section-count">' + hls.length + '건</span></div>' +
@@ -974,10 +974,9 @@
         html += items.length ? items.map(function (a) { return cardHtml(a, n++); }).join('') : '<div class="empty">없음 (해당 날짜 ' + P.CATS[cat].label + ' 관련 신규 기사 없음)</div>';
         html += '</section>';
       });
-      html += plusHtml();
       host.innerHTML = html;
     }
-    /* 오늘의 플러스: 기사 목록 아래 접이식 코너 (생활·복지 / 계열사별 트렌드). 읽음·북마크 대상이 아닌 가벼운 링크 목록 */
+    /* 오늘의 플러스: 기사 목록 맨 위 접이식 코너 (생활·복지 / 계열사별 트렌드). 읽음·북마크 대상이 아닌 가벼운 링크 목록 */
     function plusHtml() {
       var pl = (S.entry && S.entry.plus) || [], PL = P.PLUS || {};
       if (!pl.length || S.filter !== 'all') return '';
