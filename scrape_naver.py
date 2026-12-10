@@ -28,6 +28,7 @@ KST = timezone(timedelta(hours=9))
 POOL_FILE = 'scraped_pool.json'
 PUBLISHED_FILE = 'published_data.json'
 KEYWORD_FILE = 'keywords.json'
+PLUS_FILE = 'plus.json'
 ARCHIVE_DIR = 'archive'
 STATS_FILE = os.path.join(ARCHIVE_DIR, 'stats.json')
 INDEX_FILE = os.path.join(ARCHIVE_DIR, 'index.json')
@@ -955,6 +956,130 @@ def update_stats(stats, date_key, aff_key, articles):
     stats['days'] = {d: v for d, v in stats['days'].items() if d >= cutoff}
 
 
+# ---------------------------------------------------------------------------
+# 오늘의 플러스: 임직원이 가볍게 볼 만한 소식 후보 (생활·복지 공통 + 계열사별 업종 트렌드)
+#  - plus.json 의 검색어가 '제목'에 들어 있고, 주요 언론/전문 매체이며, 정치·사건사고가 아닌 최근 기사만 후보로 둡니다.
+#  - 후보는 scraped_pool.json 의 plus 항목에 저장되고, 관리자가 발행할 때 고른 기사만 임직원 화면에 나갑니다.
+# ---------------------------------------------------------------------------
+def _plus_search(naver, query, start_dt, now_dt, exclude_re, quiet=False):
+    """검색어 1개 → 조건에 맞는 기사 목록 (제목에 검색어 포함·매체 등급 1~2·기간 내)"""
+    out = []
+    try:
+        items = naver.search(query, display=100, start=1)
+    except NaverAuthError:
+        raise
+    except Exception as e:
+        log(f"  [WARN] 플러스 검색 실패 ({query}): {e}")
+        return out
+    qc = compact(query)
+    for it in items:
+        title = clean_html(it.get('title', ''))
+        desc = clean_html(it.get('description', ''))
+        link = it.get('originallink') or it.get('link') or ''
+        if not title or not link or qc not in compact(title):
+            continue
+        if exclude_re.search(title) or is_analyst_report(title):
+            continue
+        try:
+            pub_dt = parsedate_to_datetime(it.get('pubDate', '')).astimezone(KST)
+        except Exception:
+            continue
+        if pub_dt < start_dt or pub_dt > now_dt:
+            continue
+        press = it.get('customPress') or extract_press(link)
+        tier = press_tier(press)
+        if tier > 2:
+            continue
+        naver_link = it.get('link', '') if 'naver.com' in (it.get('link', '') or '') else ''
+        art = {"press": press, "title": title, "url": link, "pubDateISO": pub_dt.isoformat(),
+               "pubTs": pub_dt.timestamp(), "q": query, "tier": tier}
+        if naver_link:
+            art["naverUrl"] = naver_link
+        if desc:
+            art["summary"] = desc[:120]
+        out.append(art)
+    return out
+
+
+def _plus_rank(cands, limit, now_dt):
+    """같은 이슈 묶기(제목 유사) + 점수순 정렬 → 상위 limit건"""
+    for c in cands:
+        hrs = max(0.0, (now_dt.timestamp() - c['pubTs']) / 3600)
+        c['_s'] = (3 - c['tier']) * 10 + c.get('hits', 1) * 4 + max(0.0, 12 - hrs * 0.3) + (4 if c.get('naverUrl') else 0)
+    cands.sort(key=lambda x: x['_s'], reverse=True)
+    picked, grams = [], []
+    for c in cands:
+        g = _bigrams(normalize_title(c['title']))
+        if len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, pg) >= 0.4 for pg in grams):
+            continue
+        picked.append(c)
+        grams.append(g)
+        if len(picked) >= limit:
+            break
+    for c in picked:
+        c.pop('_s', None)
+        c.pop('pubTs', None)
+    return picked
+
+
+def collect_plus(naver, now_dt, targets, pool_data, history_map):
+    """오늘의 플러스 후보를 모아 {life: [...], trend: {계열사: [...]}} 형태로 돌려줌 (실패해도 본 수집에는 영향 없음)"""
+    cfg = load_json(PLUS_FILE, None)
+    if not cfg:
+        log("[INFO] plus.json 이 없어 오늘의 플러스 수집을 건너뜁니다.")
+        return None
+    try:
+        exclude_re = re.compile(cfg.get('exclude') or '(?!x)x')
+        hours = float(cfg.get('hours', 40))
+        if now_dt.weekday() == 0:                       # 월요일은 주말 소식까지 포함
+            hours += 24
+        start_dt = now_dt - timedelta(hours=hours)
+        limit = int(cfg.get('perList', 10))
+        out = {"life": None, "trend": {}}
+
+        def run_queries(queries):
+            by_url = {}
+            for q in queries:
+                for a in _plus_search(naver, q, start_dt, now_dt, exclude_re):
+                    k = a['url']
+                    if k in by_url:
+                        by_url[k]['hits'] = by_url[k].get('hits', 1) + 1
+                    else:
+                        a['hits'] = 1
+                        by_url[k] = a
+                time.sleep(0.05)
+            return list(by_url.values())
+
+        life = _plus_rank(run_queries((cfg.get('life') or {}).get('queries', [])), limit, now_dt)
+        out["life"] = life
+        for aff in targets:
+            tc = (cfg.get('trend') or {}).get(aff)
+            if not tc:
+                continue
+            main_titles = [_bigrams(normalize_title(a.get('title', ''))) for a in
+                           ((pool_data.get('affiliates') or {}).get(aff) or {}).get('articles', [])]
+            hist = set(history_map.get(aff, []))
+            cands = []
+            for a in run_queries(tc.get('queries', [])):
+                n = normalize_title(a['title'])
+                if n in hist:                           # 이미 발행한 기사 제외
+                    continue
+                g = _bigrams(n)
+                if len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, m) >= 0.5 for m in main_titles):
+                    continue                            # 본 후보 목록과 같은 기사 제외
+                cands.append(a)
+            out["trend"][aff] = _plus_rank(cands, limit, now_dt)
+        log(f"[OK] 오늘의 플러스 후보: 생활·복지 {len(out['life'] or [])}건 / " +
+            ', '.join(f"{k} {len(v)}건" for k, v in out['trend'].items()))
+        return out
+    except NaverAuthError:
+        raise
+    except Exception as e:
+        warn(f"오늘의 플러스 수집 중 오류(본 수집에는 영향 없음): {e}")
+        return None
+
+
+
 def run_scrape():
     now_dt = datetime.now(KST)
     target = os.environ.get("TARGET_AFFILIATE", "all")
@@ -1040,6 +1165,17 @@ def run_scrape():
     pool_data["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')
     pool_data["keywords"] = {k: v for k, v in all_keywords.items()}
     pool_data["affiliates"] = affiliates_out
+    if naver and not state['naver_disabled']:
+        try:
+            plus_new = collect_plus(naver, now_dt, targets, {"affiliates": affiliates_out}, history_map)
+        except NaverAuthError:
+            plus_new = None
+        if plus_new:
+            plus_all = pool_data.get("plus") or {"life": [], "trend": {}}
+            plus_all["life"] = plus_new["life"] or plus_all.get("life", [])
+            plus_all.setdefault("trend", {}).update(plus_new["trend"])
+            plus_all["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')
+            pool_data["plus"] = plus_all
     # 네이버 API 호출 횟수 누계 (일별, 최근 62일) - 무료 한도 관리용
     usage = pool_data.get("usage") or {}
     today_key = now_dt.strftime('%Y-%m-%d')
@@ -1455,7 +1591,8 @@ def run_archive():
             "date": entry.get('date', ''),
             "quote": entry.get('quote', ''),
             "author": entry.get('author', ''),
-            "articles": entry.get('articles', [])
+            "articles": entry.get('articles', []),
+            "plus": entry.get('plus', [])
         }
         # 사회공헌 주간 리포트 전용 항목(회차·키워드·금주의 코멘트·섹션·인사이트·마무리)도 함께 보관
         for extra in ('report', 'weekLabel', 'fixedKeywords', 'weeklyKeywords', 'comment', 'sections', 'insights', 'closing'):

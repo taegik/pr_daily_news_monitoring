@@ -140,6 +140,15 @@
     STOP: '기자|단독|속보|오늘|내년|올해|지난|이번|관련|대한|위해|통해|따라|이상|이하|개선|추진|확대|강화|발표|출시|진행|예정|공개|계획'
   };
 
+  // 오늘의 플러스 코너(기사 목록 아래 접이식): 표시 이름. 수집 검색어는 plus.json 에서 관리
+  PRM.PLUS = {
+    title: '✨ 오늘의 플러스', desc: '가볍게 읽어볼 소식',
+    life: { icon: '🎁', label: '생활·복지', desc: '직장인 생활에 도움 되는 소식' },
+    trend: { icon: '🔭', desc: '우리 업종을 한 발 넓게 보기',
+      label: { sangsangin: '금융·경제 트렌드', mitech: '의료기기·헬스케어 트렌드', synergy: '바이오·건기식 트렌드', medica: '제약·바이오 트렌드' } },
+    MAX_EACH: 5
+  };
+
   // 비밀번호 해시 (PBKDF2-SHA256) - 평문 비밀번호는 소스에 저장하지 않습니다.
   PRM.hashPassword = async function (pw) {
     if (!(global.crypto && global.crypto.subtle)) throw new Error('이 브라우저(또는 http 주소)에서는 해시를 만들 수 없습니다. https 주소에서 사용하세요.');

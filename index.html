@@ -204,6 +204,21 @@
 
     /* 섹션 / 기사 카드 */
     .section { padding: 10px 16px 0; }
+    .plus-sec { margin: 22px 16px 6px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+    .plus-sec > summary { list-style: none; display: flex; align-items: baseline; gap: 8px; padding: 14px 16px; cursor: pointer; }
+    .plus-sec > summary::-webkit-details-marker { display: none; }
+    .plus-sec > summary::after { content: "▾"; margin-left: 4px; color: var(--muted); font-size: .9rem; transition: transform .2s; }
+    .plus-sec[open] > summary::after { transform: rotate(180deg); }
+    .plus-t { font-size: 1.02rem; font-weight: 800; letter-spacing: -.03em; }
+    .plus-sec > summary small { color: var(--muted); font-weight: 600; font-size: .76rem; flex: 1; }
+    .plus-n { color: var(--brand-700); font-weight: 800; font-size: .8rem; }
+    .plus-grp { padding: 4px 16px 12px; border-top: 1px dashed var(--line); }
+    .plus-gt { margin: 12px 0 2px; font-size: .86rem; font-weight: 800; color: var(--ink); }
+    .plus-gt small { color: var(--muted); font-weight: 600; margin-left: 6px; font-size: .74rem; }
+    .plus-row { display: block; padding: 10px 0; text-decoration: none; color: inherit; border-bottom: 1px solid var(--line); }
+    .plus-row:last-child { border-bottom: 0; }
+    .plus-press { display: block; font-size: .74rem; font-weight: 700; color: var(--ink-2); margin-bottom: 3px; }
+    .plus-ttl { display: block; font-size: .93rem; font-weight: 700; line-height: 1.42; letter-spacing: -.02em; color: var(--ink); }
     .section-head { display: flex; align-items: flex-end; justify-content: space-between; margin: 16px 2px 10px; }
     .section-title { display: flex; align-items: baseline; gap: 8px; margin: 0; font-size: 1.08rem; font-weight: 800; letter-spacing: -.03em; }
     .section-title .badge { padding: 0; background: none; font-size: 1.08rem; color: var(--ink); align-self: baseline; }
@@ -591,7 +606,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
 
-  <script src="assets/common.js?v=20261210a"></script>
+  <script src="assets/common.js?v=20261210b"></script>
   <script>
   (function () {
     'use strict';
@@ -959,8 +974,26 @@
         html += items.length ? items.map(function (a) { return cardHtml(a, n++); }).join('') : '<div class="empty">없음 (해당 날짜 ' + P.CATS[cat].label + ' 관련 신규 기사 없음)</div>';
         html += '</section>';
       });
+      html += plusHtml();
       host.innerHTML = html;
     }
+    /* 오늘의 플러스: 기사 목록 아래 접이식 코너 (생활·복지 / 계열사별 트렌드). 읽음·북마크 대상이 아닌 가벼운 링크 목록 */
+    function plusHtml() {
+      var pl = (S.entry && S.entry.plus) || [], PL = P.PLUS || {};
+      if (!pl.length || S.filter !== 'all') return '';
+      var tl = ((PL.trend || {}).label || {})[S.aff] || '업종 트렌드';
+      var groups = [['life', ((PL.life || {}).icon || '') + ' ' + ((PL.life || {}).label || '생활·복지'), (PL.life || {}).desc || ''],
+                    ['trend', ((PL.trend || {}).icon || '') + ' ' + tl, (PL.trend || {}).desc || '']];
+      var body = groups.map(function (g) {
+        var items = pl.filter(function (a) { return a.cat === g[0]; });
+        if (!items.length) return '';
+        return '<div class="plus-grp"><h3 class="plus-gt">' + esc(g[1]) + '<small>' + esc(g[2]) + '</small></h3>' + items.map(function (a) {
+          return '<a class="plus-row" href="' + esc(P.safeUrl(articleLink(a))) + '" target="_blank" rel="noopener noreferrer"><span class="plus-press">' + esc(a.press) + '</span><span class="plus-ttl">' + esc(a.title) + '</span></a>';
+        }).join('') + '</div>';
+      }).join('');
+      return '<details class="plus-sec"' + (S.plusOpen ? ' open' : '') + '><summary><span class="plus-t">' + esc(PL.title || '✨ 오늘의 플러스') + '</span><small>' + esc(PL.desc || '') + '</small><span class="plus-n">' + pl.length + '건</span></summary>' + body + '</details>';
+    }
+    $('list').addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('plus-sec')) S.plusOpen = e.target.open; }, true);
 
     function renderFoot() {
       var cfg = P.AFFILIATES[S.aff];

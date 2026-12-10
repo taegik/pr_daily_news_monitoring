@@ -454,6 +454,10 @@
 
       <div class="sub" style="margin:4px 0 6px;"><b>🔢 기사 순서 · ⭐ 헤드라인</b> <small style="color:var(--muted);font-weight:600;">헤드라인 → 자사 → 경쟁사 → 업계 · 분류 안에서 순서 변경</small></div>
       <div id="pubOrder"></div>
+      <div id="pubPlusWrap" hidden>
+        <div class="sub" style="margin:14px 0 6px;"><b>✨ 오늘의 플러스</b> <small style="color:var(--muted);font-weight:600;">임직원 화면 기사 목록 아래 접이식 코너 · 체크한 기사만 나갑니다 (분류별 최대 5건)</small></div>
+        <div id="pubPlus"></div>
+      </div>
 
       <!-- 사회공헌(주간 리포트) 전용 입력 -->
       <div class="rpt" id="pubReport" hidden>
@@ -1303,8 +1307,60 @@
         quote: (quoteOn(iso) || {}).quote || '', author: (quoteOn(iso) || {}).author || '', articles: arts
       };
       if (P.isReport(A.aff)) addReport(e, iso);
+      var pl = plusChosen(); if (pl.length) e.plus = pl;                                      // 오늘의 플러스(선택한 기사만)
       return e;
     }
+
+    /* ═════════ 오늘의 플러스 (생활·복지 / 계열사별 트렌드) ═════════ */
+    function plusAvail() {                                                                      // 수집된 후보 중, 이미 발행했거나 이번 선정 기사와 같은 것은 뺌
+      var pp = A.pool && A.pool.plus; if (!pp) return null;
+      var hist = {}, aff = A.aff;
+      ((A.pub && A.pub.history && A.pub.history[aff]) || []).concat((A.pub && A.pub.plusHistory && A.pub.plusHistory[aff]) || []).forEach(function (n) { hist[n] = 1; });
+      selectedList().forEach(function (a) { hist[P.normTitle(a.title)] = 1; });
+      var ok = function (a) { var n = P.normTitle(a.title); return n && !hist[n]; };
+      return { life: ((pp.life || [])).filter(ok), trend: ((pp.trend || {})[aff] || []).filter(ok), at: pp.updatedAt || '' };
+    }
+    function plusInit(av) {                                                                     // 처음 열 때 분류별 상위 3건을 미리 체크
+      var key = A.aff + '|' + P.todayIso();
+      if (A.plusFor === key && A.plusPick) return;
+      A.plusFor = key; A.plusPick = {};
+      ['life', 'trend'].forEach(function (g) { (av[g] || []).slice(0, 3).forEach(function (a) { A.plusPick[a.url] = g; }); });
+    }
+    function plusChosen() {
+      var av = plusAvail(); if (!av || !A.plusPick || P.isReport(A.aff)) return [];
+      var out = [];
+      ['life', 'trend'].forEach(function (g) {
+        (av[g] || []).filter(function (a) { return A.plusPick[a.url] === g; }).slice(0, (P.PLUS || {}).MAX_EACH || 5).forEach(function (a) {
+          var o = { cat: g, press: a.press, title: a.title, url: a.url };
+          if (a.naverUrl) o.naverUrl = a.naverUrl; if (a.summary) o.summary = a.summary; if (a.pubDateISO) o.pubDateISO = a.pubDateISO;
+          out.push(o);
+        });
+      });
+      return out;
+    }
+    function renderPlusSheet() {
+      var wrap = $('pubPlusWrap'), av = plusAvail();
+      if (!av || P.isReport(A.aff) || (!av.life.length && !av.trend.length)) { wrap.hidden = true; return; }
+      plusInit(av); wrap.hidden = false;
+      var PL = P.PLUS || {}, tl = ((PL.trend || {}).label || {})[A.aff] || '업종 트렌드', html = '';
+      [['life', (PL.life || {}).icon + ' ' + (PL.life || {}).label + ' (공통)'], ['trend', (PL.trend || {}).icon + ' ' + tl]].forEach(function (g) {
+        var list = av[g[0]]; if (!list.length) return;
+        html += '<div class="sub" style="margin:8px 0 4px;"><b>' + esc(g[1]) + '</b></div>' + list.map(function (a) {
+          return '<label class="row" style="gap:8px;align-items:flex-start;margin:0 0 6px;font-size:.84rem;"><input type="checkbox" data-plus="' + g[0] + '" data-u="' + esc(a.url) + '" ' + (A.plusPick[a.url] === g[0] ? 'checked' : '') + ' style="width:18px;height:18px;margin-top:2px;flex:none;"><span><b style="color:var(--ink-2);">' + esc(a.press) + '</b> ' + esc(a.title) + '</span></label>';
+        }).join('');
+      });
+      html += '<p class="hint2" style="margin-top:4px;">후보 수집: ' + esc(av.at || '시간 정보 없음') + ' · 생활·복지는 모든 계열사가 같은 후보를 씁니다.</p>';
+      $('pubPlus').innerHTML = html;
+    }
+    document.addEventListener('change', function (ev) {
+      var t = ev.target; if (!t || !t.matches || !t.matches('input[data-plus]')) return;
+      A.plusPick = A.plusPick || {};
+      if (t.checked) {
+        var g = t.getAttribute('data-plus'), mx = (P.PLUS || {}).MAX_EACH || 5, cnt = Object.keys(A.plusPick).filter(function (u) { return A.plusPick[u] === g; }).length;
+        if (cnt >= mx) { t.checked = false; P.toast('⚠️ 분류별 최대 ' + mx + '건까지 선택할 수 있습니다.'); return; }
+        A.plusPick[t.getAttribute('data-u')] = g;
+      } else delete A.plusPick[t.getAttribute('data-u')];
+    });
 
     /* ── 사회공헌(주간 리포트) 입력값 ── */
     function kwList(v) { return String(v || '').split(/[,，\n]/).map(function (x) { return x.trim().replace(/^#/, ''); }).filter(Boolean); }
@@ -1441,7 +1497,7 @@
       var pe = A.pub && A.pub.published && A.pub.published[A.aff];                                         // 오늘 이미 발행된 계열사면 '알림 다시 보내기' 선택 표시
       $('pubReno').checked = false; $('pubRenoWrap').hidden = !(pe && pe.date === P.toDot(P.todayIso()));
       if (!rep) renderPubQuote();
-      renderSelSheet();
+      renderSelSheet(); renderPlusSheet();
       if (rep) fillReportForm(l);
       showSheet('pubSheet');
     }
@@ -1576,6 +1632,12 @@
           var set = new Set(pubJson.history[A.aff] || []);
           e.articles.forEach(function (a) { var n = P.normTitle(a.title); if (n) set.add(n); });
           pubJson.history[A.aff] = Array.from(set).slice(-800);
+          if (e.plus && e.plus.length) {                                                // 오늘의 플러스 발행 이력(다음에 같은 기사가 다시 후보로 뜨지 않게)
+            pubJson.plusHistory = pubJson.plusHistory || {};
+            var ps = new Set(pubJson.plusHistory[A.aff] || []);
+            e.plus.forEach(function (a) { var n = P.normTitle(a.title); if (n) ps.add(n); });
+            pubJson.plusHistory[A.aff] = Array.from(ps).slice(-400);
+          }
           pubJson.learn = pubJson.learn || {};                    // 누적 학습: 발행할 때마다 선정 기사의 언론사·주제어를 쌓음(오래된 것은 서서히 감소)
           var Lr = pubJson.learn[A.aff] || { n: 0, press: {}, words: {}, cat: { own: 0, comp: 0, ind: 0 } };
           if (Lr.last !== e.date) {                               // 같은 날 재발행은 중복 반영하지 않음
