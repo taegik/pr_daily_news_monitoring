@@ -456,6 +456,190 @@
           "pubDateISO": "2026-12-10T15:56:00+09:00"
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.11",
+      "quote": "내가 멀리 볼 수 있었다면, 그것은 거인들의 어깨 위에 서 있었기 때문이다.",
+      "author": "아이작 뉴턴",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "서울경제",
+          "title": "NH투자증권 대규모 조직개편…AX 본격 추진하고 IB 역량 강화",
+          "url": "https://www.sedaily.com/article/20125073?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691430?sid=101",
+          "summary": "정환 △ECM본부장 최강원 △경영지원본부장 박준형 △재경1본부장 김지훈 △경영전략본부장 왕태식 △신탁본부장 강승완 ◇전보(7명) △AI&테크부문장 박선학 △Industry1본부장 최민호 △경영전략본부장 왕태식...",
+          "pubDateISO": "2026-12-10T10:47:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "\"주주됐더니 할인도 받고\" 대신증권, MTS에 '주주우대서비스' 출시",
+          "url": "https://www.news1.kr/finance/general-stock/6382821",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009338283?sid=101",
+          "summary": "대신증권이 오는 11일부터 사이보스·크레온 MTS 내 '주주우대서비스'를 출시한다. 투자자들이 주식 보유를 넘어 투자 기업이 제공하는 생활 서비스 혜택을 누릴 수 있게 될 전망이다. 대신증권은 11일부터...",
+          "pubDateISO": "2026-12-10T15:24:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "\"금리 공포에 실적주 팔지 마라\"…증권가, AI 밸류체인 중심 대응",
+          "url": "https://www.mt.co.kr/stock/2026/12/10/2026121017204482022",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005453790?sid=101",
+          "summary": "조재운 대신증권 연구원은 AI 밸류체인의 체력에 주목했다. 그는 \"지난 2주 엔비디아는 혼자 매를 맞았지만 AI 밸류체인은 흔들리지 않았다\"며 \"엔비디아가 지배구조·회계 리스크로 10.8% 밀리는 동안 반도체 지수는...",
+          "pubDateISO": "2026-12-10T17:38:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "다올투자증권, 4년만에 태국법인 분리매각 추진",
+          "url": "https://www.mk.co.kr/article/12231315",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005776326?sid=101",
+          "summary": "유진-다올證 M&A와는 별개 2024년엔 우리금융과 협상 다올투자증권이 태국 금융지주사 ‘다올 타일랜드’매각을 추진 중이다. 10일 투자은행(IB)업계에 따르면 다올투자증권은 보유 중인 다올 타일랜드 지분 87.1%의...",
+          "pubDateISO": "2026-12-10T17:48:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "KB증권, 10년만에 단독대표 체제로…IB·WM 시너지 강화",
+          "url": "https://www.mk.co.kr/article/12231316",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005776327?sid=101",
+          "summary": "강진두 대표 중심 경영체제 일원화 신속한 의사결정·자본운용 효율화 초대형 IB 경쟁력 강화에 속도 KB증권이 강진두 대표 단독 체제로 전환하며 경영 효율화와 미래 성장동력 확보에 속도를 낸다. 기업금융(IB)과...",
+          "pubDateISO": "2026-12-10T17:48:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "“금융위 거래소 지분 제한 되레 공공성 훼손…투자·경쟁 위축”",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02709286645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006423330?sid=101",
+          "summary": "거래소의 투자 유치를 막아 시장 경쟁을 약화시킬 수 있다는 게 분석의 핵심 요지다. 서울 광화문 금융위원회. (사진=이데일리DB) 앞서 유동수 정무위원장(더불어민주당)은 지난달 26일 금융위의 정부안을 반영한...",
+          "pubDateISO": "2026-12-10T11:26:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "[단독]'근거 없는' 자본시장위…금융위, 설치 훈령 만든다",
+          "url": "https://www.mt.co.kr/stock/2026/12/11/2026121014565949161",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005453721?sid=101",
+          "summary": "앞서 자본시장위는 지난 7일 첫 입장자료에서 유진투자증권의 다올투자증권 지분 인수 추진을 문제 삼으며 국회에 계류된 의무공개매수 비율 '50%+1주'에 반대하고 제도 전면 손질을 예고했다.",
+          "pubDateISO": "2026-12-10T16:29:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "금융위 \"전금업·온투업 해킹에 60억원 탈취…고객 피해 없어\"",
+          "url": "https://biz.sbs.co.kr/article_hub/20000352046?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000548723?sid=101",
+          "summary": "최근 두 달여간 전자금융업체 등 중소 금융회사에서 해킹으로 60억원 규모의 자금이 탈취된 가운데 금융당국은 실제 고객 피해로 이어지지는 않았다고 밝혔습니다. 김태훈 금융위원회 금융안전과장은 오늘(10일) '중소...",
+          "pubDateISO": "2026-12-10T17:44:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "금감원장 '사람 살리는 금융' 캠페인 동참…금융위원장에 바통",
+          "url": "https://www.yna.co.kr/view/AKR20261210094800002?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016491209?sid=101",
+          "summary": "동참했다고 금감원이 10일 밝혔다. 이 캠페인은 서민금융진흥원이 지난 7월 시작한 것으로, 불법사금융에... 운영자는 상품권 예약매매로 위장한 사채에 시달렸다가 금감원의 무효확인서로 구제받아 고금리 이자와...",
+          "pubDateISO": "2026-12-10T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "신진창 금융위 부위원장, 중소 금융회사 보안강화 간담회",
+          "url": "https://www.news1.kr/photos/8257703",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009338278?sid=101",
+          "summary": "= 신진창 금융위원회 부위원장이 10일 서울 종로구 정부서울청사에서 열린 '중소 금융회사 보안강화 간담회'를 주재하고 있다. (금융위원회 제공. 재판매 및 DB 금지) 2026.12.10/뉴스1",
+          "pubDateISO": "2026-12-10T15:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "빚투 14조 감소에…삼전닉스 투자 빗장 푸는 증권사들",
+          "url": "https://www.sedaily.com/article/20125364?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691661?sid=101",
+          "summary": "대신증권은 지난달 27일 삼성전자의 고객당 신용융자 한도를 10억 원에서 1억 원으로 줄였다가 열흘 만인 이달 7일 10억 원으로 복원했다. 토스증권도 이달 1일부터 삼성전자의 위탁증거금률을 50%에서 30%로...",
+          "pubDateISO": "2026-12-10T18:04:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "경영권 지분에 평균 114% '웃돈'…코스닥 M&A 들여다보니",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04470646645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006423694?sid=101",
+          "summary": "의무공개매수제 도입을 위한 자본시장법 개정안이 국회에 계류 중인 가운데 유진투자증권의 다올투자증권 인수를 계기로 경영권 거래 과정에서의 대주주와 일반주주 간 차별 논란이 다시 불거지고 있다. 올해...",
+          "pubDateISO": "2026-12-10T19:18:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "삼부토건, 회생 마쳤지만 최대주주 자금 출처 의혹에 상장 유지 ‘안갯...",
+          "url": "https://www.sedaily.com/article/20125291?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004691603?sid=101",
+          "summary": "10일 금융감독원 전자공시시스템에 따르면 서울회생법원은 지난달 30일 삼부토건의 회생절차 종결을 결정했다. 이어 거래소는 이달 1일 관리종목 지정을 해제했다. 유상증자와 출자전환 효과로 올해 9월 말 기준...",
+          "pubDateISO": "2026-12-10T17:12:00+09:00"
+        }
+      ],
+      "plus": [
+        {
+          "cat": "life",
+          "press": "파이낸셜뉴스",
+          "title": "\"입사 6개월 딱 채우자마자 육아휴직\"…하루 3~4시간 자며 버틴 카페 사...",
+          "url": "https://www.fnnews.com/news/202612101623036049",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005617652?sid=102",
+          "summary": "소규모 개인 카페를 운영하는 자영업자가 입사 6개월 차 직원의 육아휴직과 이어진 퇴사 과정에서 극심한 인력난과 업무 과부하를 겪었다는 사연을 공개해 온라인상에서 공감을 얻고 있다. 현행 제도가 보장하는...",
+          "pubDateISO": "2026-12-11T05:10:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "한국경제",
+          "title": "\"900만원 넣으면 148만원 돌려받는다\"…직장인 몰린 이곳 [연말정산의 고...",
+          "url": "https://www.hankyung.com/article/2026120245746",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005364494?sid=101",
+          "summary": "연말정산은 내년 1월에 하지만, 환급액은 올해 12월 31일 사실상 결정됩니다. 연금계좌 납입, 혼인신고, 기부, 카드 사용 조절처럼 연내에 끝내야 효과를 보는 항목이 적지 않아서입니다. 올해 남은 시간을 잘 쓰면.",
+          "pubDateISO": "2026-12-10T21:58:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "채널A",
+          "title": "한준호 “육아휴직 수당 반납…불법인지 몰랐다”",
+          "url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563938",
+          "naverUrl": "https://n.news.naver.com/mnews/article/449/0000370349?sid=100",
+          "summary": "육아휴직 중 유학, 불법인지 몰랐다며 수당을 반납하겠다고 했습니다. 싱가포르 비하발언도 사과했는데, 여당 소속 위원장, 다른 나라에도 사과를 유도했습니다. 김민곤 기자입니다. [기자] 육아휴직 기간에 유학 가면 안.",
+          "pubDateISO": "2026-12-10T19:35:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "연합뉴스",
+          "title": "[부산소식] 부산국제금융센터 핀테크허브 성과보고회",
+          "url": "https://www.yna.co.kr/view/AKR20261211019400051?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016493076?sid=102",
+          "summary": "▲ 부산국제금융센터 핀테크허브 성과보고회 = 부산시는 11일 오후 부산국제금융센터(BIFC) 내 핀테크 허브에서 2026년 부산 핀테크허브 성과보고회를 개최한다. 부산시, 부산시의회, 부산 핀테크 허브 입주 기업 대",
+          "pubDateISO": "2026-12-11T08:19:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "조선일보",
+          "title": "“디지털자산법, 마윈 경영권 뺏은 中공산당 연상”",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/11/QIEMZKVVUJFPJACILWMVMHCQFQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004014683?sid=105",
+          "summary": "법률 검토 사실상 생략해 위헌 논란 금융위원회가 가상 자산 거래소 대주주의 지분을 20% 이하로 제한하고 초과 지분은 강제로 매각하도록 하는 디지털자산법 제정을 추진하면서 충분한 업계 의견 수렴은 물론 공식적인...",
+          "pubDateISO": "2026-12-11T00:33:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "한국경제",
+          "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
+          "url": "https://www.hankyung.com/article/202612101753i",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005364209?sid=101",
+          "summary": "최근 두 달간 중소형 핀테크 회사 40곳을 상대로 해킹이 이뤄진 것으로 집계됐다. 회사 보유 자금이 무단 이체되는 사고까지 잇따르자 금융위원회는 해킹 사고가 신고되면 은행이 즉각 계좌를 동결하도록 했다. 10일...",
+          "pubDateISO": "2026-12-10T14:01:00+09:00"
+        }
+      ]
     }
   }
 }
