@@ -415,6 +415,146 @@
           "pubDateISO": "2026-12-12T13:00:00+09:00"
         }
       ]
+    },
+    "synergy": {
+      "name": "시너지이노베이션",
+      "manager": "PR팀",
+      "date": "2026.12.14",
+      "quote": "우리는 반복해서 행하는 것의 결과다.",
+      "author": "윌 듀런트",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "아미코젠, 13년 만에 돌아온 공동창업자… 정상화 위해선 추가 투자 필...",
+          "url": "https://biz.chosun.com/stock/market_trend/2026/12/11/ELENXHLKOREUXKJ7TW3ACW22GM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211126?sid=101",
+          "summary": "양재정 회장, 아미코젠에 80억원 증자 증자 이뤄질 경우 최대주주 지위 확보 경영 정상화 위해서는 추가... 코스닥 상장사 아미코젠의 공동창업자이자 초기 재무적 투자자(FI)인 양재정 회장이 13년 만에 이사회로 복귀해...",
+          "pubDateISO": "2026-12-11T17:01:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "의학신문",
+          "title": "“주사기 분야만 떠올리셨나요” A to Z로 풀어본 BD 인터벤셔널",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018751",
+          "summary": "[의학신문·일간보사=오인규 기자] 국내 의료 현장에서 벡톤디킨슨(BD) 하면 주사기 등 기초 소모품을 여전히 먼저 떠올리기 쉽지만, 1897년 미국 설립 후 19",
+          "pubDateISO": "2026-12-14T05:50:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "블로터",
+          "title": "제네셀, 골수 이어 유아치수·탯줄 유래 상청액 확보…화장품·원료 투...",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681033",
+          "naverUrl": "https://n.news.naver.com/mnews/article/293/0000094685?sid=101",
+          "summary": "제네셀이 유아치수와 탯줄 유래 줄기세포 배양 상청액 확보를 추진한다. 자체 화장품 개발용 원료 조달망을 활용해 국내외 기업 대상 공급사업에서도 매출을 창출하려는 구상이다. 모회사 알프레사코퍼레이션은 제네셀...",
+          "pubDateISO": "2026-12-13T11:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "megaeconomy",
+          "title": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수",
+          "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065576763446046",
+          "summary": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수 [메가경제=김민준 기자] 차바이오텍이 글로벌 기업의 첨단 기술과 자사의 연구·사업화 인프라를 결합해 세포·유전자치료제(CGT) 분야 오픈이노베이션 생태계 구축에 속도를 내고 있다.",
+          "pubDateISO": "2026-12-11T10:32:56+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "메디포스트, 카티스템 글로벌 시장 본격 진출…\"美·日 공략 순항\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/11/2026121115524927347",
+          "summary": "메디포스트가 무릎 골관절염 치료제 '카티스템'의 해외 시장 공략에 속도를 낸다. 일본에 이어 국내와 미국 임상을 병행하고 있다. 내년을 글로벌 시장 진출의 원년으로 삼겠단 목표다. 메디포스트는 일본에서 카티스템 임상 3상을 완료한 데 이어 내년 1분기 품목허가를 신청할 예정이라고 11일 밝혔다.",
+          "pubDateISO": "2026-12-11T15:58:17+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헬스조선",
+          "title": "한스바이오메드 ECM 제품 ‘셀르디엠’, UAE 수입 허가 획득",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101979.html",
+          "summary": "인체 조직 기반 재생 의학 전문 기업 한스바이오메드가 인체 유래 세포외기질(ECM) 제품 ‘셀르디엠(CellREDM)’이 아랍에미리트(UAE) 의약품청(EDE)으로부터 수입 허가를 획득했다고 10일 밝혔다. 이번 허가로 아시아에 이어 중동 지역에서도 셀르디엠 공급 기반…",
+          "pubDateISO": "2026-12-11T16:46:26+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴데일리",
+          "title": "신약 허가 전 매출길 열린다 … 바이젠셀·이엔셀, 첨단재생의료 주목",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150121.html",
+          "summary": "정부가 첨단재생의료 치료의 진입 문턱을 낮추면서 국내 바이오기업들이 신약 허가 전에도 치료용 세포 공급을 통해 매출을 올릴 수 있는 길이 열리고 있다. 바이젠셀이 자체 생산시설에서 제조한 세포를 의료기관에 공급하면서 첨단재생의료 치료제도 시행 이후 첫 환자 투여가 이뤄졌다.",
+          "pubDateISO": "2026-12-11T11:38:04+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "biobookmedia",
+          "title": "K-바이오 파이프라인, 글로벌 빅파마와 '엇박자'…기술수출 경고등",
+          "url": "https://www.biobookmedia.com/articles/10474",
+          "summary": "국내 신약 파이프라인, 글로벌 빅파마 수요와 '엇박자' 항암제·세포유전자치료제 쏠림…항체·면역질환은 외면",
+          "pubDateISO": "2026-12-11T09:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신",
+          "title": "[의료기기업계 소식] 12월 11일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241548",
+          "summary": "■ 라메디텍, 필리핀 전문 유통사와 MOU\n라메디텍(대표 최종석)은 필리핀 피부과·미용 장비 전문 유통사 크리에이티브 스킨 메드이큅(Creative Skin Medequip Inc.)과 업무협약(MOU)을 체결하고 ‘퓨라셀 MX(PURAXEL-MX)’의 필리핀 시장 진출을 본격 추진한다고 11일 밝혔다.",
+          "pubDateISO": "2026-12-11T08:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 11일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241549",
+          "summary": "■광동제약, 스마트 생태공장 구축 완료···연간 온실가스 600톤 감축 기대광동제약(대표이사 최성원·박상영)은 친환경 제조 환경 조성을 위한 ‘2026년 스마트 생태공장 구축사업’을 완료했다고 11일 밝혔다.",
+          "pubDateISO": "2026-12-11T16:00:00+09:00"
+        }
+      ],
+      "plus": [
+        {
+          "cat": "life",
+          "press": "YTN",
+          "title": "면역 약한 어르신만 맞으면 된다? 건강한 사람도 독감 접종해야 하는 이...",
+          "url": "https://www.ytn.co.kr/_ln/0102_202612140641564130",
+          "naverUrl": "https://n.news.naver.com/mnews/article/052/0002446270?sid=101",
+          "summary": "교수 - 독감 접종 \"지금도 늦지 않았다\" 남은 유행 기간 예방 효과 기대 - 65세 이상·임산부·만성질환자... 수건·식기 따로 쓰는 것도 도움 - 독감은 \"증상이 나타나기 전에도 전파될 수\" 있어..증상 없는 가",
+          "pubDateISO": "2026-12-14T06:41:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "서울경제",
+          "title": "독감 확산에 약값 ‘500%’ 치솟았는데…이란, 美 제안 단칼에 거절한 ...",
+          "url": "https://www.sedaily.com/article/20126153?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692367?sid=104",
+          "summary": "미국이 독감 확산과 의약품 부족에 시달리는 이란에 최대 3억 달러 규모의 인도적 지원을 제안했으나... 백악관은 독감 유행으로 악화한 이란의 의약품난을 인도적 지원으로 풀겠다는 구상을 10월 말 마련했다. 제안은..",
+          "pubDateISO": "2026-12-13T19:55:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "매일경제",
+          "title": "[단독] 국세청, 건강검진 지원비 '비과세' 기준 마련 추진",
+          "url": "https://www.mk.co.kr/article/12233049",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005777227?sid=101",
+          "summary": "모호한 과세 기준에 현장 혼란 내년 세법 개정때 명문화 검토 국세청이 기업이 임직원에게 지원하는 건강검진비와 관련한 비과세 기준을 소득세법 시행령에 명문화하는 방안을 검토 중인 것으로 확인됐다. 앞서 국세청이...",
+          "pubDateISO": "2026-12-13T17:34:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "동아일보",
+          "title": "K뷰티 수출 올해 152억 달러 전망…내년엔 ‘200억 달러’ 눈앞",
+          "url": "https://www.donga.com/news/Economy/article/all/20261211/135184158/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769143?sid=101",
+          "summary": "K뷰티 수출액이 올해 150억 달러를 넘어서고 내년에는 200억 달러에 육박할 것이라는 전망이 나왔다. 북미와 유럽에서 온라인을 통해 쌓은 인지도가 오프라인 매장 입점과 기존 거래처의 재주문으로 이어지면서...",
+          "pubDateISO": "2026-12-11T15:45:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "전자신문",
+          "title": "현대홈쇼핑, 태국 뷰티 페스타 1만명 방문…중소 K뷰티 수출 지원",
+          "url": "https://www.etnews.com/20261213000006",
+          "naverUrl": "https://n.news.naver.com/mnews/article/030/0003496216?sid=101",
+          "summary": "편집숍 코아시스를 중심으로 유망 중소 뷰티 브랜드 발굴과 육성을 이어가고 있다. 해외 바이어 네트워크와 현지 마케팅 역량을 활용해 국내 협력사의 글로벌 진출을 지원하고 K뷰티 수출 확대에 기여한다는 전략이다.",
+          "pubDateISO": "2026-12-13T09:07:00+09:00"
+        }
+      ]
     }
   }
 }
