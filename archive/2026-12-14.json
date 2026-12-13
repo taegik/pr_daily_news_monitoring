@@ -185,6 +185,236 @@
           "pubDateISO": "2026-12-13T11:00:00+09:00"
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.14",
+      "quote": "우리는 반복해서 행하는 것의 결과다.",
+      "author": "윌 듀런트",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "\"대출 건별로 협상\" 우리투자證, 이자율 계산 기준·절차 미흡…금감원...",
+          "url": "https://www.newsis.com/view/NISX20261211_0003906039",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014379233?sid=101",
+          "summary": "12일 금융당국에 따르면 금감원은 지난 9일 우리투자증권에 총 8건의 경영유의사항을 통보했다. 금감원은 우리투자증권이 세부적인 대출 이자율 산정 기준과 절차를 갖추고 있지 않다고 지적했다. 시장금리와 조달금리...",
+          "pubDateISO": "2026-12-12T07:00:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "IB·자산관리 강자 한투…토큰증권 주도권 총력전",
+          "url": "https://www.mk.co.kr/article/12233008",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005777198?sid=101",
+          "summary": "한국투자증권은 2023년 카카오뱅크, 토스뱅크 등과 토큰증권 협의체인 '한국투자 ST 프렌즈'를 결성하는 등 일찌감치 토큰증권 사업에 주력해왔다. 한국투자증권은 \"정형증권까지 아우르는 자체 토큰증권 통합 플랫폼을...",
+          "pubDateISO": "2026-12-13T17:23:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "다시 추진되는 인뱅·저축銀 공동대출…업계 셈법은 제각각",
+          "url": "https://www.fnnews.com/news/202612131806007460",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005618367?sid=101",
+          "summary": "공동대출 논의가 무산된 건 인터넷은행 3사(카카오뱅크·케이뱅크·토스뱅크)가 미온적인 태도를 보였기 때문으로 전해진다. 주된 이유는 건전성 부담이다. 앞서 인터넷은행은 지방은행과 공동대출 상품을 선보이며 업권...",
+          "pubDateISO": "2026-12-13T18:07:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "온투업 진출하는 토스, 판 키우기인가 독식인가…관건은 '공정 경쟁'",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01761366645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006424596?sid=101",
+          "summary": "우선 금융당국이 공정한 경쟁 환경을 조성하는 데 적극 나서야 한다. 현행 온라인투자연계금융업법 제5조에 따르면 금융위원회는 등록요건을 충족한 사업자의 등록을 거부할 수 없다. 다만 건전한 사업계획과 적절한...",
+          "pubDateISO": "2026-12-13T16:51:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "[단독] 구다이글로벌, 티엠뷰티 완전자회사로 편입…‘10조 IPO’ 탄력 [...",
+          "url": "https://www.sedaily.com/article/20125953?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692262?sid=101",
+          "summary": "회사는 지난달 13일 한국거래소에 코스피 상장 예비 심사를 청구했다. 청구 전 거래소와의 사전 협의에서는 크레이버코퍼레이션 FI들의 회수 방안이 핵심 의제였던 것으로 전해졌다. 구다이글로벌이 기존 FI 지분을...",
+          "pubDateISO": "2026-12-13T14:54:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "회계사시험 'AI 커닝' 땐 10년간 못 본다…금융위, 제재 강화 검토",
+          "url": "https://www.news1.kr/finance/general-stock/6385111",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009342220?sid=101",
+          "summary": "13일 국회 정무위원회 소속 서일준 국민의힘 의원이 금융위로부터 제출받은 자료에 따르면 금융당국은 내년 2월 28일 치러지는 공인회계사 1차 시험을 앞두고 시험 관리·감독 강화 방안을 논의하고 있다. 올해 세무사...",
+          "pubDateISO": "2026-12-13T14:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "'PF 부실'에 발목… 돈줄 막힌 대부업",
+          "url": "https://www.mt.co.kr/finance/2026/12/14/2026121319382517559",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005454672?sid=101",
+          "summary": "◇규제 미비에 포용금융 타격 우려…금융당국·대부업협회, 피해 확산 차단 나서 금융권에서는 대부업에 대한 관리·감독이 느슨하다는 점을 이번 사태의 원인 중 하나로 꼽는다. 개인신용대출보다 부동산 PF 관련...",
+          "pubDateISO": "2026-12-14T04:10:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "또 금감원 출신이 회장 맡나…농협금융 '낙하산' 논란",
+          "url": "https://www.hankyung.com/article/202612136557i",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005365096?sid=101",
+          "summary": "금융권에선 농협금융에 대한 금융당국의 '관치'가 더욱 강해지는 게 아니냐는 우려도 나온다. 13일 금융권에 따르면 농협금융지주 임원후보추천위원회는 지난 11일 차기 회장 최종후보군(쇼트리스트)를 3명으로 정했다....",
+          "pubDateISO": "2026-12-13T17:06:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "KBS",
+          "title": "4천 원 결제하려다 270만 원 날벼락…금감원, ‘스미싱 사기’ 소비자경...",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737313&ref=A",
+          "naverUrl": "https://n.news.naver.com/mnews/article/056/0012312205?sid=101",
+          "summary": "최근 택배나 교통범칙금 납부 등을 사칭하는 스미싱 사기가 늘고 있어 금융당국이 주의를 당부했습니다. 금융감독원은 오늘(13일) 연말연시를 맞아 카드 부정결제 피해가 우려된다며 소비자 경보를 발령했습니다....",
+          "pubDateISO": "2026-12-13T12:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "금감원 제동 걸린 HLB 합병…새 산정 기준 적용받을까",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01538326645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006424274?sid=105",
+          "summary": "금융감독원이 HLB와 HLB생명과학 간 합병 추진에 정정신고서 제출을 요구하며 향후 합병 계획에 변수가... 실제로 개정 자본시장법 부칙 제2조(합병 등에 관한 적용례)에서는 “제165조의4의 개정규정은 이 법 시행 이후...",
+          "pubDateISO": "2026-12-12T07:22:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "IPO 한파, '알짜' 중견 제약사도 덮쳤다",
+          "url": "https://www.mt.co.kr/thebio/2026/12/14/2026121319182620431",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005454662?sid=101",
+          "summary": "안정적 매출기반을 갖춘 전통 제약사들도 올해 제약바이오업종을 덮친 IPO(기업공개) 한파를 피해가지... 이같은 상황은 최근 제약바이오 IPO 시장 전반의 투자심리 위축과 무관치 않다. 지난해말 글로벌 제약사...",
+          "pubDateISO": "2026-12-14T04:00:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "한겨레",
+          "title": "[사설] 금감원, 지배구조 강조하더니 ‘낙하산’ 내려보내나",
+          "url": "https://www.hani.co.kr/arti/opinion/editorial/1291821.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/028/0002836679?sid=110",
+          "summary": "그동안 금융당국 출신 인사들은 이해충돌 논란을 의식해 퇴직 뒤 상당 기간이 지난 뒤 금융회사로 가는 것이 일반적이었다. 이찬우 회장도 금감원 수석부원장을 지냈지만, 퇴직 뒤 2년5개월이 지난 2024년 말 회장에...",
+          "pubDateISO": "2026-12-13T19:26:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검",
+          "url": "https://www.yna.co.kr/view/AKR20261211126700002?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016494383?sid=101",
+          "summary": "금융위원회와 금융감독원은 예탁결제원에도 전날 현장점검에 착수했다. 예탁원은 금융위가 주무 감독기관으로 있다. 예탁원은 지난 8일 증권대행 홈페이지에서 외부 해킹 공격으로 주주 63명의 개인정보가 유출됐다....",
+          "pubDateISO": "2026-12-11T15:42:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "TV조선",
+          "title": "중소 금융업체, 두달새 해킹으로 60억 털려…\"IPO 앞둔 기업들만 노려\"",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/12/2026121290086.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/448/0000657012?sid=101",
+          "summary": "한 중견업체 관계자는 \"랜섬웨어 공격때문에 회사업무가 돌아가지 않아 결국 수억원을 주고 풀었다\"며 \"해커들이 기업공개(IPO)를 앞둔 기업들을 골라 공격하고 있다는 얘기까지 돌고 있다\"고 전했습니다. 강형우 / 고려대...",
+          "pubDateISO": "2026-12-12T19:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "자본위, 대통령 소속 자문기구로…금융위 부위원장이 지원단장 맡는다",
+          "url": "https://www.sedaily.com/article/20125811?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692028?sid=101",
+          "summary": "금융위원회 부위원장이 자본위 활동을 돕는 지원단장을 맡도록 한 점이 눈에 띈다. 자본위에 대해서는 2028년 말까지 자본시장 개혁 과제를 발굴해 관계 부처에 제안하고 추진 상황을 점검하는 역할을 부여했다. 금융위원...",
+          "pubDateISO": "2026-12-11T18:49:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "대출금리 더 오르나…내년 은행채 256조 만기",
+          "url": "https://www.sedaily.com/article/20126145?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692399?sid=101",
+          "summary": "장영임 SK증권 연구원은 지난 1년간 은행채 1년물 금리가 가파르게 오른 여파로 은행의 조달 비용 상승 압력이 내년 상반기까지 이어질 것으로 분석했다. 은행들이 높은 금리로 채권을 발행하면 변동형 주담대의...",
+          "pubDateISO": "2026-12-14T06:01:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "\"금융정책에 당신의 아이디어를\"…금융위, 혁신제안창구 개설",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905048",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014377584?sid=101",
+          "summary": "금융위원회가 금융 공공서비스와 행정 업무 개선을 위한 국민 아이디어 수렴에 나선다. 채택된 제안은 내년 정부혁신 과제에 반영해 추진할 계획이다. 금융위는 공식 홈페이지에 '정부혁신 국민제안창구'를 개설하고 내년...",
+          "pubDateISO": "2026-12-11T10:30:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "[단독] ETF 시장 급팽창에 … 업종별 순환매도 실종",
+          "url": "https://www.mk.co.kr/article/12233009",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005777199?sid=101",
+          "summary": "13일 매일경제가 한국거래소 코스피 23개 업종의 올해 들어 이달 11일까지의 일별 등락률을 분석한 결과 전 업종이 모두 동반 하락한 날은 14거래일로 전년 동기(5거래일)보다 2.8배 늘었다. 같은 기간 코스피가 하락한...",
+          "pubDateISO": "2026-12-13T17:23:00+09:00"
+        }
+      ],
+      "plus": [
+        {
+          "cat": "life",
+          "press": "YTN",
+          "title": "면역 약한 어르신만 맞으면 된다? 건강한 사람도 독감 접종해야 하는 이...",
+          "url": "https://www.ytn.co.kr/_ln/0102_202612140641564130",
+          "naverUrl": "https://n.news.naver.com/mnews/article/052/0002446270?sid=101",
+          "summary": "교수 - 독감 접종 \"지금도 늦지 않았다\" 남은 유행 기간 예방 효과 기대 - 65세 이상·임산부·만성질환자... 수건·식기 따로 쓰는 것도 도움 - 독감은 \"증상이 나타나기 전에도 전파될 수\" 있어..증상 없는 가",
+          "pubDateISO": "2026-12-14T06:41:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "서울경제",
+          "title": "독감 확산에 약값 ‘500%’ 치솟았는데…이란, 美 제안 단칼에 거절한 ...",
+          "url": "https://www.sedaily.com/article/20126153?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692367?sid=104",
+          "summary": "미국이 독감 확산과 의약품 부족에 시달리는 이란에 최대 3억 달러 규모의 인도적 지원을 제안했으나... 백악관은 독감 유행으로 악화한 이란의 의약품난을 인도적 지원으로 풀겠다는 구상을 10월 말 마련했다. 제안은..",
+          "pubDateISO": "2026-12-13T19:55:00+09:00"
+        },
+        {
+          "cat": "life",
+          "press": "매일경제",
+          "title": "[단독] 국세청, 건강검진 지원비 '비과세' 기준 마련 추진",
+          "url": "https://www.mk.co.kr/article/12233049",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005777227?sid=101",
+          "summary": "모호한 과세 기준에 현장 혼란 내년 세법 개정때 명문화 검토 국세청이 기업이 임직원에게 지원하는 건강검진비와 관련한 비과세 기준을 소득세법 시행령에 명문화하는 방안을 검토 중인 것으로 확인됐다. 앞서 국세청이...",
+          "pubDateISO": "2026-12-13T17:34:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "조선비즈",
+          "title": "은행 밖으로 나온 대여금고 서비스… 핀테크·증권사도 눈독",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/14/BNRE3EL3XBH57EC2OMFULSX2WY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211350?sid=101",
+          "summary": "은행들이 비대면 전환 추세에 맞춰 점포를 줄이는 사이 민간 전문 업체들이 거점을 늘리고, 핀테크와 증권사도 이 시장에 눈을 돌리는 모습이다. 14일 금융권에 따르면 민간 대여 금고 업체 볼트1932는 지난달 누적..",
+          "pubDateISO": "2026-12-14T06:01:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "파이낸셜뉴스",
+          "title": "부산 핀테크 허브, 지역 금융 신산업 성장 이끈다",
+          "url": "https://www.fnnews.com/news/202612131922141763",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005618449?sid=102",
+          "summary": "부산 핀테크 허브 입주기업들이 올해 매출과 투자 유치에서 큰 폭의 성장세를 보인 것으로 나타났다. 부산시는 지난 11일 부산국제금융센터(BIFC) 내 핀테크 허브 라운지에서 '2026년 부산 핀테크 허브 성과보고회'",
+          "pubDateISO": "2026-12-13T19:24:00+09:00"
+        },
+        {
+          "cat": "trend",
+          "press": "연합뉴스",
+          "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+          "url": "https://www.yna.co.kr/view/AKR20261211175700002?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016495349?sid=101",
+          "summary": "신규 가상자산사업자 신고 업체 2곳이 금융당국의 심사를 받고 있으며 일부 핀테크 기업도 사업자 요건을... 핀테크 예비인증 준비…은행도 스테이블코인 사업 검토 VASP에 관심을 갖는 예비 사업자도 물밑 준비가...",
+          "pubDateISO": "2026-12-12T13:00:00+09:00"
+        }
+      ]
     }
   }
 }
