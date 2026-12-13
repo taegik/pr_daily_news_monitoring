@@ -10614,8 +10614,133 @@
     "synergy": {
       "scrapedAt": "2026-12-14 07:22:01 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.11 ~ 2026.12.14",
-      "count": 309,
+      "count": 315,
       "articles": [
+        {
+          "id": 1797204217225,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 11일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241549",
+          "pubDateISO": "2026-12-11T16:00:00+09:00",
+          "time": "2026.12.11 16:00",
+          "pubTs": 1796972400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/HWrrWg",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-11",
+            "title": "[의료기기업계 소식] 12월 10일",
+            "score": 0.43
+          },
+          "summary": "■광동제약, 스마트 생태공장 구축 완료···연간 온실가스 600톤 감축 기대광동제약(대표이사 최성원·박상영)은 친환경 제조 환경 조성을 위한 ‘2026년 스마트 생태공장 구축사업’을 완료했다고 11일 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241549_116557_3057_v150.jpg"
+        },
+        {
+          "id": 1797204217222,
+          "category": "ind",
+          "press": "biobookmedia",
+          "title": "K-바이오 파이프라인, 글로벌 빅파마와 '엇박자'…기술수출 경고등",
+          "url": "https://www.biobookmedia.com/articles/10474",
+          "pubDateISO": "2026-12-11T09:36:00+09:00",
+          "time": "2026.12.11 09:36",
+          "pubTs": 1796949360.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/qneeMi",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "국내 신약 파이프라인, 글로벌 빅파마 수요와 '엇박자' 항암제·세포유전자치료제 쏠림…항체·면역질환은 외면",
+          "image": "https://assets.biobook.co.kr/media/public/76d979e2a43e2ccca043df37543f3673a62c3a410f03cb3b46cde7beba5e9dc2.png"
+        },
+        {
+          "id": 1797204217221,
+          "category": "ind",
+          "press": "뉴데일리",
+          "title": "신약 허가 전 매출길 열린다 … 바이젠셀·이엔셀, 첨단재생의료 주목",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150121.html",
+          "pubDateISO": "2026-12-11T11:38:04+09:00",
+          "time": "2026.12.11 11:38",
+          "pubTs": 1796956684.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/D0x9Ac",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "정부가 첨단재생의료 치료의 진입 문턱을 낮추면서 국내 바이오기업들이 신약 허가 전에도 치료용 세포 공급을 통해 매출을 올릴 수 있는 길이 열리고 있다. 바이젠셀이 자체 생산시설에서 제조한 세포를 의료기관에 공급하면서 첨단재생의료 치료제도 시행 이후 첫 환자 투여가 이뤄졌다.",
+          "image": "https://image.newdaily.co.kr/site/data/img/2026/12/11/2026121150121_0.jpg?u=20261211113804"
+        },
+        {
+          "id": 1797204217220,
+          "category": "ind",
+          "press": "헬스조선",
+          "title": "한스바이오메드 ECM 제품 ‘셀르디엠’, UAE 수입 허가 획득",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121101979.html",
+          "pubDateISO": "2026-12-11T16:46:26+09:00",
+          "time": "2026.12.11 16:46",
+          "pubTs": 1796975186.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ielKGk",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "인체 조직 기반 재생 의학 전문 기업 한스바이오메드가 인체 유래 세포외기질(ECM) 제품 ‘셀르디엠(CellREDM)’이 아랍에미리트(UAE) 의약품청(EDE)으로부터 수입 허가를 획득했다고 10일 밝혔다. 이번 허가로 아시아에 이어 중동 지역에서도 셀르디엠 공급 기반…",
+          "image": "https://health.chosun.com/site/data/img_dir/2026/12/11/2026121101975_0.jpg"
+        },
+        {
+          "id": 1797204217219,
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "메디포스트, 카티스템 글로벌 시장 본격 진출…\"美·日 공략 순항\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/11/2026121115524927347",
+          "pubDateISO": "2026-12-11T15:58:17+09:00",
+          "time": "2026.12.11 15:58",
+          "pubTs": 1796972297.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/t8rqMc",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "메디포스트가 무릎 골관절염 치료제 '카티스템'의 해외 시장 공략에 속도를 낸다. 일본에 이어 국내와 미국 임상을 병행하고 있다. 내년을 글로벌 시장 진출의 원년으로 삼겠단 목표다. 메디포스트는 일본에서 카티스템 임상 3상을 완료한 데 이어 내년 1분기 품목허가를 신청할 예정이라고 11일 밝혔다.",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1244,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121115524927347_1.jpg"
+        },
+        {
+          "id": 1797204217218,
+          "category": "ind",
+          "press": "megaeconomy",
+          "title": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수",
+          "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065576763446046",
+          "pubDateISO": "2026-12-11T10:32:56+09:00",
+          "time": "2026.12.11 10:32",
+          "pubTs": 1796952776.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/pE5pkd",
+          "addedTs": 1797204217.218329,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수 [메가경제=김민준 기자] 차바이오텍이 글로벌 기업의 첨단 기술과 자사의 연구·사업화 인프라를 결합해 세포·유전자치료제(CGT) 분야 오픈이노베이션 생태계 구축에 속도를 내고 있다.",
+          "image": "https://megaeconomy.co.kr/news/data/20261211/p1065576763446046_400_thum.png"
+        },
         {
           "id": 1796947437277,
           "category": "ind",
@@ -20929,15 +21054,63 @@
     "2026-12-14": 208
   },
   "manualAdd": {
-    "runAt": "2026-12-14 08:16:04 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-14 08:23:37 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70914",
+        "url": "https://is.gd/pE5pkd",
         "ok": true,
-        "title": "세운메디칼, 中 스텐트 국가구매 낙찰 취소…2028년 6월까지 참여 제한",
+        "title": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수",
         "error": "",
-        "press": "메디코파마"
+        "press": "megaeconomy"
+      },
+      {
+        "url": "https://is.gd/t8rqMc",
+        "ok": true,
+        "title": "메디포스트, 카티스템 글로벌 시장 본격 진출…\"美·日 공략 순항\"",
+        "error": "",
+        "press": "머니투데이"
+      },
+      {
+        "url": "https://is.gd/ielKGk",
+        "ok": true,
+        "title": "한스바이오메드 ECM 제품 ‘셀르디엠’, UAE 수입 허가 획득",
+        "error": "",
+        "press": "헬스조선"
+      },
+      {
+        "url": "https://is.gd/D0x9Ac",
+        "ok": true,
+        "title": "신약 허가 전 매출길 열린다 … 바이젠셀·이엔셀, 첨단재생의료 주목",
+        "error": "",
+        "press": "뉴데일리"
+      },
+      {
+        "url": "https://is.gd/qneeMi",
+        "ok": true,
+        "title": "K-바이오 파이프라인, 글로벌 빅파마와 '엇박자'…기술수출 경고등",
+        "error": "",
+        "press": "biobookmedia"
+      },
+      {
+        "url": "https://is.gd/b2TVc5",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
+      },
+      {
+        "url": "https://is.gd/IFW5S9",
+        "ok": true,
+        "title": "[의료기기업계 소식] 12월 11일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/HWrrWg",
+        "ok": true,
+        "title": "[제약업계 소식] 12월 11일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   },
