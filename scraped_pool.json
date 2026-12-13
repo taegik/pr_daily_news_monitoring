@@ -5245,8 +5245,73 @@
     "mitech": {
       "scrapedAt": "2026-12-14 07:22:01 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.11 ~ 2026.12.14",
-      "count": 309,
+      "count": 312,
       "articles": [
+        {
+          "id": 1797203377604,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 11일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241543",
+          "pubDateISO": "2026-12-11T16:00:00+09:00",
+          "time": "2026.12.11 16:00",
+          "pubTs": 1796972400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/YKpZIw",
+          "addedTs": 1797203377.600382,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-11",
+            "title": "[의료기기업계 소식] 12월 10일",
+            "score": 0.43
+          },
+          "summary": "■가톨릭중앙의료원, ‘2026 후원인의 밤 - 당신으로부터’ 개최가톨릭대 가톨릭중앙의료원(의무부총장 겸 의료원장 민창기 교수)이 지난 12월4일 서울 중구 반얀트리 서울 크리스탈볼룸에서 ‘2026 가톨릭중앙의료원 후원인의 밤’을 개최했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241543_116511_2256_v150.jpg"
+        },
+        {
+          "id": 1797203377602,
+          "category": "comp",
+          "press": "megaeconomy",
+          "title": "의료기기 규제 ′투트랙′…식약처, 산업 지원·소비자 보호 병행",
+          "url": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065580274159912",
+          "pubDateISO": "2026-12-11T11:31:12+09:00",
+          "time": "2026.12.11 11:31",
+          "pubTs": 1796956272.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/HZ3CRa",
+          "addedTs": 1797203377.600382,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "의료기기 규제 ′투트랙′…식약처, 산업 지원·소비자 보호 병행 [메가경제=김민준 기자] 식품의약품안전처가 의료기기 개발부터 공급·광고에 이르는 안전관리 체계 정비에 나섰다.",
+          "image": "https://megaeconomy.co.kr/news/data/20261211/p1065580274159912_447_thum.jpg"
+        },
+        {
+          "id": 1797203377600,
+          "category": "comp",
+          "press": "글로벌이코노믹",
+          "title": "중국 저가 입찰 파고에 흔들린 메드트로닉, 저성장 사업 접고 수술 로봇 승부수",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612132218252891fda4f5ab74_1",
+          "pubDateISO": "2026-12-14T05:00:00+09:00",
+          "time": "2026.12.14 05:00",
+          "pubTs": 1797192000.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/HH4BuT",
+          "addedTs": 1797203377.600382,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "미국의 글로벌 대형 의료기기 기업 메드트로닉이 중국 내 저성장 사업 부문의 축소나 철수를 검토하고 나섰다. 중국 정부의 중앙집중식 조달 정책이 의료기기 가격을 끌어내리면서 수익성이 나빠졌기 때문이다. 메드트로닉은 심장 리듬 치료 기기와 수술용 로봇 시스템 같은 고난도 제품군에 힘을 실어",
+          "image": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026121322290400876fda4f5ab7439122247205.jpg"
+        },
         {
           "id": 1796947762290,
           "category": "ind",
@@ -20844,76 +20909,40 @@
     "2026-12-14": 208
   },
   "manualAdd": {
-    "runAt": "2026-12-11 09:09:22 KST",
+    "runAt": "2026-12-14 08:09:37 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/iynltK",
+        "url": "https://is.gd/HH4BuT",
         "ok": true,
-        "title": "토종 AI내시경으로 싱가포르 뚫었죠",
+        "title": "중국 저가 입찰 파고에 흔들린 메드트로닉, 저성장 사업 접고 수술 로봇 승부수",
         "error": "",
-        "press": "매일경제"
+        "press": "글로벌이코노믹"
       },
       {
-        "url": "https://is.gd/OiJgy8",
-        "ok": true,
-        "title": "[바이오스냅] 식약처, 체외진단의료기기 심사서 WHO 평가 인정",
-        "error": "",
-        "press": "연합뉴스"
+        "url": "https://is.gd/u9qDbX",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
       },
       {
-        "url": "https://is.gd/X8zXsb",
+        "url": "https://is.gd/HZ3CRa",
         "ok": true,
-        "title": "[현장] 리브스메드 \"수술용 로봇 스타크, 韓 허가 발판 美 진입할 것\"",
+        "title": "의료기기 규제 ′투트랙′…식약처, 산업 지원·소비자 보호 병행",
         "error": "",
-        "press": "파이낸스스코프"
+        "press": "megaeconomy"
       },
       {
-        "url": "https://is.gd/vE4iCY",
+        "url": "https://is.gd/IFW5S9",
         "ok": true,
-        "title": "[데일리팜]초음파·미용기기가 이끈 의료기기 수출…내년 전망도 맑음",
-        "error": "",
-        "press": "데일리팜"
-      },
-      {
-        "url": "https://is.gd/bdYjuC",
-        "ok": true,
-        "title": "알에프메디컬, 제63회 무역의 날 '1천만불 수출의 탑' 수상",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/z9qydH",
-        "ok": true,
-        "title": "경희대, 체내 의료기기 부작용 막는 '황화수소 코팅' 상용화 기준 내놨다",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/1eBIwx",
-        "ok": true,
-        "title": "재미한인의료기기협회, 제2회 KAMDA 컨퍼런스 개최…한국 의료기기 기업 미국 진출 지원",
-        "error": "",
-        "press": "KRadio-News"
-      },
-      {
-        "url": "https://is.gd/GyaCC8",
-        "ok": true,
-        "title": "미국 수술 로봇 센서 양산 위해 앱코·일신바이오 위탁생산 손잡았다",
-        "error": "",
-        "press": "데이터투자뉴스"
-      },
-      {
-        "url": "https://is.gd/5EIf4B",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 10일",
+        "title": "[의료기기업계 소식] 12월 11일",
         "error": "",
         "press": "의사신문"
       },
       {
-        "url": "https://is.gd/EKGICQ",
+        "url": "https://is.gd/YKpZIw",
         "ok": true,
-        "title": "[병원계 소식] 12월 10일",
+        "title": "[병원계 소식] 12월 11일",
         "error": "",
         "press": "의사신문"
       }
