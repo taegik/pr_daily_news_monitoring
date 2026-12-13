@@ -10614,8 +10614,28 @@
     "synergy": {
       "scrapedAt": "2026-12-14 07:22:01 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.11 ~ 2026.12.14",
-      "count": 315,
+      "count": 316,
       "articles": [
+        {
+          "id": 1797204423439,
+          "category": "ind",
+          "press": "의학신문",
+          "title": "“주사기 분야만 떠올리셨나요” A to Z로 풀어본 BD 인터벤셔널",
+          "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018751",
+          "pubDateISO": "2026-12-14T05:50:00+09:00",
+          "time": "2026.12.14 05:50",
+          "pubTs": 1797195000.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.bosa.co.kr/news/articleView.html?idxno=3018751",
+          "addedTs": 1797204423.439521,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[의학신문·일간보사=오인규 기자] 국내 의료 현장에서 벡톤디킨슨(BD) 하면 주사기 등 기초 소모품을 여전히 먼저 떠올리기 쉽지만, 1897년 미국 설립 후 19",
+          "image": "https://cdn.bosa.co.kr/news/photo/202612/3018751_419559_146.jpg"
+        },
         {
           "id": 1797204217225,
           "category": "ind",
@@ -21054,63 +21074,15 @@
     "2026-12-14": 208
   },
   "manualAdd": {
-    "runAt": "2026-12-14 08:23:37 KST",
+    "runAt": "2026-12-14 08:27:03 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/pE5pkd",
+        "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018751",
         "ok": true,
-        "title": "첨단 인프라로 바이오기업 공략…차바이오텍의 CGT 승부수",
+        "title": "“주사기 분야만 떠올리셨나요” A to Z로 풀어본 BD 인터벤셔널",
         "error": "",
-        "press": "megaeconomy"
-      },
-      {
-        "url": "https://is.gd/t8rqMc",
-        "ok": true,
-        "title": "메디포스트, 카티스템 글로벌 시장 본격 진출…\"美·日 공략 순항\"",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/ielKGk",
-        "ok": true,
-        "title": "한스바이오메드 ECM 제품 ‘셀르디엠’, UAE 수입 허가 획득",
-        "error": "",
-        "press": "헬스조선"
-      },
-      {
-        "url": "https://is.gd/D0x9Ac",
-        "ok": true,
-        "title": "신약 허가 전 매출길 열린다 … 바이젠셀·이엔셀, 첨단재생의료 주목",
-        "error": "",
-        "press": "뉴데일리"
-      },
-      {
-        "url": "https://is.gd/qneeMi",
-        "ok": true,
-        "title": "K-바이오 파이프라인, 글로벌 빅파마와 '엇박자'…기술수출 경고등",
-        "error": "",
-        "press": "biobookmedia"
-      },
-      {
-        "url": "https://is.gd/b2TVc5",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/IFW5S9",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 11일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/HWrrWg",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 11일",
-        "error": "",
-        "press": "의사신문"
+        "press": "의학신문"
       }
     ]
   },
