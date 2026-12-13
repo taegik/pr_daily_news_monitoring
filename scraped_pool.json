@@ -5245,8 +5245,28 @@
     "mitech": {
       "scrapedAt": "2026-12-14 07:22:01 KST (NAVER API 300건 / Google 보조 0건)",
       "dateRange": "2026.12.11 ~ 2026.12.14",
-      "count": 312,
+      "count": 313,
       "articles": [
+        {
+          "id": 1797203764169,
+          "category": "comp",
+          "press": "메디코파마",
+          "title": "세운메디칼, 中 스텐트 국가구매 낙찰 취소…2028년 6월까지 참여 제한",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70914",
+          "pubDateISO": "2026-12-11T11:27:39+09:00",
+          "time": "2026.12.11 11:27",
+          "pubTs": 1796956059.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70914",
+          "addedTs": 1797203764.169282,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "[메디코파마뉴스=정재노 기자] 세운메디칼이 중국에서 장 스텐트의 국가 집중구매 낙찰 자격을 상실했다. 중국 당국은 2028년 6월까지 국가 의료소모품 집중구매 참여도 제한했다. 현지 유통사는 미사용 제품 92개에 대한 회수를 신고하면서 규제 조치가 기존 유통재고와 향후 공공 의료기관",
+          "image": "https://cdn.medicopharma.co.kr/news/thumbnail/202612/70914_49517_2725_v150.jpg"
+        },
         {
           "id": 1797203377604,
           "category": "ind",
@@ -20909,42 +20929,15 @@
     "2026-12-14": 208
   },
   "manualAdd": {
-    "runAt": "2026-12-14 08:09:37 KST",
+    "runAt": "2026-12-14 08:16:04 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/HH4BuT",
+        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70914",
         "ok": true,
-        "title": "중국 저가 입찰 파고에 흔들린 메드트로닉, 저성장 사업 접고 수술 로봇 승부수",
+        "title": "세운메디칼, 中 스텐트 국가구매 낙찰 취소…2028년 6월까지 참여 제한",
         "error": "",
-        "press": "글로벌이코노믹"
-      },
-      {
-        "url": "https://is.gd/u9qDbX",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/HZ3CRa",
-        "ok": true,
-        "title": "의료기기 규제 ′투트랙′…식약처, 산업 지원·소비자 보호 병행",
-        "error": "",
-        "press": "megaeconomy"
-      },
-      {
-        "url": "https://is.gd/IFW5S9",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 11일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/YKpZIw",
-        "ok": true,
-        "title": "[병원계 소식] 12월 11일",
-        "error": "",
-        "press": "의사신문"
+        "press": "메디코파마"
       }
     ]
   },
