@@ -182,6 +182,148 @@
           "pubDateISO": "2026-12-14T17:57:00+09:00"
         }
       ]
+    },
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.15",
+      "quote": "혁신은 리더와 추종자를 구분한다.",
+      "author": "스티브 잡스",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "비만약 맞은 뒤 남은 군살 해결…대웅제약, 체형관리 시장 공략",
+          "url": "https://www.hankyung.com/article/2026121492251",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005365575?sid=105",
+          "summary": "대웅제약이 군살과 탄력 저하를 해결해주는 체형관리 주사제 ‘브이올렛’ 시장 확대에 나섰다. 제품 활용 범위를 턱밑 지방에 이어 팔뚝과 복부 등으로 넓히고 해외 진출 속도도 높일 계획이다. 대웅제약은 14일 서울...",
+          "pubDateISO": "2026-12-14T18:16:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "동아일보",
+          "title": "유한양행, 전·현직 임직원 한자리에…창립 100주년 경영성과 공유",
+          "url": "https://www.donga.com/news/Health/article/all/20261214/135197189/1",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769628?sid=105",
+          "summary": "이번 총회는 유한양행이 창립 100주년을 맞아 기존 사옥을 복합문화공간으로 새롭게 단장한 윌로우하우스에서 열렸다. 행사에는 유우회 회원 300여 명과 조욱제 유한양행 대표이사를 비롯한 현직 임직원들이 참석했다....",
+          "pubDateISO": "2026-12-14T16:13:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "동아일보",
+          "title": "아픈 아이들도 건강한 생활습관 기르도록…고려대의료원·유한양행·아...",
+          "url": "https://www.donga.com/news/Society/article/all/20261214/135194276/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769552?sid=102",
+          "summary": "고려대의료원은 지난 10일 유한양행과 아이들과미래재단으로부터 위생교육 팝업북과 위생키트로 구성된... 유한양행은 2021년 아동 위생교육 팝업북 지원사업을 시작으로 아동의 건강증진을 위한 사회공헌 활동을...",
+          "pubDateISO": "2026-12-14T11:37:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "릴리 먹는 비만약 ‘파운다요’, 美서 당뇨병 치료제로도 허가",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/14/TFBKRDY6TBGZHLPHPBAGQKIUTI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211378?sid=101",
+          "summary": "주요 부작용으로는 메스꺼움, 설사, 구토, 두통, 피로, 탈모, 어지럼증 등이 보고됐다. 시장에서는 이번 적응증 확대가 파운다요의 판매 실적을 끌어올리는 계기가 될지 주목하고 있다. 비만 치료제에 비해 당뇨병...",
+          "pubDateISO": "2026-12-14T08:34:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "삼천당제약, '먹는 인슐린·비만약' 기술…글로벌 특허 확보 속도",
+          "url": "https://www.fnnews.com/news/202612141310226856",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005618759?sid=101",
+          "summary": "삼천당제약이 먹는 당뇨·비만 치료제 개발을 위한 글로벌 지식재산권(IP) 확보에 속도를 내고 있다. 개별 의약품을 넘어 다양한 바이오의약품의 경구제 개발에 활용할 수 있는 약물전달 플랫폼 기술의 권리 확보에 나선...",
+          "pubDateISO": "2026-12-14T13:16:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "TS트릴리온 인수나선 우노머티리얼즈, 글로벌 헤어케어 시장 공략",
+          "url": "https://www.mt.co.kr/stock/2026/12/14/2026121417013134998",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005455141?sid=101",
+          "summary": "여기에 탈모·두피케어 브랜드 'TS샴푸'를 보유한 TS트릴리온의 제품 경쟁력과 R&D(연구·개발) 역량이 더해지면서, 별도의 초기 시장 개척 비용 없이도 글로벌 온·오프라인 유통망에 빠르게 진입할 수 있는 발판이...",
+          "pubDateISO": "2026-12-14T17:24:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "MTN",
+          "title": "[MTN NOW] 아스트라제네카, 美 리듬 인수 협상 진전…LG화학 비만약 기술...",
+          "url": "https://news.mtn.co.kr/article/2026121413414287115",
+          "summary": "/ 제공=LG화학글로벌 제약사 아스트라제네카가 미국 비만치료제 개발 기업 리듬파마슈티컬스 인수를 추진하면서 LG화학의 비만치료제 기술수출 계약에도 관심이 쏠리고 있다.14일 외신에 따르면 아스트라제네카는...",
+          "pubDateISO": "2026-12-14T14:10:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "아리바이오홀딩스, 합병 철회로 불성실공시법인 지정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03919606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425255?sid=101",
+          "summary": "이 과정에서 아리바이오는 올해 5월 중국 푸싱제약과 최대 7조원 규모의 알츠하이머병 치료제 후보물질 ‘AR1001’ 글로벌 독점 판권에 관한 옵션·라이선스 계약을 체결하고 지난 7월 옵션료 6000만달러(당시 약...",
+          "pubDateISO": "2026-12-14T19:16:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "JW신약, 모발 케어 글로벌 연구 결과 공개…탈모 관리 시장 공략",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6386255",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009344155?sid=103",
+          "summary": "JW신약(067290)이 모발 케어 화장품의 글로벌 인체적용시험 결과를 공유하며 탈모 관리 시장 공략을 강화한다. 의약품 중심의 탈모 치료 사업에서 모발·두피 관리 제품으로 영역을 넓히는 모습이다. JW신약은 최근 서울...",
+          "pubDateISO": "2026-12-14T15:53:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "강스템바이오텍, 모낭 오가노이드 특허 확보…탈모 치료제 개발 시장 공...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01787606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006424817?sid=105",
+          "summary": "기존 2차원 세포 모델로는 확인하기 어려웠던 조직 수준의 약물 반응을 평가할 수 있어 탈모와 발모 치료제 개발에 활용할 수 있다. 모낭의 배양과 성장 기술뿐 아니라 탈모 유발 환경에서 나타나는 모낭의 변화를 재현하고...",
+          "pubDateISO": "2026-12-14T10:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "온코닉테라퓨틱스, 비만 이어 항암 악액질까지…OCN-501 적응증 확장",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6385774",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009343213?sid=103",
+          "summary": "이번 연구는 OCN-501이 비만치료제 병용에 따른 근육 보존을 넘어 항암치료 과정에서 발생하는 근육 소실에도 대응할 가능성을 보여줬다는 점에서 의미가 있다. 하나의 후보물질로 비만·대사질환과 종양학 분야를...",
+          "pubDateISO": "2026-12-14T11:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "토종 NPU 3사 ‘진검승부’…IPO 실적 경쟁 본격화",
+          "url": "https://www.sedaily.com/article/20126303?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692520?sid=101",
+          "summary": "■ 제약업계 인재상 지각변동: 한미약품·HK이노엔·유한양행 등 주요 제약사가 영업·재무 전문가 대신 R&D... 영업맨 대신 연구맨…변화하는 제약사 CEO 공식 핵심 요약: 한미약품·HK이노엔·유한양행 등 주요 제약사가...",
+          "pubDateISO": "2026-12-14T10:37:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "FDA, 희소 질환 신약 잇따라 허가… 제약사, 2500조 시장 겨냥해 수조 원...",
+          "url": "https://www.chosun.com/economy/science/2026/12/15/J5QARXDO2FHO7A6MRHTWK56MZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015398?sid=105",
+          "summary": "‘어린이 치매’라고 불리는 ‘니만-피크병 C형’ 치료제다. 세포 안에 콜레스테롤이 쌓여 뇌가 서서히 망가지는 병이다. 보통 6세 이전에 증상이 시작된다. 렘바즈는 이 병에 걸린 환자들의 생존 기간을 늘려주는...",
+          "pubDateISO": "2026-12-15T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디팜스투데이",
+          "title": "약가제도 바뀔 때마다 CRO 실적 출렁…정부 정책에 제약사는 소모전",
+          "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541323",
+          "summary": "올해 3분기까지 개량신약 임상 1상시험에서 나온 매출은 108억원으로 전년 동기보다 21.1% 증가했다. 제약사들이 제네릭 약가 인하 폭을 줄이기 위해 생동성시험을 수행하면서 CRO의 실적 수혜로 이어졌다. 제네릭...",
+          "pubDateISO": "2026-12-15T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "식약처, 의료기기 3개 품목 신설…기존 4개 품목 정의·영문명 변경",
+          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/14/OHYTQQM32FA5BN27FEZCFFRYXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211581?sid=105",
+          "summary": "식품의약품안전처가 배아세포의 착상을 돕는 레이저 장치와 눈·혈관 등을 영상화하는 광학 장비의 의료기기 품목 분류를 신설한다. 식약처는 ‘의료기기 품목 및 품목별 등급에 관한 규정’ 개정안을 행정예고하고...",
+          "pubDateISO": "2026-12-14T17:53:00+09:00"
+        }
+      ]
     }
   }
 }
