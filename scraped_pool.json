@@ -5271,19 +5271,19 @@
       "count": 507,
       "articles": [
         {
-          "id": 1797290813740,
-          "category": "comp",
+          "id": 1797291020922,
+          "category": "ind",
           "press": "의사신문",
-          "title": "[의료기기업계 소식] 12월 14일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241567",
+          "title": "[병원계 소식] 12월 14일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241558",
           "pubDateISO": "2026-12-14T16:00:00+09:00",
           "time": "2026.12.14 16:00",
           "pubTs": 1797231600.0,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
-          "srcUrl": "https://is.gd/eiT1XD",
-          "addedTs": 1797290813.731135,
+          "srcUrl": "https://is.gd/tGXhHB",
+          "addedTs": 1797291020.922693,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -5292,8 +5292,8 @@
             "title": "[의료기기업계 소식] 12월 11일",
             "score": 0.43
           },
-          "summary": "■ 라메디텍, 코리아더마서 스킨부스터 특화 레이저 ‘레인젯’ 첫 공개라메디텍(대표 최종석)이 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 대한피부과의사회 국제학술대회 ‘코리아더마 2026’에서 스킨부스터 시술에 특화된 레이저 의료기기 ‘레인젯(LA·INJET, 모델명 FX-7000M)’을 허가 후 처음으로 공개했다고 14일 밝혔다.",
-          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241567_116649_4856_v150.jpg"
+          "summary": "■은성의료재단 좋은병원들, 2026년 마지막 일본 연수 성료···선진 의료·재활 시스템 벤치마킹은성의료재단 좋은병원들(좋은문화·삼선·강안·삼정병원 등)이 일본 카마치 그룹과 함께 진행한 올해 마지막 해외연수 프로그램을 성공적으로 마무리하며 글로벌 의료 역량 강화에 나섰다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241558_116581_1342_v150.jpg"
         },
         {
           "id": 1797290813737,
@@ -28674,74 +28674,13 @@
     "2026-12-15": 327
   },
   "manualAdd": {
-    "runAt": "2026-12-15 08:26:53 KST",
+    "runAt": "2026-12-15 08:30:20 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/jE8zJZ",
+        "url": "https://is.gd/tGXhHB",
         "ok": true,
-        "title": "세운메디칼, 최대주주 변경 - 팜스탁",
-        "error": "",
-        "press": "pharmstock"
-      },
-      {
-        "url": "https://is.gd/P3RzQL",
-        "ok": true,
-        "title": "올림푸스·벡크만쿨터·레즈메드, 의료기기 1만5000여개 회수",
-        "error": "",
-        "press": "네이트 뉴스"
-      },
-      {
-        "url": "https://is.gd/HMgfjj",
-        "ok": true,
-        "title": "식약처, 의료기기 3개 품목 신설…기존 4개 품목 정의·영문명 변경",
-        "error": "",
-        "press": "조선비즈"
-      },
-      {
-        "url": "https://is.gd/OA9s40",
-        "ok": true,
-        "title": "‘K-진단제품’ 시장 진입 빨라진다…식약처, 규제개선 속도",
-        "error": "",
-        "press": "에너지경제신문"
-      },
-      {
-        "url": "https://is.gd/TvM6ye",
-        "ok": true,
-        "title": "미소정보기술, 의료 특화 LLM 공개…진료기록 자동화 시장 공략",
-        "error": "",
-        "press": "데이터뉴스"
-      },
-      {
-        "url": "https://is.gd/lFEXAS",
-        "ok": true,
-        "title": "\"의료AI 사용량 늘었지만\"…임상 근거 확보 과제",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/PjsAu5",
-        "ok": true,
-        "title": "의료AI 공공시장 확대…경쟁 기준 변화 주목",
-        "error": "",
-        "press": "데일리메디"
-      },
-      {
-        "url": "https://is.gd/YyGaZu",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/osUxzc",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/eiT1XD",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 14일",
+        "title": "[병원계 소식] 12월 14일",
         "error": "",
         "press": "의사신문"
       }
