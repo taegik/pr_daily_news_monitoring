@@ -15,3 +15,4 @@
 - 정식 오픈 2026-12-07, 베타 학습 데이터(`published_data.json`의 `learn`)는 12/6 00:10(KST)에 `reset_learning.yml`이 자동 삭제.
 - 알림(OneSignal)은 하루 첫 발행 때 자동 발송(재발행은 관리자 발행창의 "알림 다시 보내기" 체크 시 `entry.renotify`로 신호). 사이트에 새 내용이 반영된 것을 확인한 뒤(최대 6분 대기) 발송.
 - 관리자 비밀번호·토큰·API 키를 파일·채팅에 적지 않습니다.
+- 2026-12-14 주간 리뷰 반영(12/15 수집부터): 전문지 추가 보관(`SPECIALIST_EXTRA_*`, 엠아이텍·시너지·메디카)과 전문지 주소 보강(`DOMAIN_PRESS_MAP`, 의사신문 등), 계열사별 자동선정 자리(`admin.html`의 `AFF_SEATS`), 주가·일정 기사 감점(`P.INTEREST.STOCK_RE`). 스냅샷의 `autoAlgo`는 직접 추가 기사를 뺀 자동선정이므로 알고리즘 적중률은 `autoAlgo`와 직접 추가(`m=1`)를 뺀 `final`로 계산합니다.

@@ -35,6 +35,9 @@ INDEX_FILE = os.path.join(ARCHIVE_DIR, 'index.json')
 SEARCH_FILE = os.path.join(ARCHIVE_DIR, 'search.json')
 RETENTION_DAYS = 90
 POOL_CAP_PER_AFFILIATE = 300
+# 300건에서 밀려난 기사 중 전문 매체(press_tier 2) 기사를 추가로 보관 (2026-12-14 주간 리뷰: 전문지 기사가 잘려 담당자가 URL로 직접 넣던 문제)
+SPECIALIST_EXTRA_AFFILIATES = ('mitech', 'synergy', 'medica')
+SPECIALIST_EXTRA_CAP = 200
 AFFILIATE_ORDER = ['sangsangin', 'mitech', 'synergy', 'medica']
 # 주 1회 발행하는 구분값: 기본 수집 기간이 '최근 7일', 일별 통계(급증 배지)에서는 제외
 WEEKLY_AFFILIATES = set()      # 주 1회 발행 계열사 (현재 없음)
@@ -87,6 +90,10 @@ DOMAIN_PRESS_MAP = {
     'fntimes.com': '한국금융', 'ebn.co.kr': 'EBN', 'dnews.co.kr': '대한경제', 'kukinews.com': '쿠키뉴스',
     'medigatenews.com': '메디게이트뉴스', 'pharmnews.com': '팜뉴스', 'hellodd.com': '헬로티',
     'mdtoday.co.kr': '메디컬투데이', 'hidoc.co.kr': '하이닥', 'kormedi.com': '코메디닷컴', 'health.chosun.com': '헬스조선',
+    # 전문지 목록(PRESS_TIER_2)에는 있으나 주소가 빠져 있던 매체
+    'doctorstimes.com': '의사신문', 'medicopharma.co.kr': '메디코파마', 'press9.kr': 'PRESS9',
+    'kmdianews.com': '의료기기뉴스라인', 'healthfocus.co.kr': '헬스포커스뉴스', 'monews.co.kr': '메디칼업저버',
+    'biotimes.co.kr': '바이오타임즈', 'apsk.co.kr': '메디팜스투데이', 'medisobizanews.com': '메디소비자뉴스',
 }
 
 PRESS_TIER_1 = [
@@ -935,7 +942,13 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
     # 풀 용량 제한: 자사 기사는 모두 유지, 나머지는 추천 순위 상위만
     own = [a for a in collected if a['category'] == 'own']
     rest = [a for a in collected if a['category'] != 'own']
-    keep = own + rest[:max(0, POOL_CAP_PER_AFFILIATE - len(own))]
+    room = max(0, POOL_CAP_PER_AFFILIATE - len(own))
+    keep = own + rest[:room]
+    if aff_key in SPECIALIST_EXTRA_AFFILIATES:
+        extra = [a for a in rest[room:] if press_tier(a.get('press')) == 2][:SPECIALIST_EXTRA_CAP]
+        for a in extra:
+            a['specialExtra'] = True
+        keep += extra
     keep.sort(key=lambda x: (-x['rank'], -x['pubTs']))
     return keep, len(collected)
 
@@ -1144,6 +1157,9 @@ def run_scrape():
         n_naver = sum(1 for a in collected if a.get('source') == 'naver')
         n_google = len(collected) - n_naver
         used = f"NAVER API {n_naver}건 / Google 보조 {n_google}건"
+        n_extra = sum(1 for a in collected if a.get('specialExtra'))
+        if n_extra:
+            used += f" / 전문지 추가 {n_extra}건 포함"
         # 관리자가 URL로 직접 추가한 기사(최근 3일)는 재수집해도 후보에 남겨 둡니다
         kept_manual = keep_recent_manual((affiliates_out.get(aff_key) or {}).get('articles', []), now_dt, collected, past)
         if kept_manual:
@@ -1159,7 +1175,7 @@ def run_scrape():
             zero_targets.append(aff_key)
             warn(f"{aff_key}: 수집된 기사가 0건입니다.")
         if not explicit_range and aff_key not in WEEKLY_AFFILIATES:
-            update_stats(stats, now_dt.strftime('%Y-%m-%d'), aff_key, collected)
+            update_stats(stats, now_dt.strftime('%Y-%m-%d'), aff_key, [a for a in collected if not a.get('specialExtra')])   # 일별 통계는 기존 기준(300건) 유지
         log(f"  → 이미 발행한 기사 제외 누계: {diag.get('dupExcluded', 0)}건 (주소 일치 {diag.get('dupUrlExcluded', 0)}건) / 비슷한 제목 표시 누계: {diag.get('simFlagged', 0)}건")
 
     pool_data["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')

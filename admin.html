@@ -367,7 +367,7 @@
         </div>
         <div class="box">
           <h3>⚡ 자동 선정 기준</h3>
-          <p class="hint">[자동 선정]을 누르면 이 기준으로 추천 순위 상위 기사를 균형 있게 고릅니다(언론사당 최대 2건, 유사 기사 제외).</p>
+          <p class="hint">[자동 선정]을 누르면 이 기준으로 추천 순위 상위 기사를 균형 있게 고릅니다(언론사당 최대 2건, 유사 기사 제외).<br>※ 아래 자사·경쟁사 최대는 메디카코리아에 적용됩니다. 상상인은 자사 2·경쟁사 3, 엠아이텍·시너지이노베이션은 자사 2·경쟁사 1로 따로 정해 두었습니다.</p>
           <div class="grid2">
             <div class="field"><label>목표 건수</label><input class="input" type="number" id="qTarget" min="5" max="30"></div>
             <div class="field"><label>자사 최대</label><input class="input" type="number" id="qOwn" min="0" max="30"></div>
@@ -601,7 +601,9 @@
     function gh() { return { repo: store.get('pr_gh_repo', 'taegik/pr_daily_news_monitoring'), token: store.get('pr_gh_token', '') }; }
     function cfg() { return P.AFFILIATES[A.aff]; }
     function L(c) { return P.catLabel(A.aff, c); }               // 분류 이름 (사회공헌은 SI 고정 / Weekly SI / CSR 트렌드)
-    function quotaNow() { var c = cfg(); return (c.type === 'report' && c.quota) ? c.quota : quota; }
+    // 계열사별 자동 선정 자리(2026-12-14 주간 리뷰 반영). 여기 있는 계열사는 [설정]의 자사·경쟁사 최대 대신 이 값을 씁니다. (목표·언론사당 최대는 설정값)
+    var AFF_SEATS = { sangsangin: { own: 2, comp: 3 }, mitech: { own: 2, comp: 1 }, synergy: { own: 2, comp: 1 } };
+    function quotaNow() { var c = cfg(); if (c.type === 'report' && c.quota) return c.quota; return Object.assign({}, quota, AFF_SEATS[A.aff] || {}); }
     var CIRC = ['①', '②', '③'], CATS3 = ['own', 'comp', 'ind'];
     function key(a) { return P.shortHash(a.url + '|' + a.title); }
 
@@ -760,6 +762,7 @@
       ((I.common || []).concat(I[A.aff] || [])).forEach(function (r) { try { if (new RegExp(r.re, 'i').test(a.title || '')) { tb += r.w; tl.push(r.label); } } catch (x) {} });
       if (tb) { tb = Math.min(I.TOPIC_CAP || 8, tb); reasons.push('관심 주제: ' + tl.slice(0, 2).join('·')); }
       try { if (I.LOW && new RegExp(I.LOW).test(a.title || '')) { tb -= (I.LOW_PENALTY || 12); reasons.push('관심 낮은 유형'); } } catch (x) {}   // ② 관심 낮은 유형 감점
+      try { if (I.STOCK_RE && new RegExp(I.STOCK_RE).test(a.title || '') && !own.some(function (k) { return k && t.indexOf(k.toLowerCase()) >= 0; })) { tb -= (I.STOCK_PENALTY || 15); reasons.push('주가·일정 기사(후순위)'); } } catch (x) {}   // ②-2 주가·일정 기사 감점
       var cv = a._cov || 1;                                                                                  // ③ 같은 이슈를 여러 매체가 보도
       if (cv >= 2) { if (a._lead !== false) { tb += (cv >= 4 ? 9 : (cv === 3 ? 6 : 3)); reasons.push(cv + '개 매체 보도'); } else reasons.push('같은 이슈(' + cv + '개 매체)'); }   // 가점은 대표 기사 1건만
       var lb = learnBonus(a); if (lb.b) { tb += lb.b; reasons.push(lb.why); }                                // ④ 과거 선정 이력 학습
@@ -1066,8 +1069,8 @@
     /* ═════════ 자동 선정 ═════════ */
     function bigrams(t) { var s = P.normTitle(t), o = {}; for (var i = 0; i < s.length - 1; i++) o[s.substr(i, 2)] = 1; return o; }
     function jacc(a, b) { var ka = Object.keys(a), n = 0; ka.forEach(function (k) { if (b[k]) n++; }); var u = ka.length + Object.keys(b).length - n; return u ? n / u : 0; }
-    function autoSelect() {
-      var pool = cands().filter(function (a) { return !pd(a); }).slice();
+    function autoSelect(opt) {                                     // opt.noManual: 직접 추가 기사를 빼고 고름(주간 리뷰 기록용)
+      var pool = cands().filter(function (a) { return !pd(a) && !(opt && opt.noManual && a.manual); });
       pool.sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0)); });
       var kept = [], grams = [], clN = {}, clP = {};
       pool.forEach(function (a) {                                  // 같은 이슈는 1건만(보도 매체 8곳 이상 초대형 이슈는 다른 매체 1건 더 허용)
@@ -1535,20 +1538,22 @@
     function buildSnapshot(e) {
       var cl = cands().filter(function (a) { return !pd(a); }), auto = [];
       try { auto = autoSelect().map(function (a) { return a._k; }); } catch (x) {}
+      var autoAlgo = [];                                            // 직접 추가 기사를 뺀 자동선정(알고리즘 실력 측정용)
+      try { autoAlgo = autoSelect({ noManual: true }).map(function (a) { return a._k; }); } catch (x) {}
       var fin = selectedList().map(function (a) { return a._k; }), keep = {};
-      fin.concat(auto).forEach(function (k) { keep[k] = 1; });
+      fin.concat(auto, autoAlgo).forEach(function (k) { keep[k] = 1; });
       var top = cl.slice().sort(function (x, y) { return (y._score || 0) - (x._score || 0); }).slice(0, 150).map(function (a) { return a._k; });
       top.forEach(function (k) { keep[k] = 1; });
       var item = function (a) { return { k: a._k, t: a.title, p: a.press || '', c: catOf(a), s: Math.round((a._score || 0) * 10) / 10, kw: a.matchedKw || '', why: (a._why || []).slice(0, 4), cid: a._cid || '', cov: a._cov || 0, m: a.manual ? 1 : 0 }; };
       var L = A.pub && A.pub.learn && A.pub.learn[A.aff];
       return { v: 1, aff: A.aff, name: e.name, date: e.date, savedAt: new Date().toISOString(), nCand: cl.length, learnN: (L && L.n) || 0,
-        cands: cl.filter(function (a) { return keep[a._k]; }).map(item), auto: auto, final: fin, head: fin.filter(function (k) { return A.head[k]; }).slice(0, 3) };
+        cands: cl.filter(function (a) { return keep[a._k]; }).map(item), auto: auto, autoAlgo: autoAlgo, final: fin, head: fin.filter(function (k) { return A.head[k]; }).slice(0, 3) };
     }
     async function snapshotReview(e) {
       var snap = buildSnapshot(e), iso = P.toIso(e.date);
       await updateJson('reviews/data/' + iso + '_' + A.aff + '.json', function (cur) {
         snap.rev = cur ? (cur.rev || 1) + 1 : 1;                                   // 같은 날 재발행이면 최초 발행 때의 자동선정·최종선정을 first 에 보관
-        if (cur) snap.first = cur.first || { auto: cur.auto, final: cur.final, head: cur.head };
+        if (cur) snap.first = cur.first || { auto: cur.auto, autoAlgo: cur.autoAlgo, final: cur.final, head: cur.head };
         return snap;
       }, 'review: ' + e.name + ' snapshot (' + e.date + ') [skip ci]');
     }
