@@ -324,6 +324,99 @@
           "pubDateISO": "2026-12-14T17:53:00+09:00"
         }
       ]
+    },
+    "synergy": {
+      "name": "시너지이노베이션",
+      "manager": "PR팀",
+      "date": "2026.12.15",
+      "quote": "혁신은 리더와 추종자를 구분한다.",
+      "author": "스티브 잡스",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "토큰포스",
+          "title": "독일 머크, 래피드 마이크로 바이오시스템즈 인수 완료",
+          "url": "https://www.tokenpost.kr/news/market/454678",
+          "summary": "독일 머크는 래피드 마이크로 바이오시스템즈를 주당 0.75달러(약 994원)에 현금 인수했다. 미생물 품질검사 자동화 플랫폼 그로스 다이렉트가 생명과학 사업에 편입됐다.",
+          "pubDateISO": "2026-12-14T08:45:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "강스템바이오텍, 모낭 오가노이드 제작·배양 특허 등록",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6386194",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009344046?sid=103",
+          "summary": "이번 특허는 인간 유래 줄기세포를 기반으로 모낭 구조를 제작하고 이를 배양해 성장과 퇴화 과정을 관찰하는 기술이다. 기존 2차원 세포 모델로는 확인하기 어려웠던 조직 수준의 반응을 살펴볼 수 있어 탈모·발모...",
+          "pubDateISO": "2026-12-14T15:28:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "약업신문",
+          "title": "[약업신문]식약처, AI 활용 의약품 개발 가이드라인 제정…모델 신뢰성 평가 구체화",
+          "url": "https://www.yakup.com/news/index.html?cat=11&cat2=&mode=view&nid=336552&num_start=&pmode=",
+          "summary": "식품의약품안전처가 의약품 개발 과정에서 인공지능(AI) 활용에 따른 규제 불확실성을 줄이기 위해 가이드라인을 마련했다. AI 활용의 기본원칙부터 모델의 신뢰성 평가방법, 생애주기 관리 및 규제기관과의 협의...",
+          "pubDateISO": "2026-12-15T08:41:42.297265+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "반도체 급락장서 빛난 삼성바이오로직스…기업가치 재평가 기대",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6386117",
+          "summary": "올해 장기 CMO 계약 9건…누적 수주 223억 달러\n\"5공장·미국 공장이 다음 성장 축…내년도 실적 성장\"\n(서울=뉴스1) 문대현 기자 = 인공지능(AI)·반도체주 하락으로 국내 증시가 흔들리는 상황에서 삼성바이오로직스(207940)가 안정적인 주가 흐름을 보인다. 장기 위탁생산(CMO) 계약으로 안정적인 매출을 확보한 데다 생산능력도 꾸준히 늘고 있어 ",
+          "pubDateISO": "2026-12-14T08:46:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "셀트리온, 충남 예산공장 투자 규모 3천억→5천억원 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261214103200063",
+          "summary": "셀트리온그룹이 충남 예산에 들어설 생산시설 투자 규모를 기존 3천억원에서 5천억원으로 확대한다.",
+          "pubDateISO": "2026-12-14T14:11:01+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "CEO스코어데일리",
+          "title": "롯데바이오, 美 기존 공장 인수 이어 송도에 신규 거점",
+          "url": "https://www.ceoscoredaily.com/page/view/2026121414263588395",
+          "summary": "롯데바이오로직스 송도 바이오 캠퍼스 전경. <사진제공=...",
+          "pubDateISO": "2026-12-14T17:24:36+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "마켓타임스",
+          "title": "美 생물보안법 명단 공개 임박…글로벌 CDMO 수주 경쟁 새 국면",
+          "url": "https://markettimes.co.kr/2026/12/14/%ec%83%9d%eb%ac%bc%eb%b3%b4%ec%95%88%eb%b2%95-%eb%aa%85%eb%8b%a8-%ea%b3%b5%ea%b0%9c-d-4%ea%b8%80%eb%a1%9c%eb%b2%8c-cdmo-%ec%88%98%ec%a3%bc-%ea%b2%bd%ec%9f%81-%ec%83%88-%ea%b5%ad%eb%a9%b4/",
+          "summary": "18일 규제 대상 기업 명단 공개 법정 시한…中 우시그룹 포함 여부 주목 우시바이오로직스 신규 프로젝트 43% 증가…공급망 전환에 시간 필요 韓·日·유럽 미국 생산거점 확대…신규 계약 선점 경쟁 미국 생물보안법(BIOSECURE Act)의 첫 규제 대상 기업 명단 공개 시한이...",
+          "pubDateISO": "2026-12-14T17:28:13+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "식약처, 의료기기 3개 품목 신설…기존 4개 품목 정의·영문명 변경",
+          "url": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/14/OHYTQQM32FA5BN27FEZCFFRYXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211581?sid=105",
+          "summary": "식품의약품안전처가 배아세포의 착상을 돕는 레이저 장치와 눈·혈관 등을 영상화하는 광학 장비의 의료기기 품목 분류를 신설한다. 식약처는 ‘의료기기 품목 및 품목별 등급에 관한 규정’ 개정안을 행정예고하고...",
+          "pubDateISO": "2026-12-14T17:53:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 14일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241567",
+          "summary": "■ 라메디텍, 코리아더마서 스킨부스터 특화 레이저 ‘레인젯’ 첫 공개\n라메디텍(대표 최종석)이 지난 11일부터 13일까지 서울 코엑스 마곡에서 열린 대한피부과의사회 국제학술대회 ‘코리아더마 2026’에서 스킨부스터 시술에 특화된 레이저 의료기기 ‘레인젯(LA·INJET, 모델명 FX-7000M)’을 허가 후 처음으로 공개했다고 14일 밝혔다.",
+          "pubDateISO": "2026-12-14T08:47:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 14일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241563",
+          "summary": "■한독, 롤온 타입 남성형 탈모치료제 ‘모두나롤’ 출시한독(대표이사 김영진·백진기)이 스테인리스 롤볼을 적용해 사용 편의성을 높인 롤온 타입의 일반의약품 남성형 탈모치료제 ‘모두나롤’을 출시했다.모두나롤은 직경 2.5cm의 스테인리스 롤볼을 적용한 외용 탈모치료제로, 내용물이 손에 묻지 않도록 설계됐다.",
+          "pubDateISO": "2026-12-14T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
