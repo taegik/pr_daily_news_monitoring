@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.15",
+      "quote": "혁신은 리더와 추종자를 구분한다.",
+      "author": "스티브 잡스",
+      "articles": [
+        {
+          "category": "own",
+          "press": "조선일보",
+          "title": "해킹 막는다며 해외거래 차단 나선 증권사… 보안 실효성 '글쎄'",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003300",
+          "summary": "상상인증권도 지난 4일부터 해외 IP에서 WTS로 접근하는 트래픽을 차단하고 있다. 한국투자증권은 지난 2일부터 해외 IP를 통한 홈페이지 접속을 제한하고 있다. 이에 따라 홈페이지와 연계된 일부 서비스와 인증서 발급...",
+          "pubDateISO": "2026-12-15T06:30:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "SBS",
+          "title": "다올투자증권, '해킹 시도'로 홈페이지 폐쇄…정보 유출 없어",
+          "url": "https://biz.sbs.co.kr/article_hub/20000352572?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000549175?sid=101",
+          "summary": "오늘(14일) 다올투자증권에 따르면 홈페이지 해킹 시도가 확인됐습니다. 이에 어제(13일)부터 홈페이지 서비스를 중단하고, 복구 시 재안내할 계획입니다. 현재 홈페이지와 연동되는 서비스와 계좌 개설, 서비스 신청 등...",
+          "pubDateISO": "2026-12-14T11:40:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "카카오뱅크, 청년 환경보호 아이디어 사업화 돕는다...\"3억원 기부\"",
+          "url": "https://www.fnnews.com/news/202612141021355156",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005618703?sid=101",
+          "summary": "카카오뱅크가 청년들의 환경보호 아이디어를 발굴하고, 사업화와 정책 제안으로 이어질 수 있도록 지원했다. 카카오뱅크는 올해 재단법인 '숲과나눔'에 3억원을 기부해 전국 39개 청년 환경 모임의 활동을 뒷받침했다....",
+          "pubDateISO": "2026-12-14T11:14:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "한양증권, MTS 전면 리뉴얼…주식부터 연금저축까지 자산관리 한번에",
+          "url": "https://www.mt.co.kr/stock/2026/12/14/2026121416175352842",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005455078?sid=101",
+          "summary": "한양증권은 14일 자사 MTS(모바일트레이딩시스템)을 '하이굿 SMART Plus'에서 '한양증권 MTS'로 전면 개편했다고 밝혔다. 이번 리뉴얼로 한양증권은 MTS를 주식 거래뿐만 아니라 금융상품 투자와 자산관리까지 아우르는...",
+          "pubDateISO": "2026-12-14T16:21:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "네이버·두나무 결합 추진 1년… 투자자만 속 탄다",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/15/ULNUQMFYCNCQZCLIMMCA5EHXWI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015320?sid=101",
+          "summary": "카카오가 인공지능(AI) 투자 재원을 마련하려고 내놓은 두나무 지분을 주당 43만9252원 안팎에 사들인 기업들 입장도 난감하다. 하나은행이 6.55%를 약 1조33억원에, 한화투자증권이 3.9%를 5978억원에, 삼성증권...",
+          "pubDateISO": "2026-12-15T00:33:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "대주주만 웃던 M&A 달라지나…화두로 떠오른 일반주주 보호",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04273846645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425293?sid=101",
+          "summary": "자본시장대전환위원회가 지난 7일 유진투자증권의 다올투자증권 인수에 우려를 표명하며 의무공개매수 제도의 보완을 주문한 것도 이런 배경에서다. 현재 국회에 계류 중인 법안은 경영권 인수 과정에서 먼저 취득한...",
+          "pubDateISO": "2026-12-14T22:23:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "금감원, 보안인력 늘리고 포용금융실 신설",
+          "url": "https://www.fnnews.com/news/202612141819484073",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005619001?sid=101",
+          "summary": "금융당국 관계자는 \"현재 금감원 임원에 대한 인사검증이 청와대에서 이뤄지고 있는 것으로 안다\"고 전했다. 금감원은 오는 16일 국·실장 인사를 발표하고 18일자로 발령하는 일정을 추진하고 있다. 팀장 승진과 1~3급 승급...",
+          "pubDateISO": "2026-12-14T18:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "혁신금융 868건 심사도 못 받았는데…금융위 “처리현황 파악 못 해”",
+          "url": "https://www.mk.co.kr/article/12233787",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005777641?sid=101",
+          "summary": "금융당국이 혁신금융서비스 신청 절차를 개편한 지 2년여가 지났으나 개편 이전에 정식 심사조차 받지 못한 안건들이 이후 어떻게 처리됐는지 파악하지 못하고 있는 것으로 드러났다. 제도 개선을 통해 신규 신청 기업의...",
+          "pubDateISO": "2026-12-14T16:55:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "합병 공시 21건이 27회 '퇴짜'…금감원 \"주주 보호 미흡\"",
+          "url": "https://www.mt.co.kr/stock/2026/12/14/2026121409310373904",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005454913?sid=101",
+          "summary": "14일 금감원 분석 결과 지난 2월 법무부 가이드라인 배포 이후 지난달 말까지 조직개편을 추진하기 위한... 발견돼 금감원이 정정요구한 공시는 21건이었다. 정정요구 횟수는 총 27회에 달했다. 정정요구 사례를 보면 합병...",
+          "pubDateISO": "2026-12-14T12:00:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "금감원, 3년 연속 경영평가 B등급…'실세' 이찬진 체제에도 A등급 불발",
+          "url": "https://view.asiae.co.kr/article/2026121414240163149",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005856042?sid=101",
+          "summary": "14일 금융당국에 따르면 금융위는 이날 금감원에 이 같은 내용의 2025년도 경영평가 결과를 전달했다. 이번 평가는 지난해 경영 실적을 대상으로 하는 만큼 같은 해 8월 취임한 이찬진 금감원장의 재임 중 성과가 처음...",
+          "pubDateISO": "2026-12-14T14:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "[단독] 금감원, 마스턴투자운용 검사… 펀드 운용 실태 점검",
+          "url": "https://biz.chosun.com/stock/market_trend/2026/12/14/6VOKU2E4TRFSJJANCOXEVQ267E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211491?sid=101",
+          "summary": "금감원 현장검사, 지난달 말 종료 기관경고 처분 1년 만에 검사 이 기사는 2026년 12월 14일 11시 06분 조선비즈... 14일 투자은행(IB) 업계에 따르면 금감원은 지난달 말 마스턴투자운용에 대한 현장검사를 마무리했다....",
+          "pubDateISO": "2026-12-14T13:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "넥스트레이드, 외국인 거래 비중 20%…한국거래소와 격차 절반으로 줄어",
+          "url": "https://www.sedaily.com/article/20126563?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692719?sid=101",
+          "summary": "외국인 거래 비중이 꾸준히 높아지면서 한국거래소(KRX)와의 격차도 7월 대비 절반 가까이 줄었다. 씨티와 JP모건 등 글로벌 대형 증권사의 회원 가입이 잇따르면서 해외 투자자의 주문 창구는 한층 넓어질 것으로...",
+          "pubDateISO": "2026-12-14T17:58:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "[단독]국민연금, 국장 팔까 더 살까…24일 '운명의 회의'",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04040966645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425269?sid=101",
+          "summary": "[이데일리 김일환 기자] 올해 두 차례 높인 국내주식 비중…연말 운용 기준 재점검 14일 투자은행(IB) 업계에 따르면 국민연금은 오는 24일 제9차 기금운용위원회(기금위)를 개최할 예정이다. 지난 1일 제8차 기금위를 열어...",
+          "pubDateISO": "2026-12-14T20:26:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "[단독]국내 주요 기관투자가, 美 엣지 데이터센터 펀드에 1조 가까이 투...",
+          "url": "https://view.asiae.co.kr/article/2026121415125759904",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005856155?sid=101",
+          "summary": "14일 투자금융(IB) 업계에 따르면 국내 주요 기관투자가 4곳은 글로벌 인프라 전문 투자운용사... IB업계 관계자는 \"콜버그크래비스로버츠(KKR)·EQT 등 대형 운용사 펀드는 하이퍼스케일러 투자가 거의 대부분인 것에...",
+          "pubDateISO": "2026-12-14T17:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "아리바이오홀딩스, 합병 철회로 불성실공시법인 지정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03919606645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425255?sid=101",
+          "summary": "하지만 금융감독원의 반복적인 증권신고서 정정 요구로 합병 일정이 지연된 데다 아리바이오홀딩스의 주가가 주식매수청구권 행사가격을 크게 밑돌면서 합병에 따른 자금 부담 우려가 커졌다. 이 과정에서...",
+          "pubDateISO": "2026-12-14T19:16:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "저축은행 예금금리 3년 만에 4% 눈앞…은행권도 '금리 추격'",
+          "url": "https://www.news1.kr/finance/general-finance/6386360",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009344836?sid=101",
+          "summary": "한국은행의 기준금리 인상에 연말·연초 수신 확보 수요까지 맞물리면서 저축은행들이 잇달아 예금금리를 올리고 있다. 다만 은행권도 연말 수신 확보를 위해 경쟁적으로 예금금리를 인상하면서 저축은행의...",
+          "pubDateISO": "2026-12-15T06:40:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "[단독] ‘매매 유인 없나’ 시황 방송도 사전 검토…증권사 유튜브 규제...",
+          "url": "https://www.sedaily.com/article/20126557?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692713?sid=101",
+          "summary": "금융투자회사들이 유튜브를 통한 투자자 유치 경쟁에 열을 올리면서 금융 당국이 온라인 투자 광고에 대한 관리·감독을 한층 강화한 조치에 따른 것이다. 14일 금융투자 업계에 따르면 금투협은 이달 11일 증권사와...",
+          "pubDateISO": "2026-12-14T17:54:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "美 이어 한국도 장단기 금리 역전 눈앞…경기침체 전조일까",
+          "url": "https://www.newsis.com/view/NISX20261214_0003908171",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014382671?sid=101",
+          "summary": "한국은행은 지난 7월 이후 세 차례 기준금리 인상을 단행해 2.50%에서 3.75%까지 끌어올렸다. 중앙은행이 물가 상승세를 억제하기 위해 정책금리를 빠른 속도로 올린 반면, 시장은 중장기적인 경기 둔화와 물가...",
+          "pubDateISO": "2026-12-14T18:00:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "코스닥 외면한 연기금, 순매수 90% 급감",
+          "url": "https://www.sedaily.com/article/20126561?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692717?sid=101",
+          "summary": "14일 한국거래소에 따르면 올 들어 이날까지 연기금의 코스닥 순매수액은 641억 원으로 전년 동기(6174억 원) 대비 89.6% 감소했다. 지난해 연간 순매수액(9205억 원)과 비교하면 7% 수준이다. 연기금은 올 코스닥 지수의...",
+          "pubDateISO": "2026-12-14T17:57:00+09:00"
+        }
+      ]
+    }
+  }
+}
