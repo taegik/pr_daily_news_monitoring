@@ -143,14 +143,21 @@
     STOP: '기자|단독|속보|오늘|내년|올해|지난|이번|관련|대한|위해|통해|따라|이상|이하|개선|추진|확대|강화|발표|출시|진행|예정|공개|계획'
   };
 
-  // 오늘의 플러스 코너(기사 목록 아래 접이식): 표시 이름. 수집 검색어는 plus.json 에서 관리
-  PRM.PLUS = {
-    title: '✨ 오늘의 플러스', desc: '가볍게 읽어볼 소식',
-    life: { icon: '🎁', label: '생활·복지', desc: '직장인 생활에 도움 되는 소식' },
-    trend: { icon: '🔭', desc: '우리 업종을 한 발 넓게 보기',
-      label: { sangsangin: '금융·경제 트렌드', mitech: '의료기기·헬스케어 트렌드', synergy: '바이오·건기식 트렌드', medica: '제약·바이오 트렌드' } },
-    MAX_EACH: 5
+  // 🔥 AI 핫픽: 계열사 탭 맨 끝의 별도 탭(계열사 뉴스와 무관한 요즘 화제). 이름·분야 라벨은 여기서 바꾸고, 수집 검색어는 hot.json 에서 관리
+  PRM.HOT = {
+    key: 'hot', tab: '🔥 AI 핫픽', title: '🔥 AI 핫픽', sub: '지금 다들 무슨 얘기 하지? 오늘 화제의 뉴스',
+    cats: [
+      { k: 'ent',    icon: '🎬', label: '연예·문화',   short: '연예' },
+      { k: 'tech',   icon: '🤖', label: 'IT·AI',       short: 'IT·AI' },
+      { k: 'sports', icon: '⚽', label: '스포츠',      short: '스포츠' },
+      { k: 'issue',  icon: '💬', label: '화제·토픽',   short: '화제' },
+      { k: 'life',   icon: '💰', label: '생활·재테크', short: '생활·재테크' }
+    ],
+    DEFAULT_EACH: 2,    // 관리자 화면에서 분야별로 미리 체크해 두는 건수 (5분야 × 2건 = 10건)
+    MAX_TOTAL: 12,      // 한 번에 발행할 수 있는 최대 건수
+    TREND_N: 3          // '여러 매체가 다뤘어요' 표시를 시작하는 매체 수
   };
+  PRM.hotCat = function (k) { var l = PRM.HOT.cats; for (var i = 0; i < l.length; i++) if (l[i].k === k) return l[i]; return null; };
 
   // 비밀번호 해시 (PBKDF2-SHA256) - 평문 비밀번호는 소스에 저장하지 않습니다.
   PRM.hashPassword = async function (pw) {

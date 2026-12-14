@@ -28,7 +28,6 @@ KST = timezone(timedelta(hours=9))
 POOL_FILE = 'scraped_pool.json'
 PUBLISHED_FILE = 'published_data.json'
 KEYWORD_FILE = 'keywords.json'
-PLUS_FILE = 'plus.json'
 ARCHIVE_DIR = 'archive'
 STATS_FILE = os.path.join(ARCHIVE_DIR, 'stats.json')
 INDEX_FILE = os.path.join(ARCHIVE_DIR, 'index.json')
@@ -970,125 +969,230 @@ def update_stats(stats, date_key, aff_key, articles):
 
 
 # ---------------------------------------------------------------------------
-# 오늘의 플러스: 임직원이 가볍게 볼 만한 소식 후보 (생활·복지 공통 + 계열사별 업종 트렌드)
-#  - plus.json 의 검색어가 '제목'에 들어 있고, 주요 언론/전문 매체이며, 정치·사건사고가 아닌 최근 기사만 후보로 둡니다.
-#  - 후보는 scraped_pool.json 의 plus 항목에 저장되고, 관리자가 발행할 때 고른 기사만 임직원 화면에 나갑니다.
+# 🔥 AI 핫픽: 계열사 뉴스와 상관없이 임직원이 가볍게 볼 만한 '요즘 화제' 기사 후보
+#  - 분야: 연예·문화 / IT·AI / 스포츠 / 화제·토픽 / 생활·재테크 (hot.json 에서 검색어·제외어 관리)
+#  - 네이버 뉴스 검색(최신순)을 넉넉히 읽어 '같은 이슈를 몇 개 매체가 다뤘는지'로 화제성을 가늠합니다.
+#  - 구글 뉴스 분야별 헤드라인(RSS)이 읽히면 그 순위를 보너스로 얹습니다(안 읽혀도 수집은 계속).
+#  - 후보는 scraped_pool.json 의 hot 에 저장되고, 관리자가 [🔥 핫픽] 탭에서 고른 기사만 임직원 화면에 나갑니다.
 # ---------------------------------------------------------------------------
-def _plus_search(naver, query, start_dt, now_dt, exclude_re, quiet=False):
-    """검색어 1개 → 조건에 맞는 기사 목록 (제목에 검색어 포함·매체 등급 1~2·기간 내)"""
-    out = []
+HOT_FILE = 'hot.json'
+HOT_CATS = ['ent', 'tech', 'sports', 'issue', 'life']
+HOT_SIM = 0.35            # 같은 이슈로 묶는 제목 유사도(글자 2개 조합 겹침 비율)
+HOT_REFRESH_MIN = 120     # 이 시간(분) 안에 수집한 후보가 있으면 다시 읽지 않음(네이버 호출 절약). FORCE_HOT=1 이면 무시
+
+
+def _hot_parse_item(it, query, start_dt, now_dt, exclude_re):
+    title = clean_html(it.get('title', ''))
+    link = it.get('originallink') or it.get('link') or ''
+    if not title or not link or exclude_re.search(title) or is_analyst_report(title):
+        return None, None
     try:
-        items = naver.search(query, display=100, start=1)
-    except NaverAuthError:
-        raise
+        pub_dt = parsedate_to_datetime(it.get('pubDate', '')).astimezone(KST)
+    except Exception:
+        return None, None
+    if pub_dt > now_dt:
+        return None, pub_dt
+    if pub_dt < start_dt:
+        return None, pub_dt
+    press = it.get('customPress') or extract_press(link)
+    art = {"press": press, "title": title, "url": link, "pubDateISO": pub_dt.isoformat(),
+           "pubTs": pub_dt.timestamp(), "tier": press_tier(press), "q": query}
+    if 'naver.com' in (it.get('link', '') or ''):
+        art["naverUrl"] = it['link']
+    desc = clean_html(it.get('description', ''))
+    if desc:
+        art["summary"] = desc[:120]
+    return art, pub_dt
+
+
+def _hot_search(naver, query, start_dt, now_dt, exclude_re, pages):
+    """검색어 1개 → 기간 안 기사들. 최신순이라 기간보다 오래된 기사가 나오면 거기서 멈춤"""
+    out = []
+    for pg in range(pages):
+        try:
+            items = naver.search(query, display=100, start=1 + pg * 100)
+        except NaverAuthError:
+            raise
+        except Exception as e:
+            log(f"  [WARN] 핫픽 검색 실패 ({query}): {e}")
+            break
+        if not items:
+            break
+        stale = 0
+        for it in items:
+            art, pub_dt = _hot_parse_item(it, query, start_dt, now_dt, exclude_re)
+            if art:
+                out.append(art)
+            elif pub_dt is not None and pub_dt < start_dt:
+                stale += 1
+        if stale >= len(items) * 0.8:
+            break
+        time.sleep(0.05)
+    return out
+
+
+def _hot_google_topic(topic, start_dt, now_dt, exclude_re):
+    """구글 뉴스 분야별 헤드라인 RSS (순서 = 구글이 보는 중요도). 실패하면 빈 목록"""
+    try:
+        url = f"https://news.google.com/rss/headlines/section/topic/{topic}?hl=ko&gl=KR&ceid=KR:ko"
+        req = urllib.request.Request(url, headers={"User-Agent": UA_HEADER["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            root = ET.fromstring(resp.read().decode('utf-8'))
     except Exception as e:
-        log(f"  [WARN] 플러스 검색 실패 ({query}): {e}")
-        return out
-    qc = compact(query)
-    for it in items:
-        title = clean_html(it.get('title', ''))
-        desc = clean_html(it.get('description', ''))
-        link = it.get('originallink') or it.get('link') or ''
-        if not title or not link or qc not in compact(title):
-            continue
-        if exclude_re.search(title) or is_analyst_report(title):
+        log(f"  [INFO] 구글 헤드라인({topic})은 읽지 못했습니다(네이버 결과만 사용): {e}")
+        return []
+    out = []
+    for rank, item in enumerate(root.findall('.//item')):
+        raw = (item.findtext('title') or '').strip()
+        link = (item.findtext('link') or '').strip()
+        src = item.find('source')
+        press = src.text.strip() if (src is not None and src.text) else ''
+        title = raw
+        d = raw.rfind(' - ')
+        if d > 0:
+            title = raw[:d].strip()
+            press = press or raw[d + 3:].strip()
+        if not title or not link or exclude_re.search(title) or is_analyst_report(title):
             continue
         try:
-            pub_dt = parsedate_to_datetime(it.get('pubDate', '')).astimezone(KST)
+            pub_dt = parsedate_to_datetime(item.findtext('pubDate') or '').astimezone(KST)
         except Exception:
             continue
         if pub_dt < start_dt or pub_dt > now_dt:
             continue
-        press = it.get('customPress') or extract_press(link)
-        tier = press_tier(press)
-        if tier > 2:
-            continue
-        naver_link = it.get('link', '') if 'naver.com' in (it.get('link', '') or '') else ''
-        art = {"press": press, "title": title, "url": link, "pubDateISO": pub_dt.isoformat(),
-               "pubTs": pub_dt.timestamp(), "q": query, "tier": tier}
-        if naver_link:
-            art["naverUrl"] = naver_link
-        if desc:
-            art["summary"] = desc[:120]
-        out.append(art)
+        out.append({"press": press or '주요언론', "title": title, "url": link, "pubDateISO": pub_dt.isoformat(),
+                    "pubTs": pub_dt.timestamp(), "tier": press_tier(press), "gnews": True, "grank": rank})
     return out
 
 
-def _plus_rank(cands, limit, now_dt):
-    """같은 이슈 묶기(제목 유사) + 점수순 정렬 → 상위 limit건"""
-    for c in cands:
-        hrs = max(0.0, (now_dt.timestamp() - c['pubTs']) / 3600)
-        c['_s'] = (3 - c['tier']) * 10 + c.get('hits', 1) * 4 + max(0.0, 12 - hrs * 0.3) + (4 if c.get('naverUrl') else 0)
-    cands.sort(key=lambda x: x['_s'], reverse=True)
-    picked, grams = [], []
-    for c in cands:
-        g = _bigrams(normalize_title(c['title']))
-        if len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, pg) >= 0.4 for pg in grams):
+def _hot_cluster(items):
+    """제목이 닮은 기사끼리 한 이슈로 묶기 (주소가 같은 기사는 하나로)"""
+    seen, uniq = set(), []
+    for it in items:
+        if it['url'] in seen:
             continue
-        picked.append(c)
-        grams.append(g)
-        if len(picked) >= limit:
-            break
-    for c in picked:
-        c.pop('_s', None)
-        c.pop('pubTs', None)
-    return picked
+        seen.add(it['url'])
+        uniq.append(it)
+    uniq.sort(key=lambda x: x['pubTs'])
+    clusters = []
+    for it in uniq:
+        g = _bigrams(normalize_title(it['title']))
+        it['_g'] = g
+        hit = None
+        if len(g) >= SIM_MIN_GRAMS:
+            for c in clusters:
+                if _jaccard(g, c['g']) >= HOT_SIM:
+                    hit = c
+                    break
+        if hit:
+            hit['items'].append(it)
+        else:
+            clusters.append({'g': g, 'items': [it]})
+    return clusters
 
 
-def collect_plus(naver, now_dt, targets, pool_data, history_map):
-    """오늘의 플러스 후보를 모아 {life: [...], trend: {계열사: [...]}} 형태로 돌려줌 (실패해도 본 수집에는 영향 없음)"""
-    cfg = load_json(PLUS_FILE, None)
+def _hot_score(c, now_dt):
+    presses = {x['press'] for x in c['items']}
+    best_tier = min(x['tier'] for x in c['items'])
+    newest = max(x['pubTs'] for x in c['items'])
+    hrs = max(0.0, (now_dt.timestamp() - newest) / 3600)
+    s = min(len(presses), 15) * 6 + (10 if best_tier == 1 else 6 if best_tier == 2 else 0)
+    s += 8 if hrs <= 6 else 5 if hrs <= 12 else 2 if hrs <= 24 else 0
+    if c.get('grank') is not None:
+        s += max(4.0, 14 - c['grank'] * 0.4)
+    return s, len(presses)
+
+
+def _hot_rep(c):
+    """묶음의 대표 기사: 주요 언론 > 네이버 기사 주소가 있는 것 > 최신"""
+    return sorted(c['items'], key=lambda x: (x['tier'], 0 if x.get('naverUrl') else 1, -x['pubTs']))[0]
+
+
+def collect_hot(naver, now_dt, pool_data, pub_data):
+    """🔥 AI 핫픽 후보를 {updatedAt, cats: {분야: [...]}} 로 돌려줌 (실패해도 본 수집에는 영향 없음)"""
+    cfg = load_json(HOT_FILE, None)
     if not cfg:
-        log("[INFO] plus.json 이 없어 오늘의 플러스 수집을 건너뜁니다.")
+        log("[INFO] hot.json 이 없어 AI 핫픽 수집을 건너뜁니다.")
         return None
     try:
+        old = pool_data.get('hot') or {}
+        if os.environ.get('FORCE_HOT') != '1' and old.get('updatedAt'):
+            try:
+                t0 = datetime.strptime(old['updatedAt'].replace(' KST', ''), '%Y-%m-%d %H:%M:%S').replace(tzinfo=KST)
+                if (now_dt - t0).total_seconds() < HOT_REFRESH_MIN * 60 and any((old.get('cats') or {}).values()):
+                    log(f"[INFO] AI 핫픽 후보는 {old['updatedAt']}에 수집해 그대로 둡니다. (최근 {HOT_REFRESH_MIN}분 이내)")
+                    return None
+            except Exception:
+                pass
         exclude_re = re.compile(cfg.get('exclude') or '(?!x)x')
-        hours = float(cfg.get('hours', 40))
+        hours = float(cfg.get('hours', 30))
         if now_dt.weekday() == 0:                       # 월요일은 주말 소식까지 포함
             hours += 24
         start_dt = now_dt - timedelta(hours=hours)
-        limit = int(cfg.get('perList', 10))
-        out = {"life": None, "trend": {}}
-
-        def run_queries(queries):
-            by_url = {}
-            for q in queries:
-                for a in _plus_search(naver, q, start_dt, now_dt, exclude_re):
-                    k = a['url']
-                    if k in by_url:
-                        by_url[k]['hits'] = by_url[k].get('hits', 1) + 1
+        per_cat = int(cfg.get('perCat', 10))
+        pages = int(cfg.get('pages', 3))
+        per_press = int(cfg.get('maxPerPress', 2))
+        hist = [h for h in (pub_data.get('hotHistory') or []) if h]
+        hist_set = set(hist)
+        hist_grams = [_bigrams(h) for h in hist[-80:]]
+        out, used_grams = {}, []
+        for cat in HOT_CATS:
+            cc = (cfg.get('cats') or {}).get(cat) or {}
+            items = []
+            for q in cc.get('queries', []):
+                items += _hot_search(naver, q, start_dt, now_dt, exclude_re, pages)
+            clusters = _hot_cluster(items)
+            if cc.get('google'):                        # 구글 헤드라인 순위 보너스 (읽히면 사용)
+                for gi in _hot_google_topic(cc['google'], start_dt, now_dt, exclude_re):
+                    g = _bigrams(normalize_title(gi['title']))
+                    hit = None
+                    if len(g) >= SIM_MIN_GRAMS:
+                        for c in clusters:
+                            if _jaccard(g, c['g']) >= 0.3:
+                                hit = c
+                                break
+                    if hit:
+                        hit['grank'] = min(hit.get('grank', 99), gi['grank'])
                     else:
-                        a['hits'] = 1
-                        by_url[k] = a
-                time.sleep(0.05)
-            return list(by_url.values())
-
-        life = _plus_rank(run_queries((cfg.get('life') or {}).get('queries', [])), limit, now_dt)
-        out["life"] = life
-        for aff in targets:
-            tc = (cfg.get('trend') or {}).get(aff)
-            if not tc:
-                continue
-            main_titles = [_bigrams(normalize_title(a.get('title', ''))) for a in
-                           ((pool_data.get('affiliates') or {}).get(aff) or {}).get('articles', [])]
-            hist = set(history_map.get(aff, []))
-            cands = []
-            for a in run_queries(tc.get('queries', [])):
-                n = normalize_title(a['title'])
-                if n in hist:                           # 이미 발행한 기사 제외
+                        gi['_g'] = g
+                        clusters.append({'g': g, 'items': [gi], 'grank': gi['grank']})
+            ranked = []
+            for c in clusters:
+                sc, n = _hot_score(c, now_dt)
+                if n < 2 and c.get('grank') is None and min(x['tier'] for x in c['items']) > 1:
+                    continue                            # 한 매체만 쓴 소식은 화제성이 낮다고 보고 제외 (구글 헤드라인·주요 언론은 예외)
+                ranked.append((sc, n, c))
+            ranked.sort(key=lambda x: -x[0])
+            picked, press_cnt = [], {}
+            for sc, n, c in ranked:
+                rep = _hot_rep(c)
+                norm = normalize_title(rep['title'])
+                g = rep['_g']
+                if norm in hist_set or (len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, h) >= 0.5 for h in hist_grams)):
+                    continue                            # 이미 핫픽으로 발행한 소식
+                if len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, u) >= 0.4 for u in used_grams):
+                    continue                            # 다른 분야에서 이미 뽑힌 소식
+                if press_cnt.get(rep['press'], 0) >= per_press:
                     continue
-                g = _bigrams(n)
-                if len(g) >= SIM_MIN_GRAMS and any(_jaccard(g, m) >= 0.5 for m in main_titles):
-                    continue                            # 본 후보 목록과 같은 기사 제외
-                cands.append(a)
-            out["trend"][aff] = _plus_rank(cands, limit, now_dt)
-        log(f"[OK] 오늘의 플러스 후보: 생활·복지 {len(out['life'] or [])}건 / " +
-            ', '.join(f"{k} {len(v)}건" for k, v in out['trend'].items()))
-        return out
+                press_cnt[rep['press']] = press_cnt.get(rep['press'], 0) + 1
+                used_grams.append(g)
+                a = {k: v for k, v in rep.items() if k not in ('_g', 'pubTs', 'tier', 'q', 'gnews', 'grank')}
+                a['n'] = n
+                if rep.get('gnews'):
+                    try:
+                        a['url'] = resolve_google_news_url(rep['url'], rep['title'], rep['press']) or rep['url']
+                    except Exception:
+                        pass
+                picked.append(a)
+                if len(picked) >= per_cat:
+                    break
+            out[cat] = picked
+        log("[OK] AI 핫픽 후보: " + ', '.join(f"{k} {len(v)}건" for k, v in out.items()))
+        return {"updatedAt": now_dt.strftime('%Y-%m-%d %H:%M:%S KST'), "windowHours": hours, "cats": out}
     except NaverAuthError:
         raise
     except Exception as e:
-        warn(f"오늘의 플러스 수집 중 오류(본 수집에는 영향 없음): {e}")
+        warn(f"AI 핫픽 수집 중 오류(본 수집에는 영향 없음): {e}")
         return None
 
 
@@ -1183,15 +1287,12 @@ def run_scrape():
     pool_data["affiliates"] = affiliates_out
     if naver and not state['naver_disabled']:
         try:
-            plus_new = collect_plus(naver, now_dt, targets, {"affiliates": affiliates_out}, history_map)
+            hot_new = collect_hot(naver, now_dt, pool_data, pub_data)
         except NaverAuthError:
-            plus_new = None
-        if plus_new:
-            plus_all = pool_data.get("plus") or {"life": [], "trend": {}}
-            plus_all["life"] = plus_new["life"] or plus_all.get("life", [])
-            plus_all.setdefault("trend", {}).update(plus_new["trend"])
-            plus_all["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')
-            pool_data["plus"] = plus_all
+            hot_new = None
+        if hot_new:
+            pool_data["hot"] = hot_new
+    pool_data.pop("plus", None)                         # 예전 '오늘의 플러스' 후보는 더 쓰지 않음
     # 네이버 API 호출 횟수 누계 (일별, 최근 62일) - 무료 한도 관리용
     usage = pool_data.get("usage") or {}
     today_key = now_dt.strftime('%Y-%m-%d')
@@ -1607,8 +1708,7 @@ def run_archive():
             "date": entry.get('date', ''),
             "quote": entry.get('quote', ''),
             "author": entry.get('author', ''),
-            "articles": entry.get('articles', []),
-            "plus": entry.get('plus', [])
+            "articles": entry.get('articles', [])
         }
         # 사회공헌 주간 리포트 전용 항목(회차·키워드·금주의 코멘트·섹션·인사이트·마무리)도 함께 보관
         for extra in ('report', 'weekLabel', 'fixedKeywords', 'weeklyKeywords', 'comment', 'sections', 'insights', 'closing'):

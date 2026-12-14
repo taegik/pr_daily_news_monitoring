@@ -217,6 +217,7 @@
       <div class="aff-row" id="affRow"></div>
       <div class="tabs" role="tablist" id="tabs">
         <button class="tab" role="tab" data-tab="cand" aria-selected="true">후보 기사</button>
+        <button class="tab" role="tab" data-tab="hot" aria-selected="false">🔥 핫픽</button>
         <button class="tab" role="tab" data-tab="collect" aria-selected="false">수집</button>
         <button class="tab" role="tab" data-tab="kw" aria-selected="false">키워드</button>
         <button class="tab" role="tab" data-tab="quote" aria-selected="false">명언</button>
@@ -241,6 +242,18 @@
         <div class="kwbar" id="kwbar"></div>
         <div id="candList" style="margin-top:8px;"></div>
         <button class="btn" id="more" style="width:100%;margin-top:6px;" hidden>더 보기</button>
+      </section>
+
+      <!-- 🔥 AI 핫픽 -->
+      <section class="panel" id="p-hot" hidden>
+        <div class="status warn" id="hotStatus">⏳ 불러오는 중…</div>
+        <div id="hotCats"></div>
+        <div class="box" id="hotPubBox" hidden>
+          <div class="field"><label>발행일</label><input class="input" id="hotDate" placeholder="YYYY.MM.DD"></div>
+          <div class="status ok" id="hotSum"></div>
+          <button class="btn btn-primary" id="btnHotPub" style="width:100%;">🚀 AI 핫픽 발행하기</button>
+          <p class="hint" style="margin:10px 0 0;font-size:.78rem;">발행하면 임직원 화면 계열사 탭 맨 끝의 <b>🔥 AI 핫픽</b> 탭에 바로 반영됩니다(약 1분). 알림은 나가지 않고, 같은 날 다시 발행하면 내용만 바뀝니다.</p>
+        </div>
       </section>
 
       <!-- 수집 -->
@@ -451,11 +464,6 @@
           <label class="row" style="margin:8px 0 0;font-size:.86rem;font-weight:800;color:var(--ink);"><input type="checkbox" id="pubReno" style="width:18px;height:18px;"> 🔔 이번 발행도 알림 다시 보내기</label></div>
       </div>
       <div class="status ok" id="pubQuoteInfo"></div>
-
-      <div id="pubPlusWrap" hidden>
-        <div class="sub" style="margin:4px 0 6px;"><b>✨ 오늘의 플러스</b> <small style="color:var(--muted);font-weight:600;">임직원 화면 기사 목록 맨 위 접이식 코너 · 체크한 기사만 나갑니다 (분류별 최대 5건)</small></div>
-        <div id="pubPlus"></div>
-      </div>
 
       <div class="sub" style="margin:4px 0 6px;"><b>🔢 기사 순서 · ⭐ 헤드라인</b> <small style="color:var(--muted);font-weight:600;">헤드라인 → 자사 → 경쟁사 → 업계 · 분류 안에서 순서 변경</small></div>
       <div id="pubOrder"></div>
@@ -1310,61 +1318,112 @@
         quote: (quoteOn(iso) || {}).quote || '', author: (quoteOn(iso) || {}).author || '', articles: arts
       };
       if (P.isReport(A.aff)) addReport(e, iso);
-      var pl = plusChosen(); if (pl.length) e.plus = pl;                                      // 오늘의 플러스(선택한 기사만)
       return e;
     }
 
-    /* ═════════ 오늘의 플러스 (생활·복지 / 계열사별 트렌드) ═════════ */
-    function plusAvail() {                                                                      // 수집된 후보 중, 이미 발행했거나 이번 선정 기사와 같은 것은 뺌
-      var pp = A.pool && A.pool.plus; if (!pp) return null;
-      var hist = {}, aff = A.aff;
-      ((A.pub && A.pub.history && A.pub.history[aff]) || []).concat((A.pub && A.pub.plusHistory && A.pub.plusHistory[aff]) || []).forEach(function (n) { hist[n] = 1; });
-      selectedList().forEach(function (a) { hist[P.normTitle(a.title)] = 1; });
-      var ok = function (a) { var n = P.normTitle(a.title); return n && !hist[n]; };
-      return { life: ((pp.life || [])).filter(ok), trend: ((pp.trend || {})[aff] || []).filter(ok), at: pp.updatedAt || '' };
+    /* ═════════ 🔥 AI 핫픽 (계열사와 무관한 요즘 화제 뉴스 · 분야별 체크 후 하루 1회 발행) ═════════ */
+    var HT = { pick: null, key: '' };
+    function hotToday() { return P.toDot(P.todayIso()); }
+    function hotPubNow() { var h = A.pub && A.pub.hot; return (h && h.date === hotToday() && (h.items || []).length) ? h : null; }
+    function hotAvail() {                                                                       // 수집 후보(이미 발행한 소식 제외) + 오늘 이미 발행한 항목은 체크된 채로 맨 앞에
+      var hp = A.pool && A.pool.hot, H = P.HOT, hist = {}, now = hotPubNow(), out = {};
+      ((A.pub && A.pub.hotHistory) || []).forEach(function (n) { hist[n] = 1; });
+      H.cats.forEach(function (c) {
+        var seen = {}, list = [];
+        (now ? now.items : []).filter(function (a) { return a.cat === c.k; }).forEach(function (a) { seen[a.url] = 1; list.push(a); });
+        ((hp && hp.cats && hp.cats[c.k]) || []).forEach(function (a) {
+          var n = P.normTitle(a.title); if (!n || seen[a.url] || hist[n]) return;
+          seen[a.url] = 1; list.push(a);
+        });
+        out[c.k] = list;
+      });
+      return { cats: out, at: (hp && hp.updatedAt) || '', hours: (hp && hp.windowHours) || 0, has: !!hp };
     }
-    function plusInit(av) {                                                                     // 처음 열 때 분류별 상위 3건을 미리 체크
-      var key = A.aff + '|' + P.todayIso();
-      if (A.plusFor === key && A.plusPick) return;
-      A.plusFor = key; A.plusPick = {};
-      ['life', 'trend'].forEach(function (g) { (av[g] || []).slice(0, 3).forEach(function (a) { A.plusPick[a.url] = g; }); });
+    function hotInit(av) {                                                                      // 처음 열 때: 오늘 발행분이 있으면 그대로, 없으면 분야별 상위 N건을 미리 체크
+      var now = hotPubNow(), key = (now ? 'p' : 'n') + '|' + P.todayIso() + '|' + av.at;
+      if (HT.pick && HT.key === key) return;
+      HT.key = key; HT.pick = {};
+      if (now) { now.items.forEach(function (a) { HT.pick[a.url] = a.cat; }); return; }
+      P.HOT.cats.forEach(function (c) { (av.cats[c.k] || []).slice(0, P.HOT.DEFAULT_EACH).forEach(function (a) { HT.pick[a.url] = c.k; }); });
     }
-    function plusChosen() {
-      var av = plusAvail(); if (!av || !A.plusPick || P.isReport(A.aff)) return [];
-      var out = [];
-      ['life', 'trend'].forEach(function (g) {
-        (av[g] || []).filter(function (a) { return A.plusPick[a.url] === g; }).slice(0, (P.PLUS || {}).MAX_EACH || 5).forEach(function (a) {
-          var o = { cat: g, press: a.press, title: a.title, url: a.url };
-          if (a.naverUrl) o.naverUrl = a.naverUrl; if (a.summary) o.summary = a.summary; if (a.pubDateISO) o.pubDateISO = a.pubDateISO;
+    function hotChosen() {                                                                      // 분야 순서 → 후보 순서로 정렬해 발행 목록 만들기
+      var av = hotAvail(), out = [];
+      if (!HT.pick) return out;
+      P.HOT.cats.forEach(function (c) {
+        (av.cats[c.k] || []).filter(function (a) { return HT.pick[a.url] === c.k; }).forEach(function (a) {
+          var o = { cat: c.k, press: a.press, title: a.title, url: a.url };
+          if (a.naverUrl) o.naverUrl = a.naverUrl; if (a.summary) o.summary = a.summary; if (a.pubDateISO) o.pubDateISO = a.pubDateISO; if (a.n) o.n = a.n;
           out.push(o);
         });
       });
       return out;
     }
-    function renderPlusSheet() {
-      var wrap = $('pubPlusWrap'), av = plusAvail();
-      if (!av || P.isReport(A.aff) || (!av.life.length && !av.trend.length)) { wrap.hidden = true; return; }
-      plusInit(av); wrap.hidden = false;
-      var PL = P.PLUS || {}, tl = ((PL.trend || {}).label || {})[A.aff] || '업종 트렌드', html = '';
-      [['life', (PL.life || {}).icon + ' ' + (PL.life || {}).label + ' (공통)'], ['trend', (PL.trend || {}).icon + ' ' + tl]].forEach(function (g) {
-        var list = av[g[0]]; if (!list.length) return;
-        html += '<div class="sub" style="margin:8px 0 4px;"><b>' + esc(g[1]) + '</b></div>' + list.map(function (a) {
-          return '<label class="row" style="gap:8px;align-items:flex-start;margin:0 0 6px;font-size:.84rem;"><input type="checkbox" data-plus="' + g[0] + '" data-u="' + esc(a.url) + '" ' + (A.plusPick[a.url] === g[0] ? 'checked' : '') + ' style="width:18px;height:18px;margin-top:2px;flex:none;"><span><b style="color:var(--ink-2);">' + esc(a.press) + '</b> ' + esc(a.title) + '</span></label>';
-        }).join('');
-      });
-      html += '<p class="hint2" style="margin-top:4px;">후보 수집: ' + esc(av.at || '시간 정보 없음') + ' · 생활·복지는 모든 계열사가 같은 후보를 씁니다.</p>';
-      $('pubPlus').innerHTML = html;
+    function hotSum() {
+      var n = hotChosen().length, mx = P.HOT.MAX_TOTAL, el = $('hotSum'), ok = n >= 1 && n <= mx, rec = n >= 8 && n <= 10;
+      el.className = 'status ' + (ok ? 'ok' : 'warn');
+      el.innerHTML = '<div class="grow"><b>선택 ' + n + '건</b> · 권장 8~10건, 최대 ' + mx + '건' + (n && !rec ? ' <span style="font-weight:600;">(권장 범위를 벗어났어요)</span>' : '') + '</div>';
+      $('btnHotPub').disabled = !n;
+    }
+    function renderHot() {
+      var av = hotAvail(), st = $('hotStatus'), now = hotPubNow(), total = 0;
+      P.HOT.cats.forEach(function (c) { total += (av.cats[c.k] || []).length; });
+      if (!av.has || !total) {
+        st.className = 'status warn';
+        st.innerHTML = '<div class="grow"><b>아직 수집된 핫픽 후보가 없습니다.</b><br>[수집] 탭에서 수집을 한 번 실행하면 후보가 함께 모입니다. (수집은 메인 관리자 전용)</div>';
+        $('hotCats').innerHTML = ''; $('hotPubBox').hidden = !now; if (now) { $('hotDate').value = now.date; hotInit(av); hotSum(); }
+        return;
+      }
+      hotInit(av);
+      var stale = av.at && av.at.slice(0, 10) !== P.todayIso();
+      st.className = 'status ' + (now ? 'ok' : (stale ? 'warn' : 'ok'));
+      st.innerHTML = '<div class="grow">' + (now ? '<b>✅ 오늘 이미 발행했습니다 (' + now.items.length + '건).</b> 바꿔서 다시 발행할 수 있어요.<br>' : '<b>오늘 아직 발행 전입니다.</b> 분야별 상위 ' + P.HOT.DEFAULT_EACH + '건이 미리 체크되어 있어요. 눌러서 읽어 보고 바꾸세요.<br>') +
+        '후보 수집: ' + esc(av.at) + (av.hours ? ' (최근 ' + Math.round(av.hours) + '시간)' : '') + (stale ? '<br><b>⚠️ 오늘 수집한 후보가 아닙니다.</b> 수집을 다시 실행하면 새 후보가 모입니다.' : '') + '</div>';
+      $('hotCats').innerHTML = P.HOT.cats.map(function (c) {
+        var list = av.cats[c.k] || [];
+        return '<div class="box" style="padding:12px 14px;"><div class="sub" style="margin:0 0 6px;"><b>' + c.icon + ' ' + esc(c.label) + '</b> <small style="color:var(--muted);font-weight:600;">후보 ' + list.length + '건 · 화제성 순</small></div>' +
+          (list.length ? list.map(function (a) {
+            var hot = a.n >= P.HOT.TREND_N;
+            return '<label class="row" style="gap:8px;align-items:flex-start;margin:0 0 8px;font-size:.84rem;"><input type="checkbox" data-hot="' + c.k + '" data-u="' + esc(a.url) + '" ' + (HT.pick[a.url] === c.k ? 'checked' : '') + ' style="width:18px;height:18px;margin-top:2px;flex:none;"><span><b style="color:var(--ink-2);">' + esc(a.press) + '</b> <a href="' + esc(P.safeUrl(a.naverUrl || a.url)) + '" target="_blank" rel="noopener noreferrer" style="color:inherit;">' + esc(a.title) + '</a>' +
+              (a.n ? ' <small style="color:' + (hot ? 'var(--brand-700)' : 'var(--muted)') + ';font-weight:800;">' + (hot ? '🔥 ' : '') + a.n + '개 매체</small>' : '') + '</span></label>';
+          }).join('') : '<div class="hint2" style="color:var(--muted);font-size:.8rem;">이 분야는 조건에 맞는 후보가 없습니다.</div>') + '</div>';
+      }).join('');
+      $('hotPubBox').hidden = false;
+      $('hotDate').value = store.get('pr_hot_date_' + P.todayIso(), '') || (now ? now.date : hotToday());
+      hotSum();
     }
     document.addEventListener('change', function (ev) {
-      var t = ev.target; if (!t || !t.matches || !t.matches('input[data-plus]')) return;
-      A.plusPick = A.plusPick || {};
+      var t = ev.target; if (!t || !t.matches || !t.matches('input[data-hot]')) return;
+      HT.pick = HT.pick || {};
       if (t.checked) {
-        var g = t.getAttribute('data-plus'), mx = (P.PLUS || {}).MAX_EACH || 5, cnt = Object.keys(A.plusPick).filter(function (u) { return A.plusPick[u] === g; }).length;
-        if (cnt >= mx) { t.checked = false; P.toast('⚠️ 분류별 최대 ' + mx + '건까지 선택할 수 있습니다.'); return; }
-        A.plusPick[t.getAttribute('data-u')] = g;
-      } else delete A.plusPick[t.getAttribute('data-u')];
+        if (hotChosen().length >= P.HOT.MAX_TOTAL) { t.checked = false; P.toast('⚠️ 한 번에 최대 ' + P.HOT.MAX_TOTAL + '건까지 발행할 수 있어요.'); return; }
+        HT.pick[t.getAttribute('data-u')] = t.getAttribute('data-hot');
+      } else delete HT.pick[t.getAttribute('data-u')];
+      hotSum();
     });
-
+    async function publishHot() {
+      var items = hotChosen(), date = $('hotDate').value.trim();
+      if (!items.length) { P.toast('⚠️ 발행할 기사를 1건 이상 체크해 주세요.'); return; }
+      if (!/^\d{4}\.\d{2}\.\d{2}$/.test(date)) { P.toast('⚠️ 발행일을 YYYY.MM.DD 형식으로 입력해주세요.'); return; }
+      if (date !== hotToday() && !confirm('발행일이 오늘(' + hotToday() + ')이 아닌 ' + date + ' 입니다. 계속할까요?')) return;
+      if (items.length < 8 && !confirm('권장 건수(8~10건)보다 적은 ' + items.length + '건입니다. 이대로 발행할까요?')) return;
+      var e = { date: date, dayLabel: P.dayLabel(P.toIso(date)), publishedAt: new Date().toISOString(), items: items };
+      var btn = $('btnHotPub'); btn.disabled = true; btn.textContent = '⏳ 발행 중…';
+      try {
+        var out = await updateJson('published_data.json', function (cur) {                      // 저장 직전 최신 파일을 읽어 핫픽 부분만 갱신 (계열사 발행분은 건드리지 않음)
+          var j = cur || { history: {}, published: {} };
+          j.hot = e;
+          var set = new Set(j.hotHistory || []);
+          items.forEach(function (a) { var n = P.normTitle(a.title); if (n) set.add(n); });
+          j.hotHistory = Array.from(set).slice(-300);
+          return j;
+        }, 'publish: AI 핫픽 (' + date + ')');
+        A.pub = out.json; HT.pick = null;
+        store.set('pr_hot_date_' + P.todayIso(), date);
+        P.toast('🚀 [🔥 AI 핫픽] ' + items.length + '건 발행 완료! 사이트에는 약 1분 뒤 반영됩니다.', 4200);
+        renderHot();
+      } catch (x) { P.toast('❌ 발행 오류: ' + x.message, 4200); }
+      btn.disabled = false; btn.textContent = '🚀 AI 핫픽 발행하기';
+    }
     /* ── 사회공헌(주간 리포트) 입력값 ── */
     function kwList(v) { return String(v || '').split(/[,，\n]/).map(function (x) { return x.trim().replace(/^#/, ''); }).filter(Boolean); }
     function rptKey() { return 'pr_rpt_draft_' + P.weekLabel(P.todayIso()); }
@@ -1500,7 +1559,7 @@
       var pe = A.pub && A.pub.published && A.pub.published[A.aff];                                         // 오늘 이미 발행된 계열사면 '알림 다시 보내기' 선택 표시
       $('pubReno').checked = false; $('pubRenoWrap').hidden = !(pe && pe.date === P.toDot(P.todayIso()));
       if (!rep) renderPubQuote();
-      renderSelSheet(); renderPlusSheet();
+      renderSelSheet();
       if (rep) fillReportForm(l);
       showSheet('pubSheet');
     }
@@ -1637,12 +1696,6 @@
           var set = new Set(pubJson.history[A.aff] || []);
           e.articles.forEach(function (a) { var n = P.normTitle(a.title); if (n) set.add(n); });
           pubJson.history[A.aff] = Array.from(set).slice(-800);
-          if (e.plus && e.plus.length) {                                                // 오늘의 플러스 발행 이력(다음에 같은 기사가 다시 후보로 뜨지 않게)
-            pubJson.plusHistory = pubJson.plusHistory || {};
-            var ps = new Set(pubJson.plusHistory[A.aff] || []);
-            e.plus.forEach(function (a) { var n = P.normTitle(a.title); if (n) ps.add(n); });
-            pubJson.plusHistory[A.aff] = Array.from(ps).slice(-400);
-          }
           pubJson.learn = pubJson.learn || {};                    // 누적 학습: 발행할 때마다 선정 기사의 언론사·주제어를 쌓음(오래된 것은 서서히 감소)
           var Lr = pubJson.learn[A.aff] || { n: 0, press: {}, words: {}, cat: { own: 0, comp: 0, ind: 0 } };
           if (Lr.last !== e.date) {                               // 같은 날 재발행은 중복 반영하지 않음
@@ -1994,7 +2047,9 @@
     function setTab(t) {
       A.tab = t;
       document.querySelectorAll('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === t); });
-      ['cand', 'collect', 'kw', 'quote', 'stats', 'set'].forEach(function (x) { $('p-' + x).hidden = x !== t; });
+      ['cand', 'hot', 'collect', 'kw', 'quote', 'stats', 'set'].forEach(function (x) { $('p-' + x).hidden = x !== t; });
+      document.querySelector('.bottombar').hidden = (t === 'hot');                          // 핫픽 탭에는 계열사용 선정 바(자동 선정·발행)를 숨김
+      if (t === 'hot') renderHot();
       if (t === 'collect') { renderAutoInfo(); renderMainLock(); renderRunTargets(); renderDiag(); loadRuns(); }
       if (t === 'stats') loadStats();
       if (t === 'kw') renderKw();
@@ -2037,6 +2092,7 @@
       if (q('a.cand-title')) return;
       if ((el = q('.cand'))) { var kk = el.dataset.k; setSel(kk, !A.sel[kk]); renderPills(); renderBar(); el.classList.toggle('sel', !!A.sel[kk]); el.setAttribute('aria-checked', !!A.sel[kk]); if (A.filter === 'selected') renderList(); return; }
       if ((el = q('[data-tab]'))) { setTab(el.dataset.tab); return; }
+      if (q('#btnHotPub')) { publishHot(); return; }
       if ((el = q('[data-stp]'))) { ST.days = +el.dataset.stp; loadStats(); return; }
       if (q('#btnStRefresh')) { loadStats(); return; }
       if (q('#btnStPush')) { refreshPushStats(); return; }
