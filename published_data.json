@@ -3121,128 +3121,108 @@
     ]
   },
   "hot": {
-    "date": "2026.12.15",
-    "dayLabel": "화",
-    "publishedAt": "2026-12-14T22:23:52.906Z",
+    "date": "2026.12.16",
+    "dayLabel": "수",
+    "publishedAt": "2026-12-15T23:14:26.863Z",
     "items": [
       {
         "cat": "ent",
-        "press": "한겨레",
-        "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-        "url": "https://www.hani.co.kr/arti/culture/music/1291868.html",
-        "naverUrl": "https://n.news.naver.com/mnews/article/028/0002836721?sid=103",
-        "summary": "이후 프로필에 새 앨범 발매 날짜를 추가하며 컴백을 공식화했다. 앨범 제과 타이틀곡은 아직 공개되지 않았다. 2008년 ‘미아’로 데뷔한 아이유는 ‘좋은 날’과 ‘너랑 나’ 등을 연달아 흥행시키며 국민 인기를...",
-        "pubDateISO": "2026-12-14T10:30:00+09:00",
-        "n": 11
+        "press": "동아일보",
+        "title": "“제철 식재료·간편함 전략 주효”…현대백화점 식품관 2030 매출 21% 증...",
+        "url": "https://www.donga.com/news/Economy/article/all/20261215/135204799/1",
+        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769954?sid=101",
+        "summary": "지난해 12월 공개된 넷플릭스 요리 경연 프로그램 ‘흑백요리사2’에서 출연 셰프가 명인명촌의 ‘해바랑 간장’을 사용한 사실이 알려지며 주목받은 결과다. 해바랑 간장은 수요가 몰리면서 올해 3월부터 현재까지...",
+        "pubDateISO": "2026-12-15T15:48:00+09:00",
+        "n": 16
       },
       {
         "cat": "ent",
-        "press": "YTN",
-        "title": "'어벤져스:둠스데이' 사전 예매 역대 2위...127만 장 돌파",
-        "url": "https://www.ytn.co.kr/_ln/0106_202612140952277734",
-        "naverUrl": "https://n.news.naver.com/mnews/article/052/0002446333?sid=103",
-        "summary": "모레(16일) 개봉을 앞둔 마블 스튜디오의 신작 '어벤져스 : 둠스데이'가 국내 개봉 영화 가운데 역대 사전 예매량 2위에 올랐습니다. '어벤져스 : 둠스데이'의 예매량은 오늘(14일) 오전 기준 127만 장을 넘어",
-        "pubDateISO": "2026-12-14T09:52:00+09:00",
-        "n": 9
-      },
-      {
-        "cat": "ent",
-        "press": "KBS",
-        "title": "[잇슈 컬처] 마동석 ‘범죄도시5’ 첫 예고편 공개",
-        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738748&ref=A",
-        "naverUrl": "https://n.news.naver.com/mnews/article/056/0012313217?sid=103",
-        "summary": "2017년 시작된 '범죄도시' 시리즈는 2024년 개봉한 4편까지의 누적 관객이 4천만 명을 웃도는 한국 액션 영화의 대표적인 프랜차이즈물인데요. 3년 만에 선보일 이번 5편은 전편들에 비해 좀 더 현대적인 사건을 ",
-        "pubDateISO": "2026-12-15T06:55:00+09:00",
-        "n": 5
-      },
-      {
-        "cat": "tech",
-        "press": "이데일리",
-        "title": "국제유가 급락에 수입물가 4.1% '뚝'...수출물량 증가율 역대 최고",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=01305446645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425337?sid=101",
-        "summary": "반도체 호황에 수출물량 증가율은 역대 최고치를 경신했다. 수출금액도 두 달 연속 1년 전의 두 배를... 반도체는 수출가격뿐 아니라 수출물량 증가도 견인하고 있다. 지난달 수출물량지수는 전년 동월 대비 45.0...",
-        "pubDateISO": "2026-12-15T06:03:00+09:00",
-        "n": 11
-      },
-      {
-        "cat": "tech",
         "press": "SBS",
-        "title": "피클과 '골리앗' 싸움…메타 뮤즈, 나흘만에 46만명 이용",
-        "url": "https://biz.sbs.co.kr/article_hub/20000352666?division=NAVER",
-        "naverUrl": "https://n.news.naver.com/mnews/article/374/0000549273?sid=101",
-        "summary": "예약 전화를 걸거나 기차표를 예매하고 고객센터에 문의하는 등의 업무를 수행합니다. 이번 조사는 국내 안드로이드와 아이폰 이용자 5천139만명을 모집단으로 한 패널 조사 추정치를 바탕으로 이뤄졌습니다.",
-        "pubDateISO": "2026-12-14T16:26:00+09:00",
-        "n": 7
-      },
-      {
-        "cat": "sports",
-        "press": "동아일보",
-        "title": "‘59.2% 압도적 지지’ 손흥민, ‘10년 연속’ 한국 빛낸 스포츠 스타 1...",
-        "url": "https://sports.donga.com/sports/article/all/20261215/135200660/1",
-        "naverUrl": "https://m.sports.naver.com/general/article/382/0001310365",
-        "summary": "이어 김도영은 지난해 부상에서 벗어나 한국 프로야구 KBO리그 홈런왕과 최우수선수(MVP)를 석권하며 완벽한 부활을 알렸다. 계속해 야구 이정후, 축구 김민재, 배구 김연경, 야구 류현진, 탁구 신유빈이 6~10위에",
-        "pubDateISO": "2026-12-15T05:48:00+09:00",
-        "n": 26
-      },
-      {
-        "cat": "sports",
-        "press": "동아일보",
-        "title": "‘16.4점·8.8어시스트’ KCC 허훈, 2라운드 MVP 수상…개인 통산 4번째",
-        "url": "https://sports.donga.com/sports/article/all/20261214/135197987/1",
-        "naverUrl": "https://m.sports.naver.com/basketball/article/382/0001310327",
-        "summary": "KBL은 14일 “허훈이 ‘2026~2027 KCC 프로농구’ 2라운드 MVP 출입 기자단 투표에서 총 유효 투표수 83표 중 32표를 획득해 MVP로 선정됐다”고 밝혔다. 허훈은 21표를 얻은 패리스 배스(31·수",
-        "pubDateISO": "2026-12-14T17:12:00+09:00",
+        "title": "'철학소녀' 김소연, '우리들의 발라드2' 최종 우승…끝까지 동시간대 1위...",
+        "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325941&plink=ORI&cooper=NAVER",
+        "naverUrl": "https://m.entertain.naver.com/article/416/0000328690",
+        "summary": "대망의 피날레를 장식한 이날 방송은 시청률 면에서도 유종의 미를 거뒀다. 닐슨코리아 집계 기준 분당 최고 시청률은 6.8%까지 치솟았으며, 수도권 가구 시청률은 지난주 대비 상승한 6.1%(1부 5.2%, 2부 6.",
+        "pubDateISO": "2026-12-15T10:09:00+09:00",
         "n": 15
       },
       {
-        "cat": "sports",
-        "press": "뉴시스",
-        "title": "아틀레티코, 발렌시아와 2-2 무승부…이강인 골대 불운(종합)",
-        "url": "https://www.newsis.com/view/NISX20261214_0003907092",
-        "naverUrl": "https://m.sports.naver.com/wfootball/article/003/0014380781",
-        "summary": "한국 남자 축구 대표팀 공격수 이강인(25)의 소속팀이 스페인 프로축구 프리메라리가 아틀레티코... 발렌시아는 과거 이강인이 유스, 프로 데뷔 등을 경험했던 팀으로 국내 축구 팬들에게도 친숙하다. 아울러 마요르카..",
-        "pubDateISO": "2026-12-14T08:01:00+09:00",
-        "n": 10
+        "cat": "tech",
+        "press": "동아일보",
+        "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
+        "url": "https://www.donga.com/news/Economy/article/all/20261215/135206609/1",
+        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003770009?sid=101",
+        "summary": "AI 확산에 커지는 대면적·고다층 기판 수요…2028년 하이엔드 시장 진입 최근 글로벌 반도체 업계는 생성형 AI와 클라우드 컴퓨팅 보급이 본격화하면서 AI 데이터센터 구축을 위한 고성능 반도체 수요가 가파르게...",
+        "pubDateISO": "2026-12-15T18:22:00+09:00",
+        "n": 24
+      },
+      {
+        "cat": "tech",
+        "press": "서울경제",
+        "title": "한화시스템, ‘아리랑 8호’ 본체 개발 수주…1292억원 규모",
+        "url": "https://www.sedaily.com/article/20126873?ref=naver",
+        "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692980?sid=101",
+        "summary": "1994년 사업에 착수해 1999년 아리랑 1호를 최초 발사했다. 지난해 12월에는 아리랑 7호를 쏘며 총 6기의 위성을 우주에 올렸다. 현재는 6호·7A호 등 후속 위성 개발을 추진하고 있다. 이 중 한화시스템은 ",
+        "pubDateISO": "2026-12-15T14:20:00+09:00",
+        "n": 12
       },
       {
         "cat": "sports",
-        "press": "TV조선",
-        "title": "키움, 투수 함덕주와 2년 총액 12억원에 FA 계약",
-        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490175.html",
-        "naverUrl": "https://m.sports.naver.com/kbaseball/article/448/0000657292",
-        "summary": "프로야구 키움이 자유계약선수 좌완 투수 함덕주를 영입했다. 키움은 14일 \"함덕주와 계약기간 2년, 옵션 포함 총액 12억원에 계약했다\"고 밝혔다. 지난 2023년 LG와 3+1년 총액 38억원에 FA 계약을 체결했",
-        "pubDateISO": "2026-12-14T15:18:00+09:00",
-        "n": 10
+        "press": "중앙일보",
+        "title": "‘불멸의 투수’ 최동원…야구인 첫 스포츠영웅",
+        "url": "https://www.joongang.co.kr/article/25487837",
+        "naverUrl": "https://m.sports.naver.com/kbaseball/article/025/0003572778",
+        "summary": "아마추어 시절인 1977년 대륙간컵과 1982년 세계야구선수권대회에서 한국을 우승으로 이끌었고, 1983년 프로야구 롯데 자이언츠 유니폼을 입고 데뷔했다. 이어 이듬해인 1984년 한국시리즈에서 다섯 경기 4승1패라",
+        "pubDateISO": "2026-12-16T00:02:00+09:00",
+        "n": 22
+      },
+      {
+        "cat": "sports",
+        "press": "중앙일보",
+        "title": "프로축구 서울 이랜드, 김도균 감독과 3년 동행 마무리",
+        "url": "https://www.joongang.co.kr/article/25487694",
+        "naverUrl": "https://m.sports.naver.com/kfootball/article/025/0003572657",
+        "summary": "2024년 이랜드 지휘봉을 잡은 김 감독은 부임 첫해 팀을 K리그2 3위로 이끌며 창단 후 첫 승강 플레이오프(PO) 진출 성과를 냈다. 지난 시즌 정규리그 4위로 팀을 준PO로 이끌었던 김 감독은 올시즌 구단 역대",
+        "pubDateISO": "2026-12-15T14:35:00+09:00",
+        "n": 20
+      },
+      {
+        "cat": "issue",
+        "press": "머니투데이",
+        "title": "제주 드림타워 복합리조트, 1만원 크리스마스 케이크 7종 출시",
+        "url": "https://www.mt.co.kr/culture/2026/12/15/2026121517190915843",
+        "naverUrl": "https://n.news.naver.com/mnews/article/008/0005455777?sid=103",
+        "summary": "이번 크리스마스 케이크는 고물가 속에서도 부담 없이 연말 분위기를 즐길 수 있도록 기획됐다. 작은 사치를 뜻하는 '스몰 럭셔리'와 가격 대비 심리적 만족도를 중시하는 '가심비' 소비 트렌드를 반영했다. 판매 기간은.",
+        "pubDateISO": "2026-12-15T18:02:00+09:00",
+        "n": 6
       },
       {
         "cat": "issue",
         "press": "파이낸셜뉴스",
-        "title": "한준호 행안장관, 15일 현충원 참배로 공식 업무 시작",
-        "url": "https://www.fnnews.com/news/202612142241147045",
-        "naverUrl": "https://n.news.naver.com/mnews/article/014/0005619115?sid=100",
-        "summary": "국무회의 이후에는 겨울철 한파·폭설에 대비한 재난 대응 태세를 점검할 것으로 예상된다. 한 장관은 14일 이재명 대통령의 임명안 재가 이후 별도의 입장을 내놓지 않았다. 인사청문회 과정에서 학력·경력과 직무...",
-        "pubDateISO": "2026-12-14T22:46:00+09:00",
-        "n": 10
+        "title": "한준호 행안부 장관, 취임 첫 지시는 '폭설·한파 대응'…\"긴급 재정 지...",
+        "url": "https://www.fnnews.com/news/202612151553337141",
+        "naverUrl": "https://n.news.naver.com/mnews/article/014/0005619667?sid=100",
+        "summary": "폭설과 한파에 대한 선제적 대응을 첫 업무 지시로 내리고 제설 장비와 인력 확보에 필요한 긴급 재정지원도... 이어 성동구청을 찾아 한파특보가 발효되면 24시간 문을 여는 한파쉼터 '성동책마루' 운영 실태를 살폈다.",
+        "pubDateISO": "2026-12-15T18:01:00+09:00",
+        "n": 6
       },
       {
         "cat": "life",
-        "press": "파이낸셜뉴스",
-        "title": "靑 \"부동산감독원 조속 설치… 불법행위 엄단\"",
-        "url": "https://www.fnnews.com/news/202612141825324073",
-        "naverUrl": "https://n.news.naver.com/mnews/article/014/0005619017?sid=100",
-        "summary": "김성완 청와대 대변인은 이날 춘추관에서 열린 '국민안전플러스' 브리핑에서 \"최근 확인된 부정청약 의심 사례 354건 등 부동산 공급 질서를 어지럽히는 행위에 대해서도 신속하게 수사하여 법에 따라 엄단하겠다\"고...",
-        "pubDateISO": "2026-12-14T18:27:00+09:00",
-        "n": 33
+        "press": "경향신문",
+        "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
+        "url": "https://www.khan.co.kr/article/202612151709011",
+        "naverUrl": "https://n.news.naver.com/mnews/article/032/0003489195?sid=101",
+        "summary": "KB국민은행은 주담대 신규 취급액 코픽스 기준 변동금리(6개월)를 연 4.85∼6.25%에서 4.97∼6.37%로, 같은 기준의 전세자금대출 금리를 연 4.77∼6.17%에서 4.89∼6.29%로 높인다. 우리은행도",
+        "pubDateISO": "2026-12-15T17:09:00+09:00",
+        "n": 14
       },
       {
         "cat": "life",
-        "press": "sportsseoul",
-        "title": "KT, 대국민 AI 서비스 ‘이음큐브’ 출시…TV·전화·포털서 이용",
-        "url": "https://www.sportsseoul.com/news/read/1656456?ref=naver",
-        "naverUrl": "https://n.news.naver.com/mnews/article/468/0001287621?sid=105",
-        "summary": "부동산 분야에서는 이용자가 청약 공고문을 업로드하면 AI가 내용을 분석해 신청 자격과 관련한 질문에 답한다. 부동산 플랫폼 직방과 연계해 매물 정보도 제공한다. 무신사 상품 검색과 KTX 열차 조회 역시 AI와의..",
-        "pubDateISO": "2026-12-14T15:41:00+09:00",
+        "press": "뉴시스",
+        "title": "카카오페이손보, 건강보험 가입자 178%↑…보장 분석 서비스 확대",
+        "url": "https://www.newsis.com/view/NISX20261215_0003910161",
+        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014385258?sid=101",
+        "summary": "암·뇌·심장질환 등 주요 질병부터 독감 등 일상 질환까지 영역별 보장 현황을 진단한다. 현재 가입 금액과 필요한 보장 수준을 비교해 부족한 담보와 추가로 필요한 가입 금액도 안내한다. 카카오페이손보는 보험 진단...",
+        "pubDateISO": "2026-12-15T17:23:00+09:00",
         "n": 16
       }
     ]
@@ -3259,6 +3239,16 @@
     "키움투수함덕주와2년총액12억원에fa계약",
     "한준호행안장관15일현충원참배로공식업무시작",
     "부동산감독원조속설치불법행위엄단",
-    "kt대국민ai서비스이음큐브출시tv전화포털서이용"
+    "kt대국민ai서비스이음큐브출시tv전화포털서이용",
+    "제철식재료간편함전략주효현대백화점식품관2030매출21증",
+    "철학소녀김소연우리들의발라드2최종우승끝까지동시간대1위",
+    "ai반도체기판시장정조준lg이노텍국내베트남에3조원투자",
+    "한화시스템아리랑8호본체개발수주1292억원규모",
+    "불멸의투수최동원야구인첫스포츠영웅",
+    "프로축구서울이랜드김도균감독과3년동행마무리",
+    "제주드림타워복합리조트1만원크리스마스케이크7종출시",
+    "한준호행안부장관취임첫지시는폭설한파대응긴급재정지",
+    "내일부터주담대변동금리또오른다코픽스2년11개월만최고",
+    "카카오페이손보건강보험가입자178보장분석서비스확대"
   ]
 }
