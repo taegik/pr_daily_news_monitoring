@@ -1,8 +1,28 @@
 {
- "updatedAt": "2026-12-15 07:48",
+ "updatedAt": "2026-12-15 09:31",
  "subscribers": null,
  "subsError": "구독 기기 목록이 비어 있어(조회 방식 미지원) 최근 발송 도착 수로 대신합니다",
  "notifications": [
+  {
+   "id": "b9508f21-25f2-4dc1-a9c9-330f8baff96c",
+   "aff": "mitech",
+   "at": "2026-12-15 08:52",
+   "title": "[12/15(화)] 엠아이텍 뉴스모니터링",
+   "ok": 10,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  },
+  {
+   "id": "d99b0544-8a01-4e0d-bc41-fe189d896f30",
+   "aff": "synergy",
+   "at": "2026-12-15 08:51",
+   "title": "[12/15(화)] 시너지이노베이션 뉴스모니터링",
+   "ok": 11,
+   "fail": 0,
+   "click": 0,
+   "left": 0
+  },
   {
    "id": "9561b490-0082-4135-a6e6-440dbcad6a7d",
    "aff": "medica",
