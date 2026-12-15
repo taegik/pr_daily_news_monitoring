@@ -141,6 +141,161 @@
           "pubDateISO": "2026-12-16T06:10:00+09:00"
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.16",
+      "quote": "중요한 것은 질문을 멈추지 않는 것이다.",
+      "author": "알베르트 아인슈타인",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "CEO스코어데일리",
+          "title": "‘OK 4.3%’ 저축銀 예금금리 오름세…은행권도 4.2% 상품 출시 ‘맞불’",
+          "url": "https://www.ceoscoredaily.com/page/view/2026121515532645893",
+          "summary": "애큐온저축은행과 상상인저축은행도 각각 4.25%, 4.21%의 금리를 제공하는 상품을 선보이고 있다. 애큐온저축은행은 '다시만난예금(모바일전용)'을, 상상인저축은행은 ‘뱅뱅뱅 정기예금’ 등 6개 상품을 통해 해당...",
+          "pubDateISO": "2026-12-15T17:10:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "[단독] 80억 딴 곳에 쓰고 담보도 빠뜨려… LS증권 ‘PF 310억 반환’ 판...",
+          "url": "https://biz.chosun.com/topics/law_firm/2026/12/15/5UNLRAF6DND6RESPWW7AXZJNUU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211715?sid=102",
+          "summary": "LS증권은 이베스트투자증권 시절인 2019년 12월 대구 오피스텔 사업 관련 사모사채 100억원어치를, 2020년 2월 부산·창원 오피스텔 사업 관련 사모사채 120억원어치를 공제조합에 팔았다. 사모사채는 공모 절차 없이 소수...",
+          "pubDateISO": "2026-12-15T11:03:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "LS증권, 美 주식 하루 23시간 거래 지원…투자 편의성 강화",
+          "url": "https://www.newsis.com/view/NISX20261215_0003909415",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014383898?sid=101",
+          "summary": "LS증권은 미국주식 거래 편의성을 높이기 위해 거래시간을 23시간으로 확대했다고 15일 밝혔다. LS증권은 글로벌 증시 거래시간 확대에 맞춰 국내외 시차에 따른 투자자 불편을 줄이고 시장 변화에 유연하고 편리하게...",
+          "pubDateISO": "2026-12-15T11:18:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "디지털타임스",
+          "title": "삼성증권 ‘웃고’ KB증권 ‘울고’… IPO 빙하기가 바꾼 성적표",
+          "url": "https://www.dt.co.kr/article/12100796?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/029/0003064664?sid=101",
+          "summary": "대신증권은 중소형주 중심의 다건 수임(11건·3814억원)에 힘입어 지난해(2188억원) 대비 실적을 크게 끌어올리며 4위에 올랐다. 지난해 13건, 2조822억원의 압도적 실적으로 1위에 올랐던 KB증권은 올해 7건, 3413억원에...",
+          "pubDateISO": "2026-12-15T17:56:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "금감원, 통합연금포털 개편…연금저축 상품 한눈에 비교",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/JXW7TXGU5NDIRBICQY5AZQYYIE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211774?sid=101",
+          "summary": "기존에 금융회사별로 제공하던 연금저축·퇴직연금 적립금 현황은 은행과 금융투자, 생명보험, 손해보험 등 업권별 합계와 전체 합계도 함께 제공한다. 확정급여(DB)형과 확정기여(DC)형 등 연금 관련 전문용어에 대한...",
+          "pubDateISO": "2026-12-15T14:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "금감원, 금융사 32곳 소비자 보호 실태 평가...증권사 6곳 중 5곳 소비자...",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/15/CTTQAFYQQZE2TF6RENSDPVXFKM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015445?sid=101",
+          "summary": "젊은 투자자를 중심으로 고객을 빠르게 늘려온 토스증권과 카카오페이증권은 영업 개시 후 첫 평가에서 소비자 보호 체계 전반에 걸쳐 허점이 드러났다. 15일 금감원이 발표한 ‘2026년 금융소비자보호 실태평가 결과’...",
+          "pubDateISO": "2026-12-15T12:01:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "이찬진 금감원장 \"인터넷은행, AI 전환 선도하는 '퍼스트펭귄' 돼야\"",
+          "url": "https://www.news1.kr/finance/bank/6387266",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009345692?sid=101",
+          "summary": "윤호영 카카오뱅크(323410) 대표는 앞으로의 10년을 'AI와 에이전틱 AI 시대'라 정의한 후 \"인터넷은행이 새로운 AI 금융서비스를 현장에서 먼저 도입하고 기술적 베이스의 보안을 담보로 AI 금융 서비스가 잘 확산할 수...",
+          "pubDateISO": "2026-12-15T11:37:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "삼일PwC “중복상장 규제, 투자 단계부터 선제 대비해야” [시그널]",
+          "url": "https://www.sedaily.com/article/20127088?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693147?sid=101",
+          "summary": "15일 삼일PwC 밸류업지원센터는 사모펀드(PEF) 운용사와 증권사 담당자들을 대상으로 ‘상장을 전제로 한 투자... 올해 초 예비 심사를 철회한 에식스솔루션즈, 카카오모빌리티의 미국주식예탁증서(ADR) 상장 무산으로...",
+          "pubDateISO": "2026-12-15T18:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "[단독] 불법도박 의심계좌 차단, 全은행 확대한다",
+          "url": "https://www.mk.co.kr/article/12234887",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005778287?sid=101",
+          "summary": "앞서 서울지방경찰청은 카카오뱅크·토스뱅크와 함께 불법도박 의심계좌를 추적하고 차단 조치 등에 나섰다. 경찰은 이를 시중은행을 포함한 은행권 전반과 전국 단위로 확대할 계획이다. 서울경찰청은 6주간 총 1428개에...",
+          "pubDateISO": "2026-12-15T17:38:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "\"인터넷은행 대면 영업·기업대출 규제 풀어야\"",
+          "url": "https://www.hankyung.com/article/2026121518291",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005366017?sid=101",
+          "summary": "3일 카카오뱅크·케이뱅크·토스뱅크 등 인터넷은행 3사와 유동수 국회 정무위원장은 국회 의원회관에서 인터넷은행 출범 10주년 기념 정책토론회를 열었다. 유 위원장은 이날 축사에서 “금융거래가 연속적으로 이뤄지는...",
+          "pubDateISO": "2026-12-15T17:31:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "엇갈린 금융위 경영평가…금감원 '울상' 국책銀 '화색'",
+          "url": "https://www.hankyung.com/article/2026121518301",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005366019?sid=101",
+          "summary": "금융위원회 경영평가를 받아 든 금융감독원과 국책은행의 희비가 엇갈렸다. 산업은행이 최고 등급인 S등급을 받는 등 3대 국책은행이 모두 A등급 이상의 성적을 거둔 반면 금감원은 3년 연속 B등급에 머물렀다....",
+          "pubDateISO": "2026-12-15T17:32:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "금융권 해킹 대응 위해 … 금감원, 전담부서 신설",
+          "url": "https://www.mk.co.kr/article/12234902",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005778300?sid=101",
+          "summary": "15일 금융당국에 따르면 금융위원회와 금감원은 이 같은 내용이 포함된 조직개편안을 논의 중인 것으로 전해졌다. 국내 금융권뿐 아니라 전 세계적으로 인공지능(AI)을 활용한 해킹 공격이 확산하는 가운데 전담 부서를...",
+          "pubDateISO": "2026-12-15T17:41:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "대형 저축은행 주식 투자한도 2배로…비수도권 기업 대출한도 상향",
+          "url": "https://view.asiae.co.kr/article/2026121601390901155",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005856949?sid=101",
+          "summary": "금융당국이 자산 5조원 이상 대형 저축은행의 주식 보유한도를 자기자본의 50%에서 100%로 확대한다. 중·대형 저축은행이 비수도권 소재 기업에 공급할 수 있는 대출한도도 기존 120억원에서 150억원으로 늘린다. 중...",
+          "pubDateISO": "2026-12-16T07:30:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "[단독] ‘위기의 농슬라’ 대동, 알짜자산 서초 사옥 매각한다 [시그널...",
+          "url": "https://www.sedaily.com/article/20126924?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693090?sid=101",
+          "summary": "15일 투자은행(IB) 업계에 따르면 대동은 서초동 사옥 매각을 위해 삼일PwC를 매각 주관사로 선정하고... IB 업계 관계자는 “비핵심 자산 정리만으로는 단기차입금을 감당하기 어렵다고 판단한 것으로 보인다”며...",
+          "pubDateISO": "2026-12-15T17:16:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "저축은행 레버리지 투자 규제 강화…서민·지역금융 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261215178800002?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016501377?sid=101",
+          "summary": "유가증권 보유액 산정 때 레버리지 배율 반영…한도 초과분 1년 내 해소 비수도권 기업 대출한도 확대…대형사 주식 보유 한도 2배로 금융당국이 저축은행의 고위험 상품 투자에 따른 건전성 악화를 방지하기 위해...",
+          "pubDateISO": "2026-12-16T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "국민은행, 주담대 3억 제한 해 넘긴다",
+          "url": "https://www.sedaily.com/article/20127077?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693136?sid=101",
+          "summary": "통상 은행들이 연초에 맞춰 대출 문턱을 낮춰온 것과 달리 내년 2월께 금융 당국의 가계대출 총량 관리 방향이 구체화하면 한도 상향 여부를 결정하는 방안도 거론된다. 이미 내년 1월 잔금을 치르는 주택 매수자들도...",
+          "pubDateISO": "2026-12-15T17:52:00+09:00"
+        }
+      ]
     }
   }
 }
