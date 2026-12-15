@@ -551,7 +551,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
   <div class="refl" id="reflBar" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/common.js"></script>
+  <script src="assets/common.js?v=20261215b"></script>
   <script>
   (function () {
     'use strict';
@@ -612,7 +612,7 @@
     function cfg() { return P.AFFILIATES[A.aff]; }
     function L(c) { return P.catLabel(A.aff, c); }               // 분류 이름 (사회공헌은 SI 고정 / Weekly SI / CSR 트렌드)
     // 계열사별 자동 선정 자리(2026-12-14 주간 리뷰 반영). 여기 있는 계열사는 [설정]의 자사·경쟁사 최대 대신 이 값을 씁니다. (목표·언론사당 최대는 설정값)
-    var AFF_SEATS = { sangsangin: { own: 2, comp: 3 }, mitech: { own: 2, comp: 1 }, synergy: { own: 2, comp: 1 } };
+    var AFF_SEATS = { sangsangin: { own: 2, comp: 3 }, mitech: { own: 1, comp: 1 }, synergy: { own: 1, comp: 1 } };
     function quotaNow() { var c = cfg(); if (c.type === 'report' && c.quota) return c.quota; return Object.assign({}, quota, AFF_SEATS[A.aff] || {}); }
     var CIRC = ['①', '②', '③'], CATS3 = ['own', 'comp', 'ind'];
     function key(a) { return P.shortHash(a.url + '|' + a.title); }
@@ -797,6 +797,8 @@
           try { if (I.LIST_RE && new RegExp(I.LIST_RE).test(a.title || '')) { tb -= (I.LIST_PENALTY || 10); reasons.push('종목·주가 나열형(후순위)'); } } catch (x) {}
         }
       }
+      var PP = (I.PRESS_PREF || {})[A.aff];                                                                // ⑦ 담당자가 자주 선정한 전문지
+      if (PP && a.press && PP.presses.some(function (n) { return a.press.indexOf(n) >= 0 || n.indexOf(a.press) >= 0; })) { tb += PP.w; reasons.push('선호 전문지'); }
       a._risk = 0;                                                                                          // ⑧ 네거티브(리스크) 감시: 자사명 + 위험어 → 가점·'⚠ 리스크' 표시
       var RK = (I.RISK || {})[A.aff];
       if (RK) {
