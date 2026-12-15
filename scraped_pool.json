@@ -14230,8 +14230,28 @@
     "synergy": {
       "scrapedAt": "2026-12-16 07:52:33 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.15 ~ 2026.12.16",
-      "count": 519,
+      "count": 520,
       "articles": [
+        {
+          "id": 1797377683177,
+          "category": "ind",
+          "press": "포쓰저널",
+          "title": "제약바이오 '녹색전력' 확보전…의약품 공급망 탈탄소 가속",
+          "url": "https://www.4th.kr/news/articleView.html?idxno=2124204",
+          "pubDateISO": "2026-12-15T14:26:02+09:00",
+          "time": "2026.12.15 14:26",
+          "pubTs": 1797312362.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://www.4th.kr/news/articleView.html?idxno=2124204",
+          "addedTs": 1797377683.177374,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "국내외 제약바이오기업들이 의약품 생산시설의 재생에너지 전환에 속도를 내면서 탄소 감축이 글로벌 의약품 공급망의 주요 경쟁력으로 부상하고 있다.국내 기업들은 20년 단위의 장기 전력구매계약을 통해 재생에너지를 확보하고 생산시설에 자체 발전설비를 구축하는 등 전력 조달 구조를 바꾸고 있다.",
+          "image": "https://cdn.4th.kr/news/thumbnail/202612/2124204_228020_5537_v150.jpg"
+        },
         {
           "id": 1797376458605,
           "category": "ind",
@@ -31738,78 +31758,15 @@
     "2026-12-16": 383
   },
   "manualAdd": {
-    "runAt": "2026-12-16 08:14:18 KST",
+    "runAt": "2026-12-16 08:34:43 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/h8kDOW",
+        "url": "https://www.4th.kr/news/articleView.html?idxno=2124204",
         "ok": true,
-        "title": "엑셀세라퓨틱스, 유상증자 결정 - 팜스탁",
+        "title": "제약바이오 '녹색전력' 확보전…의약품 공급망 탈탄소 가속",
         "error": "",
-        "press": "pharmstock"
-      },
-      {
-        "url": "https://is.gd/34CDy7",
-        "ok": true,
-        "title": "의약품 판촉영업자 관리·감독 강화…리베이트 전력자 진입 제한",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/erWtJJ",
-        "ok": true,
-        "title": "약가개편 이후 판바뀌는 제약바이오…'혁신·연대'로 새판 짠다",
-        "error": "",
-        "press": "매일경제"
-      },
-      {
-        "url": "https://is.gd/xMe5AE",
-        "ok": true,
-        "title": "AI·공급망 재편·빅파마 혁신 경쟁…K바이오, JP모건서 기회 노린다",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/Kjo9WJ",
-        "ok": true,
-        "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 위탁생산 맡는다",
-        "error": "",
-        "press": "한국고용신문"
-      },
-      {
-        "url": "https://is.gd/SeEOUi",
-        "ok": true,
-        "title": "공장인수 넘어 현지 생산 … K바이오 美인력 확보전",
-        "error": "",
-        "press": "매일경제"
-      },
-      {
-        "url": "https://is.gd/rdVawb",
-        "ok": true,
-        "title": "셀트리온, SC 전환 기술로 CDMO 확장…자체 제품 넘어 외부 수주 나선다",
-        "error": "",
-        "press": "더트래커"
-      },
-      {
-        "url": "https://is.gd/pnv1wu",
-        "ok": true,
-        "title": "삼성바이오, 생산능력 54만 리터 더 늘린다…후속 일감 확보 관건",
-        "error": "",
-        "press": "데이터뉴스"
-      },
-      {
-        "url": "https://is.gd/1oUMgy",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 15일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/cJG0di",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 15일",
-        "error": "",
-        "press": "의사신문"
+        "press": "포쓰저널"
       }
     ]
   },
