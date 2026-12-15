@@ -542,6 +542,10 @@ def is_analyst_report(title):
     return ANALYST_REPORT_RE.search(title or '') is not None
 
 
+# 네거티브(리스크) 감시용 위험어 — admin.html/common.js 의 PRM.INTEREST.RISK 와 같은 말로 맞춰 둡니다(제목 기준)
+RISK_OWN_RE = re.compile(r'행정처분|판매\s?(중지|금지)|자진\s?회수|회수\s?(명령|조치)|허가\s?취소|리베이트|공정위|공정거래위원회|약사법|GMP\s?(적발|위반)|허위|과대\s?광고|부작용|논란|적발|압수수색|수사|고발|제재|과징금|과태료|식약처\s?(조사|점검)|현장\s?조사|특별\s?조사|조사\s?(착수|나서|받)')
+
+
 def compute_quick_rank(item, kw_all, core_kw):
     title_l = (item.get('title') or '').lower()
     press = item.get('press', '')
@@ -555,6 +559,8 @@ def compute_quick_rank(item, kw_all, core_kw):
     nu = item.get('naverUrl') or ''
     if nu:
         bonus += 10 if re.search(r'[?&]sid=' + NAVER_ECON_SID + r'(?!\d)', nu) else 3   # 네이버 경제면 우선
+    if item.get('category') == 'own' and RISK_OWN_RE.search(item.get('title') or ''):
+        bonus += 12                                                                       # 자사 + 위험어(행정처분·리콜 등): 풀 용량 제한에서 밀려나지 않게
     if is_analyst_report(item.get('title')):
         bonus -= 35                                                                       # 애널리스트 리포트 후순위
     if is_moef_offtopic(item):
