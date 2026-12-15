@@ -92,6 +92,16 @@
     .guide-list .g-go { flex: none; border: 0; border-radius: 999px; padding: 8px 14px; background: var(--brand-700); color: #fff; font-weight: 800; font-size: .82rem; cursor: pointer; }
     .guide-list .g-go:disabled { background: var(--line); color: var(--muted); cursor: default; }
     .guide-list .g-done { flex: none; font-size: .78rem; font-weight: 800; color: var(--brand-800); }
+    .guide-cta { display: flex; flex-direction: column; gap: 6px; margin: 0 0 14px; padding: 16px 14px 14px; border-radius: 18px; background: var(--brand-50); border: 2px solid var(--brand); text-align: center; }
+    .guide-cta .gc-ico { font-size: 1.9rem; line-height: 1; }
+    .guide-cta .gc-t { font-size: 1.08rem; font-weight: 800; color: var(--brand-800); letter-spacing: -.02em; }
+    .guide-cta .gc-s { font-size: .84rem; color: var(--ink-2); line-height: 1.5; }
+    .guide-cta .gc-go { margin-top: 6px; border: 0; border-radius: 999px; min-height: 50px; padding: 0 20px; background: var(--brand-700); color: #fff; font-weight: 800; font-size: 1.02rem; cursor: pointer; }
+    .guide-cta .gc-note { margin-top: 2px; font-size: .74rem; color: var(--muted); }
+    [data-theme="dark"] .guide-cta { background: color-mix(in srgb, var(--brand) 14%, var(--card)); }
+    [data-theme="dark"] .guide-cta .gc-t { color: var(--brand); }
+    [data-theme="dark"] .guide-cta .gc-go { background: var(--brand); color: #05302D; }
+    .guide-list li.hl { border-color: var(--brand); border-width: 2px; }
     [data-theme="dark"] .guide-list .g-go { background: var(--brand); color: #05302D; }
     [data-theme="dark"] .guide-list li.done .g-ck { background: var(--brand); color: #05302D; border-color: var(--brand); }
     .a2hs-x { flex: none; border: 0; background: transparent; color: var(--muted); font-size: 1rem; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; }
@@ -859,24 +869,26 @@
 
     /* ───────── 많이 본 기사(조회 집계) ───────── */
     function hotOf(k) { return (S.hot && S.hot[k]) || 0; }
-    function trackView(k, a) {
+    function trackView(k, a, ov) {
+      ov = ov || {};
       if (!P.STATS_URL || PREVIEW) return;
       var m = store.get('pr_tv', {}), day = P.todayIso(), mk = day + ':' + k;
       if (m[mk]) return;                                              // 같은 기기에서 같은 기사는 하루 1회만 집계
       m[mk] = 1; Object.keys(m).forEach(function (x) { if (x.slice(0, 10) !== day) delete m[x]; }); store.set('pr_tv', m);
       try {
         fetch(P.STATS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify({ a: S.aff, d: String(S.iso || '').replace(/-/g, ''), k: k, t: (a && a.title || '').slice(0, 80), c: (a && a.category) || '', p: (a && a.press || '').slice(0, 20),
-            o: a ? (((S.entry && S.entry.articles) || []).indexOf(a) + 1) : 0 }) }).catch(function () {});
+          body: JSON.stringify({ a: ov.aff || S.aff, d: String(ov.iso || S.iso || '').replace(/-/g, ''), k: k, t: (a && a.title || '').slice(0, 80), c: (a && (ov.cat || a.category)) || '', p: (a && a.press || '').slice(0, 20),
+            o: ov.pos != null ? ov.pos : (a ? (((S.entry && S.entry.articles) || []).indexOf(a) + 1) : 0) }) }).catch(function () {});
       } catch (e) {}
     }
-    function trackVisit() {                                           // 사이트를 연 기기 수: 기기당 하루 1회, 개인 정보 없이 (일자·계열사)만 기록
+    function trackVisit(aff) {                                        // 사이트를 연 기기 수: 기기당 하루 1회, 개인 정보 없이 (일자·계열사)만 기록. aff='hot' 이면 AI 핫픽 탭을 연 기기
       if (!P.STATS_URL || PREVIEW) return;
-      var day = P.todayIso(); if (store.get('pr_tvisit', '') === day) return;
-      store.set('pr_tvisit', day);
+      var hot = aff === 'hot', sk = hot ? 'pr_tvisit_hot' : 'pr_tvisit';
+      var day = P.todayIso(); if (store.get(sk, '') === day) return;
+      store.set(sk, day);
       try {
         fetch(P.STATS_URL, { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'Content-Type': 'text/plain' },
-          body: JSON.stringify({ ev: 'visit', a: S.aff, d: day.replace(/-/g, '') }) }).catch(function () {});
+          body: JSON.stringify({ ev: 'visit', a: hot ? 'hot' : S.aff, d: day.replace(/-/g, '') }) }).catch(function () {});
       } catch (e) {}
     }
     function loadViews() {
@@ -989,6 +1001,7 @@
     function goHot() {
       S.hotMode = true; S.hotCat = 'all'; S.wait = false;
       renderAll();
+      trackVisit('hot');
       window.scrollTo(0, 0);
     }
     function renderHotHeader() {
@@ -1308,7 +1321,15 @@
       var el;
       if (q('[data-hottab]')) { goHot(); return; }
       if ((el = q('[data-hotcat]'))) { S.hotCat = el.dataset.hotcat; renderHotList(); return; }
-      if ((el = q('[data-hotopen]'))) { markRead(el.dataset.hotopen); el.closest('.hot-row').classList.add('read'); return; }
+      if ((el = q('[data-hotopen]'))) {
+        markRead(el.dataset.hotopen); el.closest('.hot-row').classList.add('read');
+        try {
+          var hk = el.dataset.hotopen, hl = hotItems(), hi = -1;
+          hl.forEach(function (x, ix) { if (hi < 0 && key(x) === hk) hi = ix; });
+          if (hi >= 0) trackView(hk, hl[hi], { aff: 'hot', iso: hotIso(), cat: hl[hi].cat, pos: hi + 1 });
+        } catch (e) {}
+        return;
+      }
       if ((el = q('[data-aff]'))) { go(el.dataset.aff, null); return; }
       if ((el = q('[data-cat]'))) { S.filter = el.dataset.cat; renderCatTabs(); renderList(); return; }
       if ((el = q('[data-pgfull]'))) { openPage(+el.dataset.pgfull); return; }
@@ -1544,16 +1565,25 @@
     function guideIncomplete() { return !PREVIEW && guideSteps().some(function (x) { return !x.done; }); }
     function renderGuide() {
       var st = guideSteps(), all = st.every(function (x) { return x.done; });
-      var h = '<p class="guide-lead">' + (all ? '모두 끝났어요! 이제 새 뉴스가 나오면 바로 알려드릴게요 🎉' : (st.length > 1 ? '2가지만 해두면 매일 더 편하게 볼 수 있어요.' : '알림을 켜두면 새 뉴스가 나올 때 바로 알려드려요.')) + '</p><ol class="guide-list">';
+      var h = '<p class="guide-lead">' + (all ? '모두 끝났어요! 이제 새 뉴스가 나오면 바로 알려드릴게요 🎉' : (st.length > 1 ? '2가지만 해두면 매일 더 편하게 볼 수 있어요.' : '알림을 켜두면 새 뉴스가 나올 때 바로 알려드려요.')) + '</p>';
+      var pst = st.filter(function (x) { return x.k === 'push'; })[0];
+      if (pst && !pst.done) {                    // 알림이 아직 꺼져 있으면 크게 안내
+        var lk = !!pst.lock;
+        h += '<div class="guide-cta"><span class="gc-ico" aria-hidden="true">🔔</span><b class="gc-t">새 뉴스 알림, 켜 두셨나요?</b>' +
+          '<span class="gc-s">' + (lk ? 'iPhone은 홈 화면에 추가한 앱에서만 알림을 켤 수 있어요.<br>먼저 홈 화면에 추가해 주세요.' : '매일 발행되는 순간 바로 알려드려요.<br>우리 계열사 뉴스를 놓치지 않을 수 있어요.') + '</span>' +
+          '<button class="gc-go" data-g="' + (lk ? 'cta-a2hs' : 'cta-push') + '">' + (lk ? '📲 홈 화면에 추가하기' : '🔔 알림 켜기') + '</button>' +
+          '<span class="gc-note">계열사별로 고를 수 있고, 언제든 끌 수 있어요</span></div>';
+      }
+      h += '<ol class="guide-list">';
       st.forEach(function (x, i) {
-        h += '<li class="' + (x.done ? 'done' : '') + '"><span class="g-ck">' + (x.done ? '✓' : (i + 1)) + '</span><div class="g-tx"><b>' + x.t + '</b><span>' + x.d + '</span></div>' +
+        h += '<li class="' + (x.done ? 'done' : (x.k === 'push' ? 'hl' : '')) + '"><span class="g-ck">' + (x.done ? '✓' : (i + 1)) + '</span><div class="g-tx"><b>' + x.t + '</b><span>' + x.d + '</span></div>' +
           (x.done ? '<span class="g-done">완료</span>' : '<button class="g-go" data-g="' + x.k + '"' + (x.lock ? ' disabled' : '') + '>' + x.btn + '</button>') + '</li>';
       });
       $('guideBody').innerHTML = h + '</ol>';
     }
     function openGuide() { renderGuide(); showSheet('guideSheet'); }
     function guideAfterTour() { if (!IS_STANDALONE && guideIncomplete() && !store.get('pr_guide_seen', 0)) { store.set('pr_guide_seen', 1); setTimeout(openGuide, 250); } }
-    $('guideBody').addEventListener('click', function (e) { var b = e.target.closest('button[data-g]'); if (!b || b.disabled) return; if (b.dataset.g === 'a2hs') doInstall(); else openPush(); });
+    $('guideBody').addEventListener('click', function (e) { var b = e.target.closest('button[data-g]'); if (!b || b.disabled) return; if (b.dataset.g === 'a2hs' || b.dataset.g === 'cta-a2hs') doInstall(); else openPush(); });
     $('mGuide').addEventListener('click', openGuide);
     $('btnPush').addEventListener('click', function () { openPush(); });
     function openPush() {

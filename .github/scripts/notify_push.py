@@ -108,15 +108,29 @@ def report(nid):
         except Exception as e:
             print(f'   ↳ 결과 조회 실패: {e}')
 
+def md_label(entry):
+    """제목용 짧은 날짜 (예: 12/15)"""
+    try:
+        y, m, dd = (entry.get('date') or '').split('.')
+        return f"{int(m)}/{int(dd)}"
+    except Exception:
+        return entry.get('date', '')
+
+def clip(text, n):
+    t = ' '.join((text or '').split())
+    return t if len(t) <= n else t[:n - 1].rstrip() + '…'
+
 def send(aff, entry, test=False):
     arts = entry.get('articles') or []
     name = entry.get('name') or aff
-    title = f"[{label(entry)}] {name} 뉴스모니터링"
     heads = sorted([a for a in arts if a.get('head')], key=lambda a: a['head'])   # 헤드라인 1순위가 대표 기사
-    lead = heads[0] if heads else (arts[0] if arts else {})
-    top = lead.get('title') or ''
-    top = top if len(top) <= 40 else top[:39] + '…'
-    body = f"오늘의 주요 기사 {len(arts)}건이 발행되었습니다." + (f"\n{top}" if top else '')
+    ordered = heads + [a for a in arts if a not in heads]
+    lead = ordered[0] if ordered else {}
+    top = clip(lead.get('title'), 30)
+    # 제목에 오늘의 대표 기사 한 줄: "[12/15] 상상인 · 금감원 제재 수위…" (기사가 없으면 예전 제목)
+    title = f"[{md_label(entry)}] {name} · {top}" if top else f"[{label(entry)}] {name} 뉴스모니터링"
+    second = clip(ordered[1].get('title'), 36) if len(ordered) > 1 else ''
+    body = f"{name} 뉴스모니터링 · 오늘의 주요 기사 {len(arts)}건" + (f"\n· {second}" if second else '')
     if test:
         title, body = '[시험] ' + title, '알림 시험 발송입니다. 정상적으로 도착했는지 확인해 주세요.'
     payload = {

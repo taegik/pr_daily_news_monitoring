@@ -1613,7 +1613,7 @@
       try { autoAlgo = autoSelect({ noManual: true }).map(function (a) { return a._k; }); } catch (x) {}
       var fin = selectedList().map(function (a) { return a._k; }), keep = {};
       fin.concat(auto, autoAlgo).forEach(function (k) { keep[k] = 1; });
-      var top = cl.slice().sort(function (x, y) { return (y._score || 0) - (x._score || 0); }).slice(0, 150).map(function (a) { return a._k; });
+      var top = cl.slice().sort(function (x, y) { return (y._score || 0) - (x._score || 0); }).slice(0, 300).map(function (a) { return a._k; });
       top.forEach(function (k) { keep[k] = 1; });
       var item = function (a) { return { k: a._k, t: a.title, p: a.press || '', c: catOf(a), s: Math.round((a._score || 0) * 10) / 10, kw: a.matchedKw || '', why: (a._why || []).slice(0, 4), cid: a._cid || '', cov: a._cov || 0, m: a.manual ? 1 : 0 }; };
       var L = A.pub && A.pub.learn && A.pub.learn[A.aff];
@@ -1864,7 +1864,7 @@
     function stDow(iso) { var d = P.parseIso(iso); return d ? '일월화수목금토'.charAt(d.getDay()) : ''; }
     function stNum(n) { return (n == null || isNaN(n)) ? '–' : Number(n).toLocaleString('ko-KR'); }
     function stPct(a, b) { return b > 0 ? Math.round(a / b * 100) + '%' : '–'; }
-    function stName(k) { return (P.AFFILIATES[k] || {}).name || k; }
+    function stName(k) { return k === 'hot' ? '🔥 AI 핫픽' : ((P.AFFILIATES[k] || {}).name || k); }
     function stSleep(ms) { return new Promise(function (res) { setTimeout(res, ms); }); }
     function stMd(ymd) { ymd = String(ymd || ''); return ymd.length === 8 ? ymd.slice(4, 6) + '.' + ymd.slice(6) : ymd; }
 
@@ -1952,13 +1952,24 @@
             '<span class="st-n">방문 ' + stNum(r.v) + '</span><span class="st-n2">조회 ' + stNum(r.w) + '</span></div>';
         }).join(''), '방문 = 그날 사이트를 연 기기 수(기기당 하루 1회), 조회 = 기사를 눌러 연 횟수(기기·기사당 하루 1회)입니다. 이름·메일 등 개인 정보는 저장하지 않습니다.');
 
+        // 🔥 AI 핫픽 이용 (방문 = 핫픽 탭을 연 기기 수, 기기당 하루 1회)
+        var hotV = ((V.visits.byAff || {}).hot) || 0, hotW = ((V.views.byAff || {}).hot) || 0, hotTop = (V.top || []).filter(function (x) { return x.a === 'hot'; }), hotCatN = {};
+        hotTop.forEach(function (x) { hotCatN[x.c] = (hotCatN[x.c] || 0) + x.n; });
+        var hotMaxC = Math.max.apply(null, [1].concat(Object.keys(hotCatN).map(function (k) { return hotCatN[k]; })));
+        h += stBox('🔥 AI 핫픽 이용', '<div class="st-row"><span class="st-d" style="flex:1">핫픽 탭을 연 기기</span><span class="st-n2">' + stNum(hotV) + '대</span></div>' +
+          '<div class="st-row"><span class="st-d" style="flex:1">기사 조회</span><span class="st-n2">' + stNum(hotW) + '회</span></div>' +
+          (hotTop.length ? '<div class="st-sub">분야별 조회 (상위 기사 기준)</div>' + (P.HOT.cats || []).filter(function (c) { return hotCatN[c.k]; }).map(function (c) {
+            return '<div class="st-row"><span class="st-d">' + c.icon + ' ' + esc(c.short || c.label) + '</span><div class="st-bar"><i style="width:' + Math.round(hotCatN[c.k] / hotMaxC * 100) + '%"></i></div><span class="st-n2">' + stNum(hotCatN[c.k]) + '회</span></div>';
+          }).join('') : stNone('이 기간에 핫픽 기사 조회가 아직 없습니다.')),
+          '방문 = 그날 AI 핫픽 탭을 연 기기 수(기기당 하루 1회). 많이 본 기사는 아래 TOP 10에서 [🔥 AI 핫픽]을 고르면 볼 수 있어요.');
+
         // TOP 기사 + 계열사 선택
         var topAll = V.top || [], top = topAll.filter(function (x) { return !ST.aff || x.a === ST.aff; });
         var sel = '<select class="select" id="stAff" style="width:auto;min-height:38px;margin-bottom:8px;" aria-label="계열사"><option value="">전체 계열사</option>' +
-          affKeys.map(function (k) { return '<option value="' + k + '"' + (ST.aff === k ? ' selected' : '') + '>' + esc(stName(k)) + '</option>'; }).join('') + '</select>';
+          affKeys.concat(['hot']).map(function (k) { return '<option value="' + k + '"' + (ST.aff === k ? ' selected' : '') + '>' + esc(stName(k)) + '</option>'; }).join('') + '</select>';
         h += stBox('🔥 많이 본 기사 TOP 10', sel + (top.length ? top.slice(0, 10).map(function (x, i2) {
           return '<div class="st-art"><span class="st-rk">' + (i2 + 1) + '</span><div class="grow"><div class="st-t">' + esc(x.t || '(제목 없음)') + '</div>' +
-            '<div class="st-m">' + esc(stName(x.a)) + ' · ' + stMd(x.d) + ' 발행' + (x.c ? ' · <span class="st-c ' + esc(x.c) + '">' + esc(ST_CAT[x.c] || x.c) + '</span>' : '') + (x.p ? ' · ' + esc(x.p) : '') + (x.o ? ' · ' + x.o + '번째 기사' : '') + '</div></div>' +
+            '<div class="st-m">' + esc(stName(x.a)) + ' · ' + stMd(x.d) + ' 발행' + (x.c ? ' · <span class="st-c ' + esc(x.c) + '">' + esc(ST_CAT[x.c] || (((P.hotCat && P.hotCat(x.c)) || {}).label) || x.c) + '</span>' : '') + (x.p ? ' · ' + esc(x.p) : '') + (x.o ? ' · ' + x.o + '번째 기사' : '') + '</div></div>' +
             '<span class="st-hit">' + stNum(x.n) + '회</span></div>';
         }).join('') : stNone('이 기간에 조회된 기사가 아직 없습니다.')));
 
