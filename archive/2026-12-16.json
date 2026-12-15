@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-16",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.16",
+      "quote": "중요한 것은 질문을 멈추지 않는 것이다.",
+      "author": "알베르트 아인슈타인",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "[단독]파마리서치, 경쟁사 스킨부스터 분석 논란…국회의원에도 접촉했...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02597766645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425544?sid=101",
+          "summary": "파마리서치(214450)가 스킨부스터 시장 경쟁사인 엘앤씨바이오(290650)와 한스바이오메드(042520)의 제품을 입수해 외부 연구기관에 성분 분석을 의뢰한 경위를 둘러싸고 논란이 일고 있다. 엘앤씨바이오가 제품 취득 및 분석...",
+          "pubDateISO": "2026-12-15T10:43:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "HK이노엔, ‘케이캡’ 日 기술수출…9400억 P-CAB 시장 도전",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02430486645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006425508?sid=105",
+          "summary": "HK이노엔(195940)이 위식도역류질환 신약 ‘케이캡’의 일본 기술수출에 성공했다. 국산 칼륨 경쟁적 위산분비 억제제(P-CAB) 중 일본 시장에 진출하는 첫 사례로 중국과 미국에 이어 세계 3대 소화성궤양용제 시장에...",
+          "pubDateISO": "2026-12-15T10:12:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "서울경제",
+          "title": "HK이노엔, ‘케이캡’ 일본 기술수출…1.6조 시장 공략",
+          "url": "https://www.sedaily.com/article/20126774?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692911?sid=101",
+          "summary": "HK이노엔(195940)의 위식도역류질환 신약 ‘케이캡’이 국산 칼륨경쟁적 위산분비억제제(P-CAB) 중 처음으로 일본 시장에 진출한다. 회사는 현지 제약사와 공동개발을 추진하며 약 1조 6000억 원 규모의 일본...",
+          "pubDateISO": "2026-12-15T10:34:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "중앙일보",
+          "title": "[Biz & Now] 에이피알, 전문 의료기기 시장 진출",
+          "url": "https://www.joongang.co.kr/article/25487843",
+          "naverUrl": "https://n.news.naver.com/mnews/article/025/0003572785?sid=101",
+          "summary": "이날 에이피알은 향후 5년간 누적 판매 1만대 달성 목표를 제시하고 화장품, 홈 뷰티 기기, 전문 의료기기, 스킨 부스터를 연결하는 통합 뷰티 생태계를 구축하겠다는 계획을 내놨다.",
+          "pubDateISO": "2026-12-16T00:03:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "\"탈모는 남성만의 고민?\"…제약업계, 여성 탈모 시장 공략",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6387623",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009347224?sid=103",
+          "summary": "동국제약(086450)은 약용효모 복합성분의 경구용 일반의약품 '판시딜'을 앞세워 여성 탈모 시장을 공략 중이다. 판시딜은 남성호르몬을 억제하는 기존 경구용 탈모약과 달리 케라틴과 약용효모, 비타민 등 모발에 필요한...",
+          "pubDateISO": "2026-12-16T06:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "아스트라제네카, 16조원에 美 비만약 개발사 리듬 인수 확정",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003423",
+          "summary": "급성장하는 비만치료제 시장에서 경쟁력을 확보하는 동시에 기존 희귀질환 사업을 강화하기 위한 행보다. 15일(현지시각) 로이터통신에 따르면 아스트라제네카는 리듬 파마슈티컬스를 최대 112억달러(약 15조7000억원)...",
+          "pubDateISO": "2026-12-15T17:04:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "AZ '14조 빅딜'에 웃는 LG화학… 비만약 기술수출 결실 맺나",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003354",
+          "summary": "글로벌 제약사 아스트라제네카(AZ)가 14조원 규모의 인수합병(M&A)을 통해 희귀 비만치료제 시장 선점에 나서면서 LG화학이 잠재적 수혜 기업으로 떠올랐다. 인수 대상인 미국 리듬 파마슈티컬스가 LG화학의 비만치료제...",
+          "pubDateISO": "2026-12-15T11:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "365억 바르는 탈모약 시장…제약사들이 용기에 공들이는 이유",
+          "url": "https://www.donga.com/news/Health/article/all/20261215/135203959/1",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769923?sid=103",
+          "summary": "국내 일반의약품 외용 탈모치료제 시장이 365억 원 규모로 성장했다. 시장의 약 98%를 미녹시딜 성분 제품이... 한독은 스테인리스 롤볼을 적용한 롤온 타입의 일반의약품 남성형 탈모치료제 ‘모두나롤’을 출시했다....",
+          "pubDateISO": "2026-12-15T14:47:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "경향신문",
+          "title": "“상품 수출 넘어 글로벌 시장 룰 만든다”…‘2027 글로벌 커머스 서밋...",
+          "url": "https://www.khan.co.kr/article/202612151425028",
+          "naverUrl": "https://n.news.naver.com/mnews/article/032/0003489116?sid=101",
+          "summary": "제1세션 ‘AI 커머스 대전환과 무역 데이터 주권’(좌장 장석영 전 과학기술정보통신부 제2차관)은 AI 기반... 변화하는 중국 시장의 진출 방안과 글로벌 플랫폼을 활용한 K-브랜드의 수출 전략을 짚는다. 또 상품과...",
+          "pubDateISO": "2026-12-15T14:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "복지부, 의약품 판촉영업자 관리 강화…리베이트 전력자 진입 제한 추진",
+          "url": "https://www.mt.co.kr/thebio/2026/12/15/2026121508222386407",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005455494?sid=101",
+          "summary": "강화, 제네릭 기업의 규모화·전문화, 신약 개발 촉진, 인공지능(AI) 기반 신약개발 및 제조혁신 등을 논의해... 제네릭 기업의 경쟁력 강화를 위해서는 품목 양도·양수와 기업 합병, 공동생산 및 제조 전문화 등을...",
+          "pubDateISO": "2026-12-15T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "美, 베트남내 中 우회수출로 차단…원전시장 진입 추진",
+          "url": "https://biz.sbs.co.kr/article_hub/20000352923?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000549499?sid=101",
+          "summary": "기술수출을 촉진하기 위한 양해각서(MOU)도 체결했습니다. 여기에는 소형모듈원자로(SMR)와 기타 첨단 원자로 기술의 안전한 도입을 위한 내용도 포함됐는데, 베트남 원전과 SMR 시장은 우리나라가 미국, 중국, 일본, 러시아...",
+          "pubDateISO": "2026-12-15T15:52:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "리베이트 전력 있으면 의약품 영업대행 제한…제약사 관리책임 강화",
+          "url": "https://view.asiae.co.kr/article/2026121509284145936",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005856595?sid=101",
+          "summary": "주요 과제는 ▲혁신형 제약기업 육성 ▲CSO 관리·감독 강화 ▲제네릭(복제약) 중심 기업의 규모화·전문화·수출기업화 ▲신약·개량신약·천연물신약 개발 촉진 ▲인공지능(AI) 활용 신약개발 및 제조혁신 등이다....",
+          "pubDateISO": "2026-12-15T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "비만약으로 뜬 '마운자로'…정작 당뇨병 환자는 급여 밖",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=424236",
+          "summary": "고 교수는 당뇨병 치료제의 급여 논의가 지연되는 사이 정부가 탈모 치료제의 건강보험 적용을 검토한 점을 언급하며 건강보험 재정 투입의 우선순위에도 문제를 제기했다. 고 교수는 \"탈모로 힘들어하는 분들의 사정을...",
+          "pubDateISO": "2026-12-15T20:36:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "JW중외제약의 새 성장 카드…인공눈물 시장 1위 ‘프렌즈’의 변신",
+          "url": "https://magazine.hankyung.com/business/article/202612090276b",
+          "naverUrl": "https://n.news.naver.com/mnews/article/050/0000114565?sid=101",
+          "summary": "JW중외제약이 자체 개발한 통풍 치료제 ‘에파미뉴라드’와 기술도입한 비만 치료제 ‘보팡글루타이드’ 등 신약 개발에 투자하는 동시에 프렌즈를 소비자 대상 브랜드로 육성하는 이유다. 전문의약품 중심인 기존...",
+          "pubDateISO": "2026-12-16T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "약국으로 향하는 K뷰티…방한 외국인 쇼핑 동선이 바뀐다",
+          "url": "https://www.news1.kr/industry/general-industry/6385910",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009347214?sid=101",
+          "summary": "모공 패드와 PDRN(폴리데옥시리보뉴클레오티드) 앰플 등 대표 제품뿐 아니라 기존 국내 오프라인 매장에서 접하기 어려웠던 멀티밤과 목주름 관리 크림도 약국에서 판매한다. 일부 약국에는 뷰티 디바이스 '에이지알'(AGE-R)...",
+          "pubDateISO": "2026-12-16T06:10:00+09:00"
+        }
+      ]
+    }
+  }
+}
