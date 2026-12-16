@@ -14412,8 +14412,28 @@
     "synergy": {
       "scrapedAt": "2026-12-17 06:25:27 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.16 ~ 2026.12.17",
-      "count": 529,
+      "count": 530,
       "articles": [
+        {
+          "id": 1797465344304,
+          "category": "ind",
+          "press": "네이트 뉴스",
+          "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
+          "url": "https://news.nate.com/view/20261215n04468",
+          "pubDateISO": "2026-12-17T08:55:44.303372+09:00",
+          "time": "2026.12.17 08:55",
+          "pubTs": 1797465344.303372,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://news.nate.com/view/20261215n04468",
+          "addedTs": 1797465344.303372,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "한눈에 보는 오늘 : 종합 - 뉴스 : [mdtoday = 김주성 기자] 의료기기 안전관리를 위해 관계 당국의 자료제출 요구 권한을 강화하고 법령 위반 시 시정명령을 내릴 수 있는 범위를 확대하는 입법이 추진된다.국민의힘 김종양 의원은 최근 이 같은 내용을 담은 '의료기기법 일부개정법률안'",
+          "image": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/mi/2026/12/15/631475_342430_534.png"
+        },
         {
           "id": 1797464588767,
           "category": "ind",
@@ -32118,63 +32138,21 @@
     "2026-12-17": 407
   },
   "manualAdd": {
-    "runAt": "2026-12-17 08:43:08 KST",
+    "runAt": "2026-12-17 08:55:44 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/IVIyri",
-        "ok": true,
-        "title": "[바이오텍 유증·메자닌 승부수] 엑셀세라퓨틱스, 연말 70억 증자 추진…자본잠식 개선 총력",
-        "error": "",
-        "press": "더벨"
-      },
-      {
-        "url": "https://is.gd/Lu0w3g",
-        "ok": true,
-        "title": "유바이오로직스, 수탁생산·자체 백신으로 수익원 다변화",
-        "error": "",
-        "press": "더벨"
-      },
-      {
-        "url": "https://is.gd/OP6KmQ",
-        "ok": true,
-        "title": "마티카바이오랩스·큐어닉스 맞손…\"바이오 CDMO '피지컬 AI' 접목\"",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/ISPul8",
-        "ok": true,
-        "title": "美 상원, 바이오시밀러 규제 철폐 만장일치… 셀트리온·삼성에피스 수혜 기대",
-        "error": "",
-        "press": "조선일보"
-      },
-      {
-        "url": "https://is.gd/pAJrhX",
+        "url": "https://www.bokuennews.com/news/article.html?no=288829",
         "ok": false,
         "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
+        "error": "페이지를 열 수 없습니다 (URLError)"
       },
       {
-        "url": "https://is.gd/epXUE1",
+        "url": "https://news.nate.com/view/20261215n04468",
         "ok": true,
-        "title": "자료제출의약품 허가 수수료 6배 인상 추진…제약업계 \"시행 유예 필요\"",
+        "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
         "error": "",
-        "press": "아시아타임즈"
-      },
-      {
-        "url": "https://is.gd/GVNsaT",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 16일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/wLkfLW",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 16일",
-        "error": "",
-        "press": "의사신문"
+        "press": "네이트 뉴스"
       }
     ]
   },
