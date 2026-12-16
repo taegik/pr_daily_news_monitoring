@@ -551,7 +551,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
   <div class="refl" id="reflBar" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/common.js?v=20261215b"></script>
+  <script src="assets/common.js?v=20261216a"></script>
   <script>
   (function () {
     'use strict';
@@ -799,6 +799,14 @@
       }
       var PP = (I.PRESS_PREF || {})[A.aff];                                                                // ⑦ 담당자가 자주 선정한 전문지
       if (PP && a.press && PP.presses.some(function (n) { return a.press.indexOf(n) >= 0 || n.indexOf(a.press) >= 0; })) { tb += PP.w; reasons.push('선호 전문지'); }
+      try {                                                                                                  // ⑦-2 담당자 지시로 뺀 유형(감점): 가장 큰 감점 1개만 적용, 제목에 자사 키워드가 있으면 적용 안 함
+        var NG = ((I.NEG || {})[A.aff] || []), ngBest = null, ownT = own.some(function (k) { return k && t.indexOf(k.toLowerCase()) >= 0; });
+        if (!ownT) NG.forEach(function (r) {
+          if (r.press && !new RegExp(r.press).test(a.press || '')) return;
+          if (new RegExp(r.re, 'i').test(a.title || '') && (!ngBest || r.p > ngBest.p)) ngBest = r;
+        });
+        if (ngBest) { tb -= ngBest.p; reasons.push('제외 유형: ' + ngBest.label); }
+      } catch (x) {}
       a._risk = 0;                                                                                          // ⑧ 네거티브(리스크) 감시: 자사명 + 위험어 → 가점·'⚠ 리스크' 표시
       var RK = (I.RISK || {})[A.aff];
       if (RK) {
