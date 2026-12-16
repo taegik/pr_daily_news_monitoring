@@ -3161,109 +3161,117 @@
     ]
   },
   "hot": {
-    "date": "2026.12.16",
-    "dayLabel": "수",
-    "publishedAt": "2026-12-15T23:14:26.863Z",
+    "date": "2026.12.17",
+    "dayLabel": "목",
+    "publishedAt": "2026-12-16T22:30:45.853Z",
     "items": [
       {
-        "cat": "ent",
-        "press": "동아일보",
-        "title": "“제철 식재료·간편함 전략 주효”…현대백화점 식품관 2030 매출 21% 증...",
-        "url": "https://www.donga.com/news/Economy/article/all/20261215/135204799/1",
-        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003769954?sid=101",
-        "summary": "지난해 12월 공개된 넷플릭스 요리 경연 프로그램 ‘흑백요리사2’에서 출연 셰프가 명인명촌의 ‘해바랑 간장’을 사용한 사실이 알려지며 주목받은 결과다. 해바랑 간장은 수요가 몰리면서 올해 3월부터 현재까지...",
-        "pubDateISO": "2026-12-15T15:48:00+09:00",
-        "n": 16
-      },
-      {
-        "cat": "ent",
-        "press": "SBS",
-        "title": "'철학소녀' 김소연, '우리들의 발라드2' 최종 우승…끝까지 동시간대 1위...",
-        "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325941&plink=ORI&cooper=NAVER",
-        "naverUrl": "https://m.entertain.naver.com/article/416/0000328690",
-        "summary": "대망의 피날레를 장식한 이날 방송은 시청률 면에서도 유종의 미를 거뒀다. 닐슨코리아 집계 기준 분당 최고 시청률은 6.8%까지 치솟았으며, 수도권 가구 시청률은 지난주 대비 상승한 6.1%(1부 5.2%, 2부 6.",
-        "pubDateISO": "2026-12-15T10:09:00+09:00",
-        "n": 15
+        "cat": "tech",
+        "press": "머니투데이",
+        "title": "대만 TSMC, 美 텍사스에 31조 반도체 공장 짓는다",
+        "url": "https://www.mt.co.kr/world/2026/12/16/2026121617420239264",
+        "naverUrl": "https://n.news.naver.com/mnews/article/008/0005456383?sid=101",
+        "summary": "TSMC는 일론 머스크 테슬라 CEO가 텍사스에서 추진하는 반도체 생산 프로젝트 '테라팹(Terafab)'과의 협력 가능성도 논의하고 있다. 다만 TSMC는 생산시설 운영 통제권을 협력의 필수 조건으로 내세우고 있어",
+        "pubDateISO": "2026-12-16T19:33:00+09:00",
+        "n": 10
       },
       {
         "cat": "tech",
-        "press": "동아일보",
-        "title": "AI 반도체 기판 시장 정조준…LG이노텍, 국내·베트남에 3조원 투자",
-        "url": "https://www.donga.com/news/Economy/article/all/20261215/135206609/1",
-        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003770009?sid=101",
-        "summary": "AI 확산에 커지는 대면적·고다층 기판 수요…2028년 하이엔드 시장 진입 최근 글로벌 반도체 업계는 생성형 AI와 클라우드 컴퓨팅 보급이 본격화하면서 AI 데이터센터 구축을 위한 고성능 반도체 수요가 가파르게...",
-        "pubDateISO": "2026-12-15T18:22:00+09:00",
-        "n": 24
+        "press": "MBC",
+        "title": "삼성전자, 텍사스 투자 181조 원으로 확대‥공장 3곳 추가 건설",
+        "url": "https://imnews.imbc.com/news/2026/world/article/10001153_36925.html",
+        "naverUrl": "https://n.news.naver.com/mnews/article/214/0001542662?sid=104",
+        "summary": "삼성전자가 미국 텍사스주의 반도체 총 투자규모를 최대 1천330억 달러, 우리 돈 약 181조 원으로 대폭... 테일러에 반도체 생산공장, 팹 세 곳을 추가 건설하는데 투입됩니다. 이 팹에서는 2나노미터 이하 고대역",
+        "pubDateISO": "2026-12-17T05:45:00+09:00",
+        "n": 10
       },
       {
         "cat": "tech",
-        "press": "서울경제",
-        "title": "한화시스템, ‘아리랑 8호’ 본체 개발 수주…1292억원 규모",
-        "url": "https://www.sedaily.com/article/20126873?ref=naver",
-        "naverUrl": "https://n.news.naver.com/mnews/article/011/0004692980?sid=101",
-        "summary": "1994년 사업에 착수해 1999년 아리랑 1호를 최초 발사했다. 지난해 12월에는 아리랑 7호를 쏘며 총 6기의 위성을 우주에 올렸다. 현재는 6호·7A호 등 후속 위성 개발을 추진하고 있다. 이 중 한화시스템은 ",
-        "pubDateISO": "2026-12-15T14:20:00+09:00",
+        "press": "뉴스1",
+        "title": "국토부 \"중국산 테슬라 FSD, 국내 환경 맞는 안전성 검증 필요\"",
+        "url": "https://www.news1.kr/realestate/general/6389350",
+        "naverUrl": "https://n.news.naver.com/mnews/article/421/0009349304?sid=101",
+        "summary": "국토교통부가 테슬라의 자율주행 보조 기능인 중국산 FSD(Full Self-Driving)의 국내 도입과 관련해 국내 도로 환경과 운행 조건에 맞는 안전성 검증이 필요하다고 16일 밝혔다. 테슬라 FSD는 카메라와 ",
+        "pubDateISO": "2026-12-16T18:34:00+09:00",
+        "n": 9
+      },
+      {
+        "cat": "tech",
+        "press": "이데일리",
+        "title": "AI 비서도 '젠지' 공략…오픈AI, 성수동에 첫 팝업스토어",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03939286645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+        "naverUrl": "https://n.news.naver.com/mnews/article/018/0006426457?sid=105",
+        "summary": "챗GPT 팝업스토어를 연다. 개인 맞춤형 AI 에이전트 ‘닷츠(Dots)’를 앞세워 젊은층의 AI 에이전트 이용을... (사진=한광범 기자) 이어지는 ‘스타터 스테이션’에서는 챗GPT 무료 회원에게 플러스 1개월 무",
+        "pubDateISO": "2026-12-16T16:06:00+09:00",
+        "n": 6
+      },
+      {
+        "cat": "sports",
+        "press": "동아일보",
+        "title": "메시, MLS 사상 첫 3년 연속 MVP",
+        "url": "https://www.donga.com/news/Sports/article/all/20261217/135214646/2",
+        "naverUrl": "https://m.sports.naver.com/wfootball/article/020/0003770402",
+        "summary": "‘축구의 신’ 리오넬 메시(39·인터 마이애미)가 3년 연속 미국 프로축구 메이저리그사커(MLS) 최우수선수(MVP)에 등극했다. MLS 사무국은 16일 “메시가 리그 역사상 처음으로 MVP 3연패를 달성한 선수가 ",
+        "pubDateISO": "2026-12-17T04:34:00+09:00",
         "n": 12
       },
       {
         "cat": "sports",
-        "press": "중앙일보",
-        "title": "‘불멸의 투수’ 최동원…야구인 첫 스포츠영웅",
-        "url": "https://www.joongang.co.kr/article/25487837",
-        "naverUrl": "https://m.sports.naver.com/kbaseball/article/025/0003572778",
-        "summary": "아마추어 시절인 1977년 대륙간컵과 1982년 세계야구선수권대회에서 한국을 우승으로 이끌었고, 1983년 프로야구 롯데 자이언츠 유니폼을 입고 데뷔했다. 이어 이듬해인 1984년 한국시리즈에서 다섯 경기 4승1패라",
-        "pubDateISO": "2026-12-16T00:02:00+09:00",
-        "n": 22
-      },
-      {
-        "cat": "sports",
-        "press": "중앙일보",
-        "title": "프로축구 서울 이랜드, 김도균 감독과 3년 동행 마무리",
-        "url": "https://www.joongang.co.kr/article/25487694",
-        "naverUrl": "https://m.sports.naver.com/kfootball/article/025/0003572657",
-        "summary": "2024년 이랜드 지휘봉을 잡은 김 감독은 부임 첫해 팀을 K리그2 3위로 이끌며 창단 후 첫 승강 플레이오프(PO) 진출 성과를 냈다. 지난 시즌 정규리그 4위로 팀을 준PO로 이끌었던 김 감독은 올시즌 구단 역대",
-        "pubDateISO": "2026-12-15T14:35:00+09:00",
-        "n": 20
+        "press": "YTN",
+        "title": "KLPGA 홍보모델 발표...박결 9년째·박현경 임희정 8년 연속",
+        "url": "https://www.ytn.co.kr/_ln/0107_202612162309404038",
+        "naverUrl": "https://m.sports.naver.com/golf/article/052/0002447873",
+        "summary": "한국여자프로골프협회, KLPGA는 온라인 투표를 바탕으로 성적과 역대 기록 등을 종합해 내년에 활동할... 올 시즌 3관왕에 오른 김민솔은 2년 연속 뽑혔고, 다승왕을 차지한 서교림과 태국 선수로 처음으로 우승을..",
+        "pubDateISO": "2026-12-16T23:09:00+09:00",
+        "n": 13
       },
       {
         "cat": "issue",
-        "press": "머니투데이",
-        "title": "제주 드림타워 복합리조트, 1만원 크리스마스 케이크 7종 출시",
-        "url": "https://www.mt.co.kr/culture/2026/12/15/2026121517190915843",
-        "naverUrl": "https://n.news.naver.com/mnews/article/008/0005455777?sid=103",
-        "summary": "이번 크리스마스 케이크는 고물가 속에서도 부담 없이 연말 분위기를 즐길 수 있도록 기획됐다. 작은 사치를 뜻하는 '스몰 럭셔리'와 가격 대비 심리적 만족도를 중시하는 '가심비' 소비 트렌드를 반영했다. 판매 기간은.",
-        "pubDateISO": "2026-12-15T18:02:00+09:00",
-        "n": 6
+        "press": "한겨레",
+        "title": "500대 기업 중 347곳 1~3분기 법인세 71조…삼전·닉스 비중 57.7%",
+        "url": "https://www.hani.co.kr/arti/economy/marketing/1292238.html",
+        "naverUrl": "https://n.news.naver.com/mnews/article/028/0002837105?sid=101",
+        "summary": "조원만 시이오스코어 대표는 “반도체 특수로 SK하이닉스와 삼성전자의 법인세가 역대급으로 증가한 데다, 올해 사업연도부터 과세표준 전 구간의 법인세율이 1%포인트 오른 것도 영향을 미쳤다”고...",
+        "pubDateISO": "2026-12-16T11:16:00+09:00",
+        "n": 13
       },
       {
         "cat": "issue",
-        "press": "파이낸셜뉴스",
-        "title": "한준호 행안부 장관, 취임 첫 지시는 '폭설·한파 대응'…\"긴급 재정 지...",
-        "url": "https://www.fnnews.com/news/202612151553337141",
-        "naverUrl": "https://n.news.naver.com/mnews/article/014/0005619667?sid=100",
-        "summary": "폭설과 한파에 대한 선제적 대응을 첫 업무 지시로 내리고 제설 장비와 인력 확보에 필요한 긴급 재정지원도... 이어 성동구청을 찾아 한파특보가 발효되면 24시간 문을 여는 한파쉼터 '성동책마루' 운영 실태를 살폈다.",
-        "pubDateISO": "2026-12-15T18:01:00+09:00",
-        "n": 6
+        "press": "연합뉴스",
+        "title": "용산구, '냉온사랑방' 추가 설치…총 12곳 운영",
+        "url": "https://www.yna.co.kr/view/AKR20261216107200004?input=1195m",
+        "naverUrl": "https://n.news.naver.com/mnews/article/001/0016502701?sid=102",
+        "summary": "서울 용산구(구청장 김경대)는 겨울철 한파로부터 구민을 보호하고 대중교통 이용 환경을 개선하기 위해 '냉온사랑방' 3곳을 신설해 총 12곳에 운영한다고 16일 밝혔다. 냉온사랑방은 추위와 더위를 피할 수 있도록...",
+        "pubDateISO": "2026-12-16T13:37:00+09:00",
+        "n": 5
+      },
+      {
+        "cat": "issue",
+        "press": "동아일보",
+        "title": "트럼프와 35분 만난 다카이치, 시진핑과는 90초 대화",
+        "url": "https://search1.daumcdn.net/search/statics/common/img/2026/0303/favicon.ico",
+        "pubDateISO": "2026-12-17T04:30:00+09:00",
+        "n": 1
       },
       {
         "cat": "life",
-        "press": "경향신문",
-        "title": "내일부터 주담대 변동금리 또 오른다···코픽스 2년 11개월만 최고",
-        "url": "https://www.khan.co.kr/article/202612151709011",
-        "naverUrl": "https://n.news.naver.com/mnews/article/032/0003489195?sid=101",
-        "summary": "KB국민은행은 주담대 신규 취급액 코픽스 기준 변동금리(6개월)를 연 4.85∼6.25%에서 4.97∼6.37%로, 같은 기준의 전세자금대출 금리를 연 4.77∼6.17%에서 4.89∼6.29%로 높인다. 우리은행도",
-        "pubDateISO": "2026-12-15T17:09:00+09:00",
-        "n": 14
+        "press": "서울경제",
+        "title": "노동부 장관 “정년연장 대상 11만명…청년 채용 줄지 않게 지원”",
+        "url": "https://www.sedaily.com/article/20127667?ref=naver",
+        "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693625?sid=102",
+        "summary": "김영훈(사진) 고용노동부 장관이 정년 연장 이슈와 관련해 “정년이 연장되더라도 공공 부문 등에서 청년 신규 입직이 줄어들지 않도록 나라가 지원하겠다”고 밝혔다. 또 정년 연장 논의 관련 대책으로 연공서열형 임금...",
+        "pubDateISO": "2026-12-16T23:41:00+09:00",
+        "n": 15
       },
       {
         "cat": "life",
         "press": "뉴시스",
-        "title": "카카오페이손보, 건강보험 가입자 178%↑…보장 분석 서비스 확대",
-        "url": "https://www.newsis.com/view/NISX20261215_0003910161",
-        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014385258?sid=101",
-        "summary": "암·뇌·심장질환 등 주요 질병부터 독감 등 일상 질환까지 영역별 보장 현황을 진단한다. 현재 가입 금액과 필요한 보장 수준을 비교해 부족한 담보와 추가로 필요한 가입 금액도 안내한다. 카카오페이손보는 보험 진단...",
-        "pubDateISO": "2026-12-15T17:23:00+09:00",
-        "n": 16
+        "title": "신한투자증권, 고용부 퇴직연금 평가 원리금보장 부문 1위",
+        "url": "https://www.newsis.com/view/NISX20261216_0003911934",
+        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014388238?sid=101",
+        "summary": "연말정산 시 납입액에 대한 세액공제 혜택과 함께 운용 수익에 대한 과세이연 효과를 누릴 수 있어 대표적 절세 계좌로 꼽힌다. 박세현 신한투자증권 신한 Premier 연금사업본부장은 \"원리금보장상품 역시 미세한 수익률",
+        "pubDateISO": "2026-12-16T19:24:00+09:00",
+        "n": 46
       }
     ]
   },
@@ -3289,6 +3297,17 @@
     "제주드림타워복합리조트1만원크리스마스케이크7종출시",
     "한준호행안부장관취임첫지시는폭설한파대응긴급재정지",
     "내일부터주담대변동금리또오른다코픽스2년11개월만최고",
-    "카카오페이손보건강보험가입자178보장분석서비스확대"
+    "카카오페이손보건강보험가입자178보장분석서비스확대",
+    "대만tsmc텍사스에31조반도체공장짓는다",
+    "삼성전자텍사스투자181조원으로확대공장3곳추가건설",
+    "국토부중국산테슬라fsd국내환경맞는안전성검증필요",
+    "ai비서도젠지공략오픈ai성수동에첫팝업스토어",
+    "메시mls사상첫3년연속mvp",
+    "klpga홍보모델발표박결9년째박현경임희정8년연속",
+    "500대기업중347곳13분기법인세71조삼전닉스비중577",
+    "용산구냉온사랑방추가설치총12곳운영",
+    "트럼프와35분만난다카이치시진핑과는90초대화",
+    "노동부장관정년연장대상11만명청년채용줄지않게지원",
+    "신한투자증권고용부퇴직연금평가원리금보장부문1위"
   ]
 }
