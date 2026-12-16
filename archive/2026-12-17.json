@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.17",
+      "quote": "다른 사람의 장점을 보고 자신의 단점을 돌아보라.",
+      "author": "공자",
+      "articles": [
+        {
+          "category": "own",
+          "press": "대한경제",
+          "title": "증권사, 해킹 대응해 해외 IP 접속 제한 확산",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161418126850608",
+          "summary": "신한·KB·상상인·한투·대신·미래 등 웹서비스 선제 차단 다올투자증권은 17일 홈페이지 재개…“VPN 우회... 상상인증권은 지난 4일부터 해외 IP의 웹트레이딩시스템(WTS) 접근 트래픽을 차단했고, 한국투자증권도...",
+          "pubDateISO": "2026-12-16T17:00:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선일보",
+          "title": "지방은행·저축은행 4%대 예금 금리 경쟁",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/17/P3T2SVEHMFFM3PWZD43OM7UVXA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015801?sid=101",
+          "summary": "이어 CK(연 4.28%), 조흥(4.22%), 상상인·HB저축은행(4.21%) 순이다. 저축은행중앙회에 따르면 저축은행 79곳의 1년 만기 정기예금 315개 상품 평균 금리는 지난해 말 연 2.92%에서 지난 6월 말 3.79%, 이달 16일 3.97%로...",
+          "pubDateISO": "2026-12-17T00:36:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "“서비스 이름에 ‘뱅크’ 빼라”… 금감원 지적 받은 핀다저축銀",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/16/OBLBOF3UK5HVPDQ5B7AWULXU5M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001211987?sid=101",
+          "summary": "카카오뱅크·토스뱅크·케이뱅크처럼 대면 영업점 없이 온라인 비대면 방식으로 여·수신 업무를 처리한다. 핀다가 저축은행 서비스 가칭을 최초에 ‘핀다뱅크’로 정한 이유다. 그러나 ‘핀다뱅크’라는 서비스명을...",
+          "pubDateISO": "2026-12-16T10:01:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "카카오뱅크, 글로벌 AI 학회서 인정받았다...논문 10편 채택",
+          "url": "https://www.fnnews.com/news/202612161620213802",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005620295?sid=101",
+          "summary": "올해 카카오뱅크가 발표한 총 10편의 연구 논문이 글로벌 인공지능(AI) 학회에서 채택돼 연구 성과를 인정받았다. 16일 금융권에 따르면 2026년 카카오뱅크 금융기술연구소가 자체 연구 및 산학협력을 통해 발표한...",
+          "pubDateISO": "2026-12-16T16:30:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "OK저축은행, 해킹 피해자 전원 보상안 마련",
+          "url": "https://www.fnnews.com/news/202612161826134206",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005620401?sid=101",
+          "summary": "지난 10월 발생한 사고로 피해를 입은 고객 전원에게 금융명의보호 서비스 1년 이용권을 제공해 2차 피해를... 올해 9월 말부터 예가람·웰컴·OK·DB·하나·한국투자저축은행 등 6개 저축은행에서 잇따라 해킹에 따른...",
+          "pubDateISO": "2026-12-16T18:27:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "'실탄' 늘어난 대형 증권사…IB 조직 세대교체 바람",
+          "url": "https://www.hankyung.com/article/202612150929r",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005366296?sid=101",
+          "summary": "한국투자증권과 KB증권, NH투자증권 등 대형 증권사가 기업금융(IB) 부서를 재편한 뒤 주요 임원진을... 15일 투자은행(IB)업계에 따르면 한국투자증권은 새 IB 그룹장으로 윤희도 전무를 선임했다. 한국투자는...",
+          "pubDateISO": "2026-12-16T10:17:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "토스증권, 2000억원 자사주 소각… 모회사 지배력 97.87%로 확대",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/16/YFE7YNSKZ5FVDJSDLMBLSENFVA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212127?sid=101",
+          "summary": "비바리퍼블리카 관계자는 “토스증권 성장에 기여한 구성원들에게 보유 주식을 현금화할 기회를 제공하기 위한 것”이라며 “당사 IPO와는 무관하다”고 말했다. 이어 “주식 매각 대금은 회사 운영 자금으로...",
+          "pubDateISO": "2026-12-16T15:54:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "상장폐지 피하려 매출 '뻥튀기'…금감원, 회계부정 4건 공개",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03050406645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006426292?sid=101",
+          "summary": "매출액은 기업의 실적과 성장성을 판단하는 핵심 지표인 만큼 이를 왜곡하면 투자자 피해와 자본시장 신뢰... 감리수단 고도화 등 감독 인프라를 강화할 방침이다. 서울 여의도에 위치한 금융감독원 사옥. (사진=이데일리DB)",
+          "pubDateISO": "2026-12-16T12:03:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "MBC",
+          "title": "증권사 유동성 규제 강화‥중소형사 포함 49곳 전체 적용",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10001087_36932.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/214/0001542604?sid=101",
+          "summary": "내년부터 증권사 유동성비율 규제 대상이 기존 23곳에서 중소형사를 포함한 국내 증권사 전체 49곳으로 확대됩니다. 또 시장 위기 상황에서 증권사의 실질적인 자금 대응 능력을 파악할 수 있도록 자산 가격 하락 위험과...",
+          "pubDateISO": "2026-12-16T18:36:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "증권사로 옮겨가는 노후자금... 은행, 점유율 50% 사수 '비상'",
+          "url": "https://www.fnnews.com/news/202612161829014768",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005620410?sid=101",
+          "summary": "퇴직연금 실물이전제 시행과 자본시장 활황을 계기로 증권사로의 자금 이동이 이어지는 가운데 기금형... 우리은행도 개인형퇴직연금(IRP)과 확정급여형(DB)·확정기여형(DC) 퇴직연금 상품 라인업을 지속적으로...",
+          "pubDateISO": "2026-12-16T18:30:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제TV",
+          "title": "법안대로면 '0주'…유수홀딩스 개미는 왜 오너값 받나",
+          "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612160134&t=NNv",
+          "naverUrl": "https://n.news.naver.com/mnews/article/215/0001276496?sid=101",
+          "summary": "유진투자증권의 다올투자증권 인수는 사정이 달랐습니다. 대주주 지분 만으로 과반을 채웠고, 전량 인수 시 발생한 6천억원 비용을 고려할 때, 일반주주 주식을 더 살 이유가 없습니다. 2015년 이후 대형 경영권 거래 열 건...",
+          "pubDateISO": "2026-12-17T01:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "'회계처리 위반' 대우산업개발 등 금융위 제재…과징금 24억원",
+          "url": "https://www.newsis.com/view/NISX20261216_0003912119",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014388177?sid=101",
+          "summary": "금융당국이 회계처리기준을 어기고 재무제표를 허위 공시한 대우산업개발 전 경영진과 한주에이알티, 셀바스헬스케어, 감사 절차를 소홀히 한 대주회계법인에 총 24억원대 과징금을 부과했다. 금융위원회는 16일...",
+          "pubDateISO": "2026-12-16T18:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "3년 연속 'B등급'에 금감원 뿔났다…\"금융위, 교섭 외면하지 마라\"",
+          "url": "https://www.fnnews.com/news/202612161346343879",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005620225?sid=101",
+          "summary": "16일 금융당국에 따르면 김상우 금감원 노조위원장은 이날 오후 2시 정부서울청사 금융위원회 앞에서 직접 단체교섭을 촉구하고 경영평가 결과에 항의하는 1인 시위에 나설 예정이다. 금감원 노조는 이날 '금융위원회는...",
+          "pubDateISO": "2026-12-16T15:20:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "구조조정 대상 기업 308곳, 금융위기 이후 17년 만에 최다",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/17/PCADTRPGWBBUTJ2E27BOMS5ACU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015785?sid=101",
+          "summary": "16일 금융감독원이 발표한 ‘2026년 정기 신용 위험 평가 결과’에 따르면, 올해 채권은행들이 부실 징후가 있다고 판단한 기업은 308곳으로 작년(221곳)보다 87곳(39.4%) 늘었다. 채권은행들은 매년 거래 기업의 재무...",
+          "pubDateISO": "2026-12-17T00:32:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "PF대출 20조 줄었는데 연체율 12배 급등",
+          "url": "https://www.mk.co.kr/article/12235845",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005778843?sid=101",
+          "summary": "금융당국이 부실 사업장 정리를 유도한 영향으로 풀이된다. 부동산 PF 대출은 아파트나 상가 등 개발사업에서 발생할 미래 현금흐름을 담보로 자금을 조달하고 이후 분양·매각 대금으로 대출을 상환하는 구조다....",
+          "pubDateISO": "2026-12-16T17:32:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "금감원 조직개편·인사 단행…디지털보안·민생특사경·회계감리 등 신...",
+          "url": "https://www.newsis.com/view/NISX20261216_0003911630",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014387508?sid=101",
+          "summary": "금감원은 16일 금융소비자 보호 기조를 유지하면서 금융시장 안정과 국정과제 이행 기능을 보강하기 위해... 금감원은 지난 20여년간 2개 국 체제로 운영해 온 회계감리 부서에 '회계감리3국'을 신설해 국내 상장사 감리...",
+          "pubDateISO": "2026-12-16T15:08:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "블로터",
+          "title": "대부금융협회 차기 회장 레이스 개막… '금감원 출신' 바통 이을까",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681576",
+          "naverUrl": "https://n.news.naver.com/mnews/article/293/0000094903?sid=101",
+          "summary": "정책 협상력 강화 차원에서 금융당국 출신을 선임하는 기조가 이어질지 관심이다. 정성웅 현 회장이 연임에 도전할 가능성도 열려 있다. 차기 회장은 조달 환경 개선과 신뢰 회복 등의 과제를 안게 될 전망이다. 16일...",
+          "pubDateISO": "2026-12-16T17:17:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "건설사 1곳 부실에 '도미노 충격'…PF 간접손실이 직접손실 넘는다",
+          "url": "https://www.mt.co.kr/economy/2026/12/16/2026121609522966466",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005456096?sid=101",
+          "summary": "국내 부동산 프로젝트파이낸싱(PF) 시장에서 일부 건설사가 부실화할 경우 연쇄적으로 발생하는 간접손실이 직접손실을 웃돈다는 연구 결과가 나왔다. 개별 금융기관이 건전성 관리를 위해 PF 대출을 줄이는 조치도...",
+          "pubDateISO": "2026-12-16T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "'공모주 의무보유' 한 달 묶이니 손실 30%…기관 확약률 0%대 '뚝'",
+          "url": "https://www.news1.kr/finance/general-stock/6389305",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009349503?sid=101",
+          "summary": "금융당국은 지난해 7월 의무보유확약 우선배정제도를 도입하고 올해부터 일반기관투자자 잠재 배정 물량 중 확약 기관에 우선 배정해야 하는 비율을 30%에서 40%로 높였다. 의무배정 비율을 채우지 못하면...",
+          "pubDateISO": "2026-12-17T06:00:00+09:00"
+        }
+      ]
+    }
+  }
+}
