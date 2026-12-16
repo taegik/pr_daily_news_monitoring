@@ -5342,8 +5342,133 @@
     "mitech": {
       "scrapedAt": "2026-12-17 06:25:27 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.16 ~ 2026.12.17",
-      "count": 522,
+      "count": 526,
       "articles": [
+        {
+          "id": 1797464032843,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 16일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241592",
+          "pubDateISO": "2026-12-16T16:00:00+09:00",
+          "time": "2026.12.16 16:00",
+          "pubTs": 1797404400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/7AUtJ8",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-16",
+            "title": "[의료기기업계 소식] 12월 15일",
+            "score": 0.43
+          },
+          "summary": "■인제대 부산백병원, ‘응급의료 발전 유공’ 보건복지부 장관 표창인제대 부산백병원(원장 양재욱)이 1지난 15일 개최된 ‘제20회 응급의료 전진대회’에서 응급의료 발전 유공기관으로 선정되어 보건복지부 장관 표창을 수상했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241592_116762_751_v150.jpg"
+        },
+        {
+          "id": 1797464032841,
+          "category": "ind",
+          "press": "megaeconomy",
+          "title": "기기 수출 넘어 AI 서비스 수출로…씨어스, 글로벌 ′수익모델′ 확장",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065606785599712",
+          "pubDateISO": "2026-12-15T18:53:26+09:00",
+          "time": "2026.12.15 18:53",
+          "pubTs": 1797328406.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/daiWcP",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "기기 수출 넘어 AI 서비스 수출로…씨어스, 글로벌 ′수익모델′ 확장 [메가경제=김민준 기자] 씨어스가 의료기기 공급과 인공지능(AI) 분석 서비스를 결합한 사업모델을 앞세워 글로벌 의료 AI 시장 공략에 속도를 내고 있다.",
+          "image": "https://www.megaeconomy.co.kr/news/data/20261215/p1065606785599712_536_thum.png"
+        },
+        {
+          "id": 1797464032840,
+          "category": "ind",
+          "press": "보건뉴스",
+          "title": "의료기기산업계, 검체검사 수가 개편 공동 대응",
+          "url": "https://www.bokuennews.com/news/article.html?no=288829",
+          "pubDateISO": "2026-12-17T08:33:52.837879+09:00",
+          "time": "2026.12.17 08:33",
+          "pubTs": 1797464032.837879,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/lKgZ5S",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "정부의 검체검사 수가 단계적 조정을 앞두고 체외진단의료기기 산업계가 공동 대응에 나섰다. 수가 인하가 검사 품질과 진단 시약·장비의 안정적인 공급, 연구개발 투자 등에 미칠 영향을..",
+          "image": "https://www.bokuennews.com/data/photos/cdn/20261251/art_1797408160.jpg"
+        },
+        {
+          "id": 1797464032839,
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "의료AI, 진단 넘어 건강상담·치료 후 회복까지 활용 확대",
+          "url": "https://www.asiae.co.kr/article/2026121611040832006",
+          "pubDateISO": "2026-12-16T13:30:00+09:00",
+          "time": "2026.12.16 13:30",
+          "pubTs": 1797395400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/FmSq1o",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "진단 보조에 집중됐던 의료 인공지능(AI)의 활용 범위가 소아·청소년 건강상담과 심리상담, 치료 후 회복 및 재발 .",
+          "image": "https://cphoto.asiae.co.kr/listimglink/1/2026061113494996315_1781153389.jpg"
+        },
+        {
+          "id": 1797464032838,
+          "category": "ind",
+          "press": "네이트 뉴스",
+          "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
+          "url": "https://news.nate.com/view/20261215n04468",
+          "pubDateISO": "2026-12-17T08:33:52.837879+09:00",
+          "time": "2026.12.17 08:33",
+          "pubTs": 1797464032.837879,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/c4mHkG",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "한눈에 보는 오늘 : 종합 - 뉴스 : [mdtoday = 김주성 기자] 의료기기 안전관리를 위해 관계 당국의 자료제출 요구 권한을 강화하고 법령 위반 시 시정명령을 내릴 수 있는 범위를 확대하는 입법이 추진된다.국민의힘 김종양 의원은 최근 이 같은 내용을 담은 '의료기기법 일부개정법률안'",
+          "image": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/mi/2026/12/15/631475_342430_534.png"
+        },
+        {
+          "id": 1797464032837,
+          "category": "ind",
+          "press": "뉴데일리",
+          "title": "신약·의료기기 개발부터 허가까지 규제정보 한곳에 … 식약처, 통합포털 가동",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650224.html",
+          "pubDateISO": "2026-12-16T14:02:23+09:00",
+          "time": "2026.12.16 14:02",
+          "pubTs": 1797397343.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/bI2O3b",
+          "addedTs": 1797464032.837879,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "정부가 신약과 혁신 의료제품 개발에 필요한 규제정보와 제품화 지원 서비스를 한 곳에서 제공하는 통합포털을 마련했다. 개발 경험이 부족한 중소·후발 기업과 연구개발자의 규제 대응 부담을 줄이고 제품개발 초기부터 허가·심사단계까지 지원한다는 취지다.",
+          "image": "https://image.newdaily.co.kr/site/data/img/2026/12/16/2026121650224_0.jpg?u=20261216140223"
+        },
         {
           "id": 1797376283618,
           "category": "ind",
@@ -10888,23 +11013,6 @@
           "specialExtra": true
         },
         {
-          "id": 1797456328234,
-          "category": "ind",
-          "press": "보건뉴스",
-          "title": "의료기기산업계, 검체검사 수가 개편 공동 대응",
-          "url": "http://www.bokuennews.com/news/article.html?no=288829",
-          "pubDateISO": "2026-12-16T17:04:00+09:00",
-          "time": "2026.12.16 17:04",
-          "pubTs": 1797408240.0,
-          "matchedKw": "한국의료기기산업협회",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "summary": "한국의료기기산업협회(회장 김영민)는 '검체검사 수가 개편 대응 TFT'를 구성하고 지난 14일 협회 대회의실에서 공식 출범식을 개최했다고 밝혔다. 이번 TFT는 정부의 검체검사 수가 개편에 따른 체외진단(IVD) 산업계의...",
-          "rank": 50,
-          "specialExtra": true
-        },
-        {
           "id": 1797456328235,
           "category": "ind",
           "press": "청년의사",
@@ -11038,28 +11146,6 @@
           "duplicate": false,
           "selected": false,
           "summary": "인튜이티브서지컬코리아(대표 최용범)가 국립강원전문과학관(관장 손석준)과 다빈치 로봇 보조 수술 기획전시와 과학문화 확산을 위한 업무협약(MOU)을 맺었다. 인튜이티브서지컬코리아는 지난 15일 서울 상암동...",
-          "rank": 50,
-          "specialExtra": true
-        },
-        {
-          "id": 1797456327525,
-          "category": "comp",
-          "press": "의사신문",
-          "title": "[의료기기업계 소식] 12월 16일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241597",
-          "pubDateISO": "2026-12-16T16:16:00+09:00",
-          "time": "2026.12.16 16:16",
-          "pubTs": 1797405360.0,
-          "matchedKw": "인튜이티브서지컬",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "summary": "■ 인튜이티브서지컬코리아, 국립강원전문과학관과 '다빈치 로봇 보조 수술' 기획전시 업무협약 체결 인튜이티브서지컬코리아(대표 최용범, 이하 인튜이티브)는 지난 15일 국립강원전문과학관(관장 손석준...",
-          "simPast": {
-            "date": "2026-12-16",
-            "title": "[의료기기업계 소식] 12월 15일",
-            "score": 0.43
-          },
           "rank": 50,
           "specialExtra": true
         },
@@ -31907,15 +31993,57 @@
     "2026-12-17": 407
   },
   "manualAdd": {
-    "runAt": "2026-12-16 08:34:43 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-17 08:33:52 KST",
+    "affiliate": "mitech",
     "items": [
       {
-        "url": "https://www.4th.kr/news/articleView.html?idxno=2124204",
+        "url": "https://is.gd/bI2O3b",
         "ok": true,
-        "title": "제약바이오 '녹색전력' 확보전…의약품 공급망 탈탄소 가속",
+        "title": "신약·의료기기 개발부터 허가까지 규제정보 한곳에 … 식약처, 통합포털 가동",
         "error": "",
-        "press": "포쓰저널"
+        "press": "뉴데일리"
+      },
+      {
+        "url": "https://is.gd/c4mHkG",
+        "ok": true,
+        "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
+        "error": "",
+        "press": "네이트 뉴스"
+      },
+      {
+        "url": "https://is.gd/FmSq1o",
+        "ok": true,
+        "title": "의료AI, 진단 넘어 건강상담·치료 후 회복까지 활용 확대",
+        "error": "",
+        "press": "아시아경제"
+      },
+      {
+        "url": "https://is.gd/lKgZ5S",
+        "ok": true,
+        "title": "의료기기산업계, 검체검사 수가 개편 공동 대응",
+        "error": "",
+        "press": "보건뉴스"
+      },
+      {
+        "url": "https://is.gd/daiWcP",
+        "ok": true,
+        "title": "기기 수출 넘어 AI 서비스 수출로…씨어스, 글로벌 ′수익모델′ 확장",
+        "error": "",
+        "press": "megaeconomy"
+      },
+      {
+        "url": "https://is.gd/GVNsaT",
+        "ok": true,
+        "title": "[의료기기업계 소식] 12월 16일",
+        "error": "",
+        "press": "의사신문"
+      },
+      {
+        "url": "https://is.gd/7AUtJ8",
+        "ok": true,
+        "title": "[병원계 소식] 12월 16일",
+        "error": "",
+        "press": "의사신문"
       }
     ]
   },
