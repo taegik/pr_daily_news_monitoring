@@ -14412,8 +14412,133 @@
     "synergy": {
       "scrapedAt": "2026-12-17 06:25:27 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.16 ~ 2026.12.17",
-      "count": 523,
+      "count": 529,
       "articles": [
+        {
+          "id": 1797464588767,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 16일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241589",
+          "pubDateISO": "2026-12-16T16:00:00+09:00",
+          "time": "2026.12.16 16:00",
+          "pubTs": 1797404400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/wLkfLW",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-16",
+            "title": "[의료기기업계 소식] 12월 15일",
+            "score": 0.43
+          },
+          "summary": "■휴젤, 美 LRM과 전략적 파트너십 체결…‘아리에센스’ 국내 독점 상업화 권리 확보휴젤(글로벌 CEO 캐리 스트롬)이 미국 재생의학 전문기업 린치 리제너러티브메디슨(Lynch Regenerative Medicine, 이하 LRM)과 재생 에스테틱 제품의 글로벌 상업화를 위한 전략적 파트너십을 체결했다고 15일(미국 현지시간) 공동 발표했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241589_116742_309_v150.jpg"
+        },
+        {
+          "id": 1797464588765,
+          "category": "ind",
+          "press": "아시아타임즈",
+          "title": "자료제출의약품 허가 수수료 6배 인상 추진…제약업계 \"시행 유예 필요\"",
+          "url": "https://www.asiatime.co.kr/article/20261215500092",
+          "pubDateISO": "2026-12-17T08:43:08.760630+09:00",
+          "time": "2026.12.17 08:43",
+          "pubTs": 1797464588.76063,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/epXUE1",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "약가인하와 맞물려 경영 부담 가중 우려 투자계획·사업성에 악영향 미칠 수 있어 \"최소 1~2년 시행 유예기간 부여해야\" [아시아타임즈=정상명 기자] 식품의약품안전처가 자료제출의약품에 대한 허가·심사 수수료 인상을 추진하는 가운데, 제약업계에서 인상 폭의 적정성을 재검토",
+          "image": "https://csossihettpx2597658.cdn.gov-ntruss.com/data2/content/image/2026/12/15/.cache/512/20261215500091.jpg"
+        },
+        {
+          "id": 1797464588763,
+          "category": "ind",
+          "press": "조선일보",
+          "title": "美 상원, 바이오시밀러 규제 철폐 만장일치… 셀트리온·삼성에피스 수혜 기대",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003378",
+          "pubDateISO": "2026-12-15T13:43:19+09:00",
+          "time": "2026.12.15 13:43",
+          "pubTs": 1797309799.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/ISPul8",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "미국이 바이오시밀러(바이오의약품 복제약)의 시장 진입 장벽을 낮추는 입법에 나서면서 국내 제약바이오 기업들의 수혜가 기대된다. 미국 식품의약국(FDA)의 허가를",
+          "image": "https://cdn.it.chosun.com/news/photo/202612/3000000003378_503847_4539.png"
+        },
+        {
+          "id": 1797464588762,
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "마티카바이오랩스·큐어닉스 맞손…\"바이오 CDMO '피지컬 AI' 접목\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/15/2026121509001146789",
+          "pubDateISO": "2026-12-15T09:08:50+09:00",
+          "time": "2026.12.15 09:08",
+          "pubTs": 1797293330.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/OP6KmQ",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "차바이오텍 자회사 마티카바이오랩스가 인공지능(AI) 기술을 접목해 세포·유전자치료제(이하 CGT) 위탁개발생산(CDMO) 사업 경쟁력을 강화한다. 마티카바이오랩스는 바이오 AI 전문기업 큐어닉스와 바이오의약품 품질시험법 개발을 위한 업무협약(MOU)을 체결했다고 15일 밝혔다.",
+          "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=646,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121509001146789_1.jpg"
+        },
+        {
+          "id": 1797464588761,
+          "category": "ind",
+          "press": "더벨",
+          "title": "유바이오로직스, 수탁생산·자체 백신으로 수익원 다변화",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612161331434200102188",
+          "pubDateISO": "2026-12-17T08:43:08.760630+09:00",
+          "time": "2026.12.17 08:43",
+          "pubTs": 1797464588.76063,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/Lu0w3g",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "유바이오로직스가 LG화학의 6가 혼합백신에 쓰일 정제 백일해 원액의 무균공정 검증을 마쳤다. 임상 3상용 시료 제조를 준비하는 한편 다른 백신의 위탁생산 기회도 모색하고 있다. 자체 개발 중인 프리미엄 백신은 지역별로 사업화 파트너를 물색하고 있다. 미국과 유럽 ...",
+          "image": "https://image.thebell.co.kr/news/photo/2026/12/16/20261216145708828_n.png"
+        },
+        {
+          "id": 1797464588760,
+          "category": "comp",
+          "press": "더벨",
+          "title": "[바이오텍 유증·메자닌 승부수] 엑셀세라퓨틱스, 연말 70억 증자 추진…자본잠식 개선 총력",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?key=202612151818483440108984",
+          "pubDateISO": "2026-12-17T08:43:08.760630+09:00",
+          "time": "2026.12.17 08:43",
+          "pubTs": 1797464588.76063,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/IVIyri",
+          "addedTs": 1797464588.76063,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "엑셀세라퓨틱스가 연말 결산을 앞두고 30억원 규모의 일반공모 유상증자를 추가로 결정했다. 11월 결정한 40억원 규모의 제3자배정 유상증자와 함께 연내 납입을 마쳐 재무구조 개선과 운영자금 확보에 나선다. 중국에서 세포배양배지 공급을 확대하고 일본 시장 진출을 준...",
+          "image": "https://image.thebell.co.kr/news/photo/2026/12/15/20261215184728784_n.png"
+        },
         {
           "id": 1797377683177,
           "category": "ind",
@@ -31993,43 +32118,49 @@
     "2026-12-17": 407
   },
   "manualAdd": {
-    "runAt": "2026-12-17 08:33:52 KST",
-    "affiliate": "mitech",
+    "runAt": "2026-12-17 08:43:08 KST",
+    "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/bI2O3b",
+        "url": "https://is.gd/IVIyri",
         "ok": true,
-        "title": "신약·의료기기 개발부터 허가까지 규제정보 한곳에 … 식약처, 통합포털 가동",
+        "title": "[바이오텍 유증·메자닌 승부수] 엑셀세라퓨틱스, 연말 70억 증자 추진…자본잠식 개선 총력",
         "error": "",
-        "press": "뉴데일리"
+        "press": "더벨"
       },
       {
-        "url": "https://is.gd/c4mHkG",
+        "url": "https://is.gd/Lu0w3g",
         "ok": true,
-        "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
+        "title": "유바이오로직스, 수탁생산·자체 백신으로 수익원 다변화",
         "error": "",
-        "press": "네이트 뉴스"
+        "press": "더벨"
       },
       {
-        "url": "https://is.gd/FmSq1o",
+        "url": "https://is.gd/OP6KmQ",
         "ok": true,
-        "title": "의료AI, 진단 넘어 건강상담·치료 후 회복까지 활용 확대",
+        "title": "마티카바이오랩스·큐어닉스 맞손…\"바이오 CDMO '피지컬 AI' 접목\"",
         "error": "",
-        "press": "아시아경제"
+        "press": "머니투데이"
       },
       {
-        "url": "https://is.gd/lKgZ5S",
+        "url": "https://is.gd/ISPul8",
         "ok": true,
-        "title": "의료기기산업계, 검체검사 수가 개편 공동 대응",
+        "title": "美 상원, 바이오시밀러 규제 철폐 만장일치… 셀트리온·삼성에피스 수혜 기대",
         "error": "",
-        "press": "보건뉴스"
+        "press": "조선일보"
       },
       {
-        "url": "https://is.gd/daiWcP",
+        "url": "https://is.gd/pAJrhX",
+        "ok": false,
+        "title": "",
+        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
+      },
+      {
+        "url": "https://is.gd/epXUE1",
         "ok": true,
-        "title": "기기 수출 넘어 AI 서비스 수출로…씨어스, 글로벌 ′수익모델′ 확장",
+        "title": "자료제출의약품 허가 수수료 6배 인상 추진…제약업계 \"시행 유예 필요\"",
         "error": "",
-        "press": "megaeconomy"
+        "press": "아시아타임즈"
       },
       {
         "url": "https://is.gd/GVNsaT",
@@ -32039,9 +32170,9 @@
         "press": "의사신문"
       },
       {
-        "url": "https://is.gd/7AUtJ8",
+        "url": "https://is.gd/wLkfLW",
         "ok": true,
-        "title": "[병원계 소식] 12월 16일",
+        "title": "[제약업계 소식] 12월 16일",
         "error": "",
         "press": "의사신문"
       }
