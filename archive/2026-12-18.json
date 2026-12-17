@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-18",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.18",
+      "quote": "성공은 최종적인 것이 아니며 실패는 치명적인 것이 아니다. 중요한 것은 계속할 용기다.",
+      "author": "윈스턴 처칠",
+      "articles": [
+        {
+          "category": "own",
+          "press": "데일리팜",
+          "title": "안진희 메디카코리아 이사, 의약품 수출 공로 식약처장 표창",
+          "url": "https://www.dailypharm.com/user/news/345845?REFERER=NP",
+          "summary": "안진희 메디카코리아 전략기획실 해외사업 담당 이사가 수출 의약품 품질관리와 해외 판로 확대에 기여한 공로로 식품의약품안전처장 표창을 받았다고 17일 밝혔다. 안 이사는 최근 서울 그랜드 인터컨티넨탈 서울...",
+          "pubDateISO": "2026-12-17T09:08:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "헤럴드경제",
+          "title": "P-CAB 최초 해외 100개국 돌파…케이캡, ‘마지막 퍼즐’ 4조원 유럽 시...",
+          "url": "https://biz.heraldcorp.com/article/10972604?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002738381?sid=101",
+          "summary": "콜마그룹 계열사 HK이노엔의 위식도역류질환 신약 ‘케이캡(성분명 테고프라잔)’이 유럽 시장 진출을 확정하며 P-CAB(칼륨 경쟁적 위산분비억제제) 제제 최초로 해외 100개국 진출 고지를 밟았다. 하루 전 일본 시장...",
+          "pubDateISO": "2026-12-17T11:57:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "휴젤, 글로벌 성장동력 강화…\"사업 인프라 투자 확대\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/17/2026121708590594069",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005456524?sid=101",
+          "summary": "휴젤은 인력과 인프라, 영업 거점 전반에 대한 투자를 확대하고 있다고 17일 밝혔다. 휴젤은 이달 서울사무소를 강남구 청담동에서 서초구 서초동으로 이전했다. 기존 사무소 대비 면적을 60% 이상 확대해 업무 및...",
+          "pubDateISO": "2026-12-17T09:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "셀트리온, 美 AET학회서 신약 비임상 결과 공개…\"CT-P77 효능 확인\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/16/2026121608475259990",
+          "summary": "셀트리온은 이달 13일부터 16일까지 미국 샌디에이고에서 열린 '항체공학 및 치료법'(Antibody Engineering & Therapeutics, AET) 학회에서 자가면역질환 신약 후보물질 'CT-P77'(KG006)의 비임상 연구 결과를 처음 공개했다고 16일 밝혔다.",
+          "pubDateISO": "2026-12-16T08:49:03+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "상장 미루고 임상중단까지…위기의 바이오",
+          "url": "https://www.hankyung.com/article/2026121644841",
+          "summary": "상장 미루고 임상중단까지…위기의 바이오, 바이오 투자 '진퇴양난' 아델, IPO 철회 후 임상 불투명 이노보·마더스제약도 공모 철회 투자회수 못한 VC 투심 위축",
+          "pubDateISO": "2026-12-16T17:33:54+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "라포르시안",
+          "title": "한국화이자·HK이노엔, 먹는 코로나 치료제 '팍스로비드' 국내 공동 판매...",
+          "url": "https://www.rapportian.com/news/articleView.html?idxno=243775",
+          "summary": "한국화이자제약(대표이사 사장 오동욱)은 HK이노엔(대표이사 송근석)과 경구용 코로나19 치료제 '팍스로비드®정'(성분명 니르마트렐비르·리토나비르)의 국내 유통 및 공동 판매 계약을 체결했다고 17일 밝혔다. 이번...",
+          "pubDateISO": "2026-12-17T11:30:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
+          "url": "https://n.news.naver.com/article/003/0014391480",
+          "naverUrl": "https://n.news.naver.com/article/003/0014391480",
+          "summary": "최근 국내 제약바이오 기업 임원들이 대거 교체되고 있는 가운데, 연구개발(R&D) 전문가들이 수장으로 잇달아 선임되면서 경영 전면에 나서고 있다. 18일 제약바이오업계에 따르면 한미약품, 유한양행, HK이노엔 등 국",
+          "pubDateISO": "2026-12-18T07:57:17.019724+09:00",
+          "head": 2
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "'TG-C 좌절에 빅파마도 고배'…삼일제약, 9조 시장 선점 기회 오나",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01764646645679504&mediaCodeNo=257",
+          "summary": "이 기사는 2026년12월10일 07시45분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 글로벌 제약·바이오기업들이 수십 년간 도전해 온 골관절염 근본치료제 개발 경쟁에서 유력 후보들이 잇따라 무너지고 있다. 코오롱티슈진(950160)의 ‘TG-C’(옛 인보사)가...",
+          "pubDateISO": "2026-12-17T08:01:02+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "수출기업 “내년 美 관세보다 中 경쟁 더 걱정”… 중소기업 40%는 경영...",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/17/GVSXGERHZ5BFPIJ6C2MIU5X3NI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004015916?sid=101",
+          "summary": "조사는 지난달 16~24일 지난해 수출 실적이 50만달러 이상인 기업 1000사를 대상으로 진행됐다. 중국의 공급 과잉과 기술 추격에 대한 우려는 주력 제조업에서 두드러졌다. 자사 경쟁력을 100으로 놓았을 때 중국 기업의...",
+          "pubDateISO": "2026-12-17T11:13:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "지에프씨생명과학, PDRN 특허 29건 출원…바이오 소재 다변화",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01987686645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006426764?sid=101",
+          "summary": "폴리데옥시리보뉴클레오타이드(PDRN) 관련 특허 29건을 출원하며 화장품용 바이오 소재 사업 확대에 나선다고 17일 밝혔다. 지에프씨생명과학이 출원한 PDRN 관련 특허는 식물 유래 25건과 미생물 유래 4건이다. 인삼·녹차...",
+          "pubDateISO": "2026-12-17T09:03:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헤럴드경제",
+          "title": "‘AI가 진짜 탈모 치료제 만들었나’…26주 만에 굵은 모발 증가했는데...",
+          "url": "https://biz.heraldcorp.com/article/10972635?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002738401?sid=101",
+          "summary": "인공지능(AI)이 설계한 탈모 치료 후보물질이 초기 임상시험에서 26주 만에 굵은 모발 수를 늘리는 효과를... 통해 탈모 치료 후보물질 ‘ABS-201’의 임상 중간 결과를 공개했다. ABS-201은 AI를 활용해 프로락틴 수용체...",
+          "pubDateISO": "2026-12-17T12:37:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "얼마 빠졌나?…'비만약 vs 수술' 감량 비교해보니",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912927",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014389378?sid=102",
+          "summary": "일부 환자의 경우 수술 전후에 비만 치료제를 사용하면 더 큰 체중 감량 효과를 얻을 수 있다는 것이다. 연구를 진행한 제프리 리브스 박사는 “환자와 의료진은 안전성, 의료 접근성, 비용, 동반 질환, 장기적인...",
+          "pubDateISO": "2026-12-17T11:04:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "바이오가 미래 먹거리…로펌들, 복지부·식약처 출신 모시기 경쟁",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01216886645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006426662?sid=102",
+          "summary": "국내에서는 약가제도 개편이 변수다. 신규 복제약 산정률이 45%로 낮아지는 데 이어 기등재 의약품도 내년 4월부터 단계적으로 조정되면서 품목별 인하 대상과 적용 시점, 인하 제외·가산 요건 등을 따지는 법률 자문이...",
+          "pubDateISO": "2026-12-17T05:27:00+09:00"
+        }
+      ]
+    }
+  }
+}
