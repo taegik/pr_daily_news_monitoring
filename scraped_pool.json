@@ -14432,19 +14432,19 @@
       "count": 528,
       "articles": [
         {
-          "id": 1797550781941,
+          "id": 1797550921424,
           "category": "ind",
           "press": "의사신문",
-          "title": "[의료기기업계 소식] 12월 17일",
-          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241616",
-          "pubDateISO": "2026-12-17T16:00:00+09:00",
-          "time": "2026.12.17 16:00",
-          "pubTs": 1797490800.0,
+          "title": "[제약업계 소식] 12월 17일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241628",
+          "pubDateISO": "2026-12-18T07:35:00+09:00",
+          "time": "2026.12.18 07:35",
+          "pubTs": 1797546900.0,
           "matchedKw": "",
           "source": "manual",
           "manual": true,
-          "srcUrl": "https://is.gd/ystGRH",
-          "addedTs": 1797550781.932424,
+          "srcUrl": "http://www.doctorstimes.com/news/articleView.html?idxno=241628",
+          "addedTs": 1797550921.424223,
           "rank": 999,
           "duplicate": false,
           "selected": false,
@@ -14453,8 +14453,8 @@
             "title": "[의료기기업계 소식] 12월 16일",
             "score": 0.43
           },
-          "summary": "■ BD코리아-지혜로운의원, ‘VAB 트레이닝 센터’ 업무협약(MOU) 체결벡톤디킨슨코리아(이하 BD코리아, 대표 파반쿠마르 모첼라 벤카 타다타트레야)는 지혜로운의원(대표원장 지혜, 이하 지혜로운의원)을 ‘진공보조유방생검(VAB) 트레이닝 센터’로 지정하고, 지난달 26일 업무협약(MOU)을 체결했다고 밝혔다.",
-          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241616_116855_4145_v150.jpg"
+          "summary": "■동화약품 ‘큐립연고’ 누적 매출 110억원…리센느와 첫 광고 캠페인동화약품(대표이사 윤인호·유준하)은 입술 갈라짐 치료제 ‘큐립연고’의 광고 모델로 걸그룹 리센느(RESCENE)를 선정하고 첫 광고 캠페인을 공개했다고 17일 밝혔다.이번 캠페인은 기존 립밤만으로 해결하기 어려운 입술 갈라짐의 치료 수요에 주목해 기획됐다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241628_116881_1746_v150.jpg"
         },
         {
           "id": 1797550781940,
@@ -32189,76 +32189,13 @@
     "2026-12-18": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-18 08:39:41 KST",
+    "runAt": "2026-12-18 08:42:01 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/tEccvn",
+        "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241628",
         "ok": true,
-        "title": "CDMO 특별법부터 바이오시밀러 허가절차까지 … 식약처, 민관 협력 통해 규제 개선",
-        "error": "",
-        "press": "뉴데일리"
-      },
-      {
-        "url": "https://is.gd/iHBYel",
-        "ok": true,
-        "title": "삼성바이오, 亞 제약사와 795억원 증액 계약…신뢰로 10건 중 6건 '추가 물량' 성사",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/2YdhLf",
-        "ok": true,
-        "title": "'송도 시대' 연 롯데바이오...내년 JPM콘퍼런스 출격",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/UOL8tw",
-        "ok": true,
-        "title": "MEDI:GATE NEWS : JW중외제약, 우주 미세중력 환경서 확보한 단백질 구조정보로 AI 신약개발",
-        "error": "",
-        "press": "메디게이트뉴스"
-      },
-      {
-        "url": "https://is.gd/FjyURN",
-        "ok": true,
-        "title": "'발굴은 중국, 생산은 한국'…K-바이오, 생산·상업화 허브로 도약",
-        "error": "",
-        "press": "미디어펜"
-      },
-      {
-        "url": "https://is.gd/DH2hTY",
-        "ok": true,
-        "title": "아이티켐, SK바이오텍과 80억원 규모 위탁생산 계약",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/A6QtPg",
-        "ok": true,
-        "title": "백신안전기술지원센터, 50L 발효기 공동 활용…바이오의약품 산업 지원 확대",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/EPe7ZO",
-        "ok": true,
-        "title": "[약업신문]프로티나, AI 신약개발 핵심 병목 해결…바이오파운드리 수주 경쟁력 부각",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/hgqv8y",
-        "ok": true,
-        "title": "디알리서치·에이비스, AI 디지털병리 임상검증·글로벌 인허가 협력",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/ystGRH",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 17일",
+        "title": "[제약업계 소식] 12월 17일",
         "error": "",
         "press": "의사신문"
       }
