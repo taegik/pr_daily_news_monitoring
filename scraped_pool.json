@@ -23346,8 +23346,68 @@
     "medica": {
       "scrapedAt": "2026-12-18 06:51:26 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.17 ~ 2026.12.18",
-      "count": 500,
+      "count": 502,
       "articles": [
+        {
+          "id": 1797548507510,
+          "category": "ind",
+          "press": "이데일리",
+          "title": "'TG-C 좌절에 빅파마도 고배'…삼일제약, 9조 시장 선점 기회 오나",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01764646645679504&mediaCodeNo=257",
+          "pubDateISO": "2026-12-17T08:01:02+09:00",
+          "time": "2026.12.17 08:01",
+          "pubTs": 1797462062.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/qtQTuD",
+          "addedTs": 1797548507.508557,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "이 기사는 2026년12월10일 07시45분에 팜이데일리 프리미엄 콘텐츠로 선공개 되었습니다. 글로벌 제약·바이오기업들이 수십 년간 도전해 온 골관절염 근본치료제 개발 경쟁에서 유력 후보들이 잇따라 무너지고 있다. 코오롱티슈진(950160)의 ‘TG-C’(옛 인보사)가...",
+          "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS261217100062.1280x.0.png"
+        },
+        {
+          "id": 1797548507509,
+          "category": "ind",
+          "press": "한국경제",
+          "title": "상장 미루고 임상중단까지…위기의 바이오",
+          "url": "https://www.hankyung.com/article/2026121644841",
+          "pubDateISO": "2026-12-16T17:33:54+09:00",
+          "time": "2026.12.16 17:33",
+          "pubTs": 1797410034.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/v1hJpY",
+          "addedTs": 1797548507.508557,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "상장 미루고 임상중단까지…위기의 바이오, 바이오 투자 '진퇴양난' 아델, IPO 철회 후 임상 불투명 이노보·마더스제약도 공모 철회 투자회수 못한 VC 투심 위축",
+          "image": "https://img.hankyung.com/photo/202612/AA.46767667.1.jpg"
+        },
+        {
+          "id": 1797548507508,
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "셀트리온, 美 AET학회서 신약 비임상 결과 공개…\"CT-P77 효능 확인\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/16/2026121608475259990",
+          "pubDateISO": "2026-12-16T08:49:03+09:00",
+          "time": "2026.12.16 08:49",
+          "pubTs": 1797378543.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/whGmrm",
+          "addedTs": 1797548507.508557,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "셀트리온은 이달 13일부터 16일까지 미국 샌디에이고에서 열린 '항체공학 및 치료법'(Antibody Engineering & Therapeutics, AET) 학회에서 자가면역질환 신약 후보물질 'CT-P77'(KG006)의 비임상 연구 결과를 처음 공개했다고 16일 밝혔다.",
+          "image": "https://menu.mt.co.kr/cdn-cgi/image/f=auto/common/meta/meta_mt_sns.webp"
+        },
         {
           "id": 1797548237019,
           "category": "ind",
@@ -25607,23 +25667,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/001/0016504048?sid=101",
           "summary": "그는 화이자가 디앤디파마텍 기술을 활용해 임상 중이던 경구용 비만치료제 후보물질 개발을 지난 8월 중단한 결정과 관련한 불확실성의 경우 이미 주가에 상당부분 반영됐다며 \"2027년에는 글로벌 기술이전...",
-          "rank": 60
-        },
-        {
-          "id": 1797544286698,
-          "category": "comp",
-          "press": "이데일리",
-          "title": "'TG-C 좌절에 빅파마도 고배'…삼일제약, 9조 시장 선점 기회 오나",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01764646645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "pubDateISO": "2026-12-17T08:02:00+09:00",
-          "time": "2026.12.17 08:02",
-          "pubTs": 1797462120.0,
-          "matchedKw": "파마리서치",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006426714?sid=101",
-          "summary": "TG-C 뿐만 아니라, 글로벌 빅파마 역시 골관절염 치료제 개발 실패 명단에 줄줄이 이름을 올리고 있다.... 시장조사기관 그랜드뷰리서치는 글로벌 골관절염 치료 시장이 지난해 55억달러(7조2677억원)에서 2033년...",
           "rank": 60
         },
         {
@@ -31939,15 +31982,29 @@
     "2026-12-18": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-18 07:57:17 KST",
+    "runAt": "2026-12-18 08:01:47 KST",
     "affiliate": "medica",
     "items": [
       {
-        "url": "https://naver.me/FAAiStkM",
+        "url": "https://is.gd/whGmrm",
         "ok": true,
-        "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
+        "title": "셀트리온, 美 AET학회서 신약 비임상 결과 공개…\"CT-P77 효능 확인\"",
         "error": "",
-        "press": "뉴시스"
+        "press": "머니투데이"
+      },
+      {
+        "url": "https://is.gd/v1hJpY",
+        "ok": true,
+        "title": "상장 미루고 임상중단까지…위기의 바이오",
+        "error": "",
+        "press": "한국경제"
+      },
+      {
+        "url": "https://is.gd/qtQTuD",
+        "ok": true,
+        "title": "'TG-C 좌절에 빅파마도 고배'…삼일제약, 9조 시장 선점 기회 오나",
+        "error": "",
+        "press": "이데일리"
       }
     ]
   },
