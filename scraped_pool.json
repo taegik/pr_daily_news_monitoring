@@ -23349,6 +23349,27 @@
       "count": 500,
       "articles": [
         {
+          "id": 1797548237019,
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
+          "url": "https://n.news.naver.com/article/003/0014391480",
+          "pubDateISO": "2026-12-18T07:57:17.019724+09:00",
+          "time": "2026.12.18 07:57",
+          "pubTs": 1797548237.019724,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://naver.me/FAAiStkM",
+          "addedTs": 1797548237.019724,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "최근 국내 제약바이오 기업 임원들이 대거 교체되고 있는 가운데, 연구개발(R&D) 전문가들이 수장으로 잇달아 선임되면서 경영 전면에 나서고 있다. 18일 제약바이오업계에 따르면 한미약품, 유한양행, HK이노엔 등 국",
+          "image": "https://imgnews.pstatic.net/image/003/2026/12/18/NISI20261217_0002323115_web_20261217172031_20261218060208264.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/article/003/0014391480"
+        },
+        {
           "id": 1797544286763,
           "category": "comp",
           "press": "연합뉴스",
@@ -25790,23 +25811,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/055/0001411377?sid=102",
           "summary": "뉴욕증시, 대중국 반도체 수출 기대감에 급등 밤사이 뉴욕증시가 대중국 반도체 수출 확대 기대감에 기술주가 강세를 보이면서 급등했습니다. 필라델피아 반도체 지수는 8% 가까이 올랐고, 엔비디아 주가는 장중 12% 넘게...",
-          "rank": 53
-        },
-        {
-          "id": 1797544286670,
-          "category": "comp",
-          "press": "뉴시스",
-          "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
-          "url": "https://www.newsis.com/view/NISX20261217_0003913891",
-          "pubDateISO": "2026-12-18T06:01:00+09:00",
-          "time": "2026.12.18 06:01",
-          "pubTs": 1797541260.0,
-          "matchedKw": "유한양행",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014391480?sid=102",
-          "summary": "18일 제약바이오업계에 따르면 한미약품, 유한양행, HK이노엔 등 국내 기업들은 최근 R&D 전문가들을 연이어... 유한양행은 지난달 임원 인사를 통해 김열홍 R&D 총괄 사장과 강대식 생산본부장(부사장)을 총괄...",
           "rank": 53
         },
         {
@@ -31935,21 +31939,15 @@
     "2026-12-18": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-17 08:55:44 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-18 07:57:17 KST",
+    "affiliate": "medica",
     "items": [
       {
-        "url": "https://www.bokuennews.com/news/article.html?no=288829",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (URLError)"
-      },
-      {
-        "url": "https://news.nate.com/view/20261215n04468",
+        "url": "https://naver.me/FAAiStkM",
         "ok": true,
-        "title": "의료기기 감독은 강화하고 제재는 합리적으로…법 개정 추진",
+        "title": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
         "error": "",
-        "press": "네이트 뉴스"
+        "press": "뉴시스"
       }
     ]
   },
