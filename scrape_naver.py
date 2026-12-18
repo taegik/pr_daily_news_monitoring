@@ -1573,8 +1573,14 @@ def run_add_urls():
                 art["image"] = meta['image']
             if meta['naver']:
                 art["naverUrl"] = meta['url']
-            # 같은 제목/주소의 기존 후보는 새 정보로 교체
-            articles[:] = [a for a in articles if not (normalize_title(a.get('title', '')) == norm or a.get('url') == art['url'])]
+            # 같은 기사의 기존 후보만 새 정보로 교체: 주소가 같거나, (대괄호까지 포함한) 제목 전체와 언론사가 같은 경우.
+            # ※ normalize_title 은 대괄호 안 글자를 빼므로 '[병원계 소식] 12월 17일'과 '[제약업계 소식] 12월 17일'이
+            #   같은 제목으로 취급돼, 먼저 체크해 둔 같은 날 소식이 후보에서 지워지는 문제가 있었음(2026-12-18).
+            full = re.sub(r'[^가-힣a-zA-Z0-9]', '', title or '').lower()
+            same = lambda a: (a.get('url') == art['url'] or a.get('srcUrl') == url
+                              or (re.sub(r'[^가-힣a-zA-Z0-9]', '', a.get('title', '') or '').lower() == full
+                                  and (a.get('press') or '') == (art['press'] or '')))
+            articles[:] = [a for a in articles if not same(a)]
             articles.insert(0, art)
             item.update(ok=True, title=title, press=meta['press'])
             added += 1
