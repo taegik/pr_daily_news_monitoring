@@ -989,7 +989,7 @@
         var items = arts.filter(function (a) { return (P.CATS[a.category] ? a.category : 'ind') === cat; });
         if (!items.length && S.filter === 'all' && cat !== 'own') return;
         html += '<section class="section"><div class="section-head"><h2 class="section-title"><span class="badge badge-' + cat + '">' + P.CATS[cat].label + '</span><small>' + P.CATS[cat].desc + '</small></h2><span class="section-count">' + items.length + '건</span></div>';
-        html += items.length ? items.map(function (a) { return cardHtml(a, n++); }).join('') : '<div class="empty">없음 (해당 날짜 ' + P.CATS[cat].label + ' 관련 신규 기사 없음)</div>';
+        html += items.length ? items.map(function (a) { return cardHtml(a, n++); }).join('') : '<div class="empty">특이사항 없음</div>';
         html += '</section>';
       });
       host.innerHTML = html;
