@@ -3271,97 +3271,109 @@
     ]
   },
   "hot": {
-    "date": "2026.12.18",
-    "dayLabel": "금",
-    "publishedAt": "2026-12-17T23:05:22.700Z",
+    "date": "2026.12.21",
+    "dayLabel": "월",
+    "publishedAt": "2026-12-20T22:12:59.517Z",
     "items": [
       {
         "cat": "ent",
-        "press": "헤럴드경제",
-        "title": "‘어벤져스: 둠스데이’ 개봉 이틀째 100만 돌파…올해 최단 기록",
-        "url": "https://biz.heraldcorp.com/article/10973256?ref=naver",
-        "naverUrl": "https://n.news.naver.com/mnews/article/016/0002738610?sid=103",
-        "summary": "영화 ‘어벤져스: 둠스데이’가 개봉 이틀 만에 누적 관객 100만명을 돌파했다. 올해 개봉작 가운데 가장 빠른 속도다. 17일 배급사 월트디즈니 컴퍼니 코리아에 따르면 ‘둠스데이’는 이날 오후 누적 관객 수 100만",
-        "pubDateISO": "2026-12-17T20:21:00+09:00",
-        "n": 29
-      },
-      {
-        "cat": "tech",
         "press": "뉴시스",
-        "title": "KAI, 장거리 저가 소모성 무인기 '루카스' 기술검증 착수…내년 초 시제...",
-        "url": "https://www.newsis.com/view/NISX20261217_0003913513",
-        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014390519?sid=101",
-        "summary": "한국항공우주산업(KAI)이 장거리 소모성 무인기 '루카스' 개발을 위한 제어검증기 시험비행을 마치고 내년... 이 밖에도 공중발사무인기(ALE), 소형 다기능 모듈화 비행체(CMMAV) 등 다양한 종류의 무인기를 '",
-        "pubDateISO": "2026-12-17T15:56:00+09:00",
-        "n": 22
+        "title": "어벤져스 : 둠스데이 개봉 4일 만에 200만 관객 돌파",
+        "url": "https://www.newsis.com/view/NISI20261220_0021574459",
+        "naverUrl": "https://m.entertain.naver.com/article/003/0014394986",
+        "summary": "영화 어벤져스 : 둠스데이가 관객 수 200만 명을 돌파했다. 배급사 월트디즈니 컴퍼니 코리아에 따르면... 20일 서울 소재 영화관에서 영화 어벤져스 : 둠스데이 홍보물이 게시돼있다. 2026.12.20.",
+        "pubDateISO": "2026-12-20T15:37:00+09:00",
+        "n": 25
+      },
+      {
+        "cat": "ent",
+        "press": "뉴시스",
+        "title": "방탄소년단 '아리랑', 英 NME '2026년 최고의 앨범' 34위 선정",
+        "url": "https://www.newsis.com/view/NISX20261219_0003916011",
+        "naverUrl": "https://m.entertain.naver.com/article/003/0014394070",
+        "summary": "NME는 \"방탄소년단의 3월 컴백은 상당한 파급력을 지닌 사건으로 다가왔다\"며 \"그 중심에는 한국의 뿌리에 기반을 두면서도 글로벌 영향력을 함께 고려한 앨범 '아리랑'이 있었다\"고 말했다. 또한 밴드...",
+        "pubDateISO": "2026-12-19T16:07:00+09:00",
+        "n": 16
       },
       {
         "cat": "tech",
         "press": "SBS",
-        "title": "삼성전자, 美 텍사스에 추가 '베팅'…180조원으로 투자 확대",
-        "url": "https://biz.sbs.co.kr/article_hub/20000353403?division=NAVER",
-        "naverUrl": "https://n.news.naver.com/mnews/article/374/0000549927?sid=101",
-        "summary": "앞서 삼성전자는 테슬라와 165억달러 규모의 AI 칩 공급 계약을 맺은 바 있는데, 일각에서는 AMD와 엔비디아 등도 추가 잠재 고객이 될 수 있다는 관측이 제기되고 있습니다. 또한, 트럼프 행정부가 미국 현지에 반",
-        "pubDateISO": "2026-12-17T11:39:00+09:00",
-        "n": 13
+        "title": "스페이스X, 로켓 1·2단 회수 재도전…몸값에도 영향",
+        "url": "https://biz.sbs.co.kr/article_hub/20000353882?division=NAVER",
+        "naverUrl": "https://n.news.naver.com/mnews/article/374/0000550339?sid=104",
+        "summary": "스페이스X는 그간 대기권 내에서 분리되는 1단 추진체는 여러 차례 회수한 바 있지만, 15차 시험 발사 전까지는 우주로 쏘아 올렸던 2단까지 회수하지 못했습니다. 지난달 사상 처음으로 우주까지 쏘아 올려진 상단부를.",
+        "pubDateISO": "2026-12-19T17:14:00+09:00",
+        "n": 7
       },
       {
         "cat": "tech",
-        "press": "서울경제",
-        "title": "머스크, 엔비디아 의존도 줄인다…브로드컴과 자체 AI 칩 개발",
-        "url": "https://www.sedaily.com/article/20127846?ref=naver",
-        "naverUrl": "https://n.news.naver.com/mnews/article/011/0004693818?sid=104",
-        "summary": "전기차 기업 테슬라가 삼성과 165억 달러 규모의 AI6 칩 생산 계약을 맺은 지 약 1년 5개월 만이다. 16일(현지... 대만 TSMC에 칩 생산을 위탁하는 방안이 계획에 포함돼 있지만, 테슬라와 스페이스X가 짓",
-        "pubDateISO": "2026-12-17T10:59:00+09:00",
-        "n": 12
-      },
-      {
-        "cat": "sports",
-        "press": "동아일보",
-        "title": "‘보석 같은 패스’ 이강인, 아틀레티코 이적후 첫 멀티 도움",
-        "url": "https://www.donga.com/news/Sports/article/all/20261217/135222219/2",
-        "naverUrl": "https://m.sports.naver.com/wfootball/article/020/0003770700",
-        "summary": "‘슛돌이’ 이강인이 스페인 라리가(1부 리그) 아틀레티코 마드리드 유니폼을 입은 후 처음으로 ‘멀티... 오른쪽 측면 미드필더로 선발 출전한 이강인은 전반전과 후반전에 도움 1개씩을 기록하며 팀의 16강 진출에...",
-        "pubDateISO": "2026-12-18T04:33:00+09:00",
-        "n": 32
+        "press": "뉴스1",
+        "title": "테슬라 사이버트럭의 '반전'…생산 중단 발표 후 중고차 가격 21%↑",
+        "url": "https://www.news1.kr/world/usa-canada/6392831",
+        "naverUrl": "https://n.news.naver.com/mnews/article/421/0009355166?sid=104",
+        "summary": "테슬라의 사이버트럭이 생산 중단 발표 이후 희소성이 부각되면서 중고차 가격이 급등해 신차 가격을 웃돌고 있다. 19일(현지시간) 블룸버그 통신이 인용한 엑스포넨셜 마켓츠에 따르면, 일론 머스크 테슬라...",
+        "pubDateISO": "2026-12-20T15:58:00+09:00",
+        "n": 8
       },
       {
         "cat": "sports",
         "press": "SBS",
-        "title": "삼성, 외국인 선수 후라도·디아즈 재계약",
-        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897886&plink=ORI&cooper=NAVER",
-        "naverUrl": "https://m.sports.naver.com/kbaseball/article/055/0001411244",
-        "summary": "▲ 아리엘 후라도 프로야구 삼성 라이온즈가 한국시리즈 우승 주역인 외국인 투수 아리엘 후라도, 외국인 타자 르윈 디아즈와 2027시즌에도 함께합니다. 삼성 구단은 후라도와 보장액 160만 달러, 인센티브 10만...",
-        "pubDateISO": "2026-12-17T14:45:00+09:00",
-        "n": 11
+        "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520&plink=ORI&cooper=NAVER",
+        "naverUrl": "https://m.sports.naver.com/kfootball/article/055/0001411831",
+        "summary": "▲ 최효진 강원FC 수석 코치 프로축구 K리그1 강원FC가 2027시즌 정경호 감독을 보좌할 코칭스태프 선임을... 강원은 내년 2월 10일 FC서울과 2026-2027 아시아축구연맹(AFC) 챔피언스리그2(ACL2",
+        "pubDateISO": "2026-12-20T13:22:00+09:00",
+        "n": 9
+      },
+      {
+        "cat": "sports",
+        "press": "MBC",
+        "title": "프로야구 키움, 외야수 김호령과 4년 총액 55억원에 FA 계약",
+        "url": "https://imnews.imbc.com/news/2026/sports/article/10001864_36946.html",
+        "naverUrl": "https://m.sports.naver.com/kbaseball/article/214/0001543283",
+        "summary": "프로야구 키움이 외야수 김호령과 FA 계약을 맺었습니다. 키움 구단은 오늘 김호령과 계약 기간 4년에 계약금 15억원, 연봉 20억원, 옵션 20억원 등 총액 55억원에 계약했다고 발표했습니다. 지난 2015년 신인",
+        "pubDateISO": "2026-12-20T11:15:00+09:00",
+        "n": 8
       },
       {
         "cat": "issue",
-        "press": "한겨레",
-        "title": "미 의회, 트럼프 ‘엡스틴 법안’ 거부권 무력화…트럼프 2기 첫 사례",
-        "url": "https://search1.daumcdn.net/search/statics/common/img/2026/0303/favicon.ico",
-        "pubDateISO": "2026-12-18T06:42:00+09:00",
-        "n": 1
+        "press": "중앙일보",
+        "title": "靑 “한국은행, 공공기관 지방 이전 대의에 동참해달라”",
+        "url": "https://www.joongang.co.kr/article/25489187",
+        "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573880?sid=100",
+        "summary": "임 실장은 “우리 경제는 어려운 여건 속에서도 역대급 거시 지표 성과를 바탕으로 수출 1조 달러를 달성하고 잠재 성장률 반등이라는 뜻깊은 성과를 거뒀으나 민생 회복, 소득과 자산, 일자리 등에서의 격차 문제는 우리가",
+        "pubDateISO": "2026-12-20T19:22:00+09:00",
+        "n": 7
+      },
+      {
+        "cat": "issue",
+        "press": "뉴시스",
+        "title": "세븐일레븐, 프리미엄 간편식 통했다…'로스카츠산도' 매출 1위",
+        "url": "https://www.newsis.com/view/NISX20261220_0003916168",
+        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014394342?sid=101",
+        "summary": "좋은 반응을 보이며 샌드위치 카테고리 매출 1위를 달성했다. 코리아세븐이 운영하는 편의점... 사회관계망(SNS)서 누적 조회수 450만 뷰를 넘어섰다. 한편 세븐일레븐은 해외 현지에서 인기를 검증받은 먹거리를...",
+        "pubDateISO": "2026-12-20T08:28:00+09:00",
+        "n": 7
       },
       {
         "cat": "life",
-        "press": "동아일보",
-        "title": "작년 육아휴직자 28만명 역대 최다… 3명중 1명이 아빠, 1년새 56% 증가",
-        "url": "https://www.donga.com/news/Economy/article/all/20261217/135222210/2",
-        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003770703?sid=101",
-        "summary": "지난해 육아휴직자가 28만 명에 육박하며 역대 최대를 기록했다. 증가 폭도 통계 작성 이래 가장 컸다. 아빠 육아휴직자는 9만 명을 넘어서며 처음으로 전체의 30%를 넘었다. 육아휴직자 3명 중 1명이 아빠인...",
-        "pubDateISO": "2026-12-18T04:33:00+09:00",
-        "n": 24
+        "press": "KBS",
+        "title": "당정 “정년연장, 청년·고령층 상생고용 지원책 마련…전월세 안정 대...",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743573&ref=A",
+        "naverUrl": "https://n.news.naver.com/mnews/article/056/0012316857?sid=100",
+        "summary": "당정이 정년 연장 문제와 관련해 경제부총리를 단장으로 하는 상생고용추진단을 구성하고 청년·고령층 상생고용 지원 방안을 마련하기로 했습니다. 더불어민주당 박성준 수석대변인은 오늘(20일) 제13차 고위당정협의...",
+        "pubDateISO": "2026-12-20T20:12:00+09:00",
+        "n": 14
       },
       {
         "cat": "life",
-        "press": "머니투데이",
-        "title": "예탁원, '자본시장 인프라의 이해' 발간",
-        "url": "https://www.mt.co.kr/stock/2026/12/17/2026121712161266032",
-        "naverUrl": "https://n.news.naver.com/mnews/article/008/0005456752?sid=101",
-        "summary": "무위험지표금리(KOFR) 산출, 국채통합계좌, 퇴직연금 실물이전 지원, 전자주주총회·토큰증권 등 신규 업무도 도서에 포함했다고 예탁원은 설명했다. KOFR은 국내 대표 지표금리다. 예탁원은 \"정책 담당자·연구자와..",
-        "pubDateISO": "2026-12-17T14:07:00+09:00",
-        "n": 11
+        "press": "연합뉴스",
+        "title": "충남도, 장애인 표준사업장 생산품 우선구매 확대…조례 개정",
+        "url": "https://www.yna.co.kr/view/AKR20261220026000063?input=1195m",
+        "naverUrl": "https://n.news.naver.com/mnews/article/001/0016509642?sid=102",
+        "summary": "장애인 표준사업장은 장애인 고용 인원과 비율, 편의시설 설치, 최저임금 이상 지급 등 법정 기준을 충족해 인증받은 사업장으로 도내에는 33곳이 운영 중이다. 개정 조례에는 기존 사업장 설립과 운영 지원에 더해 생산품",
+        "pubDateISO": "2026-12-20T11:57:00+09:00",
+        "n": 8
       }
     ]
   },
@@ -3407,6 +3419,16 @@
     "삼성외국인선수후라도디아즈재계약",
     "미의회트럼프엡스틴법안거부권무력화트럼프2기첫사례",
     "작년육아휴직자28만명역대최다3명중1명이아빠1년새56증가",
-    "예탁원자본시장인프라의이해발간"
+    "예탁원자본시장인프라의이해발간",
+    "어벤져스둠스데이개봉4일만에200만관객돌파",
+    "방탄소년단아리랑nme2026년최고의앨범34위선정",
+    "스페이스x로켓12단회수재도전몸값에도영향",
+    "테슬라사이버트럭의반전생산중단발표후중고차가격21",
+    "k리그1강원2027시즌코칭스태프선임완료최효진수석코치",
+    "프로야구키움외야수김호령과4년총액55억원에fa계약",
+    "한국은행공공기관지방이전대의에동참해달라",
+    "세븐일레븐프리미엄간편식통했다로스카츠산도매출1위",
+    "당정정년연장청년고령층상생고용지원책마련전월세안정대",
+    "충남도장애인표준사업장생산품우선구매확대조례개정"
   ]
 }
