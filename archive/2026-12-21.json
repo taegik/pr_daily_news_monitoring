@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.21",
+      "quote": "당신의 시간은 한정되어 있다. 다른 사람의 삶을 사느라 낭비하지 마라.",
+      "author": "스티브 잡스",
+      "articles": [
+        {
+          "category": "own",
+          "press": "메디팜스투데이",
+          "title": "8년간 국내사 25건·다국적사 0건…K-보툴리눔, 이유 있는 무차별 시장 ...",
+          "url": "https://www.apsk.co.kr/news/articleView.html?idxno=541382",
+          "summary": "메디카코리아는 지난해 매출이 1577억원으로 전년 대비 9.6% 증가했다. 메디카코리아는 2020년 11월 보툴리눔독소제제 톡스나인의 수출용 허가를 받았다. 톡스나인은 프로톡스가 생산한다. 프로톡스는...",
+          "pubDateISO": "2026-12-21T05:56:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "HK이노엔, 케이캡 유럽에 7631억 기술수출…한미약품, 9개월 만에 대표 ...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01138166645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006428078?sid=105",
+          "summary": "12월 셋째 주(14~20일) 국내 제약·바이오 업계에서는 HK이노엔(195940)의 위식도역류질환 신약 ‘케이캡’ 기술수출과 한미약품(128940)의 대표이사 교체가 집중적으로 부각됐다. HK이노엔은 일본에 이어 유럽 47개국에...",
+          "pubDateISO": "2026-12-20T08:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "중앙일보",
+          "title": "종근당건강, 1270만달러 수출…‘K-푸드+ 수출탑’ 최우수상",
+          "url": "https://www.joongang.co.kr/article/25488828",
+          "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573619?sid=101",
+          "summary": "종근당건강이 ‘제4회 K-푸드+ 수출탑’ 최우수상을 수상했다. 수출탑 심사 기준 종근당건강의 올해 수출 실적은 1270만3000달러로, 전년 대비 29.1% 증가했다. 회사 측은 해외 시장 다변화와 글로벌 유통망 확대 성과를...",
+          "pubDateISO": "2026-12-18T14:55:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "노보, 위고비 이을 차세대 비만약 美 허가…GLP-1·아밀린 결합",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/18/PXE3MAICUZHYXHA6NM3I2IJ5JI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212602?sid=101",
+          "summary": "‘카그리세마’ FDA 승인 美 제품명 글렘웨이…내년 1월 출시 68주 투여 시 체중 22.7% 감소 GLP-1 계열 비만 치료제 ‘위고비’ 열풍을 일으킨 덴마크 제약사 노보 노디스크가 차세대 비만 신약의 미국 판매 허가를...",
+          "pubDateISO": "2026-12-18T14:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "\"웰에이징 확장\"…제테마, 노안 치료제 국내허가",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914300",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014391673?sid=102",
+          "summary": "제테마의 노안 치료제가 식품의약품안전처로부터 품목허가를 받았다. 제테마는 지난 15일 식약처로부터 노안 치료제 '노아넨점안액1.2%'(성분명 필로카르핀염산염)의 국내 품목허가를 획득했다고 18일 밝혔다....",
+          "pubDateISO": "2026-12-18T08:35:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "메디소비자뉴스",
+          "title": "삼진제약 '타우로린' 40년 독점 휘청 …12개 제네릭 '매운맛 공세'",
+          "url": "http://www.medisobizanews.com/news/articleView.html?idxno=145630",
+          "summary": "국제약품 ▲종근당 ▲ 유니메드제약 등 12곳에 이른다. 생산 구조를 보면 일성아이에스와 오스코리아제약이 주요 생산 거점으로 자리 잡았다. 제품 생산은 일성아이에스와 오스코리아제약이 담당한다. 나머지 업체는 두...",
+          "pubDateISO": "2026-12-21T05:54:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "중앙일보",
+          "title": "비만약이 바꾼 미용 시장...‘바르는 화장품’에서 ‘시술·주사제’로...",
+          "url": "https://www.joongang.co.kr/article/25489154",
+          "naverUrl": "https://n.news.naver.com/mnews/article/025/0003573853?sid=101",
+          "summary": "휴젤은 미국·중국·유럽 허가를 바탕으로 현지 유통상을 줄인 직판 체제를 넓히고 있으며, 대웅제약은 3분기 나보타 수출액 1068억원으로 매출 내 해외 비중이 92%에 달했다. 메디톡스 역시 전체 매출의 65%를 해외에서...",
+          "pubDateISO": "2026-12-20T15:49:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리팜",
+          "title": "약가개편 후폭풍…약 배송 확대 논란…국산 비만약 등장",
+          "url": "https://www.dailypharm.com/user/news/345814?REFERER=NP",
+          "summary": "대웅제약은 투약 편의성을 높이는 데 초점을 맞췄다. 지난 11월 티온랩테라퓨틱스와 공동개발 중인 월 1회 투여 방식의 장기지속형 비만치료제 후보물질 'TION-L002' 국내 임상 1상 시험계획을 승인받았다. 주삿바늘 대신...",
+          "pubDateISO": "2026-12-21T06:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "비만약이 성탄 만찬도 줄였다…英 마트 매출 1700억원 날아갈 판",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01938486645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006428317?sid=101",
+          "summary": "비만치료제 젭바운드와 위고비. (사진=로이터/연합뉴스) 20일(현지시간) 블룸버그통신에 따르면 컨설팅업체 바링가는 이달 영국의 식음료 지출이 비만약 때문에 1억파운드(약 1718억원) 가까이 줄어들 것으로 전망했다....",
+          "pubDateISO": "2026-12-20T19:28:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "뷰티 숏폼 260만 건 보니…11월 콜라겐·PDRN 제친 화장품 성분은? [룩앤...",
+          "url": "https://www.donga.com/news/Economy/article/all/20261218/135208884/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003771001?sid=101",
+          "summary": "같은 기간 ‘탈모·모발 성장’도 2.5%에서 5.3%로 두 배 넘게 늘었다. 반면 ‘광채·물광’은 26.0%에서 22.0%로 줄었다. 이 같은 흐름은 두피를 얼굴 피부처럼 관리하는 ‘스칼프 케어(Scalp Care)’ 트렌드와도 맞닿아...",
+          "pubDateISO": "2026-12-19T12:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "의약품 권리 팔아도 약가 인하…\"공급 공백 우려\"",
+          "url": "https://www.newsis.com/view/NISX20261218_0003915117",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014394736?sid=102",
+          "summary": "이에 약가 인하로 인한 의약품 공급 중단 사태가 나타날 수 있다는 지적이 나온다. 20일 장병원 법무법인(유한) 화우 고문과 신동영 화우 변호사는 한국제약바이오협회 발간 'KPBMA 포커스' 제37호 '의약품 양도·양수 관련...",
+          "pubDateISO": "2026-12-20T13:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "위고비 다음은 글렘웨이… 美 FDA 허가에 '아밀린 비만약' 시대 개막",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003690",
+          "summary": "3줄 요약 ㆍFDA 허가 최초 GLP-1·아밀린 결합 비만치료제 등장 ㆍ임상서 평균 22.7% 체중 감소, 30% 이상 감소도 확인 ㆍ초기 저용량 1회 조제 시 149달러로 내년 1월 미국 출시 글로벌 비만치료제 시장이 글루카곤 유사...",
+          "pubDateISO": "2026-12-18T09:54:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+          "url": "https://www.mt.co.kr/thebio/2026/12/19/2026121810083149059",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005457595?sid=101",
+          "summary": "올해 국내 증시 바이오는 반도체 투자 쏠림 등 수급 문제와 코오롱티슈진의 골관절염 치료제 'TG-C' 미국 임상 3상 실패, 디앤디파마텍의 경구용(먹는) 비만 치료제 기술이전 계약 해지 추진 등 악재가 겹치며 투자...",
+          "pubDateISO": "2026-12-19T08:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "\"한국은 뷰티 실리콘밸리\"…세계 1위 로레알도 K뷰티서 답 찾는다",
+          "url": "https://www.news1.kr/industry/distribution/6390685",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009354642?sid=101",
+          "summary": "토너를 적신 화장솜을 간편한 제품으로 만든 토너 패드부터 다양한 제형의 선케어 제품, PDRN·병풀·어성초 등 특정 성분을 앞세운 화장품까지 국내에서 인기를 얻은 제품과 트렌드가 해외 시장으로 확산하고 있다. 이...",
+          "pubDateISO": "2026-12-20T08:10:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "비즈워치",
+          "title": "'후보물질 발굴' AI 설계·로봇 합성…'자율실험실' 경쟁",
+          "url": "https://n.news.naver.com/mnews/article/648/0000053670",
+          "naverUrl": "https://n.news.naver.com/mnews/article/648/0000053670",
+          "summary": "제약바이오 기업들의 인공지능(AI) 활용 영역이 신약 후보물질 발굴을 넘어 실제 실험 현장으로 확대되고 있다. AI가 설계한 후보물질을 로봇이 합성하고 실험 결과를 다시 AI가 학습하는 '자율실험실(Self-Driv",
+          "pubDateISO": "2026-12-21T07:33:35.350562+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "과자·옷 팔던 기업도 화장품 만든다…K뷰티서 살아남을까",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01469446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006428175?sid=101",
+          "summary": "동원그룹은 화장품 기업 참존 인수를 추진하는 한편 참치 부산물을 활용한 폴리데옥시리보뉴클레오티드(PDRN) 화장품 개발에 나섰다. hy는 자체 유산균 연구 기술을 접목한 화장품 브랜드 ‘아이오셀’을 선보였다....",
+          "pubDateISO": "2026-12-20T11:26:00+09:00",
+          "head": 2
+        }
+      ]
+    }
+  }
+}
