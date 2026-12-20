@@ -151,6 +151,153 @@
           "head": 2
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.21",
+      "quote": "당신의 시간은 한정되어 있다. 다른 사람의 삶을 사느라 낭비하지 마라.",
+      "author": "스티브 잡스",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "‘대어’ 가뭄에 딜 소싱 경쟁… IPO 주관사 지각 변동",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/7XS3B2O4ORDVLOHBSL7IZ4TU6M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212871?sid=101",
+          "summary": "삼성증권이 기존 강자들을 제치고 공모금액 기준 1위에 올랐고, 한국투자증권과 대신증권은 주관 건수를 늘리며 기존 선두인 미래에셋증권과 어깨를 나란히 했다. 21일 한국거래소 기업공시채널에 따르면, 한국투자...",
+          "pubDateISO": "2026-12-21T06:01:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "카카오뱅크·부산은행 등 포용금융 성과 인정…금감원 포상",
+          "url": "https://www.news1.kr/finance/general-finance/6391330",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009353162?sid=101",
+          "summary": "서민금융 지원 부문에서는 새희망홀씨 공급 확대에 기여한 카카오뱅크와 금융 취약계층의 금융접근성 제고에 기여한 부산은행이 상을 받았다. 금감원은 이날 오후 금감원 본원에서 '2026년도 포용금융 시상식 및 발표회'를...",
+          "pubDateISO": "2026-12-18T14:30:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "[단독] 한양증권, 내년 주총서 ‘OK증권’으로 사명 변경 추진… 가면 벗...",
+          "url": "https://biz.chosun.com/stock/market_trend/2026/12/21/XSTXNNPWJFDJTFDGN7YVYLXPEU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212867?sid=101",
+          "summary": "금융당국의 대주주 변경 심사 과정에서는 KCGI가 한양증권을 인수한 뒤 OK금융에 되파는 것 아니냐는 우려가 제기됐다. 이에 KCGI는 5년간 한양증권을 책임 경영하고 OK금융은 한양증권에 대한 우선매수권을...",
+          "pubDateISO": "2026-12-21T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "‘주식 고수 따라 사기’ 제동…금감원, 증권사 MTS 실시간 매매 공개 손...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/3DH4ZCAYGNGJJHYGLRVSCFVKY4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212819?sid=101",
+          "summary": "금융당국은 이 같은 서비스가 자신만 투자 기회를 놓칠 수 있다는 불안감인 ‘포모(FOMO·Fear Of Missing Out)’를 자극해 과도한 거래와 투자 손실로 이어질 수 있다고 봤다. 가이드라인에 따르면 증권사는 다른 투자자의 보유...",
+          "pubDateISO": "2026-12-20T13:15:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "농협금융 차기 회장후보 23일 면접…금감원 현직임원 참여",
+          "url": "https://view.asiae.co.kr/article/2026122011133901483",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005858687?sid=101",
+          "summary": "금융당국이 금융회사 지배구조 개선과 최고경영자(CEO) 선임 절차의 투명성을 강조해온 만큼 당국에서도 현직 임원의 회장 후보 참여가 적절한지에 대해 비판적인 의견이 나온다. 금융권과 금융당국 일각에서는 이찬진...",
+          "pubDateISO": "2026-12-20T11:13:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "\"요새 누가 바이오에 투자해요?\"…IPO도 막혔다, 이러다 다 죽을 판",
+          "url": "https://www.mt.co.kr/thebio/2026/12/19/2026121810083149059",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005457595?sid=101",
+          "summary": "18일 한국거래소 등에 따르면 올해 코스닥 시장 기술특례상장 기업 수는 32개로, 최근 4년간 최저치다. 2023년 35개, 2024년 42개, 2025년 35개다. 기술특례는 당장 돈을 벌지 못하며 신약을 개발하는 바이오텍이 IPO에 도전할...",
+          "pubDateISO": "2026-12-19T08:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "금융위, 4분기 혁신금융서비스 이달 31일까지 접수",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/20/Q66QK3M43ZDJBCCTROCWL2BVSU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212814?sid=101",
+          "summary": "금융위원회는 오는 21일부터 31일까지 올해 4분기 혁신금융서비스 지정 정기 신청을 접수받는다고 20일 밝혔다. 혁신금융서비스 지정을 희망하는 기업은 금융위 공고에서 신청 방법을 확인한 뒤 제출 서류를 갖춰 신청 기간...",
+          "pubDateISO": "2026-12-20T12:47:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
+          "url": "https://www.mk.co.kr/article/12238859",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005780427?sid=101",
+          "summary": "프로젝트파이낸싱(PF) 기반 신도시 개발사업이다. 총 2369억원을 투자해 콘도미니엄, 타운하우스, 빌라 등을 건축했으나 2008년 글로벌 금융위기가 닥치면서 분양 부진 등으로 사업이 중단됐다. 이후 무리한 부동산 PF...",
+          "pubDateISO": "2026-12-21T06:34:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제TV",
+          "title": "이억원 금융위원장 \"AI라는 엄청난 괴물…금융권 새로운 숙제\"",
+          "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612180135&t=NN",
+          "naverUrl": "https://n.news.naver.com/mnews/article/215/0001276735?sid=101",
+          "summary": "이억원 금융위원장이 내년도 금융권이 직면할 주요 과제로 인공지능(AI)의 빠른 발전을 꼽았다.... 금융위는 내년 금융정책에 대한 대국민 소통도 강화할 계획이다. 출입기자단 대상 주간 브리핑을 정례화하는 한편...",
+          "pubDateISO": "2026-12-18T17:45:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "‘자금조달 난항’ 오픈AI, 내년 IPO 앞두고 개인 투자자 ‘투심 잡기’...",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/18/ISUG7TSDIBBMLM7Q2VRVI3W23Q/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001212523?sid=105",
+          "summary": "개인 투자자 전담 IR 담당자 채용 나서 이르면 내년 상반기 기업공개(IPO)를 앞두고 있는 오픈AI가 개인... 오픈AI는 지난 6월 미국 증권거래위원회(SEC)에 비공개로 IPO 신청서를 제출했다. 시장에서는 내년 상반기...",
+          "pubDateISO": "2026-12-18T09:52:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "KBS",
+          "title": "금융위, 내년 정책금융 260.5조 원 공급…160조 원 5대 중점분야 집중",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742488&ref=A",
+          "naverUrl": "https://n.news.naver.com/mnews/article/056/0012315978?sid=101",
+          "summary": "금융위원회는 오늘(18일) 관계부처와 지방자치단체 및 정책금융기관과 함께 정책금융지원협의회를 열고... 금융위는 내년도 정책금융 총공급 목표를 올해보다 8조 6천억 원 늘어난 260조 5천억 원으로 설정했습니다....",
+          "pubDateISO": "2026-12-18T10:31:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "대기업 대출 쟁탈전 나선 은행들…신용등급 상향의 유혹",
+          "url": "https://www.mt.co.kr/finance/2026/12/21/2026122014455732726",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005457926?sid=101",
+          "summary": "금융당국이 은행권의 기업 신용평가체계 손질에 나선 배경에는 은행들이 영업 경쟁 과정에서 신용등급 조정 제도를 느슨하게 운영할 수 있다는 문제의식이 깔려 있다. 정부의 생산적금융 기조에 맞춰 은행들이...",
+          "pubDateISO": "2026-12-21T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "美·유럽·日 줄줄이 금리 인상…내년에도 글로벌 긴축 이어진다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01977846645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006428329?sid=101",
+          "summary": "한국은행 역시 지난달 공개한 ‘한국판 점도표’(6개월 후 조건부 금리전망)에서 전체 21개 점 가운데 15개가 현행 기준금리(연 3.25%)를 웃돌면서 내년 상반기 추가 인상 가능성을 시사했다. 다만 글로벌 긴축의 속도는...",
+          "pubDateISO": "2026-12-20T21:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "월급 250만원에 50억 모은 男…“50·60대엔 ‘이것’ 하지 말라”",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01252966645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006428396?sid=101",
+          "summary": "국가데이터처와 한국은행, 금융감독원이 이달 발표한 ‘2026년 가계금융복지조사’에 따르면 올해 3월 말 기준 가구주가 39세 이하인 가구의 평균 자산은 3억 3077만원, 평균 부채는 1억 284만원으로 집계됐다. 자산에서...",
+          "pubDateISO": "2026-12-21T06:39:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "코픽스 3.6%·주담대 상단 6% 돌파…\"내년 봄 이자 충격 온다\"",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916246",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014395214?sid=101",
+          "summary": "18일 부동산 전문가 단희쌤(이의상)은 자신의 유튜브 채널에 출연해 \"한국은행 기준금리 3.5%가 내 대출이자 3.5%라는 뜻이 절대 아니며, 지금 은행 신규 주택담보대출 금리는 이미 평균이 5%를 넘어섰고 상단은 6%를 훨씬...",
+          "pubDateISO": "2026-12-20T22:26:00+09:00"
+        }
+      ]
     }
   }
 }
