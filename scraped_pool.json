@@ -23095,8 +23095,29 @@
     "medica": {
       "scrapedAt": "2026-12-21 07:01:53 KST (NAVER API 500건 / Google 보조 0건 / 전문지 추가 200건 포함)",
       "dateRange": "2026.12.18 ~ 2026.12.21",
-      "count": 504,
+      "count": 505,
       "articles": [
+        {
+          "id": 1797806015350,
+          "category": "ind",
+          "press": "비즈워치",
+          "title": "'후보물질 발굴' AI 설계·로봇 합성…'자율실험실' 경쟁",
+          "url": "https://n.news.naver.com/mnews/article/648/0000053670",
+          "pubDateISO": "2026-12-21T07:33:35.350562+09:00",
+          "time": "2026.12.21 07:33",
+          "pubTs": 1797806015.350562,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://n.news.naver.com/mnews/article/648/0000053670",
+          "addedTs": 1797806015.350562,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "제약바이오 기업들의 인공지능(AI) 활용 영역이 신약 후보물질 발굴을 넘어 실제 실험 현장으로 확대되고 있다. AI가 설계한 후보물질을 로봇이 합성하고 실험 결과를 다시 AI가 학습하는 '자율실험실(Self-Driv",
+          "image": "https://imgnews.pstatic.net/image/648/2026/12/21/0000053670_001_20261221071014183.jpg?type=w800",
+          "naverUrl": "https://n.news.naver.com/mnews/article/648/0000053670"
+        },
         {
           "id": 1797548507510,
           "category": "ind",
@@ -31780,78 +31801,15 @@
     "2026-12-21": 410
   },
   "manualAdd": {
-    "runAt": "2026-12-21 07:27:40 KST",
-    "affiliate": "synergy",
+    "runAt": "2026-12-21 07:33:35 KST",
+    "affiliate": "medica",
     "items": [
       {
-        "url": "https://is.gd/4Wwmio",
+        "url": "https://n.news.naver.com/mnews/article/648/0000053670",
         "ok": true,
-        "title": "휴온스 식염수 앰플 리콜, BD 투석 키트 17만 개로 번졌다",
+        "title": "'후보물질 발굴' AI 설계·로봇 합성…'자율실험실' 경쟁",
         "error": "",
-        "press": "글로벌이코노믹"
-      },
-      {
-        "url": "https://is.gd/YA9gWk",
-        "ok": true,
-        "title": "'PG-102' 상업화 파트너…프로젠·바이넥스 맞손",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/cR9CGI",
-        "ok": true,
-        "title": "美 생물보안법 제정 1년…‘탈중국’ 기대했던 K바이오의 성적표 [그래서 바이오]",
-        "error": "",
-        "press": "디지털데일리"
-      },
-      {
-        "url": "https://is.gd/F5MbBj",
-        "ok": true,
-        "title": "\"K-바이오 절망적 상황\" 기술수출 뼈아픈 '역성장'...돈줄도 막혔다",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/Y6GAn1",
-        "ok": true,
-        "title": "TG-C, 美 3상서 좌절…‘입증된’ 연골재생 세포치료제 다시 주목받을까",
-        "error": "",
-        "press": "이데일리"
-      },
-      {
-        "url": "https://is.gd/rRE2Nw",
-        "ok": true,
-        "title": "카디스바이오, 과기정통부 첨단바이오 지원사업 선정…11억원 확보",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/bSkWNH",
-        "ok": true,
-        "title": "간암·만성콩팥병 새 치료길 모색…세포치료 임상연구 승인",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/cWzw8t",
-        "ok": true,
-        "title": "[바이오in] 최중열 초이스링크 수석 \"내년 글로벌 인허가·사후관리 통합이 쟁점\"",
-        "error": "",
-        "press": "녹색경제신문"
-      },
-      {
-        "url": "https://is.gd/8cuZl2",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 18일",
-        "error": "",
-        "press": "의사신문"
-      },
-      {
-        "url": "https://is.gd/AVOVyM",
-        "ok": true,
-        "title": "[제약업계 소식] 12월 18일",
-        "error": "",
-        "press": "의사신문"
+        "press": "비즈워치"
       }
     ]
   },
