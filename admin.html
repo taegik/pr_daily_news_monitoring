@@ -551,7 +551,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
   <div class="refl" id="reflBar" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/common.js?v=20261217a"></script>
+  <script src="assets/common.js?v=20261221a"></script>
   <script>
   (function () {
     'use strict';
@@ -751,6 +751,11 @@
         idx.forEach(function (x) { list[x]._cid = idx.length > 1 ? 'c' + r : ''; list[x]._cov = cov; list[x]._lead = (x === best); list[x]._csz = idx.length; });
       });
     }
+    function ownBodyOnly(a) {                                       // '자사' 기사인데 제목에 자사명이 없음(본문 언급만). 직접 추가·리스크 기사는 제외
+      if (a.manual || a._risk || catOf(a) !== 'own' || cfg().type === 'report') return false;
+      var tt = String(a.title || '').replace(/\s+/g, '').toLowerCase(), own = kwGroups().own;
+      return own.length > 0 && !own.some(function (k) { k = String(k || '').replace(/\s+/g, '').toLowerCase(); return k && tt.indexOf(k) >= 0; });
+    }
     function scoreOf(a) {
       var t = (a.title || '').toLowerCase(), tier = tierOf(a.press), reasons = [];
       if (a.manual) return { score: 99, tier: tier, reasons: ['직접 추가'] };
@@ -776,7 +781,7 @@
       var cv = a._cov || 1;                                                                                  // ③ 같은 이슈를 여러 매체가 보도
       if (cv >= 2) { if (a._lead !== false) { tb += (cv >= 4 ? 9 : (cv === 3 ? 6 : 3)); reasons.push(cv + '개 매체 보도'); } else reasons.push('같은 이슈(' + cv + '개 매체)'); }   // 가점은 대표 기사 1건만
       var lb = learnBonus(a); if (lb.b) { tb += lb.b; reasons.push(lb.why); }                                // ④ 과거 선정 이력 학습
-      var mo = I.MOEF_OFFTOPIC, moHit = false, weakHit = false;                                                               // ⑤ 보건복지부 장관 발언 등 관련 없는 기사 하단으로
+      var mo = I.MOEF_OFFTOPIC, moHit = false, weakHit = false, listHit = false;                                                               // ⑤ 보건복지부 장관 발언 등 관련 없는 기사 하단으로
       if (mo && Object.keys(matched).length && Object.keys(matched).every(function (k) { return /^(보건)?복지부$/.test(k); })) {
         var tx = ((a.title || '') + ' ' + (a.summary || '')).replace(/보건복지부|복지부/g, ' ');
         if (!new RegExp(mo.ctx).test(tx)) { tb -= mo.penalty; reasons.push('보건복지부 무관 기사(후순위)'); moHit = true; }
@@ -794,9 +799,11 @@
             hit7 = function (arr) { return arr.some(function (k) { k = String(k || '').replace(/\s+/g, '').toLowerCase(); return k && tt7.indexOf(k) >= 0; }); };
         if (g7.comp.concat(g7.ind).indexOf(kk) >= 0 && !hit7(allKws())) { tb -= (I.ANCHOR_PENALTY || 8); reasons.push('경쟁·업계 키워드 본문만 일치'); }
         else if (g7.own.indexOf(kk) >= 0 && !hit7(g7.own)) {
-          try { if (I.LIST_RE && new RegExp(I.LIST_RE).test(a.title || '')) { tb -= (I.LIST_PENALTY || 10); reasons.push('종목·주가 나열형(후순위)'); } } catch (x) {}
+          try { if (I.LIST_RE && new RegExp(I.LIST_RE).test(a.title || '')) { tb -= (I.LIST_PENALTY || 10); reasons.push('종목·주가 나열형(후순위)'); listHit = true; } } catch (x) {}
         }
       }
+      var cr = ((I.CTX_REQUIRED || {})[A.aff] || {})[String(a.matchedKw || '').trim()];                      // ⑦-0 검색어로 걸렸지만 의료·제약 말이 없는 기사
+      if (cr && I.MOEF_OFFTOPIC && !new RegExp(I.MOEF_OFFTOPIC.ctx).test((a.title || '') + ' ' + (a.summary || ''))) { tb -= cr; reasons.push('제약·의료 무관 기사(후순위)'); }
       var PP = (I.PRESS_PREF || {})[A.aff];                                                                // ⑦ 담당자가 자주 선정한 전문지
       if (PP && a.press && PP.presses.some(function (n) { return a.press.indexOf(n) >= 0 || n.indexOf(a.press) >= 0; })) { tb += PP.w; reasons.push('선호 전문지'); }
       try {                                                                                                  // ⑦-2 담당자 지시로 뺀 유형(감점): 가장 큰 감점 1개만 적용, 제목에 자사 키워드가 있으면 적용 안 함
@@ -817,6 +824,7 @@
           else if (RK.reInd && new RegExp(RK.reInd, 'i').test(rt)) { tb += (RK.indW || 3); reasons.push('업계 규제·리스크'); }
         } catch (x) {}
       }
+      if (!listHit && ownBodyOnly(a)) { tb -= (I.OWN_BODY_PENALTY || 10); reasons.unshift('자사명 본문만 일치(후순위)'); }   // ⑨ 리스크 판정 뒤에 적용(리스크 기사는 감점 안 함)
       nb += tb;
       var rec = 5;
       if (a.pubTs) { var h = Math.max(0, (Date.now() / 1000 - a.pubTs) / 3600); rec = Math.max(0, Math.round(10 - h * 0.15)); if (h < 12) reasons.push('최신'); }
@@ -1101,10 +1109,16 @@
     /* ═════════ 자동 선정 ═════════ */
     function bigrams(t) { var s = P.normTitle(t), o = {}; for (var i = 0; i < s.length - 1; i++) o[s.substr(i, 2)] = 1; return o; }
     function jacc(a, b) { var ka = Object.keys(a), n = 0; ka.forEach(function (k) { if (b[k]) n++; }); var u = ka.length + Object.keys(b).length - n; return u ? n / u : 0; }
+    function titleWords(t) {                                        // 제목 낱말(대괄호 머리말 제외, 2글자 이상). 조사 차이를 넘기려고 앞 3글자만 비교
+      var o = {};
+      String(t || '').replace(/\[[^\]]*\]/g, ' ').split(/[^가-힣A-Za-z0-9]+/).forEach(function (w) { if (w.length >= 2) o[w.slice(0, 3).toLowerCase()] = 1; });
+      return o;
+    }
+    function sameStory(a, b) { return Object.keys(a).filter(function (w) { return b[w]; }).length >= 3; }   // 제목 낱말 3개 이상 겹침
     function autoSelect(opt) {                                     // opt.noManual: 직접 추가 기사를 빼고 고름(주간 리뷰 기록용)
-      var pool = cands().filter(function (a) { return !pd(a) && !a._risk && !(opt && opt.noManual && a.manual); });   // ⚠ 리스크 기사는 자동 선정에서 제외(담당자가 직접 판단)
+      var pool = cands().filter(function (a) { return !pd(a) && !a._risk && !ownBodyOnly(a) && !(opt && opt.noManual && a.manual); });   // ⚠ 리스크 기사는 자동 선정에서 제외(담당자가 직접 판단)
       pool.sort(function (x, y) { return (y._score - x._score) || ((y._raw || 0) - (x._raw || 0)) || ((y.pubTs || 0) - (x.pubTs || 0)); });
-      var kept = [], grams = [], clN = {}, clP = {};
+      var kept = [], grams = [], words = [], clN = {}, clP = {};
       pool.forEach(function (a) {                                  // 같은 이슈는 1건만(보도 매체 8곳 이상 초대형 이슈는 다른 매체 1건 더 허용)
         if (a._cid && !a.manual) {
           var lim = (a._cov >= 8) ? 2 : 1;
@@ -1113,7 +1127,9 @@
         }
         var g = bigrams(a.title);
         for (var i = 0; i < grams.length; i++) if (jacc(g, grams[i]) >= 0.4) return;
-        grams.push(g); kept.push(a);
+        var w = titleWords(a.title);
+        if (!a.manual && words.some(function (o) { return sameStory(w, o); })) return;
+        grams.push(g); words.push(w); kept.push(a);
       });
       var picked = [], pressCnt = {}, catCnt = { own: 0, comp: 0, ind: 0 };
       var Q = quotaNow();

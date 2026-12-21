@@ -37,6 +37,9 @@ POOL_CAP_PER_AFFILIATE = 300
 # 300건에서 밀려난 기사 중 전문 매체(press_tier 2) 기사를 추가로 보관 (2026-12-14 주간 리뷰: 전문지 기사가 잘려 담당자가 URL로 직접 넣던 문제)
 SPECIALIST_EXTRA_AFFILIATES = ('mitech', 'synergy', 'medica')
 SPECIALIST_EXTRA_CAP = 200
+# 그래도 밀려난 기사 중 제목에 키워드가 있는 기사를 추가로 보관 (2026-12-21 주간 리뷰: 담당자 URL 직접 추가를 줄이기 위해)
+TITLE_KW_EXTRA_AFFILIATES = ('mitech', 'synergy')
+TITLE_KW_EXTRA_CAP = 100
 AFFILIATE_ORDER = ['sangsangin', 'mitech', 'synergy', 'medica']
 # 주 1회 발행하는 구분값: 기본 수집 기간이 '최근 7일', 일별 통계(급증 배지)에서는 제외
 WEEKLY_AFFILIATES = set()      # 주 1회 발행 계열사 (현재 없음)
@@ -489,6 +492,13 @@ def keyword_relevant(kw, title, desc):
     if re.fullmatch(r'[A-Za-z0-9 .&]{1,4}', kw.strip()):
         return re.search(r'(?<![A-Za-z0-9])' + re.escape(kw.strip()) + r'(?![A-Za-z0-9])', text, re.I) is not None
     return True
+
+
+def title_has_keyword(title, kw_groups):
+    """제목에 키워드가 하나라도 있는지(띄어쓰기 무시, 짧은 영문 약어는 단어 경계)"""
+    t = compact(title)
+    return any(kw_in_text(kw, t) and keyword_relevant(kw, title, '')
+               for g in ('own', 'comp', 'ind') for kw in kw_groups.get(g, []))
 
 
 # ---------------------------------------------------------------------------
@@ -944,18 +954,31 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
         a['rank'] = compute_quick_rank(a, kw_flat_lower, core)
     collected.sort(key=lambda x: (-x['rank'], -x['pubTs']))
 
+    keep, cut_info = cap_pool(aff_key, collected, kw_groups)
+    diag.setdefault('poolCut', {})[aff_key] = cut_info
+    return keep, len(collected)
+
+
+def cap_pool(aff_key, collected, kw_groups):
+    """추천 순위로 정렬된 기사 목록에서 후보 풀에 남길 것을 고릅니다. (남길 목록, 잘림 집계) 반환"""
     # 풀 용량 제한: 자사 기사는 모두 유지, 나머지는 추천 순위 상위만
     own = [a for a in collected if a['category'] == 'own']
     rest = [a for a in collected if a['category'] != 'own']
     room = max(0, POOL_CAP_PER_AFFILIATE - len(own))
     keep = own + rest[:room]
+    cut = rest[room:]
     if aff_key in SPECIALIST_EXTRA_AFFILIATES:
-        extra = [a for a in rest[room:] if press_tier(a.get('press')) == 2][:SPECIALIST_EXTRA_CAP]
+        extra = [a for a in cut if press_tier(a.get('press')) == 2][:SPECIALIST_EXTRA_CAP]
         for a in extra:
             a['specialExtra'] = True
         keep += extra
+    titled = [a for a in cut if not a.get('specialExtra') and title_has_keyword(a.get('title', ''), kw_groups)]
+    kept_titled = titled[:TITLE_KW_EXTRA_CAP] if aff_key in TITLE_KW_EXTRA_AFFILIATES else []
+    for a in kept_titled:
+        a['titleKwExtra'] = True
+    keep += kept_titled
     keep.sort(key=lambda x: (-x['rank'], -x['pubTs']))
-    return keep, len(collected)
+    return keep, {'cut': len(cut), 'cutTitleKw': len(titled), 'titleKwKept': len(kept_titled)}
 
 
 def update_stats(stats, date_key, aff_key, articles):
@@ -1270,6 +1293,9 @@ def run_scrape():
         n_extra = sum(1 for a in collected if a.get('specialExtra'))
         if n_extra:
             used += f" / 전문지 추가 {n_extra}건 포함"
+        n_titled = sum(1 for a in collected if a.get('titleKwExtra'))
+        if n_titled:
+            used += f" / 제목 키워드 추가 {n_titled}건 포함"
         # 관리자가 URL로 직접 추가한 기사(최근 3일)는 재수집해도 후보에 남겨 둡니다
         kept_manual = keep_recent_manual((affiliates_out.get(aff_key) or {}).get('articles', []), now_dt, collected, past)
         if kept_manual:
@@ -1281,11 +1307,14 @@ def run_scrape():
             "articles": collected
         }
         log(f"[OK] {aff_key}: {len(collected)}건 저장 (수집 {total_found}건 중) - {used}")
+        c = diag.get('poolCut', {}).get(aff_key)
+        if c and c['cut']:
+            log(f"  → 상위 {POOL_CAP_PER_AFFILIATE}건 밖 {c['cut']}건 / 그중 제목에 키워드가 있는 기사(전문지 추가분 제외) {c['cutTitleKw']}건, 추가 보관 {c['titleKwKept']}건")
         if len(collected) == 0:
             zero_targets.append(aff_key)
             warn(f"{aff_key}: 수집된 기사가 0건입니다.")
         if not explicit_range and aff_key not in WEEKLY_AFFILIATES:
-            update_stats(stats, now_dt.strftime('%Y-%m-%d'), aff_key, [a for a in collected if not a.get('specialExtra')])   # 일별 통계는 기존 기준(300건) 유지
+            update_stats(stats, now_dt.strftime('%Y-%m-%d'), aff_key, [a for a in collected if not (a.get('specialExtra') or a.get('titleKwExtra'))])   # 일별 통계는 기존 기준(300건) 유지
         log(f"  → 이미 발행한 기사 제외 누계: {diag.get('dupExcluded', 0)}건 (주소 일치 {diag.get('dupUrlExcluded', 0)}건) / 비슷한 제목 표시 누계: {diag.get('simFlagged', 0)}건")
 
     pool_data["updatedAt"] = now_dt.strftime('%Y-%m-%d %H:%M:%S KST')
