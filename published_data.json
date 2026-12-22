@@ -3383,109 +3383,119 @@
     ]
   },
   "hot": {
-    "date": "2026.12.22",
-    "dayLabel": "화",
-    "publishedAt": "2026-12-21T22:34:10.952Z",
+    "date": "2026.12.23",
+    "dayLabel": "수",
+    "publishedAt": "2026-12-22T21:51:06.235Z",
     "items": [
       {
         "cat": "ent",
-        "press": "SBS",
-        "title": "임지연·소지섭·김지원·장나라, 'SBS연기대상' 대상 후보 4인 확정…트...",
-        "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326204&plink=ORI&cooper=NAVER",
-        "naverUrl": "https://m.entertain.naver.com/article/416/0000328798",
-        "summary": "앞서 1차 티저가 '7년 연속 드라마 2049 시청률 1위'를 기록한 SBS 드라마 유니버스의 총결산을 알렸다면... 작품은 전국 시청률 11.8% 기록과 함께 넷플릭스 글로벌 비영어 쇼 부문 1위에 오르며 국내외 ",
-        "pubDateISO": "2026-12-21T10:21:00+09:00",
-        "n": 13
-      },
-      {
-        "cat": "ent",
-        "press": "MBC",
-        "title": "\"총각 이자 뿌세요\"…허경환 결혼·임신에 KBS 동기들 깜짝 [소셜in]",
-        "url": "http://enews.imbc.com/News/RetrieveNewsInfo/528830",
-        "naverUrl": "https://m.entertain.naver.com/article/408/0000331898",
-        "summary": "마음을 지켜가며 차분히 준비해 나가려 한다\"고 덧붙였다. 한편 허경환은 2007년 KBS 22기 공채 코미디언으로 데뷔해 KBS 2TV '개그콘서트'에서 다수의 유행어를 탄생시켰다. 최근 MBC '놀면 뭐하니?'를 ",
-        "pubDateISO": "2026-12-21T18:02:00+09:00",
-        "n": 7
-      },
-      {
-        "cat": "tech",
-        "press": "매일경제",
-        "title": "신화인터텍, OLED용 액정형 편광필름 내년 상반기 출시…두께 20% 축소",
-        "url": "https://www.mk.co.kr/article/12239434",
-        "naverUrl": "https://n.news.naver.com/mnews/article/009/0005780801?sid=101",
-        "summary": "상반기 출시한다고 21일 밝혔다. 신제품은 기존 편광필름보다 두께를 20% 줄인 초박형 제품으로, 스마트워치·폴더블폰 등 얇은 디스플레이가 필요한 기기에 유리하다. 외광 반사를 낮춰 야외 시인성을 높이고...",
-        "pubDateISO": "2026-12-21T16:47:00+09:00",
-        "n": 55
-      },
-      {
-        "cat": "tech",
-        "press": "KBS",
-        "title": "한은 “내년 미국 물가 오름세 둔화…연준 목표치 상당 기간 웃돌 것”",
-        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744777&ref=A",
-        "naverUrl": "https://n.news.naver.com/mnews/article/056/0012317738?sid=104",
-        "summary": "자체 반도체와 전력 조달까지 떠안는 구조가 다르다고 분석했습니다. 짧은 반도체 교체 주기와 상시 전력·연산 비용, 안보·전력 규제 탓에 투자비 회수에는 더 긴 시간이 걸릴 수 있다는 지적입니다. 재정 측면에서는...",
-        "pubDateISO": "2026-12-22T05:28:00+09:00",
-        "n": 5
-      },
-      {
-        "cat": "sports",
-        "press": "JTBC",
-        "title": "'잠실 라이벌 이적' 박동원, 두산과 4년 총액 50억원 계약…양의지와 한...",
-        "url": "https://news.jtbc.co.kr/article/NB12334111?influxDiv=NAVER",
-        "naverUrl": "https://m.sports.naver.com/kbaseball/article/437/0000526651",
-        "summary": "포수 양의지와의 만남 국가대표 안방을 지켰던 두 사람 화끈한 50억 원 투자 서른아홉 양의지에 서른여섯 박동원까지 잠실 라이벌로 마주했던 두 포수가 이제는 한솥밥을... 두산은 국가대표 안방 듀오 구축하고...",
-        "pubDateISO": "2026-12-21T17:58:00+09:00",
-        "n": 11
-      },
-      {
-        "cat": "sports",
-        "press": "서울경제",
-        "title": "‘이강인 69분’ 아틀레티코, 리그 4경기 만에 승전고",
-        "url": "https://www.sedaily.com/article/20129019?ref=naver",
-        "naverUrl": "https://m.sports.naver.com/wfootball/article/011/0004694866",
-        "summary": "선발 출전한 이강인은 공격포인트는 없었지만 날카로운 패스와 돌파로 팀 공격에 힘을 보탰다... 선발 출전한 이강인은 후반 24분 마르크 푸빌과 교체될 때까지 69분간 뛰었다. 두 차례 슈팅을 시도했으나 모두 상대..",
-        "pubDateISO": "2026-12-21T07:48:00+09:00",
-        "n": 8
-      },
-      {
-        "cat": "issue",
-        "press": "뉴스1",
-        "title": "쿠팡, 서울 중랑구 에너지 취약계층 200가구에 난방키트 지원",
-        "url": "https://www.news1.kr/industry/distribution/6393830",
-        "naverUrl": "https://n.news.naver.com/mnews/article/421/0009356911?sid=101",
-        "summary": "이번 봉사활동은 겨울철 한파에 취약한 이웃들의 난방비 부담을 덜고 건강한 겨울나기를 지원하기 위해... 쿠팡 사회공헌실 관계자는 \"한파를 앞두고 난방비 걱정이 큰 이웃 여러분께 임직원들이 정성껏 준비한...",
-        "pubDateISO": "2026-12-21T14:38:00+09:00",
-        "n": 13
-      },
-      {
-        "cat": "issue",
-        "press": "MBC",
-        "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입‥할리우드 신기록",
-        "url": "https://imnews.imbc.com/news/2026/world/article/10002020_36925.html",
-        "naverUrl": "https://n.news.naver.com/mnews/article/214/0001543425?sid=104",
-        "summary": "마블 시리즈 새 영화 '어벤져스: 둠스데이'가 개봉 첫 주말에 북미에서만 5천억 원에 육박하는 흥행 수입을 올려 할리우드 신기록을 세웠습니다. 블룸버그 통신과 할리우드리포터 등은 현지시간 20일 '둠스데이' 개봉..",
-        "pubDateISO": "2026-12-21T10:49:00+09:00",
+        "press": "머니투데이",
+        "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트 위탁 논의\"",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/22/2026122220253782413",
+        "naverUrl": "https://m.entertain.naver.com/article/008/0005459120",
+        "summary": "이후 민지가 내년 봄 촬영에 돌입하는 새 드라마 '서울예전'을 통해 연기 데뷔에 나선다는 보도가 나오기도 했으나, 당시 어도어는 \"현재 출연이 결정된 작품은 없다\"고 밝혔다.",
+        "pubDateISO": "2026-12-22T21:04:00+09:00",
         "n": 9
       },
       {
-        "cat": "life",
-        "press": "뉴시스",
-        "title": "신한은행, 퇴직연금 로보어드바이저 일임서비스 출시",
-        "url": "https://www.newsis.com/view/NISX20261221_0003918145",
-        "naverUrl": "https://n.news.naver.com/mnews/article/003/0014397674?sid=101",
-        "summary": "퇴직연금 로보어드바이저 일임서비스를 혁신금융서비스로 지정했다신한은행은 개인형퇴직연금(IRP) 고객의 자산관리를 지원하기 위해 모바일뱅킹 앱 '신한 슈퍼SOL'에서 퇴직연금 로보어드바이저(RA) 일임서비스를...",
-        "pubDateISO": "2026-12-21T17:25:00+09:00",
-        "n": 59
+        "cat": "ent",
+        "press": "머니투데이",
+        "title": "김종국 \"정자 2억 마리\" 검사결과 깜짝...내년 2세 계획",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/23/2026122305563146154",
+        "naverUrl": "https://m.entertain.naver.com/article/008/0005459187",
+        "summary": "지난 22일 방송된 KBS2 예능 프로그램 '옥탑방의 문제아들'에는 개그맨 김준호·개그우먼 김지민 부부가 출연했다. 이날 방송에서 김준호는 김종국과 누가 진정한 남자인지 겨뤄보자고 제안했다. 김준호는 김종국의 남성.",
+        "pubDateISO": "2026-12-23T06:17:00+09:00",
+        "n": 3
+      },
+      {
+        "cat": "tech",
+        "press": "헤럴드경제",
+        "title": "삼성전자 반도체 하반기 성과급, 메모리는 100%…모바일은 최저",
+        "url": "https://biz.heraldcorp.com/article/10977587?ref=naver",
+        "naverUrl": "https://n.news.naver.com/mnews/article/016/0002740491?sid=101",
+        "summary": "평가받는 ‘갤럭시 Z 폴드 8’를 출시하고도 적자를 낸 모바일경험(MX)사업부 직원은 25% 장려금을 받게... 올해 ‘갤럭시 폴드 8’을 출시하며 다시 폴더블폰의 강자로서 존재감을 확인했지만 적자를 면치 못한...",
+        "pubDateISO": "2026-12-22T16:49:00+09:00",
+        "n": 17
+      },
+      {
+        "cat": "tech",
+        "press": "조선비즈",
+        "title": "LG유플러스, AI로 유해 이미지 감지하는 ‘U+ 키즈폰 무너폰3’ 출시... ...",
+        "url": "https://biz.chosun.com/it-science/ict/2026/12/22/LOWZXY6P4BB5NAL2PX5J65T2SA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "naverUrl": "https://n.news.naver.com/mnews/article/366/0001213185?sid=105",
+        "summary": "LG유플러스가 인공지능(AI)을 활용해 유해 이미지를 감지하고 자녀의 스마트폰 이용 습관을 관리할 수 있는 ‘U+키즈폰 무너폰3’를 23일 출시한다고 22일 밝혔다. 삼성전자 갤럭시 A17 LTE를 기반으로 한 신제",
+        "pubDateISO": "2026-12-22T09:06:00+09:00",
+        "n": 25
+      },
+      {
+        "cat": "tech",
+        "press": "SBS",
+        "title": "S&P, 엔비디아 신용등급 강등…주가도 '휘청'",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905675&plink=ORI&cooper=NAVER",
+        "naverUrl": "https://n.news.naver.com/mnews/article/055/0001412459?sid=104",
+        "summary": "엔비디아는 최근 황 CEO가 중국 스파이 의혹을 사는 여성과 불륜을 저지른 것에 더해 중국으로의 반도체 칩 밀반입을 알고도 묵인한 것 아니냐는 의혹으로 각종 논란에 휩싸였습니다. 미국 의회가 전날 반도체...",
+        "pubDateISO": "2026-12-23T05:55:00+09:00",
+        "n": 12
+      },
+      {
+        "cat": "sports",
+        "press": "동아일보",
+        "title": "이강인, 2년 연속 KFA 올해의 선수",
+        "url": "https://www.donga.com/news/Sports/article/all/20261223/135250846/2",
+        "naverUrl": "https://m.sports.naver.com/kfootball/article/020/0003771880",
+        "summary": "‘슛돌이’ 이강인(아틀레티코 마드리드·사진)이 2년 연속 대한축구협회(KFA) 올해의 선수로 선정됐다. KFA는 22일 서울월드컵경기장에서 ‘2026 KFA 어워즈’를 열고 이강인을 남자부 올해의 선수로 선정했다. ",
+        "pubDateISO": "2026-12-23T04:36:00+09:00",
+        "n": 41
+      },
+      {
+        "cat": "sports",
+        "press": "뉴스1",
+        "title": "이현중, G리그 윈터 쇼케이스 마지막 경기서 12점 5리바운드",
+        "url": "https://www.news1.kr/sports/basketball/6395202",
+        "naverUrl": "https://m.sports.naver.com/basketball/article/421/0009359261",
+        "summary": "미국프로농구(NBA) 입성을 노리는 이현중(립시티 리믹스)이 G리그 윈터 쇼케이스 마지막 경기에서 12점 5리바운드를 기록했다. 장기인 3점 슛에서 아쉬움을 남긴 이현중은 NBA 구단 관계자들에게 강렬한 인상을 남기",
+        "pubDateISO": "2026-12-22T14:23:00+09:00",
+        "n": 18
+      },
+      {
+        "cat": "issue",
+        "press": "SBS",
+        "title": "체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903872&plink=ORI&cooper=NAVER",
+        "naverUrl": "https://m.sports.naver.com/general/article/055/0001412223",
+        "summary": "손흥민이 '96라인' 후배들과의 갈등 속에서도 차범근 전 국가대표 감독을 넘어 한국 남자 A매치 최다 골 신기록을 세운 뉴스가 6위(139점)였습니다. 다만, YTN은 이 항목을 '축구대표팀 내분…저무는 '캡틴' 손",
+        "pubDateISO": "2026-12-22T08:22:00+09:00",
+        "n": 7
+      },
+      {
+        "cat": "issue",
+        "press": "TV조선",
+        "title": "[날씨] 23일 추위 대신 미세먼지…성탄절 강추위",
+        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290311.html",
+        "naverUrl": "https://n.news.naver.com/mnews/article/448/0000659131?sid=103",
+        "summary": "주말에는 영하 10도 안팎의 강력한 한파가 찾아오면서 올겨울 들어 가장 추운 날씨를 보일 전망입니다. 내일도 대기 정체로 미세먼지가 쌓이면서 서울과 경기, 충북과 대구는 종일 초미세먼지 농도 ‘나쁨’ 단계가...",
+        "pubDateISO": "2026-12-22T21:53:00+09:00",
+        "n": 3
       },
       {
         "cat": "life",
-        "press": "한국경제",
-        "title": "SK바이오사이언스, 영아 RSV 예방항체 임상 1b상 승인",
-        "url": "https://www.hankyung.com/article/202612211814i",
-        "naverUrl": "https://n.news.naver.com/mnews/article/015/0005367879?sid=105",
-        "summary": "한편 SK바이오사이언스는 사노피와 공동 개발 중인 21가 폐렴구균 백신의 글로벌 임상 3상을 비롯해 주사형 로타바이러스 백신, 메신저 리보핵산(mRNA) 기반 백신, 패치형 독감 백신 등으로 감염병 예방 의약품 개발",
-        "pubDateISO": "2026-12-21T08:43:00+09:00",
-        "n": 13
+        "press": "헤럴드경제",
+        "title": "SK에코플랜트, 용인 반도체 클러스터 인근 마을회관 개보수…지역사회...",
+        "url": "https://biz.heraldcorp.com/article/10977225?ref=naver",
+        "naverUrl": "https://n.news.naver.com/mnews/article/016/0002740374?sid=101",
+        "summary": "이날 행사에서는 의료봉사단체 열린의사회와 함께 응급의학과·마취통증의학과·한의학 진료 및 기초 건강검진을 진행했다. 지역주민들에게 필요한 의약품과 구호물품도 제공했다. 어르신들의 디지털 활용 능력을 높이기...",
+        "pubDateISO": "2026-12-22T13:34:00+09:00",
+        "n": 22
+      },
+      {
+        "cat": "life",
+        "press": "SBS",
+        "title": "'TIGER 글로벌메모리반도체TOP10' ETF 신규 상장",
+        "url": "https://biz.sbs.co.kr/article_hub/20000354335?division=NAVER",
+        "naverUrl": "https://n.news.naver.com/mnews/article/374/0000550767?sid=101",
+        "summary": "개인연금과 퇴직연금(DC·IRP), ISA 계좌에서도 투자할 수 있습니다. 김상율 미래에셋자산운용 글로벌ETF운용본부장은 \"5개국의 HBM·DRAM·낸드·HDD 제조사를 빠짐없이 담아 AI 시대 메모리 산업 전체의.",
+        "pubDateISO": "2026-12-22T11:22:00+09:00",
+        "n": 23
       }
     ]
   },
@@ -3551,6 +3561,17 @@
     "쿠팡서울중랑구에너지취약계층200가구에난방키트지원",
     "둠스데이개봉주말북미5천억원흥행수입할리우드신기록",
     "신한은행퇴직연금로보어드바이저일임서비스출시",
-    "sk바이오사이언스영아rsv예방항체임상1b상승인"
+    "sk바이오사이언스영아rsv예방항체임상1b상승인",
+    "어도어뉴진스민지배우전문매니지먼트위탁논의",
+    "김종국정자2억마리검사결과깜짝내년2세계획",
+    "삼성전자반도체하반기성과급메모리는100모바일은최저",
+    "lg유플러스ai로유해이미지감지하는u키즈폰무너폰3출시",
+    "sp엔비디아신용등급강등주가도휘청",
+    "이강인2년연속kfa올해의선수",
+    "이현중g리그윈터쇼케이스마지막경기서12점5리바운드",
+    "체육기자선정올해톱뉴스는한국축구월드컵조별리그탈락",
+    "23일추위대신미세먼지성탄절강추위",
+    "sk에코플랜트용인반도체클러스터인근마을회관개보수지역사회",
+    "tiger글로벌메모리반도체top10etf신규상장"
   ]
 }
