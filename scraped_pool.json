@@ -5309,8 +5309,78 @@
     "mitech": {
       "scrapedAt": "2026-12-23 06:23:30 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.22 ~ 2026.12.23",
-      "count": 624,
+      "count": 626,
       "articles": [
+        {
+          "id": 1797979071785,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 22일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241679",
+          "pubDateISO": "2026-12-22T16:00:00+09:00",
+          "time": "2026.12.22 16:00",
+          "pubTs": 1797922800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/TslxS6",
+          "addedTs": 1797979071.78398,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-22",
+            "title": "[의료기기업계 소식] 12월 21일",
+            "score": 0.43
+          },
+          "summary": "■고려대 구로병원, 우즈베키스탄 구순구개열 환자 대상 의료봉사 펼쳐고려대 구로병원(원장 민병욱)은 지난 12월9일부터 12일까지 4일간 우즈베키스탄 타슈켄트 국립의과대학(TSMU)을 찾아 구순구개열 환자의 2차 변형 교정을 위한 의료봉사활동을 펼쳤다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241679_117090_3022_v150.jpg"
+        },
+        {
+          "id": 1797979071784,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 22일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241696",
+          "pubDateISO": "2026-12-22T16:00:00+09:00",
+          "time": "2026.12.22 16:00",
+          "pubTs": 1797922800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/Vwcvhd",
+          "addedTs": 1797979071.78398,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-22",
+            "title": "[의료기기업계 소식] 12월 21일",
+            "score": 0.43
+          },
+          "summary": "■ 노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가노을 주식회사(대표 임찬양, 이하 ‘노을’)는 대한민국 정부가 파견한 ‘한-멕시코 AI·디지털정부 민관협력사절단’에 참가해, 멕시코시티에서 열린 민관협력포럼에서 기업 발표를 진행하고 현지 관계자들과 교류했다고 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241696_117160_1946_v150.jpg"
+        },
+        {
+          "id": 1797979071783,
+          "category": "ind",
+          "press": "전자신문",
+          "title": "[기획]강원에서 유럽 병원까지…AI 헬스케어 특구, 해외 진출 길 열다",
+          "url": "https://www.etnews.com/20261222000067",
+          "pubDateISO": "2026-12-22T17:00:00+09:00",
+          "time": "2026.12.22 17:00",
+          "pubTs": 1797926400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/vEejh3",
+          "addedTs": 1797979071.78398,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "강원지역 인공지능(AI) 헬스케어 기업이 개발한 제품을 유럽 병원에 공급하려면 무엇부터 준비해야 할까. 기술력과 제품 경쟁력을 갖췄다고 곧바로 시장에 진입할 수 있는 것은 아니다. 의료데이터 보호 규정부터 연구윤리심의, 병원 정보기술(IT) 시스템과 보안 요건, 현지 법률 검토까지 넘어야 할 관문이 적지 않다.",
+          "image": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.15df676668b94006a9659b3129db29c6_P1.jpg"
+        },
         {
           "id": 1797979009313,
           "category": "ind",
@@ -12211,24 +12281,6 @@
           "selected": false,
           "naverUrl": "https://n.news.naver.com/mnews/article/296/0000108929?sid=103",
           "summary": "식품의약품안전처가 2019년 발표한 연구에 따르면, 세척한 부추를 실온에서 12시간 보관했을 때 병원성 대장균 수가 평균 2.7배 증가했다. 케일에서는 유해균인 폐렴간균이 평균 7배 늘었다. 반면 냉장 상태에서는 세척...",
-          "rank": 43,
-          "specialExtra": true
-        },
-        {
-          "id": 1797974611594,
-          "category": "ind",
-          "press": "전자신문",
-          "title": "[기획]강원에서 유럽 병원까지…AI 헬스케어 특구, 해외 진출 길 열다",
-          "url": "https://www.etnews.com/20261222000067",
-          "pubDateISO": "2026-12-22T17:01:00+09:00",
-          "time": "2026.12.22 17:01",
-          "pubTs": 1797926460.0,
-          "matchedKw": "AI 의료",
-          "source": "naver",
-          "duplicate": false,
-          "selected": false,
-          "naverUrl": "https://n.news.naver.com/mnews/article/030/0003499789?sid=102",
-          "summary": "AI 헬스케어 제품의 현지 검증에는 의료기관과의 협력만으로 해결하기 어려운 문제가 많다. 연구윤리심의가 필요한 경우 관련 절차를 검토해야 하고 의료정보를 활용하는 기술은 데이터 보호 규정과 정보보안 요건도...",
           "rank": 43,
           "specialExtra": true
         },
@@ -35354,78 +35406,29 @@
     "2026-12-23": 414
   },
   "manualAdd": {
-    "runAt": "2026-12-23 07:36:49 KST",
+    "runAt": "2026-12-23 07:37:51 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/kwVqZu",
+        "url": "https://is.gd/vEejh3",
         "ok": true,
-        "title": "Field Safety Notice Cook Medical Instinct Plus Endoscopic Clipping Device",
-        "error": "",
-        "press": "NHS Supply Chain"
-      },
-      {
-        "url": "https://is.gd/TXCDi3",
-        "ok": true,
-        "title": "Olympus представляет в России ультразвуковой процессор нового поколения EU-ME3 для диагностики заболеваний желудочно-кишечного тракта и органов дыхания",
-        "error": "",
-        "press": "press-release"
-      },
-      {
-        "url": "https://is.gd/csXGP1",
-        "ok": true,
-        "title": "Colonoscopy Infection Lawsuit Claims Olympus Endoscopes Harbor Dangerous Bacteria",
-        "error": "",
-        "press": "AboutLawsuits.com"
-      },
-      {
-        "url": "https://is.gd/wyphbe",
-        "ok": true,
-        "title": "“좁아진 담관, 수술 없이 찾을 순 없을까\" … 진료실 고민, AI로 풀었다",
-        "error": "",
-        "press": "뉴데일리"
-      },
-      {
-        "url": "https://is.gd/L4YncK",
-        "ok": true,
-        "title": "딥노이드, 생성형 AI 'M4CXR' 클라우드 허가…중소병원 공략",
+        "title": "[기획]강원에서 유럽 병원까지…AI 헬스케어 특구, 해외 진출 길 열다",
         "error": "",
         "press": "전자신문"
       },
       {
-        "url": "https://is.gd/XbArnb",
+        "url": "https://is.gd/Vwcvhd",
         "ok": true,
-        "title": "양산부산대병원, AI 수술로봇 개발 2단계 진출",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/74efoe",
-        "ok": true,
-        "title": "입원환자 AI 모니터링 4만병상 시대…새해 1.8兆 시장 열린다",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/kzorz3",
-        "ok": true,
-        "title": "정부, 내년 보건의료 R&D에 2조5290억 투입…AI 병원·자율수술 등 30대 유망기술 선정",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/Lj8VMw",
-        "ok": true,
-        "title": "의료기기산업협회, ‘의료 AI 건강보험 정식등재 방안’ 국회토론회 개최",
+        "title": "[의료기기업계 소식] 12월 22일",
         "error": "",
         "press": "의사신문"
       },
       {
-        "url": "https://is.gd/LrJcVj",
+        "url": "https://is.gd/TslxS6",
         "ok": true,
-        "title": "첨단의료복합단지 생산시설 면적 상한 3배로 확대",
+        "title": "[병원계 소식] 12월 22일",
         "error": "",
-        "press": "연합뉴스"
+        "press": "의사신문"
       }
     ]
   },
