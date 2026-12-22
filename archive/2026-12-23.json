@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-23",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.23",
+      "quote": "과거는 바꿀 수 없지만 미래는 아직 우리의 힘 안에 있다.",
+      "author": "메리 픽퍼드",
+      "articles": [
+        {
+          "category": "own",
+          "press": "서울경제",
+          "title": "상상인, 자사주 401만 주 소각… 발행주식 7.3%",
+          "url": "https://www.sedaily.com/article/20129783?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004695495?sid=101",
+          "summary": "유준원 상상인 대표는 “올해 취득한 자기주식과 기존 보유 주식을 모두 소각하기로 한 것은 주주가치를 높이기 위한 결정”이라며 “앞으로도 주주와 소통하며 주주환원에 힘쓰겠다”고 말했다.",
+          "pubDateISO": "2026-12-22T15:38:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "카카오뱅크, 신용보증기금과 200억 규모 대출 공급...\"포용금융 확대\"",
+          "url": "https://www.fnnews.com/news/202612221700111199",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005623196?sid=101",
+          "summary": "카카오뱅크가 신용보증기금과 함께 중소기업과 개인사업자 금융 지원을 위한 특별출연 업무 협약을 체결했다. 22일 금융권에 따르면 지난 21일 카카오뱅크는 경기 성남시 카카오뱅크 판교오피스에서 신용보증기금과...",
+          "pubDateISO": "2026-12-22T17:31:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "\"STO 인프라 사활\"… 증권사 17곳, 504억 쏟는다",
+          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122219402753131",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005459141?sid=101",
+          "summary": "이달에만 △한화투자증권-KB증권 △NH투자증권·키움증권·코스콤 △신한투자증권-블루어드(디지털금융 IT·컨설팅 기업) △한화자산운용-온도파이낸스(글로벌 실물자산 토큰화 플랫폼) 등 MOU(업무협약) 소식이...",
+          "pubDateISO": "2026-12-23T03:30:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "한투증권, MTS 잔고 화면 개편…AI 투자정보 서비스 확대",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919873",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014400536?sid=101",
+          "summary": "한국투자증권은 모바일트레이딩시스템(MTS) '한국투자' 앱의 주식 잔고 화면을 전면 개편하고 인공지능(AI) 기반 투자정보 서비스를 확대한다고 22일 밝혔다. 한국투자증권은 보유주식과 실현손익, 주문내역, 배당정보 등...",
+          "pubDateISO": "2026-12-22T17:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "헤럴드경제",
+          "title": "서울IR·유진투자증권, 비상장 유망기업 투자설명회 개최",
+          "url": "https://biz.heraldcorp.com/article/10977034?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002740255?sid=101",
+          "summary": "국내 기업설명(IR·Investor Relations)·홍보(PR·Public Relations) 전문 컨설팅 기업 서울IR네트워크가 유진투자증권과 국내 유망 비상장기업의 사업 경쟁력을 소개하고 투자자와의 접점을 확대하기 위한 기업설명회를...",
+          "pubDateISO": "2026-12-22T11:13:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "연말 IPO 줄철회에 FI 회수 '빨간불'…5175억 불발",
+          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122213264684359",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005458864?sid=101",
+          "summary": "PEF(사모펀드) 운용사 뉴젠인베스트먼트도 대신증권과 결성한 신기술투자조합을 통해 2023년 ESS(에너지저장장치)·수소연료전지 소재 기업 제이앤티지에 200억원을 투자했다. 뉴젠인베스트먼트는 IBK투자증권과...",
+          "pubDateISO": "2026-12-22T15:19:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "생산적금융 332.9조원 공급…금융위 \"지역·중소·벤처로 확산 당부\"",
+          "url": "https://biz.sbs.co.kr/article_hub/20000354352?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000550790?sid=101",
+          "summary": "이날 회의에는 금융감독원과 8대 금융지주(KB·신한·하나·우리·농협·BNK·iM·JB), 한국투자증권, 미래에셋증권, 교보생명, 삼성화재, 한국산업은행, 중소기업은행, 한국수출입은행 관계자들이 참석했습니다....",
+          "pubDateISO": "2026-12-22T12:00:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "'경제 검찰 '금융위·공정위·국세청·금감원 4자, 민생침해 범죄 공동대...",
+          "url": "https://www.fnnews.com/news/202612221606265259",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005623154?sid=101",
+          "summary": "공정위가 선불식 할부거래업자의 지배주주 신용공여와 관련해 합동 조사 요청 시 금융당국이 조사 인력을 지원하기로 했다. 금감원이 확보한 불법 업자 혐의 정보를 국세청에 통보하면, 국세청은 이를 토대로 탈세 혐의를...",
+          "pubDateISO": "2026-12-22T16:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "집 팔아 주식 투자한 금감원장도 “요즘 계좌 안 본다”…‘코스피 1만...",
+          "url": "https://www.sedaily.com/article/20129501?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004695277?sid=101",
+          "summary": "‘코스피 1만’ 내다봤던 월가…잇따라 전망치 하향 개인 투자자들의 손실이 커진 가운데 외국계 투자은행(IB)들도 내년 국내 증시 전망을 보수적으로 다시 잡고 있다. JP모건은 지난 7일(현지시간) 보고서에서...",
+          "pubDateISO": "2026-12-22T08:15:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "[단독] 은행 3곳 중 1곳, 연말 충당금 적립률 더 낮춘다…금감원에 혼쭐",
+          "url": "https://biz.sbs.co.kr/article_hub/20000354342?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000550781?sid=101",
+          "summary": "그런데 이런 와중에 일부 은행들이 연말 대손충당금 적립률을 오히려 낮추겠다는 계획을 냈다가 금감원에... 이에 금감원이 어제(21일) 은행 담당자들을 불러, 부실은 느는데 충당금이 줄어드는 게 맞는지 다시...",
+          "pubDateISO": "2026-12-22T11:49:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "홍콩 증권사 해킹 비상…금융당국 보안 강화 지시",
+          "url": "https://view.asiae.co.kr/article/2026122214411859038",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005859760?sid=101",
+          "summary": "홍콩 금융당국이 잇따른 무단 주식거래로 금융기관의 시스템 보안 취약점에 대한 우려가 커지자 사이버 보안 강화에 나섰다. 21일(현지시간) 블룸버그통신은 홍콩 증권선물위원회(SFC)가 금융기관들에 사이버 보안 강화...",
+          "pubDateISO": "2026-12-22T14:45:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "제조사 교육 안 받은 은행원, ELS·ETF·펀드 못 판다",
+          "url": "https://www.news1.kr/finance/general-finance/6394124",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009357905?sid=101",
+          "summary": "앞으로 은행에서 주가연계증권(ELS)이나 상장지수펀드(ETF), 펀드 등 비예금상품을 판매하려는 직원은 반드시... 당시 금감원은 2020년 파생결합펀드(DLF) 사태와 지난해 홍콩 H지수 주가연계증권(ELS) 후속 조치로 판매...",
+          "pubDateISO": "2026-12-22T06:05:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "저신용자 '月 1만원 갚는 대출' 나온다",
+          "url": "https://www.hankyung.com/article/2026122261831",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005368677?sid=101",
+          "summary": "금융당국은 내년 40만 명에게 총 6000억원을 공급하고, 향후 지원 규모를 1조5000억원(100만 명)까지 늘린다는 계획이다. 성실 상환자의 금융 부담을 줄이는 방안도 담겼다. 햇살론 이용자가 대출금을 연체 없이...",
+          "pubDateISO": "2026-12-22T18:07:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "'지방 이전' 오늘 발표…한은 \"포함되면 파업\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905645&plink=ORI&cooper=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/055/0001412466?sid=101",
+          "summary": "한국은행의 지방 이전이 확실시되는 가운데, 한은 노조는 최종적으로 오늘 명단에 포함된다면 총파업 절차에 들어간다는 계획입니다. 유수환 기자입니다. <기자> 출근길과 점심시간 피켓 시위부터 퇴근 후 장외 집회까지....",
+          "pubDateISO": "2026-12-23T06:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "적대적 M&A 활성화하려다 소액주주 잡을라…\"정교한 설계 필요\"",
+          "url": "https://www.mt.co.kr/stock/2026/12/23/2026122215545711456",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005459052?sid=101",
+          "summary": "현재 한국거래소 규정상 일반주주 지분율이 코스피 5%, 코스닥 20%에 미달하면 관리종목 지정 사유가 될 수 있다. 미달 상태가 2년 연속 이어지면 상장폐지 사유가 될 수 있다. 상장유지 요건이 강화돼 상장폐지에 이를 경우...",
+          "pubDateISO": "2026-12-22T17:40:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "'AI금융비서' 시대 본격화...초고속 뱅크런 위험도 '쑥'",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05369366645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006429533?sid=101",
+          "summary": "금융당국 관계자는 “현행 은행 건전성 규제인 유동성커버리지비율(LCR)이 AI로 인한 환경 변화를 충분히 반영하지 못하고 있는 게 사실”이라며 “바젤은행감독위원회 차원에서도 제도 개선 논의가 이뤄지고 있다”...",
+          "pubDateISO": "2026-12-22T18:32:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "헤럴드경제",
+          "title": "코스닥 상폐 기준 바꾼 공무원에 1000만원…중기부, 성과 포상",
+          "url": "https://biz.heraldcorp.com/article/10977676?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002740574?sid=101",
+          "summary": "금융당국과 10여 차례 협의를 거쳐 상장폐지 기준에 이익 요건을 추가하고 회복 기간을 최대 360일로 확대하는 한편 이의신청 절차를 신설하는 성과를 거뒀다. 이에 따라 약 400개 기업이 실질적인 기준에 따라 심사받을...",
+          "pubDateISO": "2026-12-23T06:01:00+09:00"
+        }
+      ]
+    }
+  }
+}
