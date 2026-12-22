@@ -165,6 +165,150 @@
           "pubDateISO": "2026-12-23T06:01:00+09:00"
         }
       ]
+    },
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.23",
+      "quote": "과거는 바꿀 수 없지만 미래는 아직 우리의 힘 안에 있다.",
+      "author": "메리 픽퍼드",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "노안도 안약으로 개선…대웅제약 ‘니어에이드’ 식약처 허가",
+          "url": "https://www.hankyung.com/article/202612226280i",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005368671?sid=105",
+          "summary": "대웅제약이 노안을 안약으로 개선하는 치료제를 국내에 선보인다. 하루 한 번 점안하면 가까운 물체를 보는 시력을 개선하는 전문의약품으로, 내년 2월 출시할 예정이다. 대웅제약은 지난 15일 식품의약품안전처로부터...",
+          "pubDateISO": "2026-12-22T18:05:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "온코닉 \"JPM 3년 연속 초청…기술수출 기회 모색\"",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919528",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014399890?sid=102",
+          "summary": "온코닉테라퓨틱스가 내년 JP모건 헬스케어 콘퍼런스(JPM)에서 차세대 신약 후보물질을 앞세워 글로벌 제약사들과 사업협력 논의에 나선다. 비만·악액질 분야의 근육대사 신약과 항암 후보물질을 중심으로 기술이전...",
+          "pubDateISO": "2026-12-22T14:57:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "아시아경제",
+          "title": "셀트리온, 4중 작용 비만약 美 임상 시동…내달 IND 제출",
+          "url": "https://view.asiae.co.kr/article/2026122211193713642",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005859624?sid=101",
+          "summary": "셀트리온은 4중 작용 비만치료제 후보물질 'CT-G32/SCO-940'의 주요 독성시험을 완료하고 미국 식품의약국(FDA)에 임상시험계획(IND)을 내년 1월 제출할 예정이라고 22일 밝혔다. 셀트리온은 독성시험 결과에 대한 최종...",
+          "pubDateISO": "2026-12-22T11:19:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "서울경제",
+          "title": "제론셀베인, PDRN 주사제 ‘셀베인주’ 서울대병원·용인세브란스 공급...",
+          "url": "https://www.sedaily.com/article/20129824?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004695525?sid=101",
+          "summary": "회사는 2023년 6월 식품의약품안전처로부터 셀베인주의 품목허가를 받았다. 이번 대학병원 도입 확정을 계기로 신규 공급처 확보와 의료전문가 대상 학술 활동을 확대할 방침이다. 아울러 연구개발 역량과 의약품 공급...",
+          "pubDateISO": "2026-12-22T16:24:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "中 푸싱제약, 아리바이오 '먹는 치매약' 낙점…7조 계약 \"본격화\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/22/2026122213434631366",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005458855?sid=101",
+          "summary": "중국 대형 제약사인 푸싱제약이 한국 아리바이오가 개발한 먹는(경구용) 치매(알츠하이머병) 치료제 'AR1001'의 글로벌 사업권을 확보했다. 최대 7조원 규모의 계약을 본격화하면서 임상 3상 결과를 앞세운...",
+          "pubDateISO": "2026-12-22T15:08:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "아시아경제",
+          "title": "동화약품, 실적 개선 발판 삼아 기업가치 제고 나선다",
+          "url": "https://view.asiae.co.kr/article/2026122209235912756",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005859459?sid=101",
+          "summary": "입술염 치료제 '큐립연고'는 누적 매출 100억원을 돌파하며 일반의약품 부문의 신규 성장 품목으로 자리 잡았다. 대표 브랜드 활명수는 글로벌 브랜드 'K.O.D'를 통해 해외 시장 진출을 추진하고 있다. 활명수 브랜드를...",
+          "pubDateISO": "2026-12-22T09:23:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "대웅제약이 투자한 '폐기능검사기' 스타트업, 생산량 2배 ↑",
+          "url": "https://www.mt.co.kr/future/2026/12/22/2026122115054756302",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005458548?sid=101",
+          "summary": "올해 초 대웅제약에서 전략적 투자(SI)를 유치하고 공급 계약도 체결해 의원급 병·의원 및 건강검진센터 공급을 확대해가고 있다. 이번 증설은 내년부터 바뀌는 건강보험 제도를 겨냥한 행보다. 보건복지부는 내년 1월...",
+          "pubDateISO": "2026-12-22T08:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "경향신문",
+          "title": "에이피알 메디큐브, PDRN 콜라겐 멀티밤 글로벌 누적 판매량 500만 개 돌...",
+          "url": "https://sports.khan.co.kr/article/202612221642003?pt=nv",
+          "naverUrl": "https://n.news.naver.com/mnews/article/144/0001156240?sid=101",
+          "summary": "뷰티 기업 에이피알(대표이사 김병훈)의 대표 뷰티 브랜드 메디큐브가 북미 시장 내 인기 아래 ‘PDRN 핑크 콜라겐 볼륨 멀티밤의’ 누적 판매량 500만 개를 돌파했다 에이피알은 최근 ‘PDRN 핑크 콜라겐 볼륨 멀티밤’의...",
+          "pubDateISO": "2026-12-22T16:43:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "나날, 바쿠치올 PDRN 앰플 출시…롱제비티 스킨케어 시장 진출",
+          "url": "https://www.hankyung.com/article/202612212000O",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005368355?sid=101",
+          "summary": "에이온랩의 스킨케어 브랜드 ‘나날(NANAL)’이 첫 번째 제품인 ‘나날 바쿠치올 PDRN 앰플’을 출시했다고... 식물 유래 성분인 바쿠치올(5000ppm)과 PDRN(1,000ppm)을 함유했으며, 6종의 씨앗 성분으로 구성된 특허 원료와...",
+          "pubDateISO": "2026-12-22T09:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "\"산후 탈모부터 튼살까지\"…서울대서 만난 5개사, 여성 케어 시장 공략",
+          "url": "https://www.mt.co.kr/future/2026/12/22/2026122215191220879",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005459060?sid=101",
+          "summary": "산후 탈모 관리 △휴이너바이오 산후 질 건강 솔루션 △피텐 임신·출산 튼살 오일 등이다. 이들 기업은 출산 전후 여성들이 탈모와 튼살, 피부 색소 변화 등 다양한 문제를 겪지만 이를 통합적으로 관리할 수 있는 제품과...",
+          "pubDateISO": "2026-12-22T17:45:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "일본서 비만약 '부적절 사용' 실태조사…문제 의료기관엔 공급 제한",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905259&plink=ORI&cooper=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/055/0001412378?sid=104",
+          "summary": "계열 비만약 사용에 대해 실태조사를 벌이고 있습니다. 22일 NHK에 따르면 제약사 노보노디스크 파마는 지난 17일 이 회사가 판매하는 GLP-1 계열 비만약의 사용 상황 조사를 시작했습니다. GLP-1는 식욕을 억제하고 혈당치를...",
+          "pubDateISO": "2026-12-22T17:15:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "[Bio Story]②'리투오'도 임상·허가 받아야 하나…규제 변수에 '촉각'",
+          "url": "https://view.asiae.co.kr/article/2026121811325674748",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005859636?sid=102",
+          "summary": "세포외기질(ECM) 기반 스킨부스터 시장에서 규제의 변수가 부상하는 모습이다. 식품의약품안전처가 ECM 스킨부스터를 인체조직으로 계속 취급할지, 의료기기로 규정할지를 결정할 때 활용할 목적으로 발주한 '인체조직...",
+          "pubDateISO": "2026-12-22T11:35:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "[Bio Story]①[단독]엘앤씨바이오 \"美 조직은행 실사 끝내…내년 상반기...",
+          "url": "https://view.asiae.co.kr/article/2026122115141540423",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005859635?sid=101",
+          "summary": "엘앤씨바이오가 세포외기질(ECM) 스킨부스터 '리투오(Re2O)'의 피부조직 원료를 공급받아 온 미국 현지 조직은행 인수에 나선다. 내년 상반기까지 인수를 마무리해 수요 확대에 따른 원료 공급 우려를 해소한다는 계획이다....",
+          "pubDateISO": "2026-12-22T11:34:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "'어성초·병풀'에 꽂힌 인도…한류 넘어 '성분'으로 승부하는 K뷰티",
+          "url": "https://www.news1.kr/industry/general-industry/6395072",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009360323?sid=101",
+          "summary": "주요 검색어에는 어성초와 병풀, PDRN 등이 포함됐다. 주목할 점은 한국식 다단계 피부 관리 방식까지 그대로 따라 하는 것은 아니라는 점이다. 민트라의 젊은 소비자 10명 중 8명은 피부 관리에 사용하는 제품이 3개...",
+          "pubDateISO": "2026-12-23T06:05:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "샴푸 넘어 앰풀-선크림까지… 두피도 ‘스킨케어 시대’",
+          "url": "https://www.donga.com/news/Economy/article/all/20261222/135248779/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003771761?sid=101",
+          "summary": "과거에는 탈모나 비듬처럼 문제가 있을 경우 두피를 관리한다는 인식이 강했다. 하지만 최근에는 두피도... 두피 관리 전문 브랜드 리필드는 올해 7월 연간 약 10억 원의 매출을 올리던 탈모 샴푸를 단종하고 두피에...",
+          "pubDateISO": "2026-12-23T00:32:00+09:00"
+        }
+      ]
     }
   }
 }
