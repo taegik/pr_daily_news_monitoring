@@ -401,6 +401,114 @@
           "pubDateISO": "2026-12-22T16:00:00+09:00"
         }
       ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.23",
+      "quote": "과거는 바꿀 수 없지만 미래는 아직 우리의 힘 안에 있다.",
+      "author": "메리 픽퍼드",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "NHS Supply Chain",
+          "title": "Field Safety Notice Cook Medical Instinct Plus Endoscopic Clipping Device",
+          "url": "https://www.supplychain.nhs.uk/icn/field-safety-notice-cook-medical-instinct-plus-endoscopic-clipping-device-2/",
+          "summary": "Please be aware that in the event of a Field Safety Notice/Product Recall we may need to provide manufacturers, UK responsible Persons and Distributers with contact details of customers who have poten…",
+          "pubDateISO": "2026-12-23T07:36:49.304148+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "AboutLawsuits.com",
+          "title": "Colonoscopy Infection Lawsuit Claims Olympus Endoscopes Harbor Dangerous Bacteria",
+          "url": "https://www.aboutlawsuits.com/surgical-scope-infection-lawsuit/colonoscopy-infection-lawsuit-olympus-endoscope-dangerous-bacteria/",
+          "summary": "Olympus continues to face colonoscopy infection lawsuits by individuals who say the design of the devices allowed the transmission of infectious materials from one patient to the next.",
+          "pubDateISO": "2026-12-23T01:00:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "딥노이드, 생성형 AI 'M4CXR' 클라우드 허가…중소병원 공략",
+          "url": "https://www.etnews.com/20261222000190",
+          "summary": "딥노이드가 흉부 엑스레이 영상 판독을 보조하는 생성형 인공지능(AI) 의료기기 'M4CXR' 공급 대상을 중소병원으로 확대한다. 병원 내부에 전용 분석 서버를 설치하지 않고도 이용할 수 있는 클라우드 방식을 도입했다. 딥노이드는 식품의약품안전처로부터 M4CXR의 클라우드 운영 환경 추가와 결과 출력 형식 확대에 대한 변경 허가를 받았다고 22일 밝혔다.",
+          "pubDateISO": "2026-12-22T11:14:50+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "양산부산대병원, AI 수술로봇 개발 2단계 진출",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919522",
+          "summary": "[양산=뉴시스] 안지율 기자 = 경남 양산부산대병원이 의료진의 음성과 손짓을 이해하고 수술 상황에 맞춰 스스로 움직이는 인공지능(AI) 휴머노이드 수술 보조 로봇 개발에서 성과를 거두며 미래 의료기술 실용화에 한 걸음 다가섰다.",
+          "pubDateISO": "2026-12-22T16:30:19+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "입원환자 AI 모니터링 4만병상 시대…새해 1.8兆 시장 열린다",
+          "url": "https://www.etnews.com/20261222000313",
+          "summary": "입원환자의 생체신호를 실시간 확인할 수 있는 웨어러블 인공지능(AI) 모니터링 솔루션의 국내 누적 공급 규모가 연내 4만병상을 훌쩍 넘어설 전망이다. 대형병원 중심으로 도입이 시작돼 지역 종합병원과 요양병원으로 확산하고 있고, 신규 발주가 이어지면서 내년엔 5만병상 이상 규모로 성장할 전망이다.",
+          "pubDateISO": "2026-12-22T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "정부, 내년 보건의료 R&D에 2조5290억 투입…AI 병원·자율수술 등 30대 유망기술 선정",
+          "url": "https://www.etnews.com/20261222000246",
+          "summary": "정부가 내년 보건의료 연구개발(R&D)에 올해보다 4.3% 늘어난 2조5290억원을 투입한다. 인공지능(AI) 기반 병원정보시스템과 자율수술 로봇, 리보핵산(RNA) 기반 백신·치료제 등 30개 기술을 전략적으로 육성한다. 보건복지부는 22일 서울시티타워에서 제4차 보건의료기술정책심의위원회를 열고 보건의료 대표유망기술 30개를 확정했다.",
+          "pubDateISO": "2026-12-22T18:24:39+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "의료기기산업협회, ‘의료 AI 건강보험 정식등재 방안’ 국회토론회 개최",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241690",
+          "summary": "사회 전반에 인공지능 전환이 가속화되면서 의료 AI도 글로벌 핵심 전략 산업으로 부상하고 있다. 의료 AI의 건강보험 정식등재가 국내 의료 AX의 방향과 산업 성장 가능성을 결정짓는 과제인 만큼, 국회·정부·의료계·산업계·환자단체 등 각계가 제도 설계 단계부터 현장 의견을 공유하고 정책 방향을 논의하는 자리가 열렸다.",
+          "pubDateISO": "2026-12-22T11:54:39+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "첨단의료복합단지 생산시설 면적 상한 3배로 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261222113000530",
+          "summary": "첨단의료복합단지(첨복단지)에 입주한 연구개발기관의 생산시설 면적 상한이 5천㎡에서 1만5천㎡로 확대된다.",
+          "pubDateISO": "2026-12-22T14:07:17+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴데일리",
+          "title": "“좁아진 담관, 수술 없이 찾을 순 없을까\" … 진료실 고민, AI로 풀었다",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250258.html",
+          "summary": "몸속 깊숙이 위치한 담관의 좁아진 부위를 수술 없이 정확하게 짚어낼 순 없을까. 현장 의료진이 매일 마주하는 고민을 인공지능(AI) 등 혁신 기술로 해결하려는 시도가 하나둘 결실을 내고 있다. 한림대의료원은 최근 '마이티 한림 4.0 비전 2026년 성과발표회'를 열고 올해 지원 성과와 내년 계획을 점검했다고 밝혔다. 의료원은 마이티 한림 4.",
+          "pubDateISO": "2026-12-22T15:03:46+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "[기획]강원에서 유럽 병원까지…AI 헬스케어 특구, 해외 진출 길 열다",
+          "url": "https://www.etnews.com/20261222000067",
+          "summary": "강원지역 인공지능(AI) 헬스케어 기업이 개발한 제품을 유럽 병원에 공급하려면 무엇부터 준비해야 할까. 기술력과 제품 경쟁력을 갖췄다고 곧바로 시장에 진입할 수 있는 것은 아니다. 의료데이터 보호 규정부터 연구윤리심의, 병원 정보기술(IT) 시스템과 보안 요건, 현지 법률 검토까지 넘어야 할 관문이 적지 않다.",
+          "pubDateISO": "2026-12-22T17:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 22일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241696",
+          "summary": "■ 노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가노을 주식회사(대표 임찬양, 이하 ‘노을’)는 대한민국 정부가 파견한 ‘한-멕시코 AI·디지털정부 민관협력사절단’에 참가해, 멕시코시티에서 열린 민관협력포럼에서 기업 발표를 진행하고 현지 관계자들과 교류했다고 밝혔다.",
+          "pubDateISO": "2026-12-22T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 22일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241679",
+          "summary": "■고려대 구로병원, 우즈베키스탄 구순구개열 환자 대상 의료봉사 펼쳐고려대 구로병원(원장 민병욱)은 지난 12월9일부터 12일까지 4일간 우즈베키스탄 타슈켄트 국립의과대학(TSMU)을 찾아 구순구개열 환자의 2차 변형 교정을 위한 의료봉사활동을 펼쳤다.",
+          "pubDateISO": "2026-12-22T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
