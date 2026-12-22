@@ -16107,8 +16107,33 @@
     "synergy": {
       "scrapedAt": "2026-12-23 06:23:30 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.22 ~ 2026.12.23",
-      "count": 628,
+      "count": 629,
       "articles": [
+        {
+          "id": 1797979966238,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 22일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241693",
+          "pubDateISO": "2026-12-22T16:00:00+09:00",
+          "time": "2026.12.22 16:00",
+          "pubTs": 1797922800.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/CDq5cl",
+          "addedTs": 1797979966.23862,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-22",
+            "title": "[의료기기업계 소식] 12월 21일",
+            "score": 0.43
+          },
+          "summary": "■한미그룹, ‘2026 자랑스러운 한미인상’ 수상자 4명 선정한미그룹(회장 송영숙)이 연구개발(R&D), 기술이전, 생산, 영업 분야에서 뛰어난 성과를 거둔 임직원 4명을 ‘2026 자랑스러운 한미인상’ 수상자로 선정, 시상했다.한미그룹은 지난 15일 서울 송파구 한미 C&C 스퀘어에서 열린 ‘2027년 경영전략대회’에서 시상식을 개최했다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241693_117126_1129_v150.jpg"
+        },
         {
           "id": 1797979895068,
           "category": "ind",
@@ -35577,76 +35602,13 @@
     "2026-12-23": 414
   },
   "manualAdd": {
-    "runAt": "2026-12-23 07:51:35 KST",
+    "runAt": "2026-12-23 07:52:46 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/GCx0N0",
+        "url": "https://is.gd/CDq5cl",
         "ok": true,
-        "title": "시너지이노베이션, CB 45억 추가 소각·말소… \"주주가치 제고\"",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/FAkhBH",
-        "ok": true,
-        "title": "Sartorius expands Genetix Biotherapeutics partnership to scale commercial gene therapy manufacturing",
-        "error": "",
-        "press": "biospectrumasia"
-      },
-      {
-        "url": "https://is.gd/SE6Ao7",
-        "ok": true,
-        "title": "[약업신문][독일 싸토리우스 탐방④] 1톤에 단 10g도 고르게…송도로 향하는 정밀 배지 제조기술",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/WDN8MK",
-        "ok": true,
-        "title": "'GC 자회사' 메이드사이언티픽, 2400만달러 투자…세포치료제 CDMO 영토 확장",
-        "error": "",
-        "press": "theguru"
-      },
-      {
-        "url": "https://is.gd/e944CE",
-        "ok": true,
-        "title": "전북도-엔테로바이옴, 160억 생균치료제 생산시설 구축 투자 업무협약",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/F0Smvo",
-        "ok": true,
-        "title": "K바이오 타고 부자재 산업도 쑥…유리 용기서 필터까지 설비 확충",
-        "error": "",
-        "press": "네이트 뉴스"
-      },
-      {
-        "url": "https://is.gd/LrJcVj",
-        "ok": true,
-        "title": "첨단의료복합단지 생산시설 면적 상한 3배로 확대",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/ZlNpi4",
-        "ok": true,
-        "title": "미국 생물보안법 첫 명단 발표 지연…K-CDMO 반사이익 안갯속",
-        "error": "",
-        "press": "글로벌이코노믹"
-      },
-      {
-        "url": "https://is.gd/PpveO3",
-        "ok": true,
-        "title": "지씨셀, 검체검사 제도 개편 앞두고 '바이오 물류 사업' 확대",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/Vwcvhd",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 22일",
+        "title": "[제약업계 소식] 12월 22일",
         "error": "",
         "press": "의사신문"
       }
