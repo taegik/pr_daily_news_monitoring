@@ -145,6 +145,151 @@
           "pubDateISO": "2026-12-24T04:00:00+09:00"
         }
       ]
+    },
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.24",
+      "quote": "기쁨을 나누면 두 배가 되고, 슬픔을 나누면 절반이 된다.",
+      "author": "크리스토프 아우구스트 티트게",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "동아일보",
+          "title": "HK이노엔, 中서 기술도입한 비만치료제 신속심사 대상 지정…2027년 허가...",
+          "url": "https://www.donga.com/news/Health/article/all/20261223/135253658/1",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003771920?sid=101",
+          "summary": "HK이노엔이 중국 바이오기업에서 도입한 GLP-1 계열 비만치료제 신약의 국내 상용화에 속도를 낸다. 식품의약품안전처의 신속심사 지원을 받아 2027년 품목허가를 신청할 계획이다. HK이노엔은 비만치료제 신약...",
+          "pubDateISO": "2026-12-23T11:08:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "대웅제약, 당뇨병 최신 치료 전략 공유…디지털 맞춤치료 조명",
+          "url": "https://www.news1.kr/bio/general/6396579",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009361619?sid=105",
+          "summary": "대웅제약(069620)이 의료진과 최신 당뇨병 치료 동향을 공유하고 디지털 기술을 접목한 환자 맞춤형 치료 전략을 논의했다. 대웅제약은 지난 5~6일 웨스틴 서울 파르나스에서 내분비내과 의료진 50여 명을 초청해 '제6회 4D...",
+          "pubDateISO": "2026-12-23T14:11:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴스1",
+          "title": "유한양행, '비컴플 런' 야광팔찌 기획 제품…야간 러너 공략",
+          "url": "https://www.news1.kr/bio/general/6396336",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009361128?sid=105",
+          "summary": "유한양행(000100)이 러닝 전용 영양 보충 음료에 야광팔찌를 결합한 기획 제품을 선보이며 겨울철 야간 러닝을 즐기는 소비자 공략에 나섰다. 유한양행은 '비컴플 런'에 야광팔찌를 함께 담은 기획 제품을 전국 CU...",
+          "pubDateISO": "2026-12-23T11:04:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "펩트론, 월 1회 비만약 'PT403' 임상1상 첫 투여",
+          "url": "https://www.newsis.com/view/NISX20261223_0003920485",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014401264?sid=102",
+          "summary": "펩트론이 월 1회 투여하는 장기지속형 비만치료제 개발에 속도를 낸다. 자체 약효지속성 플랫폼을 적용한 세마글루타이드 제형의 국내 임상에 돌입하면서 후속 개발을 위한 임상 데이터 확보에 나섰다. 펩트론은...",
+          "pubDateISO": "2026-12-23T09:09:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "셀론텍 \"550억 투자한 남양주 신공장 GMP 적합인정 받아\"",
+          "url": "https://www.hankyung.com/article/2026122384916",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005369018?sid=101",
+          "summary": "생산시설의 올해 3분기 누적 가동률은 매트릭스 제품 93.5%, 필러 제품 101.9%였다. 셀론텍은 관절연골 보충용 의료기기 '카티졸', 손상된 연조직 보충용 의료기기 '리젠씰', 콜라겐 필러 '테라필' 등을 만들어 팔고 있다.",
+          "pubDateISO": "2026-12-23T16:26:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "시지메드텍, 임플란트 넘어 ECM 스킨부스터 CDMO로 사업 영토 확장",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03352166645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006429833?sid=101",
+          "summary": "시지메드텍(056090)이 내년 세포외기질(ECM) 스킨부스터 사업에서만 전체 영업이익의 30%를 거둘 것이란 전망이 나왔다. 기존 정형외과 사업의 원가 부담이 줄어드는 가운데 수익성이 높은 인체조직 위탁개발생산(CDMO)...",
+          "pubDateISO": "2026-12-23T10:43:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "동아제약 ‘아일로’, 이너뷰티 소재 다변화…해외 판로 확대",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/23/TKESDBWM3JEGLJ3TDITTEJQIKY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001213697?sid=101",
+          "summary": "콜라겐 넘어 PDRN·NMN 등으로 제품군 확대 연 매출 100억원 브랜드 육성 목표 동아제약이 이너뷰티(식품 섭취를 통한 피부·미용 관리) 브랜드 ‘아일로(ILO)’의 제품군을 확대하고 있다고 23일 밝혔다. 기존 콜라겐...",
+          "pubDateISO": "2026-12-23T18:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헤럴드경제",
+          "title": "글로벌은 허가, 한국은 초기임상…비만약 ‘차세대 전쟁’ K-바이오 좌...",
+          "url": "https://biz.heraldcorp.com/article/10978051?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002740697?sid=101",
+          "summary": "대웅제약과 티온랩테라퓨틱스는 약물이 천천히 방출되도록 만든 월 1회 세마글루타이드 장기지속형 제형(데포) ‘TION-L002’의 국내 1상 IND 승인을 받았다. 일동제약은 경구 저분자 GLP-1 후보물질 ‘ID110521156’의 4주...",
+          "pubDateISO": "2026-12-23T09:39:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "약사공론",
+          "title": "특허소송 이기면 끝? 제네릭 시장 진입까지 곳곳에 복병",
+          "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551759",
+          "summary": "종근당과 에리슨제약 등이 관련된 2건에서는 후발 제약사들이 제시한 제제가 엔트레스토의 2.5수화물... 신일제약과 휴비스트제약, HK이노엔 등이 제네릭 개발을 위한 생동성시험에 뛰어든 가운데 종근당은 개량신약 'CKD...",
+          "pubDateISO": "2026-12-24T05:56:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "비만약은 더 오래, RNA는 더 멀리… 빅파마의 35조원 기술 확보전",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/24/UZULAVEZ2NGIRBUUNT5XFXKSIE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001213758?sid=101",
+          "summary": "중국 바이오 기술 도입 확대 K-바이오에도 기회…기술 차별화 입증 관건 글로벌 대형 제약사(빅파마)들이... 이승규 한국바이오협회 부회장은 “중국 기업들이 빠른 연구개발 속도와 임상 데이터 확보 능력을 앞세워...",
+          "pubDateISO": "2026-12-24T06:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "삼진제약·아리바이오, 알츠하이머 치료제 임상 3상 성과 국내 공개",
+          "url": "https://www.news1.kr/bio/pharmaceutical-bio/6396187",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009360802?sid=103",
+          "summary": "삼진제약(005500)과 아리바이오가 경구용 알츠하이머병 치료제 후보물질 'AR1001'의 글로벌 임상 3상 주요... (MCI)·초기 알츠하이머병 치료의 미래'를 주제로 전문가 심포지엄을 개최했다. 행사에는 서울·경기 지역...",
+          "pubDateISO": "2026-12-23T10:07:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "'비만약 무섭다'…폐업 공포에 떨던 헬스장 사장님 '대반전'",
+          "url": "https://www.hankyung.com/article/2026122388271",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005369137?sid=101",
+          "summary": "마운자로와 위고비 등 비만치료제 확산이 글로벌 소비산업 판도를 바꾸고 있다. 체중 감량에 성공한 소비자가 옷장을 새로 채우는 데 지갑을 열고 있다. 비만치료제에 고객을 빼앗길 것으로 우려하던 피트니스업계는...",
+          "pubDateISO": "2026-12-23T18:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "‘토종’ 비만약·CAR-T 첫 개발…기술수출 넘어 자체 상업화 속도",
+          "url": "https://www.sedaily.com/article/20129746?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004695700?sid=103",
+          "summary": "올해 국내 제약·바이오 기업들이 글로벌 빅파마가 선점해 온 비만치료제와 키메라항원수용체 T세포(CAR-T) 치료제 시장에 잇달아 진입했다. 글로벌 제약사에 신약 후보물질을 기술수출하는 것에서 나아가 자체 개발한...",
+          "pubDateISO": "2026-12-23T07:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토...",
+          "url": "https://www.fnnews.com/news/202612240017087401",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005624048?sid=101",
+          "summary": "외국의 조직·개인이 중국산 통제 대상 희토류를 제품 가치의 0.1% 이상 함유했거나 중국 기술을 활용해 해외에서 제조한 희토 영구자석을 제3국에 수출할 때 중국 상무부 허가를 받도록 하고, 첨단 반도체 제조장비와...",
+          "pubDateISO": "2026-12-24T00:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "알츠하이머·희귀질환 신약 개발 지원…식약처, 바이오의약품 가이드라...",
+          "url": "https://biz.sbs.co.kr/article_hub/20000354581?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000550973?sid=101",
+          "summary": "유전자재조합의약품 분야에서는 초기 알츠하이머병 등 새로운 치료제의 질환별 임상 평가 기준과 품질 기준을 마련했습니다. 세포·유전자치료제 분야에서는 희귀질환 대상 유전자치료제 개발 시 고려사항과 소규모...",
+          "pubDateISO": "2026-12-23T10:03:00+09:00"
+        }
+      ]
     }
   }
 }
