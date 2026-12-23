@@ -72,7 +72,7 @@ DOMAIN_PRESS_MAP = {
     'fnnews.com': '파이낸셜뉴스', 'edaily.co.kr': '이데일리', 'mt.co.kr': '머니투데이',
     'asiae.co.kr': '아시아경제', 'heraldcorp.com': '헤럴드경제', 'dt.co.kr': '디지털타임스',
     'etnews.com': '전자신문', 'inews24.com': '아이뉴스24', 'joongang.co.kr': '중앙일보',
-    'donga.com': '동아일보', 'yna.co.kr': '연합뉴스', 'newsis.com': '뉴시스', 'news1.kr': '뉴스1',
+    'sports.donga.com': '스포츠동아', 'donga.com': '동아일보', 'yna.co.kr': '연합뉴스', 'newsis.com': '뉴시스', 'news1.kr': '뉴스1',
     'einfomax.co.kr': '연합인포맥스', 'hani.co.kr': '한겨레', 'khan.co.kr': '경향신문',
     'hankookilbo.com': '한국일보', 'seoul.co.kr': '서울신문', 'kmib.co.kr': '국민일보',
     'segye.com': '세계일보', 'munhwa.com': '문화일보', 'ohmynews.com': '오마이뉴스',
