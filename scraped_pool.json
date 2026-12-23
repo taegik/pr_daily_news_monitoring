@@ -16363,8 +16363,33 @@
     "synergy": {
       "scrapedAt": "2026-12-24 07:10:48 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.23 ~ 2026.12.24",
-      "count": 637,
+      "count": 638,
       "articles": [
+        {
+          "id": 1798066364258,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241715",
+          "pubDateISO": "2026-12-23T16:00:00+09:00",
+          "time": "2026.12.23 16:00",
+          "pubTs": 1798009200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/WUI4Q9",
+          "addedTs": 1798066364.258975,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-23",
+            "title": "[의료기기업계 소식] 12월 22일",
+            "score": 0.43
+          },
+          "summary": "■대원제약 ‘코대원플러스정’, 출시 1년 만에 처방액 205억원 달성대원제약(대표 백승열)은 급성기관지염 치료제 ‘코대원플러스정’이 출시 1년 만에 누적 처방액 205억원을 달성하며 올해 기침감기치료제 시장의 정제·캡슐 부문 처방액 1위에 올랐다고 23일 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241715_117210_3852_v150.jpg"
+        },
         {
           "id": 1798066213742,
           "category": "ind",
@@ -36006,74 +36031,13 @@
     "2026-12-24": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-24 07:50:13 KST",
+    "runAt": "2026-12-24 07:52:44 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/rmn5p4",
+        "url": "https://is.gd/WUI4Q9",
         "ok": true,
-        "title": "[약업신문][독일 싸토리우스 탐방⑤] 글로벌 기업이 자체 배지 대신 싸토리우스 택한 이유",
-        "error": "",
-        "press": "약업신문"
-      },
-      {
-        "url": "https://is.gd/kDY5PE",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/pnwjk0",
-        "ok": true,
-        "title": "Mesoblast to Integrate New Manufacturing Processes to Enhance Rexlemestrocel-L Production",
-        "error": "",
-        "press": "GlobeNewswire News Room"
-      },
-      {
-        "url": "https://is.gd/VynfV4",
-        "ok": true,
-        "title": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액",
-        "error": "",
-        "press": "조선일보"
-      },
-      {
-        "url": "https://is.gd/oLWENr",
-        "ok": true,
-        "title": "The Move From Protein-Based to Cell-Based Therapies",
-        "error": "",
-        "press": "Informatics from Technology Networks"
-      },
-      {
-        "url": "https://is.gd/RCewbg",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (URLError)"
-      },
-      {
-        "url": "https://is.gd/P81y9U",
-        "ok": true,
-        "title": "[바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/5WhXdJ",
-        "ok": true,
-        "title": "셀론텍, 550억원 투입 금곡 신공장 GMP 획득…생산능력 5배로",
-        "error": "",
-        "press": "매일경제"
-      },
-      {
-        "url": "https://is.gd/s3DxU6",
-        "ok": true,
-        "title": "롯데바이오로직스, 송도 1공장 상업생산 앞두고 안전·환경 관리 강화",
-        "error": "",
-        "press": "아시아타임즈"
-      },
-      {
-        "url": "https://is.gd/8OAg9e",
-        "ok": true,
-        "title": "[의료기기업계 소식] 12월 23일",
+        "title": "[제약업계 소식] 12월 23일",
         "error": "",
         "press": "의사신문"
       }
