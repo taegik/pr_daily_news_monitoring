@@ -304,15 +304,8 @@
           "title": "[약업신문][독일 싸토리우스 탐방⑤] 글로벌 기업이 자체 배지 대신 싸토리우스 택한 이유",
           "url": "https://www.yakup.com/news/index.html?cat=12&mode=view&nid=336924",
           "summary": "빌레펠트 시내를 내려다보는 슈파렌부르크성(Sparrenburg)과 브란덴부르크의 프리드리히 빌헬름 대선제후(Friedrich Wilhelm) 동상. 그는 1652년 검사소 ‘레게(Legge)’를 설치해 판매 전 린넨의 품질과 규격을 검...",
-          "pubDateISO": "2026-12-24T07:50:13.733838+09:00"
-        },
-        {
-          "category": "ind",
-          "press": "PR Newswire",
-          "title": "BioEngine Achieves EXCiPACT® 2025 GMP Certification at Jinshan Manufacturing Facility",
-          "url": "https://is.gd/kDY5PE",
-          "summary": "The certification further expands BioEngine's quality management framework to include specialized GMP requirements for pharmaceutical excipients.",
-          "pubDateISO": "2026-12-23T07:51:00+09:00"
+          "pubDateISO": "2026-12-24T07:50:13.733838+09:00",
+          "head": 1
         },
         {
           "category": "ind",
@@ -361,6 +354,15 @@
           "url": "https://www.yna.co.kr/view/AKR20261223085600017",
           "summary": "식품의약품안전처 소속 식품의약품안전평가원은 '첨단 신기술 기반 바이오의약품 가이드라인 개발 사업'을 통해 총 ...",
           "pubDateISO": "2026-12-23T12:15:55+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "PR Newswire",
+          "title": "BioEngine Achieves EXCiPACT® 2025 GMP Certification at Jinshan Manufacturing Facility",
+          "url": "https://is.gd/kDY5PE",
+          "summary": "The certification further expands BioEngine's quality management framework to include specialized GMP requirements for pharmaceutical excipients.",
+          "pubDateISO": "2026-12-23T07:51:00+09:00",
+          "head": 2
         },
         {
           "category": "ind",
