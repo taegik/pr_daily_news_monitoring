@@ -3,7 +3,7 @@
   "aff": "synergy",
   "name": "시너지이노베이션",
   "date": "2026.12.24",
-  "savedAt": "2026-12-23T23:23:19.557Z",
+  "savedAt": "2026-12-23T23:24:04.163Z",
   "nCand": 608,
   "learnN": 14,
   "cands": [
@@ -5091,17 +5091,69 @@
     "119k75n"
   ],
   "final": [
-    "1nd6yfn",
+    "8qhhzd",
     "1rjkws6",
     "linzne",
     "1ttly47",
     "19rrxz8",
     "159kbe6",
     "216iaz",
-    "8qhhzd",
+    "1nd6yfn",
     "cf4agf",
     "1ns8wzn"
   ],
-  "head": [],
-  "rev": 1
+  "head": [
+    "8qhhzd",
+    "1nd6yfn"
+  ],
+  "rev": 2,
+  "first": {
+    "auto": [
+      "1byxesk",
+      "8qhhzd",
+      "c8vrne",
+      "1tmglyz",
+      "rt2dpm",
+      "159kbe6",
+      "1ttly47",
+      "19rrxz8",
+      "216iaz",
+      "linzne",
+      "1rjkws6",
+      "tzotoz",
+      "1nd6yfn",
+      "1c57mbc",
+      "hlbfyl"
+    ],
+    "autoAlgo": [
+      "1byxesk",
+      "k5eifs",
+      "c8vrne",
+      "1tmglyz",
+      "rt2dpm",
+      "hlbfyl",
+      "1k78eur",
+      "qllili",
+      "1mrc8li",
+      "1a80hpn",
+      "m5shsh",
+      "1balgxn",
+      "1u4ukn2",
+      "wd6awq",
+      "119k75n"
+    ],
+    "final": [
+      "1nd6yfn",
+      "1rjkws6",
+      "linzne",
+      "1ttly47",
+      "19rrxz8",
+      "159kbe6",
+      "216iaz",
+      "8qhhzd",
+      "cf4agf",
+      "1ns8wzn"
+    ],
+    "head": []
+  }
 }
