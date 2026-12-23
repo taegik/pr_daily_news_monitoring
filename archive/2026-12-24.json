@@ -290,6 +290,95 @@
           "pubDateISO": "2026-12-23T10:03:00+09:00"
         }
       ]
+    },
+    "synergy": {
+      "name": "시너지이노베이션",
+      "manager": "PR팀",
+      "date": "2026.12.24",
+      "quote": "기쁨을 나누면 두 배가 되고, 슬픔을 나누면 절반이 된다.",
+      "author": "크리스토프 아우구스트 티트게",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "약업신문",
+          "title": "[약업신문][독일 싸토리우스 탐방⑤] 글로벌 기업이 자체 배지 대신 싸토리우스 택한 이유",
+          "url": "https://www.yakup.com/news/index.html?cat=12&mode=view&nid=336924",
+          "summary": "빌레펠트 시내를 내려다보는 슈파렌부르크성(Sparrenburg)과 브란덴부르크의 프리드리히 빌헬름 대선제후(Friedrich Wilhelm) 동상. 그는 1652년 검사소 ‘레게(Legge)’를 설치해 판매 전 린넨의 품질과 규격을 검...",
+          "pubDateISO": "2026-12-24T07:50:13.733838+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "PR Newswire",
+          "title": "BioEngine Achieves EXCiPACT® 2025 GMP Certification at Jinshan Manufacturing Facility",
+          "url": "https://is.gd/kDY5PE",
+          "summary": "The certification further expands BioEngine's quality management framework to include specialized GMP requirements for pharmaceutical excipients.",
+          "pubDateISO": "2026-12-23T07:51:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "GlobeNewswire News Room",
+          "title": "Mesoblast to Integrate New Manufacturing Processes to Enhance Rexlemestrocel-L Production",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3426537/0/en/mesoblast-to-integrate-new-manufacturing-processes-to-enhance-rexlemestrocel-l-production.html",
+          "summary": "NEW YORK, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Mesoblast Limited (Nasdaq:MESO; ASX:MSB), global leader in allogeneic cellular medicines for inflammatory...",
+          "pubDateISO": "2026-12-23T08:58:40+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선일보",
+          "title": "삼성바이오로직스, 유럽 제약사 위탁생산 계약 282억원 증액",
+          "url": "https://www.chosun.com/economy/science/2026/12/23/MI4DIYRUGBQTOOLBMRQWMYJSMM/",
+          "summary": "삼성바이오로직스가 유럽 제약사와의 위탁생산 계약 금액을 282억원 증액해 총 4289억원으로 변경 공시함. 2032년 3월까지 이어지는 이번 계약은 고객사 요청에 따른 물량 확대로, 올해 들어서만 세 번째 금액 조정이 이뤄졌음.",
+          "pubDateISO": "2026-12-23T09:12:54.862000+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "Informatics from Technology Networks",
+          "title": "The Move From Protein-Based to Cell-Based Therapies",
+          "url": "https://www.technologynetworks.com/informatics/articles/the-move-from-protein-based-to-cell-based-therapies-419273",
+          "summary": "This article examines the shift from protein-based biologics to cell therapies, exploring the manufacturing challenges of autologous and allogeneic approaches, as well as innovations that could improv…",
+          "pubDateISO": "2026-12-24T07:50:13.733838+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "셀론텍, 550억원 투입 금곡 신공장 GMP 획득…생산능력 5배로",
+          "url": "https://www.mk.co.kr/news/business/12241307",
+          "summary": "재생의료 전문기업 셀론텍이 경기도 남양주시 금곡일반산업단지에 지은 바이오콜라겐 신공장의 의료기기 제조 및 품질관리기준(GMP) 적합인정을 받았다. 셀론텍은 23일 금곡 신공장 GMP 적합인정 획득 소식을 전하며 연간 완제품 기준 최대 300만개 생산체제를 갖췄다고 밝혔다. 연면적 약 1만6531㎡(약 5000평) 규모로, 건축비 약 300억원과 생산설비 투",
+          "pubDateISO": "2026-12-23T15:56:30+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아타임즈",
+          "title": "롯데바이오로직스, 송도 1공장 상업생산 앞두고 안전·환경 관리 강화",
+          "url": "https://www.asiatime.co.kr/article/20261223500134",
+          "summary": "안전보건·환경경영 국제표준 인증 동시 획득 선제적 위험관리·개선 활동…ESG 경영 실천 송도 바이오 캠퍼스 제1공장 상업생산 예정 [아시아타임즈=김지수 기자] 롯데바이오로직스가 송도 바이오 캠퍼스 제1공장의 상업생산을 앞두고 안전보건·환경경영 관련 국제표준 인증을 동시",
+          "pubDateISO": "2026-12-24T07:50:13.733838+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "[바이오스냅] 식품의약품안전평가원, 첨단 바이오의약 가이드라인 마련",
+          "url": "https://www.yna.co.kr/view/AKR20261223085600017",
+          "summary": "식품의약품안전처 소속 식품의약품안전평가원은 '첨단 신기술 기반 바이오의약품 가이드라인 개발 사업'을 통해 총 ...",
+          "pubDateISO": "2026-12-23T12:15:55+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241716",
+          "summary": "■ 리브스메드 ‘스타크’, 품목허가 재신청 추진리브스메드(대표 이정주)가 차세대 수술로봇 플랫폼 ‘스타크(STARK)’의 품목허가를 다시 신청한다. 회사는 임상과 상용화 준비를 투트랙으로 진행해 허가 후 수술실 진입 시점을 높인다는 계획이라고 23일 밝혔다.",
+          "pubDateISO": "2026-12-23T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241715",
+          "summary": "■대원제약 ‘코대원플러스정’, 출시 1년 만에 처방액 205억원 달성대원제약(대표 백승열)은 급성기관지염 치료제 ‘코대원플러스정’이 출시 1년 만에 누적 처방액 205억원을 달성하며 올해 기침감기치료제 시장의 정제·캡슐 부문 처방액 1위에 올랐다고 23일 밝혔다.",
+          "pubDateISO": "2026-12-23T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
