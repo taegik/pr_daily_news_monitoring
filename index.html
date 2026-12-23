@@ -132,6 +132,23 @@
     [data-theme="dark"] .aff-tabs .chip[aria-pressed="true"] { background: transparent; color: var(--ink); }
     @media (hover: hover) { .aff-tabs .chip:hover { color: var(--ink); } }
 
+    /* 그룹 메일링레터 배너: 계열사 탭 바로 아래 고정 노출 (문구·링크는 newsletter.json) */
+    .nl-banner { display: flex; align-items: center; gap: 12px; margin: 12px 16px 0; padding: 11px 14px; border-radius: 16px; text-decoration: none; color: inherit;
+      background: linear-gradient(100deg, var(--brand-50), color-mix(in srgb, var(--brand-100) 55%, var(--card))); border: 1px solid var(--brand-100); }
+    .nl-banner[hidden] { display: none; }
+    .nl-ico { flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--brand-700); display: inline-flex; align-items: center; justify-content: center; }
+    .nl-ico svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .nl-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+    .nl-t { font-size: .94rem; font-weight: 800; color: var(--brand-800); letter-spacing: -.03em; line-height: 1.35; }
+    .nl-s { font-size: .78rem; color: var(--ink-2); line-height: 1.4; word-break: keep-all; }
+    .nl-go { flex: none; padding: 8px 14px; border-radius: 999px; background: var(--brand-700); color: #fff; font-size: .82rem; font-weight: 800; }
+    [data-theme="dark"] .nl-banner { background: color-mix(in srgb, var(--brand) 14%, var(--card)); border-color: var(--line); }
+    [data-theme="dark"] .nl-ico { background: var(--brand); }
+    [data-theme="dark"] .nl-ico svg { stroke: #05302D; }
+    [data-theme="dark"] .nl-t { color: var(--brand); }
+    [data-theme="dark"] .nl-go { background: var(--brand); color: #05302D; }
+    @media (hover: hover) { .nl-banner:hover { filter: brightness(.98); } }
+
     /* 히어로: 네이비 면 + 청록 심볼 */
     .hero {
       margin: 16px 16px 0; padding: 22px 20px 18px; border-radius: 24px; color: #fff; position: relative; overflow: hidden;
@@ -475,6 +492,24 @@
     </div>
 
     <nav class="aff-tabs" id="affTabs" aria-label="계열사 선택"></nav>
+
+    <a class="nl-banner" id="nlBanner" href="#" target="_blank" rel="noopener" hidden aria-label="그룹 메일링레터 열기">
+      <span class="nl-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7.5 8 6 8-6"/></svg></span>
+      <span class="nl-txt"><span class="nl-t" id="nlTitle"></span><span class="nl-s" id="nlSub"></span></span>
+      <span class="nl-go">읽기</span>
+    </a>
+    <script>
+      (function () {
+        fetch('newsletter.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+          if (!d || d.show === false || !d.url || !/^https:\/\//.test(d.url)) return;
+          var a = document.getElementById('nlBanner');
+          a.href = d.url;
+          document.getElementById('nlTitle').textContent = d.title || '그룹 메일링레터';
+          document.getElementById('nlSub').textContent = d.sub || '';
+          a.hidden = false;
+        }).catch(function () {});
+      })();
+    </script>
 
     <section class="hero" id="hero" aria-live="polite">
       <div class="hero-kicker" id="heroKicker">DAILY NEWS MONITORING</div>
