@@ -5310,8 +5310,58 @@
     "mitech": {
       "scrapedAt": "2026-12-24 07:10:48 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.23 ~ 2026.12.24",
-      "count": 638,
+      "count": 640,
       "articles": [
+        {
+          "id": 1798066127518,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241708",
+          "pubDateISO": "2026-12-23T16:00:00+09:00",
+          "time": "2026.12.23 16:00",
+          "pubTs": 1798009200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/8ZUOoL",
+          "addedTs": 1798066127.517963,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-23",
+            "title": "[의료기기업계 소식] 12월 22일",
+            "score": 0.43
+          },
+          "summary": "■우리아이들의료재단, 시어도어 루스벨트 재단으로부터 테디베어 인형 기부받아 보건복지부 지정 서울시 유일 소아청소년 전문병원을 산하에 둔 우리아이들의료재단(이사장 정성관)은 지난 17일 시어도어 루스벨트 재단 한국지회(지회장 권순우)로부터 ‘테디베어포키즈(Teddy Bears for Kids)’ 캠페인의 일환으로 테디베어 인형 200개를 기부받았다고 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241708_117194_3859_v150.jpg"
+        },
+        {
+          "id": 1798066127517,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241716",
+          "pubDateISO": "2026-12-23T16:00:00+09:00",
+          "time": "2026.12.23 16:00",
+          "pubTs": 1798009200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/8OAg9e",
+          "addedTs": 1798066127.517963,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-23",
+            "title": "[의료기기업계 소식] 12월 22일",
+            "score": 0.43
+          },
+          "summary": "■ 리브스메드 ‘스타크’, 품목허가 재신청 추진리브스메드(대표 이정주)가 차세대 수술로봇 플랫폼 ‘스타크(STARK)’의 품목허가를 다시 신청한다. 회사는 임상과 상용화 준비를 투트랙으로 진행해 허가 후 수술실 진입 시점을 높인다는 계획이라고 23일 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241716_117222_100_v150.jpg"
+        },
         {
           "id": 1798065385134,
           "category": "ind",
@@ -35825,77 +35875,22 @@
     "2026-12-24": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-24 07:36:25 KST",
+    "runAt": "2026-12-24 07:48:47 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/gLxZmA",
+        "url": "https://is.gd/8OAg9e",
         "ok": true,
-        "title": "USE OF A HEAT-SET WOVEN TEXTILE SLEEVE TO IMPROVE THE RECAPTURE OF A COATED BILIARY STENT - Patent 4857840",
+        "title": "[의료기기업계 소식] 12월 23일",
         "error": "",
-        "press": "epo"
+        "press": "의사신문"
       },
       {
-        "url": "https://is.gd/CR7Di2",
+        "url": "https://is.gd/8ZUOoL",
         "ok": true,
-        "title": "Endoscopy Suite Optimization With AI and Smart Scheduling",
+        "title": "[병원계 소식] 12월 23일",
         "error": "",
-        "press": "gastroendonews"
-      },
-      {
-        "url": "https://is.gd/OZQtXe",
-        "ok": true,
-        "title": "식품의약품안전처>법령/자료>법령정보>입법/행정예고 | 식품의약품안전처",
-        "error": "",
-        "press": "mfds"
-      },
-      {
-        "url": "https://is.gd/Hv7zbQ",
-        "ok": true,
-        "title": "에이블테라퓨틱스 ‘스픽’, 내년 4월 비급여 시장 진입…검사비 3만~8만원 예상",
-        "error": "",
-        "press": "dizzo"
-      },
-      {
-        "url": "https://is.gd/Fyuv8Q",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/DMgiYi",
-        "ok": true,
-        "title": "한림병원, AI 기반 CT 시뮬레이터 ‘Areta RT’ 국내 최초 도입",
-        "error": "",
-        "press": "병원신문"
-      },
-      {
-        "url": "https://is.gd/AMugcj",
-        "ok": true,
-        "title": "응급 뇌질환 판독 AI, CT 검사서 비응급 환자 판별도 100%",
-        "error": "",
-        "press": "세계일보"
-      },
-      {
-        "url": "https://is.gd/LUf4lF",
-        "ok": true,
-        "title": "글로벌 빅파마, AI 병리기업 잇단 인수…K-의료AI에 기회 될까",
-        "error": "",
-        "press": "이투데이"
-      },
-      {
-        "url": "https://is.gd/XoalCo",
-        "ok": true,
-        "title": "디지털융합의약품, 인허가 체계 가동…식약처 통합심사·규정 정비",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/3Ui56m",
-        "ok": true,
-        "title": "﻿대전선병원, 단일공 수술 로봇 '다빈치 SP' 도입",
-        "error": "",
-        "press": "파이낸셜뉴스"
+        "press": "의사신문"
       }
     ]
   },
