@@ -77,8 +77,7 @@ function doGet(e) {
 // 관리자 화면용: 최근 N일의 방문·조회 집계 (?mode=report&days=7)
 function report_(q, cache) {
   var days = Math.max(1, Math.min(90, parseInt(q.days, 10) || 7));
-  var ck = 'r:' + days, hit = cache.get(ck);
-  if (hit) return hit;
+  // 관리자 통계는 캐시 없이 매번 시트를 새로 읽어 항상 최신 숫자를 보여줍니다. (임직원 화면의 '많이 본 기사'는 doGet 의 5분 캐시 그대로)
   var since = ymd_(Date.now() - (days - 1) * 86400000);          // 오늘 포함 N일
   var visits = {}, vByAff = {}, vTotal = 0;
   rows_(sheet_('visits', VISIT_HEAD), 3).forEach(function (r) {
@@ -99,6 +98,5 @@ function report_(q, cache) {
   var top = Object.keys(arts).map(function (k) { return arts[k]; }).sort(function (x, y) { return y.n - x.n; }).slice(0, 300);
   var s = JSON.stringify({ ok: 1, v: 2, days: days, since: since, at: Utilities.formatDate(new Date(), TZ, 'yyyy-MM-dd HH:mm'),
     visits: { total: vTotal, byAff: vByAff, byDay: visits }, views: { total: total, byAff: byAff, byDay: byDay }, top: top });
-  try { cache.put(ck, s, 300); } catch (x) {}                    // 캐시 용량(100KB)을 넘으면 저장만 건너뜀
   return s;
 }
