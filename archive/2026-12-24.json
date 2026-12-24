@@ -381,6 +381,96 @@
           "pubDateISO": "2026-12-23T16:00:00+09:00"
         }
       ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.24",
+      "quote": "기쁨을 나누면 두 배가 되고, 슬픔을 나누면 절반이 된다.",
+      "author": "크리스토프 아우구스트 티트게",
+      "articles": [
+        {
+          "category": "ind",
+          "press": "gastroendonews",
+          "title": "Endoscopy Suite Optimization With AI and Smart Scheduling",
+          "url": "https://www.gastroendonews.com/Endoscopy-Suite/Article/12-26/Endoscopy-Suite-Optimization-With-AI-and-Smart-Scheduling/82445",
+          "summary": "Data-informed scheduling and digital tools could help endoscopy units make better use of limited resources, reduce reporting and documentation burdens, and increase access to care.",
+          "pubDateISO": "2026-12-24T07:36:25.125193+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "세계일보",
+          "title": "응급 뇌질환 판독 AI, CT 검사서 비응급 환자 판별도 100%",
+          "url": "https://www.segye.com/newsView/20261223508111",
+          "summary": "응급 뇌질환을 판독하는 인공지능(AI)이 뇌 컴퓨터단층촬영(CT) 검사에서 비응급 환자를 가려내는 선별 성능 평가에서 음성 예측도 100%를 기록했다. 기존 AI와 새로 개발한 AI를 결합한 협업형 안전망을 적용한 결과, 비응급으로 분류한 검사에서 실제 임상적으로 주의가 필요한 소견은 한 건도 발견되지 않았다.",
+          "pubDateISO": "2026-12-23T14:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "﻿대전선병원, 단일공 수술 로봇 '다빈치 SP' 도입",
+          "url": "https://www.fnnews.com/news/202612231617186731",
+          "summary": "대전선병원은 단일공 수술 로봇 '다빈치 SP'를 도입했다고 23일 밝혔다. 다빈치 SP는 하나의 절개창을 통해 고화질 3D 내시경과 최대 3개의 다관절 수술 기구를 함께 삽입할 수 있는 단일공 로봇수술 시스템이다.",
+          "pubDateISO": "2026-12-23T16:17:22+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "AuntMinnie",
+          "title": "mlHealth 360 gets FDA nod for chest x-ray triage software",
+          "url": "https://is.gd/Fyuv8Q",
+          "summary": "British Columbia-based radiology software developer mlHealth 360 has secured U.S. Food and Drug Administration (FDA) 510(k) clearance for Orion CXR PleuraScan Triage, its triage and notification softw",
+          "pubDateISO": "2026-12-23T07:48:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "병원신문",
+          "title": "한림병원, AI 기반 CT 시뮬레이터 ‘Areta RT’ 국내 최초 도입",
+          "url": "http://www.khanews.com/news/articleView.html?idxno=254643",
+          "summary": "인성의료재단 한림병원(이사장 이정희)이 필립스의 최신 방사선치료 계획용 CT 시뮬레이터 ‘Areta RT’를 국내 최초로 도입하고 본격 가동에 들어갔다고 12월 23일 밝혔다.",
+          "pubDateISO": "2026-12-23T17:40:49+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "dizzo",
+          "title": "에이블테라퓨틱스 ‘스픽’, 내년 4월 비급여 시장 진입…검사비 3만~8만원 예상",
+          "url": "https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380154.html",
+          "summary": "음성 기반 인공지능(AI) 인지 기능 장애 선별 소프트웨어 ‘스픽(SPICK)’이 내년 4월 국내 비급여 의료 시장에 진입한다. 개발사인 에이블..",
+          "pubDateISO": "2026-12-24T07:36:25.125193+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이투데이",
+          "title": "글로벌 빅파마, AI 병리기업 잇단 인수…K-의료AI에 기회 될까",
+          "url": "https://www.etoday.co.kr/news/view/2664059",
+          "summary": "아스트라제네카·로슈, AI 병리 기술 내재화 속도바이오마커 발굴·환자 선별로 신약 개발 효율성↑국내선 루닛·에이비스 등이 신약개발 협업 확대▲(사진",
+          "pubDateISO": "2026-12-24T05:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "디지털융합의약품, 인허가 체계 가동…식약처 통합심사·규정 정비",
+          "url": "https://www.etnews.com/20261223000214",
+          "summary": "의약품과 디지털 기술을 결합한 '디지털융합의약품'에 대한 통합심사가 가동되고 규제 정비 논의가 이어지면서 제약 업계도 제품 상용화에 속도를 내고 있다. 다만 본격적인 시장 형성을 위해서는 세부 평가 기준 명확화와 건강보험 적용 등 관련 체계 마련이 과제로 꼽힌다.",
+          "pubDateISO": "2026-12-23T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241716",
+          "summary": "■ 리브스메드 ‘스타크’, 품목허가 재신청 추진리브스메드(대표 이정주)가 차세대 수술로봇 플랫폼 ‘스타크(STARK)’의 품목허가를 다시 신청한다. 회사는 임상과 상용화 준비를 투트랙으로 진행해 허가 후 수술실 진입 시점을 높인다는 계획이라고 23일 밝혔다.",
+          "pubDateISO": "2026-12-23T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 23일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241708",
+          "summary": "■우리아이들의료재단, 시어도어 루스벨트 재단으로부터 테디베어 인형 기부받아 보건복지부 지정 서울시 유일 소아청소년 전문병원을 산하에 둔 우리아이들의료재단(이사장 정성관)은 지난 17일 시어도어 루스벨트 재단 한국지회(지회장 권순우)로부터 ‘테디베어포키즈(Teddy Bears for Kids)’ 캠페인의 일환으로 테디베어 인형 200개를 기부받았다고 밝혔다.",
+          "pubDateISO": "2026-12-23T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
