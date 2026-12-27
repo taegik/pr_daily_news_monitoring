@@ -15839,8 +15839,33 @@
     "synergy": {
       "scrapedAt": "2026-12-28 06:43:51 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.24 ~ 2026.12.28",
-      "count": 607,
+      "count": 608,
       "articles": [
+        {
+          "id": 1798411000698,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 24일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241738",
+          "pubDateISO": "2026-12-24T16:00:00+09:00",
+          "time": "2026.12.24 16:00",
+          "pubTs": 1798095600.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/7VMByi",
+          "addedTs": 1798411000.698474,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-24",
+            "title": "[의료기기업계 소식] 12월 23일",
+            "score": 0.43
+          },
+          "summary": "■한국에자이·의정부시, 폐약통 활용 환경교육사업 ‘이어지구’ 성과전시회 개최한국에자이가 의정부시와 함께 추진한 사회연대경제 지역특화사업 ‘이어지구(CONNECT EARTH)’의 성과전시회를 오는 31일(목)까지 의정부시청 로비에서 개최한다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241738_117325_4231_v150.jpg"
+        },
         {
           "id": 1798410862538,
           "category": "ind",
@@ -34886,77 +34911,15 @@
     "2026-12-28": 428
   },
   "manualAdd": {
-    "runAt": "2026-12-28 07:34:22 KST",
+    "runAt": "2026-12-28 07:36:40 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/1CwJMV",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/e9IbsS",
+        "url": "https://is.gd/7VMByi",
         "ok": true,
-        "title": "[초점] 삼성바이오로직스, CDMO 특별법 앞두고 수주·M&A 동시 진행",
+        "title": "[제약업계 소식] 12월 24일",
         "error": "",
-        "press": "뉴스워치"
-      },
-      {
-        "url": "https://is.gd/BDrNMt",
-        "ok": true,
-        "title": "네이처셀 미국 진출 관건은 '조인트스템 CMC 검증'",
-        "error": "",
-        "press": "biobookmedia"
-      },
-      {
-        "url": "https://is.gd/9yugdP",
-        "ok": true,
-        "title": "생물학적제제 허가·심사 규정 개정안 — 의견은 12월 29일까지",
-        "error": "",
-        "press": "약업팜플러스"
-      },
-      {
-        "url": "https://is.gd/VDrE90",
-        "ok": true,
-        "title": "'GMP 원스트라이크 아웃' 대법 첫 확정…취소 10곳 중 재취득 0",
-        "error": "",
-        "press": "연합뉴스"
-      },
-      {
-        "url": "https://is.gd/To8NG8",
-        "ok": true,
-        "title": "신약엔 ‘가속페달’, 공급망엔 ‘보호막’…세계는 바이오 규제 전쟁 중",
-        "error": "",
-        "press": "중앙일보"
-      },
-      {
-        "url": "https://is.gd/Kq5N0i",
-        "ok": true,
-        "title": "K-바이오 '신약 후보물질' 경쟁에 곳간 열었다…기술도입 '재무 체력' 관건",
-        "error": "",
-        "press": "뉴스웍스"
-      },
-      {
-        "url": "https://is.gd/DhwaOz",
-        "ok": true,
-        "title": "글로벌 판로 넓히는 K-바이오...블록버스터 꿈 키운다",
-        "error": "",
-        "press": "머니투데이"
-      },
-      {
-        "url": "https://is.gd/FBhFj2",
-        "ok": true,
-        "title": "기술수출로 23조원 벌었다…커진 플랫폼, 숙제는[K-바이오 성적표③]",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/FRZeJC",
-        "ok": true,
-        "title": "[2026 제약·바이오 10대 뉴스-下] 美 시장 넓히고 체질 바꾸고…성장과 재편의 한 해",
-        "error": "",
-        "press": "아시아타임즈"
+        "press": "의사신문"
       }
     ]
   },
