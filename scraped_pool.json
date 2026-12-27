@@ -5313,8 +5313,73 @@
     "mitech": {
       "scrapedAt": "2026-12-28 06:43:51 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.24 ~ 2026.12.28",
-      "count": 609,
+      "count": 612,
       "articles": [
+        {
+          "id": 1798410819899,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 26일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241744",
+          "pubDateISO": "2026-12-26T16:50:00+09:00",
+          "time": "2026.12.26 16:50",
+          "pubTs": 1798271400.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/9pjMyV",
+          "addedTs": 1798410819.897395,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-24",
+            "title": "[의료기기업계 소식] 12월 23일",
+            "score": 0.43
+          },
+          "summary": "■우리아이들의료재단·김안과병원, 전문의료 역량 공유···소아진료 지역협력체계의 새로운 협력 모델 제시보건복지부 지정 서울시 유일 소아청소년 전문병원을 산하에 둔 우리아이들의료재단(이사장 정성관)은 지난 22일 김용란 김안과병원 대표원장을 초청해 우리아이들병원과 성북우리아이들병원 의료진을 대상으로 소아 안질환에 대한 이해와 진료 역량 강화를 위한 컨퍼런스를…",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241744_117342_3858_v150.jpg"
+        },
+        {
+          "id": 1798410819898,
+          "category": "ind",
+          "press": "clinicaloncology",
+          "title": "Inadequate Barrett's Esophagus Exams May Miss Cancer",
+          "url": "https://www.clinicaloncology.com/Solid-Tumors/Article/12-26/Inadequate-Barrett-s-Esophagus-Exams-May-Miss-Cancer/82518",
+          "pubDateISO": "2026-12-28T07:33:39.897395+09:00",
+          "time": "2026.12.28 07:33",
+          "pubTs": 1798410819.897395,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/orZfyw",
+          "addedTs": 1798410819.897395,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "Proper screening and surveillance for Barrett's esophagus should prevent progression to high-grade dysplasia and cancer, but it does not always do so, often due to inadequate index exams.",
+          "image": "https://www.ClinicalOncology.com/aimages/2026/GEN1226_001_3687_blurb_lead.jpg"
+        },
+        {
+          "id": 1798410819897,
+          "category": "ind",
+          "press": "medicaldialogues",
+          "title": "Post-ERCP Pancreatitis Occurs in 12.9 Percent of Choledocholithiasis Cases, Study",
+          "url": "https://medicaldialogues.in/gastroenterology/news/accidental-pancreatic-duct-cannulation-increases-post-ercp-pancreatitis-risk-nearly-six-fold-study-184501",
+          "pubDateISO": "2026-12-24T09:30:06+09:00",
+          "time": "2026.12.24 09:30",
+          "pubTs": 1798072206.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/YrGvDV",
+          "addedTs": 1798410819.897395,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "A recent retrospective study published in the Indian Journal of",
+          "image": "https://medicaldialogues.in/h-upload/2023/01/03/196102-acute-pancreatitis.jpg"
+        },
         {
           "id": 1798410768908,
           "category": "ind",
@@ -34675,78 +34740,29 @@
     "2026-12-28": 428
   },
   "manualAdd": {
-    "runAt": "2026-12-28 07:32:48 KST",
+    "runAt": "2026-12-28 07:33:39 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/Z1P8q7",
+        "url": "https://is.gd/YrGvDV",
         "ok": true,
-        "title": "\"GE 웃고 필립스 긴장\"…국산업체 '추격' 거셌다[의료기기 결산②]",
+        "title": "Post-ERCP Pancreatitis Occurs in 12.9 Percent of Choledocholithiasis Cases, Study",
         "error": "",
-        "press": "파이낸셜뉴스"
+        "press": "medicaldialogues"
       },
       {
-        "url": "https://is.gd/0eu1B9",
+        "url": "https://is.gd/orZfyw",
         "ok": true,
-        "title": "\"영원한 1등 없다\"…다빈치 천하서 다자 구도로[의료기기 결산③]",
+        "title": "Inadequate Barrett's Esophagus Exams May Miss Cancer",
         "error": "",
-        "press": "파이낸셜뉴스"
+        "press": "clinicaloncology"
       },
       {
-        "url": "https://is.gd/pm1neK",
+        "url": "https://is.gd/9pjMyV",
         "ok": true,
-        "title": "리브스메드 스타크 허가 반려…임상 직행에 비용 부담 급증",
+        "title": "[병원계 소식] 12월 26일",
         "error": "",
-        "press": "biobookmedia"
-      },
-      {
-        "url": "https://is.gd/Rv0vCE",
-        "ok": true,
-        "title": "[데일리팜]허가부터 온라인 광고까지…내년 의료기기 규제 달라진다",
-        "error": "",
-        "press": "데일리팜"
-      },
-      {
-        "url": "https://is.gd/7gxTBC",
-        "ok": true,
-        "title": "FDA drops the 510(k) for cuffs, exam gloves and basic e-stethoscopes. The fine print decides who qualifies",
-        "error": "",
-        "press": "All Things Medtech"
-      },
-      {
-        "url": "https://is.gd/88fEJq",
-        "ok": true,
-        "title": "CT 1474만건 시대…의료 AI, '더 찍기'보다 '더 잘 읽기' 경쟁 돌입",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/atUdGA",
-        "ok": true,
-        "title": "MEDI:GATE NEWS 루닛 인사이트 CXR, 응급환자 분류시간 77% 단축",
-        "error": "",
-        "press": "메디게이트뉴스"
-      },
-      {
-        "url": "https://is.gd/Tf9nBv",
-        "ok": true,
-        "title": "분당서울대병원, 심전도 AI 응급실 적용으로 복지부 장관상",
-        "error": "",
-        "press": "이코노미스트"
-      },
-      {
-        "url": "https://is.gd/BC2Kfq",
-        "ok": true,
-        "title": "\"대장내시경 국가검진, 진단 넘어 치료 시장도 키울 것\" [C리즈]",
-        "error": "",
-        "press": "파이낸셜뉴스"
-      },
-      {
-        "url": "https://is.gd/yd23fj",
-        "ok": true,
-        "title": "AI helped colonoscopies find more precancerous growths—but the review did not show fewer cancers",
-        "error": "",
-        "press": "Medical Daily"
+        "press": "의사신문"
       }
     ]
   },
