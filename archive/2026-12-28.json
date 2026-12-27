@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "affiliates": {
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.28",
+      "quote": "경험은 자신에게 일어난 일이 아니라, 일어난 일에 어떻게 대응하느냐에 달려 있다.",
+      "author": "올더스 헉슬리",
+      "articles": [
+        {
+          "category": "own",
+          "press": "조선일보",
+          "title": "“절 건강하게 만들어준 분처럼 사람들에 희망 줄래요”",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/25/V6EFC3AXXBFLZE25EPLXTXAJ4Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "naverUrl": "https://n.news.naver.com/mnews/article/023/0004017444?sid=102",
+          "summary": "준재군이 병원 치료 일정으로 빼곡했던 일상에서 클라리넷을 만난 건 작년 5월 상상인그룹이 지원하는 장애 아동·청소년 오케스트라 ‘상상휠하모니’에 입단하면서다. 한씨는 “아들이 또래 친구들과 다르다는 데서...",
+          "pubDateISO": "2026-12-25T00:33:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "“토큰증권 시장 선점하자”…KB·한화·삼성·유진투자증권 손잡았다",
+          "url": "https://www.mk.co.kr/article/12242241",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005782360?sid=101",
+          "summary": "KB증권과 한화투자증권, 삼성증권, 유진투자증권 등 증권사 4곳이 토큰증권(STO) 시장 선점을 위해 손을 잡는다. 블록체인 기반 거래 인프라를 공동으로 활용하는 것은 물론 투자상품 발굴부터 발행·유통까지 전방위...",
+          "pubDateISO": "2026-12-24T14:46:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "서울경제",
+          "title": "거래소, 증권사 21곳과 파생상품 시장조성계약…한양·DB·IBK 신규 참여",
+          "url": "https://www.sedaily.com/article/20130790?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004696348?sid=101",
+          "summary": "내년 시장조성자로 참여하는 증권사는 교보증권·다올투자증권·대신증권·디에스투자증권·메리츠증권·삼성증권·신영증권·유안타증권·유진투자증권·키움증권·하나증권·한국투자증권·한양증권·한화투자증권...",
+          "pubDateISO": "2026-12-24T15:18:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "아시아경제",
+          "title": "금투협, 2027년 상반기 최종호가수익률 보고회사 선정… iM증권 채권·CP...",
+          "url": "https://view.asiae.co.kr/article/2026122409450615559",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005860641?sid=101",
+          "summary": "CP 부문 역시 기존 NH투자증권 대신 iM증권이 합류하며 전체 8개사 중 1개사가 교체됐다. 이에 따라 내년 상반기는 iM증권, 부국증권, 비엔케이투자증권, 유진투자증권, 한양증권, 유안타증권, 신한은행, 하나은행이...",
+          "pubDateISO": "2026-12-24T09:45:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "SBS",
+          "title": "생계비통장 모객 끝났나…카카오뱅크도 금리 내린다",
+          "url": "https://biz.sbs.co.kr/article_hub/20000354871?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000551218?sid=101",
+          "summary": "카카오뱅크가 급여 압류 등을 방지하는 '전국민 생계비통장'의 금리를 내년 1월 1일부터 기존 연 2%에서 1%로 낮춥니다. 출시 기념 금리 혜택이 올해 말 종료되면서 기본금리를 조정에 나선 것입니다. 전국민...",
+          "pubDateISO": "2026-12-24T11:40:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "KB증권, AI·디지털본부 대표 직속으로…IB 2그룹 체제 재편",
+          "url": "https://www.fnnews.com/news/202612241733474282",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005624463?sid=101",
+          "summary": "KB증권이 인공지능(AI)·디지털본부와 PE·성장투자본부를 대표이사 직속으로 배치하고 투자은행(IB) 부문을... IB 부문은 기업금융과 대체금융 중심의 2그룹 체제로 재편한다. PE·성장투자본부는 대표이사 직속으로...",
+          "pubDateISO": "2026-12-24T17:40:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "스몰캡 늘리라는데 전담 애널은 5%뿐",
+          "url": "https://www.fnnews.com/news/202612271823408885",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625022?sid=101",
+          "summary": "신한투자증권과 대신증권은 앞서 정부의 코스닥 활성화 기조에 맞춰 관련 인력을 확충한 바 있다. 추가 인력 충원 계획을 구체화한 증권사도 많지 않다. 대부분의 증권사는 기존 체제를 유지하거나 리서치어시스턴트(RA)...",
+          "pubDateISO": "2026-12-27T18:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "한화금융, 업비트와 시너지…인니서 가상 입금계좌 제공",
+          "url": "https://www.sedaily.com/article/20131365?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004696910?sid=101",
+          "summary": "한화투자증권은 6월 카카오인베스트먼트로부터 두나무 지분 3.90%를 5978억 원에 추가 매입해 지분율을 9.84%로 끌어올렸다. 거래소가 단순 거래 중개를 넘어 자산 보관과 정산 등 금융 인프라 사업자로 성장할 것이라는...",
+          "pubDateISO": "2026-12-27T17:44:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "폰으로 AI 찾던 금융위, 내년엔 구독료 지원…금감원은 'AI 대 AI' 실험",
+          "url": "https://www.news1.kr/finance/general-finance/6398426",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009365862?sid=101",
+          "summary": "전준우 한병찬 기자 = 금융권에 인공지능(AI) 바람이 거세지면서 금융당국 직원들의 책상에도 AI가 속속 자리를 잡고 있다. 개인 휴대전화로 AI를 쓰던 금융위원회 직원들은 내년부터 'AI 구독료'까지 지원받게 됐고...",
+          "pubDateISO": "2026-12-27T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "금감원, 내년도 예산 14% 증가한 5503억원…정원 97명 늘어",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923485",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014407802?sid=101",
+          "summary": "27일 박민규 더불어민주당 의원실이 금융당국으로부터 제출받은 자료에 따르면 금감원의 2027 회계연도 총예산은 5502억6593만원으로 편성됐다. 올해 4829억4489만원 대비 673억2104만원(13.9%) 늘어난 수치다. 주요...",
+          "pubDateISO": "2026-12-27T08:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "머니투데이",
+          "title": "금융위 금정국장에 이동훈 대변인…금융당국 '연쇄 인사' 속도 난다",
+          "url": "https://www.mt.co.kr/finance/2026/12/28/2026122414422534782",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005460083?sid=101",
+          "summary": "금감원은 이르면 다음 주 수석부원장을 비롯해 부원장, 부원장보 승진 인사를 단행할 것으로 예상된다.... 금감원 임원 인사에 이어 금융위 1급 인사도 속도를 낼 전망이다. 안창국 금융위 상임위원이 지난 18일자로 면직된...",
+          "pubDateISO": "2026-12-24T16:24:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "월스트리트 투자은행들 \"금, 내년 20% 넘게 뛴다\"",
+          "url": "https://www.fnnews.com/news/202612260225460787",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005624699?sid=101",
+          "summary": "월스트리트 투자은행(IB)들이 내년 금 가격 반등을 예상하고 있는 것으로 확인됐다. 올해 13년 만에 최대 매도세를 딛고 내년에는 강한 반등이 예상된다는 것이다. 파이낸셜타임스(FT)는 25일(현지시간) 월스트리트 IB들...",
+          "pubDateISO": "2026-12-26T02:55:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "한국경제",
+          "title": "[단독] 대동 M&A에 '세계 3위'印기업·美 PE 참전…ARS로 기사회생하나",
+          "url": "https://www.hankyung.com/article/202612241308r",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005370132?sid=101",
+          "summary": "27일 투자은행(IB)업계에 따르면 대동 매각 측은 최근 타페와 플래티넘에쿼티 등 해외 인수 후보들과... IB업계에선 경영권 지분 가치를 1000억~1500억원 수준으로 추산하고 있다. 차입금 등을 포함한 기업가치(EV)는...",
+          "pubDateISO": "2026-12-27T16:49:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "한국은행 세종 이전…F4 회의 ‘세종시대’ 열리나",
+          "url": "https://view.asiae.co.kr/article/2026122310111568634",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005860762?sid=101",
+          "summary": "총재, 금융위원장, 금융감독원장이 거시경제와 금융시장 현안을 조율하는 F4 회의는 그동안 주로 서울 명동 은행회관에서 열렸다. 재경부를 제외한 세 기관이 서울에 있었기 때문이다. 그러나 금융위의 세종 이전이 확정된...",
+          "pubDateISO": "2026-12-24T11:23:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "AI가 깨운 빅딜…M&A 40% 급증[시그널]",
+          "url": "https://www.sedaily.com/article/20131290?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004696863?sid=101",
+          "summary": "27일 서울경제신문이 집계한 ‘2026년 시그널 리그테이블’에 따르면 올해 완료 기준 국내 M&A, 지분 투자 거래는 493건, 86조 2716억 원으로 집계됐다. 지난해 연간 거래액(61조 3989억 원)보다 40.5% 늘어난 수치다....",
+          "pubDateISO": "2026-12-27T17:14:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "금융권 줄줄이 해킹당하는데…'매출 3% 과징금' 입법은 해 넘기나",
+          "url": "https://www.news1.kr/finance/general-finance/6399429",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009366863?sid=101",
+          "summary": "해킹 사고를 낸 금융회사에 전체 매출액의 최대 3%를 과징금으로 부과하는 방안이 추진되고 있지만 과징금 상한의 적정성과 면책 기준, 금융당국의 재량 범위 등을 둘러싼 이견이 좁혀지지 않으면서 입법이 해를 넘길...",
+          "pubDateISO": "2026-12-28T05:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "동아일보",
+          "title": "자영업자 “코로나때보다 힘들어” 대출 연체율 사상 최고에 투잡까지",
+          "url": "https://www.donga.com/news/Economy/article/all/20261228/135273326/2",
+          "naverUrl": "https://n.news.naver.com/mnews/article/020/0003772774?sid=101",
+          "summary": "● “외식 소비 줄이겠다” 응답 더 많아 한국은행에 따르면 올해 9월 말 기준 대출을 받은 자영업자 수는 321만5000명으로, 3년 전인 2023년 9월 말(325만9000명) 대비 4만4000명 줄었다. 하지만 같은 기간 ‘취약 자영업자’...",
+          "pubDateISO": "2026-12-28T04:33:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "돈 줄 마르는 바이오 기업들...사업부 팔고 자회사 경영권 넘기고",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/28/MBND2YD23FCRZB7HLRO5MHQY4E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214206?sid=101",
+          "summary": "28일 금융감독원 전자공시시스템에 따르면 항체 신약 개발 기업 에이프로젠의 자회사 앱튼은 전날 비트맥스를 대상으로 총 317억원 규모의 제3자배정 유상증자를 추진한다고 공시했다. 증자가 계획대로 이뤄지면...",
+          "pubDateISO": "2026-12-28T06:41:00+09:00",
+          "head": 2
+        }
+      ]
+    }
+  }
+}
