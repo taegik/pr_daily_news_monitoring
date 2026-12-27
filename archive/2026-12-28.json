@@ -413,6 +413,114 @@
           "pubDateISO": "2026-12-24T16:00:00+09:00"
         }
       ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.28",
+      "quote": "경험은 자신에게 일어난 일이 아니라, 일어난 일에 어떻게 대응하느냐에 달려 있다.",
+      "author": "올더스 헉슬리",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "\"대장내시경 국가검진, 진단 넘어 치료 시장도 키울 것\" [C리즈]",
+          "url": "https://www.fnnews.com/news/202612271831374752",
+          "summary": "전성우 파인메딕스 대표는 27일 \"위내시경이 국가검진에 자리 잡는 과정을 진료 현장에서 경험했다\"며 이 같이 말했다.",
+          "pubDateISO": "2026-12-27T18:31:40+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "\"GE 웃고 필립스 긴장\"…국산업체 '추격' 거셌다[의료기기 결산②]",
+          "url": "https://www.fnnews.com/news/202612260704141687",
+          "summary": "2026년 의료기기 산업은 분야별로 희비가 엇갈렸다. 미용의료기기 기업들은 해외 시장을 넓히며 성장세를 이어갔지만 코로나19 특수를 누렸던 체외진단 기업들은 새로운 먹거리 확보에 고심했다.",
+          "pubDateISO": "2026-12-26T07:04:12+09:00",
+          "head": 2
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "\"영원한 1등 없다\"…다빈치 천하서 다자 구도로[의료기기 결산③]",
+          "url": "https://www.fnnews.com/news/202612260704172030",
+          "summary": "2026년 의료기기 산업은 분야별로 희비가 엇갈렸다. 미용의료기기 기업들은 해외 시장을 넓히며 성장세를 이어갔지만 코로나19 특수를 누렸던 체외진단 기업들은 새로운 먹거리 확보에 고심했다.",
+          "pubDateISO": "2026-12-26T07:04:15+09:00",
+          "head": 3
+        },
+        {
+          "category": "ind",
+          "press": "biobookmedia",
+          "title": "리브스메드 스타크 허가 반려…임상 직행에 비용 부담 급증",
+          "url": "https://www.biobookmedia.com/articles/10910",
+          "summary": "식약처, 환자 대상 임상 자료 요구하며 연내 허가 무산 용인 공장·로봇 전담조직 고정비 부담 수면 위로",
+          "pubDateISO": "2026-12-24T10:10:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리팜",
+          "title": "[데일리팜]허가부터 온라인 광고까지…내년 의료기기 규제 달라진다",
+          "url": "https://www.dailypharm.com/user/news/346105",
+          "summary": "국내 의료기기 제조사가 신제품 한 품목을 허가받고 출시 후 설계 변경으로 한 차례 더 심사를 받으면 수수료가 700만원에 육박할 전망이다. 두 차례 모두 기술문서만 심사받는 경우로 현재는 127만원이 든다. 앞서 신약 허가 수수료를 올린 식품의약품안전처가 의료기기도 개발 단계의 사전검토부터 시판 이후 변경허가까지 수수료를 대폭 올리는 방안을 내놨다.",
+          "pubDateISO": "2026-12-26T06:00:37+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "CT 1474만건 시대…의료 AI, '더 찍기'보다 '더 잘 읽기' 경쟁 돌입",
+          "url": "https://www.fnnews.com/news/202612241140303844",
+          "summary": "CT를 한 번 찍고도 더 많은 질환을 찾아내는 기술이 주목받고 있다. 국내 CT 검사 건수가 연간 1474만 건에 달하는 상황에서 인공지능(AI)을 활용해 기존 영상에서 폐질환은 물론 심혈관 질환 위험까지 분석하려는 시도가 늘고 있다.",
+          "pubDateISO": "2026-12-24T11:40:16+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디게이트뉴스",
+          "title": "MEDI:GATE NEWS 루닛 인사이트 CXR, 응급환자 분류시간 77% 단축",
+          "url": "https://www.medigatenews.com/news/4244860642",
+          "summary": "[메디게이트뉴스 박민식 기자] 의료 인공지능(AI) 기업 루닛은 의료기관의 실제 응급 환경에 '루닛 인사이트 CXR'을 활용하면 응급환자 분류에 필요한 시간이 77% 줄었다는 연구 결과가 최근 유럽 영상의학저널 'European Journal of Radiology’에 게재됐다고 26일 밝혔다.",
+          "pubDateISO": "2026-12-28T07:32:48.899316+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이코노미스트",
+          "title": "분당서울대병원, 심전도 AI 응급실 적용으로 복지부 장관상",
+          "url": "https://economist.co.kr/article/view/ecn202612240016",
+          "summary": "분당서울대학교병원이 응급실 환자 분류 체계에 심전도 인공지능(AI) 'ECG Buddy'를 연동·운용한 성과로 제1회 대한민국 미래의료 혁신 대상에서 종",
+          "pubDateISO": "2026-12-24T11:15:43+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "Medical Daily",
+          "title": "AI helped colonoscopies find more precancerous growths—but the review did not show fewer cancers",
+          "url": "https://www.medicaldaily.com/ai-assisted-colonoscopy-adenoma-detection-review-482850",
+          "summary": "A review of 17 trials found that AI-assisted colonoscopy detected more precancerous growths than standard exams, but it did not establish whether the technology prevents cancer or saves lives.",
+          "pubDateISO": "2026-12-28T01:01:08+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "medicaldialogues",
+          "title": "Post-ERCP Pancreatitis Occurs in 12.9 Percent of Choledocholithiasis Cases, Study",
+          "url": "https://medicaldialogues.in/gastroenterology/news/accidental-pancreatic-duct-cannulation-increases-post-ercp-pancreatitis-risk-nearly-six-fold-study-184501",
+          "summary": "A recent retrospective study published in the Indian Journal of",
+          "pubDateISO": "2026-12-24T09:30:06+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "clinicaloncology",
+          "title": "Inadequate Barrett's Esophagus Exams May Miss Cancer",
+          "url": "https://www.clinicaloncology.com/Solid-Tumors/Article/12-26/Inadequate-Barrett-s-Esophagus-Exams-May-Miss-Cancer/82518",
+          "summary": "Proper screening and surveillance for Barrett's esophagus should prevent progression to high-grade dysplasia and cancer, but it does not always do so, often due to inadequate index exams.",
+          "pubDateISO": "2026-12-28T07:33:39.897395+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 26일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241744",
+          "summary": "■우리아이들의료재단·김안과병원, 전문의료 역량 공유···소아진료 지역협력체계의 새로운 협력 모델 제시보건복지부 지정 서울시 유일 소아청소년 전문병원을 산하에 둔 우리아이들의료재단(이사장 정성관)은 지난 22일 김용란 김안과병원 대표원장을 초청해 우리아이들병원과 성북우리아이들병원 의료진을 대상으로 소아 안질환에 대한 이해와 진료 역량 강화를 위한 컨퍼런스를…",
+          "pubDateISO": "2026-12-26T16:50:00+09:00"
+        }
+      ]
     }
   }
 }
