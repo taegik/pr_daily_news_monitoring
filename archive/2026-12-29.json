@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-29",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.29",
+      "quote": "목표를 이루지 못한 것이 문제가 아니라, 이루어야 할 목표가 없는 것이 문제다.",
+      "author": "벤저민 메이스",
+      "articles": [
+        {
+          "category": "own",
+          "press": "hankooki",
+          "title": "[아듀! 2026] K바이오 약가인하...약값소송 패소시 '차액 환수'",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200517",
+          "summary": "2023년 9월 인하를 다툰 메디카코리아와 한국휴텍스제약이다. 대법원이 지난 4월과 5월 복지부의 상고를 각각 기각하면서 두 회사의 승소가 확정됐다. 2024년 1월 인하가 결정된 마더스제약도 지난 9월 2심에서 이겼고...",
+          "pubDateISO": "2026-12-28T18:00:00+09:00",
+          "head": 3
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "휴젤, 튀르키예 톡신·브라질 필러 허가…시장 확대 속도",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/28/AE3OG34OO5C23ERVPTW3IOM5XM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214271?sid=101",
+          "summary": "올해 톡신 4개국·필러 3개국 추가 허가 톡신 74개국·필러 60개국 진출 휴젤은 튀르키예와 브라질에서 보툴리눔 톡신과 히알루론산(HA) 필러의 품목허가를 잇달아 획득했다고 28일 밝혔다. 이로써 휴젤이 품목허가를...",
+          "pubDateISO": "2026-12-28T10:26:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "지아이이노베이션, 유한양행에 알레르기치료제 후보 기술이전",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04391926645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006431881?sid=101",
+          "summary": "유한양행(000100)에 기술 이전했다고 28일 공시했다. 이번 기술 이전 계약 규모는 5035억원로, 여기에는 반환 의무 없는 선급금 25억원과 개발·상업화 단계에 따른 마일스톤이 포함된다. 이번 계약에 따라 유한양행은...",
+          "pubDateISO": "2026-12-28T19:28:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "차AI헬스케어 \"日닛쇼메디컬에 스킨부스터 첫 공급\"",
+          "url": "https://www.newsis.com/view/NISX20261228_0003926149",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014410360?sid=102",
+          "summary": "2제에는 차메디텍의 특허 펩타이드 복합체 'CHA-Nopecia'와 식품의약품안전처 고시 탈모 기능성 성분을 포함한 것으로 알려졌다. 이 성분들은 모발 재생 유전자 발현을 촉진하고, 두피 염증 완화와 피부 재생을 돕는다는...",
+          "pubDateISO": "2026-12-28T15:37:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "팜뉴스",
+          "title": "한국릴리 초기 알츠하이머병 치료제 '키썬라', 식약처 허가 획득",
+          "url": "https://www.pharmnews.com/news/articleView.html?idxno=309341",
+          "summary": "한국릴리(대표 세이야 코마츠)는 초기 알츠하이머병 치료제 '키썬라주(성분명 도나네맙)'가 지난 23일 식품의약품안전처로부터 품목허가를 받았다고 밝혔다. 이번 허가로 키썬라주는 알츠하이머병으로 인한...",
+          "pubDateISO": "2026-12-28T18:24:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "폴라리스AI파마, '먹는 비만치료제' 개발사 큐리오사와 맞손",
+          "url": "https://www.mt.co.kr/stock/2026/12/28/2026122809185591180",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005460665?sid=101",
+          "summary": "하나의 플랫폼을 다양한 의약품에 적용할 수 있다는 점이 특징으로, 이를 기반으로 경구용 비만치료제와 장기지속형 주사제 등을 개발하고 있다. 큐리오사는 지난해 설립 초기 시드 투자를 유치했으며, 올해...",
+          "pubDateISO": "2026-12-28T09:33:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
+          "url": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005460616?sid=101",
+          "summary": "네이버·대웅제약도 베팅…글로벌 제약시장으로 보폭 확대 국내 주요 기업들도 엑소시스템즈의 기술력을 높게 평가했다. 지난해 12월 마무리된 100억원 규모의 시리즈B 투자 라운드에는 네이버와 대웅인베스트먼트가...",
+          "pubDateISO": "2026-12-28T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "히트뉴스",
+          "title": "약가 인하, P-CAB 판도 변화, IPO시장 해빙... 새해 제약 관전 포인트 10",
+          "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82016",
+          "summary": "이달 24일 대웅제약과 종근당, JW중외제약 등 10곳이 새로 인증받으면서 혁신형 제약기업은 57곳으로 늘었다.... 종근당이 주도한 경도인지장애 관련 임상에서 1차 평가변수를 충족하지 못하면서 허가 적응증 유지 여부에...",
+          "pubDateISO": "2026-12-29T06:12:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "[바이오스냅] 대웅제약, 서울시 '혈당캐치9988' 시범사업 완료",
+          "url": "https://www.yna.co.kr/view/AKR20261228043600017?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016522732?sid=103",
+          "summary": "▲ DK센텔리안(구 동국제약)은 더마코스메틱 브랜드 센텔리안24의 신제품 '마데카 크림 콜라겐 파워 리프팅'을 출시한다고 28일 밝혔다. 저분자 콜라겐수와 센텔라아시아티카 정량추출물(TECA) 기반의 독자 성분을...",
+          "pubDateISO": "2026-12-28T10:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "비만약 도입서 항암제 개발까지…中과 협력전선 넓히는 K바이오",
+          "url": "https://www.sedaily.com/article/20131380?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004696987?sid=101",
+          "summary": "27일 업계에 따르면 HK이노엔(195940)이 중국 바이오 기업 사이윈드바이오사이언스에서 도입한 비만 치료제 후보 물질 ‘에크노글루타이드’가 이달 식품의약품안전처의 신속 심사 대상으로 지정됐다. HK이노엔은 2024년...",
+          "pubDateISO": "2026-12-28T07:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "코메디닷컴",
+          "title": "쿠바, 코에 넣는 치매약 정식 허가⋯중등도 환자도 치료 대상",
+          "url": "https://kormedi.com/?p=2932748",
+          "naverUrl": "https://n.news.naver.com/mnews/article/296/0000109164?sid=101",
+          "summary": "코에 약액을 넣는 방식의 알츠하이머병 치료제가 쿠바에서 정식 허가를 받았다. 국내에 허가된 레켐비와 키썬라가 초기 알츠하이머병 환자를 대상으로 하는 것과 달리 중등도 환자도 치료 대상에 포함된다. 기존...",
+          "pubDateISO": "2026-12-28T17:03:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "비만약 다음은 치매약?…빅파마, 유망 후보물질 확보전[넥스트 치매약 ...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01892566645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006431405?sid=105",
+          "summary": "릴리, 비만약 호조 힘입어 치매약 개발 확대 일라이 릴리의 올해 3분기 매출은 244억달러로 전년 동기보다 39... 비만약 매출로 투자 여력이 커진 제약사들이 치매약을 차기 성장 동력으로 삼았지만, 신약 개발의 난도는...",
+          "pubDateISO": "2026-12-28T08:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "노연홍 제약바이오협회장 \"약가 개편 등 엄중한 환경…혁신 멈춰선 안 ...",
+          "url": "https://www.news1.kr/bio/general/6400239",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009367835?sid=105",
+          "summary": "또한 노 회장은 기업이 양질의 제네릭(복제약)을 비롯해 의약품을 안정적으로 생산·공급함으로써 국민건강 증진과 보건안보 확립에 기여해야 한다는 점도 짚었다. 한국제약바이오협회는 1945년 창립된 보건복지부 소관...",
+          "pubDateISO": "2026-12-28T13:19:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "남아공은 화장품, 케냐는 진단키트…무협, 아프리카 '거점별 맞춤 수출...",
+          "url": "https://www.fnnews.com/news/202612281451559234",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625711?sid=101",
+          "summary": "간소화된 수입허가제도와 원격 기술 지원으로 수출과 사후관리 부담을 줄이고, 납품 실적을 쌓아... 연간 수출 1조달러를 넘어섰다. 독일, 미국, 중국에 이어 세계 네 번째다. 1964년 수출 1억달러를 처음 달성한 지 62년...",
+          "pubDateISO": "2026-12-29T06:01:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "탈모치료제 세대교체 시동…中 새 기전 신약 허가 신청",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=425247",
+          "summary": "그동안 탈모치료제 시장에서는 기존 성분을 활용한 제네릭 출시와 제형 개선 등이 주요 경쟁 수단이었다. 그러나 새로운 작용기전의 후보물질들이 속속 후기 임상과 허가 단계에 진입하면서 경쟁의 중심이 가격과...",
+          "pubDateISO": "2026-12-28T14:28:00+09:00"
+        }
+      ]
+    }
+  }
+}
