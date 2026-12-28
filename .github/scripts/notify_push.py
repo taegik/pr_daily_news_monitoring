@@ -14,6 +14,7 @@ KEY = os.environ.get('ONESIGNAL_REST_API_KEY', '')
 SITE = os.environ.get('SITE_URL', 'https://taegik.github.io/pr_daily_news_monitoring/')
 BEFORE = os.environ.get('BEFORE_SHA', '')
 TEST_CORP = os.environ.get('TEST_CORP', '').strip()
+ONLY = [x for x in os.environ.get('ONLY_CORPS', '').split(',') if x]      # 예약 발행: 이 계열사에만 보냄(그 사이 직접 발행한 곳과 중복 방지)
 
 WAIT_FIRST = int(os.environ.get('WAIT_FIRST', '180'))   # 1차: 사이트 반영을 기다리는 시간(초). 보통 1분 안에 끝납니다.
 WAIT_RETRY = int(os.environ.get('WAIT_RETRY', '240'))   # 2차: 사이트 배포를 다시 실행한 뒤 더 기다리는 시간(초)
@@ -164,11 +165,13 @@ def main():
         if TEST_CORP not in cur:
             print(f'알 수 없는 계열사: {TEST_CORP}'); return 1
         return 0 if send(TEST_CORP, cur[TEST_CORP], test=True) else 1
+    if os.environ.get('MANUAL_RUN') and not (ONLY and BEFORE):
+        print('시험할 계열사(test_corp)를 넣어 주세요.'); return 1
     prev, today, fails = load_prev(), kst_today(), 0
     def is_new(a, e):      # 하루 첫 발행이거나, 관리자가 '알림 다시 보내기'를 체크한 재발행(renotify 값이 바뀜)
         p = prev.get(a) or {}
         return e.get('date') == today and (p.get('date') != today or (e.get('renotify') and e.get('renotify') != p.get('renotify')))
-    targets = [a for a, e in cur.items() if is_new(a, e)]
+    targets = [a for a, e in cur.items() if is_new(a, e) and (not ONLY or a in ONLY)]
     if not targets:
         print('오늘 새로 발행된 계열사가 없어 알림을 보내지 않습니다.'); return 0
     wait_for_site(cur, targets)      # 알림을 눌렀을 때 예전 화면이 보이지 않도록, 사이트에 새 내용이 올라온 뒤에 발송

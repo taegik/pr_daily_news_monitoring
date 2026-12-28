@@ -10,7 +10,13 @@ on:
     inputs:
       test_corp:
         description: '시험 알림을 보낼 계열사 코드 (예: sangsangin, mitech, synergy, medica)'
-        required: true
+        required: false
+      only:
+        description: '[예약 발행용] 실제 알림을 보낼 계열사 (쉼표로 구분, 자동 입력)'
+        required: false
+      before:
+        description: '[예약 발행용] 발행 직전 커밋 (자동 입력)'
+        required: false
 
 permissions:
   contents: read
@@ -29,8 +35,10 @@ jobs:
           ONESIGNAL_APP_ID: '3d8307b4-dbc8-4071-8a1c-9bf81ba82ae1'
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          BEFORE_SHA: ${{ github.event.before }}
+          BEFORE_SHA: ${{ github.event.before || github.event.inputs.before }}
           TEST_CORP: ${{ github.event.inputs.test_corp }}
+          ONLY_CORPS: ${{ github.event.inputs.only }}
+          MANUAL_RUN: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: |
           git fetch --no-tags --depth=2 origin "${BEFORE_SHA:-HEAD^}" 2>/dev/null || true
           python3 .github/scripts/notify_push.py

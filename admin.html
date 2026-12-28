@@ -177,6 +177,12 @@
     .seen-bar b { color: var(--brand-700); }
     .seen-bar.done { background: var(--ok-bg, #e3f6ec); color: var(--ok, #1a9b5b); }
     .seen-bar.done b { color: inherit; }
+    .book { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: var(--card-2); }
+    .bk-item { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 0; font-size: .86rem; }
+    .bk-item + .bk-item { border-top: 1px solid var(--line); }
+    .bk-item .grow { min-width: 150px; }
+    .bk-list { margin: 0 0 12px; padding: 8px 14px; border-radius: 14px; background: var(--card-2); }
+    .bk-bad { color: var(--danger); font-weight: 700; }
   </style>
 </head>
 <body>
@@ -231,6 +237,7 @@
     <div class="wrap">
       <!-- 후보 기사 -->
       <section class="panel" id="p-cand">
+        <div class="bk-list" id="bookList" hidden></div>
         <div class="status warn" id="poolStatus">⏳ 수집된 기사를 불러오는 중…</div>
         <div class="pills" id="catPills"></div>
         <div class="row" style="margin:10px 0 0;">
@@ -506,6 +513,17 @@
       <div class="row">
         <button class="btn grow" id="btnPreview">👀 미리보기</button>
         <button class="btn btn-primary grow" id="btnDoPublish">🚀 발행하기</button>
+      </div>
+      <div class="book" id="bookBox">
+        <b>⏰ 예약 발행</b>
+        <div id="bookCur"></div>
+        <div class="row" style="margin-top:8px;">
+          <input class="input grow" type="date" id="bkDate" aria-label="예약 날짜">
+          <input class="input grow" type="time" id="bkTime" aria-label="예약 시각">
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;margin:10px 2px;font-size:.84rem;font-weight:700;color:var(--ink-2);"><input type="checkbox" id="bkDef" style="flex:none;width:18px;height:18px;"> <span id="bkDefLabel">이 시각을 기본 시각으로 저장</span></label>
+        <button class="btn btn-soft" id="btnBook" style="width:100%;">⏰ 예약하기</button>
+        <p class="hint" style="margin:8px 0 0;font-size:.78rem;color:var(--muted);">예약하면 PC를 꺼도 그 시각에 발행되고 임직원 알림까지 나갑니다(시각보다 1~2분 늦을 수 있어요). 지금 선정한 기사가 그대로 저장되니, 기사를 바꾸면 다시 예약해 주세요.</p>
       </div>
       <button class="btn btn-soft" id="btnShareMake" style="width:100%;margin-top:8px;">📋 공유 문구 미리 만들기 (단톡방·메일용)</button>
       <p class="hint" style="margin:12px 0 0;font-size:.78rem;color:var(--muted);">발행하면 화면 위쪽에 <b>사이트 반영 확인</b> 표시가 나옵니다(보통 1분 안). 3분이 지나도 반영되지 않으면 [다시 배포] 버튼이 나타납니다. 지난 기사 보관(아카이브)은 약 1분 뒤 갱신됩니다.</p>
@@ -1601,6 +1619,7 @@
       if (!rep) renderPubQuote();
       renderSelSheet();
       if (rep) fillReportForm(l);
+      fillBook(); loadBook();
       showSheet('pubSheet');
     }
     function openPreview() {
@@ -1696,24 +1715,101 @@
       e.articles.forEach(function (x) { var m = pastMatch(x, ref); if (m) out.push({ k: key(x), a: x, m: m }); });
       return out;
     }
-    function showPastWarn(e, hits) {
-      PW.hits = hits;
+    function showPastWarn(e, hits, book) {
+      PW.hits = hits; PW.book = !!book; $('pastGo').textContent = book ? '그대로 예약' : '그대로 발행';
       var ex = hits.filter(function (h) { return h.m.kind !== 'sim'; }).length, sm = hits.length - ex;
       $('pastSum').innerHTML = '<div class="grow"><b>선정한 ' + e.articles.length + '건 중 ' + hits.length + '건</b>이 이미 발행했거나 비슷한 기사예요.<br>' + (ex ? '같은 기사 ' + ex + '건' : '') + (ex && sm ? ' · ' : '') + (sm ? '비슷한 기사 ' + sm + '건' : '') + '</div>';
       $('pastList').innerHTML = hits.map(function (h) {
         var m = h.m, md = pdMd(m.date);
         return '<div class="pw"><div class="pw-t">' + pdTag(m) + ' ' + esc(h.a.title) + '</div>' + (m.title ? '<div class="pw-s">' + (md ? md + ' 발행: ' : '이전 발행: ') + esc(m.title) + '</div>' : '') + '</div>';
       }).join('');
-      $('pastDrop').textContent = '겹치는 ' + hits.length + '건 빼고 발행';
+      $('pastDrop').textContent = '겹치는 ' + hits.length + '건 빼고 ' + (book ? '예약' : '발행');
       showSheet('pastSheet');
     }
     async function pastDropGo() {
-      var date = $('pubDate').value, reno = $('pubReno').checked;
+      var date = $('pubDate').value, reno = $('pubReno').checked, bk = [$('bkDate').value, $('bkTime').value, $('bkDef').checked];
       PW.hits.forEach(function (h) { if (A.sel[h.k]) setSel(h.k, false); });
       renderCand();
       if (!selectedList().length) { closeSheets(); P.toast('⚠️ 겹치는 기사를 빼고 나니 남은 기사가 없어 발행하지 않았어요.', 4200); return; }
       openPublish(); $('pubDate').value = date; if (!$('pubRenoWrap').hidden) $('pubReno').checked = reno;     // 발행 창을 다시 열되 입력한 날짜·알림 선택은 유지
+      if (PW.book) { $('bkDate').value = bk[0]; $('bkTime').value = bk[1]; $('bkDef').checked = bk[2]; BK.touched = true; await doBook(true); return; }
       await doPublish(true);
+    }
+    /* ═════════ ⏰ 예약 발행 — reviews/scheduled.json 에 저장하면 scheduled_publish.yml 이 그 시각에 발행 ═════════ */
+    var BK = { path: 'reviews/scheduled.json', data: { items: {}, defaults: {} }, def: { sangsangin: '08:00', medica: '08:00', synergy: '08:30', mitech: '08:30' } };
+    function bkKst(ms) { return new Date(ms + 9 * 36e5).toISOString(); }                      // 한국 시각 기준 'YYYY-MM-DDTHH:MM…'
+    function bkDefault(aff) { return (BK.data.defaults || {})[aff] || BK.def[aff] || '08:30'; }
+    function bkLabel(at) { var s = bkKst(Date.parse(at)); return (+s.slice(5, 7)) + '/' + (+s.slice(8, 10)) + '(' + P.dayLabel(s.slice(0, 10)) + ') ' + s.slice(11, 16); }
+    function bkNorm(j) { j = j || {}; j.items = j.items || {}; j.defaults = j.defaults || {}; return j; }
+    async function loadBook() {
+      if (!gh().token) return;
+      try {
+        var r = await ghFetch('/repos/' + gh().repo + '/contents/' + BK.path + '?ref=main&_=' + Date.now(), { headers: { Accept: 'application/vnd.github.raw+json' }, cache: 'no-store' });
+        if (r.ok) BK.data = bkNorm(await r.json()); else if (r.status !== 404) return;
+      } catch (x) { return; }
+      renderBook();
+    }
+    async function saveBook(fn, msg) { BK.data = (await updateJson(BK.path, function (cur) { cur = bkNorm(cur); fn(cur); return cur; }, msg)).json; renderBook(); }
+    function bkRow(aff) {
+      var x = BK.data.items[aff], n = esc(x.entry.name);
+      if (x.failed) return '<div class="bk-item"><span class="grow bk-bad">⚠️ ' + n + ' ' + esc(bkLabel(x.at)) + ' 예약이 발행되지 않았어요. ' + esc(x.failed) + '</span><button class="btn btn-sm" data-bkdel="' + aff + '">지우기</button></div>';
+      return '<div class="bk-item"><span class="grow">⏰ <b>' + n + '</b> ' + esc(bkLabel(x.at)) + ' · ' + x.entry.articles.length + '건</span><input class="input" type="time" value="' + bkKst(Date.parse(x.at)).slice(11, 16) + '" data-bktime="' + aff + '" aria-label="' + n + ' 예약 시각" style="width:auto;padding:6px 8px;"><button class="btn btn-sm" data-bkset="' + aff + '">시각 변경</button><button class="btn btn-sm" data-bknow="' + aff + '">지금 발행</button><button class="btn btn-sm" data-bkdel="' + aff + '">취소</button></div>';
+    }
+    function renderBook() {
+      var ks = affKeys().filter(function (k) { return BK.data.items[k]; }), el = $('bookList');
+      el.hidden = !ks.length; el.innerHTML = ks.map(bkRow).join('');
+      var x = BK.data.items[A.aff];
+      $('bookCur').innerHTML = x && !x.failed ? '<div style="margin-top:6px;font-size:.84rem;">이미 <b>' + esc(bkLabel(x.at)) + '</b>에 예약되어 있어요. 다시 예약하면 새 내용으로 바뀝니다.</div>' : '';
+      $('btnBook').textContent = x && !x.failed ? '⏰ 예약 바꾸기' : '⏰ 예약하기';
+      if (!BK.touched) fillBook();
+    }
+    function fillBook() {                                                                        // 기본 시각이 이미 지났으면 30분 뒤(10분 단위)로 채움
+      BK.touched = false; $('bkDef').checked = false; $('bkDefLabel').textContent = '이 시각을 ' + cfg().name + ' 기본 시각으로 저장 (지금 ' + bkDefault(A.aff) + ')';
+      var d = P.toIso($('pubDate').value), t = bkDefault(A.aff);
+      if (Date.parse(d + 'T' + t + ':00+09:00') <= Date.now()) { var s = bkKst(Math.ceil((Date.now() + 18e5) / 6e5) * 6e5); d = s.slice(0, 10); t = s.slice(11, 16); }
+      $('bkDate').value = d; $('bkTime').value = t;
+    }
+    async function doBook(skipPast) {
+      var d = $('bkDate').value, t = $('bkTime').value, at = Date.parse(d + 'T' + t + ':00+09:00');
+      if (!d || !t || isNaN(at)) { P.toast('⚠️ 예약 날짜와 시각을 입력해주세요.'); return; }
+      if (at <= Date.now()) { P.toast('⚠️ 이미 지난 시각입니다. 바로 내시려면 [발행하기]를 눌러주세요.'); return; }
+      $('pubDate').value = P.toDot(d); if (!$('pubQuoteInfo').hidden) renderPubQuote();           // 발행일·요일·명언은 예약 날짜 기준
+      var e = buildEntry(), aff = A.aff;
+      if (e.articles.length > P.maxOf(aff)) { P.toast('⚠️ 최대 ' + P.maxOf(aff) + '건까지 발행할 수 있습니다. 기사를 줄여주세요.'); return; }
+      if (skipPast !== true) {
+        if (!P.isReport(aff) && !e.quote && !confirm('이 날짜(' + e.date + ')에 등록된 명언이 없습니다. 명언 없이 예약할까요?')) return;
+        var hits = pastHits(e); if (hits.length) { showPastWarn(e, hits, true); return; }
+      }
+      if (!$('pubRenoWrap').hidden && $('pubReno').checked) e.renotify = new Date().toISOString();
+      var item = { at: new Date(at).toISOString(), savedAt: new Date().toISOString(), entry: e, norms: e.articles.map(function (a) { return P.normTitle(a.title); }), words: e.articles.map(function (a) { return Array.from(learnWords(a.title)); }) };
+      try { item.snap = buildSnapshot(e); } catch (x) {}
+      var def = $('bkDef').checked, btn = $('btnBook'); btn.disabled = true; btn.textContent = '⏳ 예약 저장 중…';
+      try {
+        await saveBook(function (j) { j.items[aff] = item; if (def) j.defaults[aff] = t; }, 'schedule: ' + e.name + ' ' + d + ' ' + t + ' 예약');
+        closeSheets(); P.toast('⏰ [' + e.name + '] ' + bkLabel(item.at) + ' 발행으로 예약했어요.', 4200);
+      } catch (x) { P.toast('❌ 예약 오류: ' + x.message, 4200); }
+      btn.disabled = false; renderBook();
+    }
+    async function bkEdit(aff, kind) {
+      var x = BK.data.items[aff], at; if (!x) return; var n = x.entry.name;
+      if (kind === 'del' && !x.failed && !confirm('[' + n + '] ' + bkLabel(x.at) + ' 예약을 취소할까요?')) return;
+      if (kind === 'now') {
+        if (x.entry.date !== P.toDot(bkKst(Date.now()).slice(0, 10))) { P.toast('⚠️ 다른 날짜로 예약된 내용이라 바로 발행할 수 없어요. 예약을 취소하고 [발행하기]를 눌러주세요.', 4200); return; }
+        if (!confirm('[' + n + '] 예약한 내용을 지금 발행할까요? 임직원 알림도 나갑니다.')) return;
+        at = Date.now();
+      }
+      if (kind === 'set') {
+        at = Date.parse(bkKst(Date.parse(x.at)).slice(0, 10) + 'T' + document.querySelector('[data-bktime="' + aff + '"]').value + ':00+09:00');
+        if (isNaN(at) || at <= Date.now()) { P.toast('⚠️ 지금보다 뒤의 시각을 골라주세요.'); return; }
+      }
+      try {
+        await saveBook(function (j) {
+          if (!j.items[aff]) { if (kind === 'del') return; throw new Error('이미 발행됐거나 취소된 예약이에요.'); }
+          if (kind === 'del') delete j.items[aff]; else j.items[aff].at = new Date(at).toISOString();
+        }, 'schedule: ' + n + (kind === 'del' ? ' 예약 취소' : kind === 'now' ? ' 지금 발행' : ' 예약 시각 변경'));
+        P.toast(kind === 'del' ? '🗑️ [' + n + '] 예약을 ' + (x.failed ? '지웠어요.' : '취소했어요.') : kind === 'now' ? '🚀 [' + n + '] 곧 발행됩니다(약 1~2분).' : '⏰ [' + n + '] ' + bkLabel(new Date(at).toISOString()) + '로 바꿨어요.', 3500);
+        if (kind === 'now') watchReflect(x.entry, { limit: 300 });
+      } catch (err) { P.toast('❌ ' + err.message, 4200); loadBook(); }
     }
     async function doPublish(skipPast) {
       var e = buildEntry();
@@ -1728,6 +1824,10 @@
       var btn = $('btnDoPublish'); btn.disabled = true; btn.textContent = '⏳ 발행 중…';
       var unchanged = false;
       try {
+        if (gh().token) {                                                                        // 예약이 남아 있으면 먼저 취소(나중에 예약분이 덮어쓰지 않도록)
+          await loadBook();
+          if (BK.data.items[A.aff]) await saveBook(function (j) { delete j.items[e.affiliate]; }, 'schedule: ' + e.name + ' 직접 발행으로 예약 취소');
+        }
         var out = await updateJson('published_data.json', function (cur) {     // 저장 직전 최신 파일을 읽어 내 계열사 부분만 갱신 (충돌 시 자동 재시도)
           unchanged = !!(cur && cur.published && cur.published[A.aff] && canonJ(cur.published[A.aff]) === canonJ(JSON.parse(JSON.stringify(e))));   // 이전 발행과 완전히 같으면 자동 배포가 시작되지 않음
           var pubJson = cur || { history: {}, published: {} };
@@ -2117,7 +2217,7 @@
       var res = await Promise.all([readJson('keywords.json').catch(function () { return null; }), readJson('published_data.json').catch(function () { return null; }), readJson('quotes.json').catch(function () { return null; })]);
       A.kw = res[0] || {}; A.pub = res[1]; A.quotes = qNorm(res[2]);
       var q = new URLSearchParams(location.search).get('corp'); if (q && P.AFFILIATES[q]) A.aff = q;
-      renderAff(); syncAffUi(); await loadPool(); loadPastArchive();
+      renderAff(); syncAffUi(); await loadPool(); loadPastArchive(); loadBook();
       if (!A.kw[A.aff] && A.pool && A.pool.keywords) A.kw = A.pool.keywords;
       Object.keys(P.DEFAULT_KW || {}).forEach(function (k) { if (!A.kw[k]) A.kw[k] = JSON.parse(JSON.stringify(P.DEFAULT_KW[k])); });
     }
@@ -2167,6 +2267,9 @@
         P.toast('정렬했어요. 필요하면 끌어서 더 조정하세요.'); return;
       }
       if ((el = q('[data-mv]'))) { if (moveWithin(el.dataset.k, el.dataset.mv)) { saveSel(); renderSelSheet(); } return; }
+      if ((el = q('[data-bkset]'))) { bkEdit(el.dataset.bkset, 'set'); return; }
+      if ((el = q('[data-bknow]'))) { bkEdit(el.dataset.bknow, 'now'); return; }
+      if ((el = q('[data-bkdel]'))) { bkEdit(el.dataset.bkdel, 'del'); return; }
       if (q('[data-redeploy]')) { redeploy(); return; }
       if (q('[data-reflx]')) { RF.tok++; reflHide(); return; }
       if (q('[data-copyreview]')) { copyReview(); return; }
@@ -2215,8 +2318,10 @@
     $('btnShareCopy').addEventListener('click', async function () { P.toast((await copyText($('shareText').value)) ? '✅ 복사했습니다. 단톡방·메일에 붙여넣으세요.' : '⚠️ 복사하지 못했습니다. 문구를 길게 눌러 직접 복사해 주세요.', 3000); });
     $('btnPreview').addEventListener('click', openPreview);
     $('btnDoPublish').addEventListener('click', function () { doPublish(); });
+    $('btnBook').addEventListener('click', function () { doBook(); });
+    ['bkDate', 'bkTime', 'bkDef'].forEach(function (id) { $(id).addEventListener('input', function () { BK.touched = true; }); });
     $('pastBack').addEventListener('click', function () { showSheet('pubSheet'); });
-    $('pastGo').addEventListener('click', function () { showSheet('pubSheet'); doPublish(true); });
+    $('pastGo').addEventListener('click', function () { showSheet('pubSheet'); if (PW.book) doBook(true); else doPublish(true); });
     $('pastDrop').addEventListener('click', pastDropGo);
     $('btnRun').addEventListener('click', runScrape);
     ['dStart', 'dEnd'].forEach(function (id) { $(id).addEventListener('input', function () { A.preset = ''; document.querySelectorAll('[data-preset]').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); renderRangeHint(); }); });

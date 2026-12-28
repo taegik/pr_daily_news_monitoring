@@ -41,10 +41,15 @@ elif off:
 else:
     pub = (load('published_data.json', {}) or {}).get('published', {})
     want = today.strftime('%Y.%m.%d')
+    booked = (load('reviews/scheduled.json', {}) or {}).get('items', {})      # 오늘 늦은 시각으로 예약된 곳은 누락으로 보지 않음
+    now = datetime.datetime.now(datetime.timezone.utc)
     targets = DAILY + (WEEKLY if today.weekday() == 4 else [])
     for a in targets:
         got = (pub.get(a) or {}).get('date', '없음')
-        if got != want:
+        b = booked.get(a) or {}
+        if got != want and b and not b.get('failed') and b['entry']['date'] == want and datetime.datetime.fromisoformat(b['at'].replace('Z', '+00:00')) > now:
+            print(f'  예약됨: {NAMES.get(a, a)} ({b["at"]})')
+        elif got != want:
             missing.append((a, got))
     print(f'{iso}: 점검 대상 {len(targets)}곳 중 미발행 {len(missing)}곳')
 

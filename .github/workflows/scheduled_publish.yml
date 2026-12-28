@@ -1,0 +1,36 @@
+name: Scheduled Publish (예약 발행)
+
+# 관리자 화면 [발행] 창의 [예약하기]로 건 예약(reviews/scheduled.json)을 정해진 시각에 발행합니다.
+# 예약을 저장하면 바로 시작해 시각까지 기다립니다. 5시간보다 먼 예약(다음 날 등)은 매시간 실행이 이어받습니다.
+on:
+  push:
+    branches: [main]
+    paths: ['reviews/scheduled.json']
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write        # 발행 뒤 배포·보관함·알림 워크플로 실행 요청
+
+# 기다리는 실행은 하나만 둡니다. 기다리는 중의 예약 변경은 그 실행이 스스로 다시 읽습니다.
+concurrency:
+  group: scheduled-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: 예약 시각에 발행
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONUNBUFFERED: '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp .github/scripts/scheduled_publish.py "$RUNNER_TEMP/sp.py"
+          python3 "$RUNNER_TEMP/sp.py"
