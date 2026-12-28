@@ -5334,8 +5334,28 @@
     "mitech": {
       "scrapedAt": "2026-12-29 06:11:58 KST (NAVER API 575건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 75건 포함)",
       "dateRange": "2026.12.28 ~ 2026.12.29",
-      "count": 593,
+      "count": 594,
       "articles": [
+        {
+          "id": 1798501272354,
+          "category": "ind",
+          "press": "한국경제",
+          "title": "삼성서울병원, 33년째 디지털병원 선도…이젠 40개국에 '진료실 AX' 가르친다",
+          "url": "https://www.hankyung.com/article/2026122849731",
+          "pubDateISO": "2026-12-28T16:12:11+09:00",
+          "time": "2026.12.28 16:12",
+          "pubTs": 1798441931.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/1YPkEj",
+          "addedTs": 1798501272.354054,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "summary": "삼성서울병원, 33년째 디지털병원 선도…이젠 40개국에 '진료실 AX' 가르친다, 원내 인공지능 서비스 구축해 의사가 환자에 쏟는 시간 늘려 협력병원과 연계 시스템도 마련 의료정보 빠르게 나눠 협진 속도",
+          "image": "https://img.hankyung.com/photo/202612/AA.46862035.1.jpg"
+        },
         {
           "id": 1798501113257,
           "category": "ind",
@@ -34665,74 +34685,15 @@
     "2026-12-29": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-29 08:38:33 KST",
+    "runAt": "2026-12-29 08:41:12 KST",
     "affiliate": "mitech",
     "items": [
       {
-        "url": "https://is.gd/WGgWItv",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 429) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/SixZWz",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/UTJXpx",
+        "url": "https://is.gd/1YPkEj",
         "ok": true,
-        "title": "허가보다 '누가 돈을 내나'가 먼저, 해외에서 매출 내는 국내 의료 AI",
+        "title": "삼성서울병원, 33년째 디지털병원 선도…이젠 40개국에 '진료실 AX' 가르친다",
         "error": "",
-        "press": "스타트업 생태계의 모든 것 \\'플래텀(Platum)\\'"
-      },
-      {
-        "url": "https://is.gd/qozPoV",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 404) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/qcp2uX",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (URLError)"
-      },
-      {
-        "url": "https://is.gd/kBfUDY",
-        "ok": true,
-        "title": "MEDI:GATE NEWS : 세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입",
-        "error": "",
-        "press": "메디게이트뉴스"
-      },
-      {
-        "url": "https://is.gd/EA9pUH",
-        "ok": true,
-        "title": "New Safety Net Helps Reduce Diagnostic Errors in AI-Assisted Emergency Brain Imaging | NEWS | ASAN MEDICAL CENTER NEWSROOM",
-        "error": "",
-        "press": "seoul"
-      },
-      {
-        "url": "https://is.gd/jKBOrr",
-        "ok": true,
-        "title": "Sydney cancer crisis, patients forced to wait months",
-        "error": "",
-        "press": "The Sydney Morning Herald"
-      },
-      {
-        "url": "https://is.gd/s51WQT",
-        "ok": true,
-        "title": "Development and Validation of a Foundation Model-Based System for Neoplasia Detection in Ulcerative Colitis Patients: A Multicenter Study.",
-        "error": "",
-        "press": "Life Science Network"
-      },
-      {
-        "url": "https://is.gd/6y8as1",
-        "ok": true,
-        "title": "MEDI:GATE NEWS : 양산부산대병원 박세진 교수, 의료기기 아이디어 공모전 장려상 수상",
-        "error": "",
-        "press": "메디게이트뉴스"
+        "press": "한국경제"
       }
     ]
   },
