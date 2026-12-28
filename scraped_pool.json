@@ -15523,8 +15523,33 @@
     "synergy": {
       "scrapedAt": "2026-12-29 06:11:58 KST (NAVER API 600건 / Google 보조 0건 / 전문지 추가 200건 포함 / 제목 키워드 추가 100건 포함)",
       "dateRange": "2026.12.28 ~ 2026.12.29",
-      "count": 623,
+      "count": 624,
       "articles": [
+        {
+          "id": 1798501878667,
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[제약업계 소식] 12월 28일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241751",
+          "pubDateISO": "2026-12-28T16:00:00+09:00",
+          "time": "2026.12.28 16:00",
+          "pubTs": 1798441200.0,
+          "matchedKw": "",
+          "source": "manual",
+          "manual": true,
+          "srcUrl": "https://is.gd/915Arj",
+          "addedTs": 1798501878.667731,
+          "rank": 999,
+          "duplicate": false,
+          "selected": false,
+          "simPast": {
+            "date": "2026-12-28",
+            "title": "[제약업계 소식] 12월 24일",
+            "score": 0.43
+          },
+          "summary": "■대웅제약, 1980년대 패키지 재현한 ‘대웅우루사 틴케이스 에디션’ 출시대웅제약(대표 이창재·박성수)은 1980년대 우루사 패키지를 재현한 ‘대웅우루사 틴케이스 에디션’을 지난 24일 한정 출시했다고 27일 밝혔다.",
+          "image": "http://www.doctorstimes.com/news/thumbnail/202612/241751_117375_1857_v150.jpg"
+        },
         {
           "id": 1798501756625,
           "category": "ind",
@@ -34812,77 +34837,15 @@
     "2026-12-29": 412
   },
   "manualAdd": {
-    "runAt": "2026-12-29 08:49:16 KST",
+    "runAt": "2026-12-29 08:51:18 KST",
     "affiliate": "synergy",
     "items": [
       {
-        "url": "https://is.gd/l9ofBG",
+        "url": "https://is.gd/915Arj",
         "ok": true,
-        "title": "송도 바이오 생산능력 115만리터 돌파…정부, 소부장 자립 속도",
+        "title": "[제약업계 소식] 12월 28일",
         "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/xybkJi",
-        "ok": true,
-        "title": "삼성바이오 \"유럽 제약사 CMO 계약 375억 증액\"",
-        "error": "",
-        "press": "뉴시스"
-      },
-      {
-        "url": "https://is.gd/zvJPzy",
-        "ok": true,
-        "title": "삼성바이오로직스, 11년 연속 JPMHC 핵심 무대 선다…존 림 대표 '초격차' 전략 공개",
-        "error": "",
-        "press": "전자신문"
-      },
-      {
-        "url": "https://is.gd/a0GoXr",
-        "ok": true,
-        "title": "JP모건 향하는 K바이오…美 공장 가동률이 수익성 가른다",
-        "error": "",
-        "press": "포쓰저널"
-      },
-      {
-        "url": "https://is.gd/npJ7FK",
-        "ok": false,
-        "title": "",
-        "error": "페이지를 열 수 없습니다 (HTTP 403) — 접근이 제한된 사이트일 수 있습니다."
-      },
-      {
-        "url": "https://is.gd/xmslyg",
-        "ok": true,
-        "title": "[2026 제약·바이오 결산] K바이오 '기회와 과제'...약가 낮아져 제약사 '울쌍' 해외시장 '호전적'",
-        "error": "",
-        "press": "글로벌이코노믹"
-      },
-      {
-        "url": "https://is.gd/wlqadD",
-        "ok": true,
-        "title": "지아이이노베이션, 유한양행에 5035억 규모 알레르기 신약 기술수출",
-        "error": "",
-        "press": "이투데이"
-      },
-      {
-        "url": "https://is.gd/Bt36ZI",
-        "ok": true,
-        "title": "[2026 제약바이오 결산]국산 신약 4개 탄생…5년 만에 최다",
-        "error": "",
-        "press": "비즈워치"
-      },
-      {
-        "url": "https://is.gd/zRYjAn",
-        "ok": true,
-        "title": "의약품 제조인력 35.6% 몰린 경기도… 바이오 AI 육성 5개년 청사진 나왔다",
-        "error": "",
-        "press": "뉴스S"
-      },
-      {
-        "url": "https://is.gd/GqmFH6",
-        "ok": true,
-        "title": "바이오 기업 품은 제약사⋯인수 이후 신약개발 성과는",
-        "error": "",
-        "press": "이투데이"
+        "press": "의사신문"
       }
     ]
   },
