@@ -143,6 +143,161 @@
           "pubDateISO": "2026-12-29T18:03:00+09:00"
         }
       ]
+    },
+    "sangsangin": {
+      "name": "상상인",
+      "manager": "PR팀",
+      "date": "2026.12.30",
+      "quote": "미래를 예측하는 가장 좋은 방법은 미래를 만들어 가는 것이다.",
+      "author": "앨런 케이",
+      "articles": [
+        {
+          "category": "own",
+          "press": "이데일리",
+          "title": "유준원 상상인그룹 대표와 휠체어 아동의 9년 동행…이동권 넘어 자립으...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03381686645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006432177?sid=101",
+          "summary": "유준원 상상인그룹 대표가 2018년 시작한 ‘휠체어 사용 아동 이동성 향상 프로젝트’가 9년째 이어지고... 유준원 상상인그룹 대표. (사진=상상인그룹) 프로젝트의 원칙은 ‘NO 선별, NO 제한’이다. 장애 등급이나 가정...",
+          "pubDateISO": "2026-12-29T11:34:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "own",
+          "press": "전자신문",
+          "title": "상상인그룹, 9년간 아동용 전동휠체어 4100대 지원…이동 넘어 자립까지",
+          "url": "https://www.etnews.com/20261229000275",
+          "naverUrl": "https://n.news.naver.com/mnews/article/030/0003501834?sid=101",
+          "summary": "사업 초기 10대 안팎이었던 지원 규모는 유준원 상상인그룹 대표 주도로 전국 단위로 확대됐다. 지원... 유준원 대표는 “처음 아이들에게 휠체어를 지원했을 때는 세상 밖으로 나오는 길을 터주고 싶었을 뿐”이라고...",
+          "pubDateISO": "2026-12-29T13:11:00+09:00",
+          "head": 2
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "유안타증권, 17년 만에 비상장주식 자체 중개 종료… 전문 플랫폼 쏠림...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/29/U3XFJFOJNRDUXPPDLPJSUU4DGU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214681?sid=101",
+          "summary": "이용 고객 감소·시장 환경 변화에 사업 재정비 한투·키움 등 대형 증권사는 전문 플랫폼과 제휴 확대 국내 증권업계에서 일찌감치 비상장주식 중개사업에 뛰어들었던 유안타증권이 약 17년 만에 자체 중개서비스를...",
+          "pubDateISO": "2026-12-29T16:48:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "“적금 하나에 6개 브랜드 혜택” 카카오뱅크 파트너적금, 103만 계좌 모...",
+          "url": "https://magazine.hankyung.com/business/article/202612249795b",
+          "naverUrl": "https://n.news.naver.com/mnews/article/050/0000115080?sid=101",
+          "summary": "‘저축에 이자 외의 혜택을 담으면 어떨까.’ 카카오뱅크의 ‘파트너적금’은 이런 발상에서 출발했다. 금융상품에 브랜드 혜택을 결합한 이 상품은 모임통장과 여행, 음악 페스티벌 등으로 제휴 영역을 넓혔다. 하나의...",
+          "pubDateISO": "2026-12-30T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "금융위, 장병내일준비적금 '성실 납입자'에 신용가점 부여 추진",
+          "url": "https://www.newsis.com/view/NISX20261229_0003928201",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014413723?sid=101",
+          "summary": "이에 금융당국은 장병내일준비적금을 취급 중인 은행, 우체국 등이 직접 신용정보원에 납입정보를 제공하고 관리할 수 있도록 하는 방안을 추진한다. 신용정보원은 개별 정보를 안전하게 관리해 신용평가회사(CB사)가...",
+          "pubDateISO": "2026-12-30T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "YTN",
+          "title": "정부, 부동산 PF 규제 완화 내년 6월까지 연장",
+          "url": "https://www.ytn.co.kr/_ln/0102_202612291853244836",
+          "naverUrl": "https://n.news.naver.com/mnews/article/052/0002453625?sid=101",
+          "summary": "금융당국은 부동산 PF 사업장에 대한 정리와 재구조화, 신규자금 공급 등 지원을 지속하기 위해, 부동산 PF 관련 한시적 금융규제 완화조치 6개월 연장하고 재연장 여부 등은 PF 시장 여건을 고려해 결정할 예정이라고...",
+          "pubDateISO": "2026-12-29T18:53:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "공모주 한파에도…증권사 IPO 조직 키운다 [시그널]",
+          "url": "https://www.sedaily.com/article/20132200?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004697676?sid=101",
+          "summary": "올해에도 대형·중소형 증권사를 막론하고 IPO 조직에서 운용사·사모펀드(PEF) 등 투자 사이드로 직장을 옮기는 사례가 쏟아졌기 때문이다. 여기에 미래(하주선)·한투(김해광)·KB(이상훈)·대신(김경순)·키움증권...",
+          "pubDateISO": "2026-12-29T17:19:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "PF 부당 연대보증 뿌리 뽑는다…‘최대 3배 배상’ 추진",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04555926645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006432390?sid=101",
+          "summary": "앞서 이찬진 금융감독원장도 지난 10월 국감에서 “금소법의 단속 규정에는 한계가 좀 있다”며 금융위원회와 실효성 있는 제도적 보완 방안을 협의하고 있다고 밝혔다. 대주단에 대한 제재와 관련해서는 “제재 절차가...",
+          "pubDateISO": "2026-12-29T17:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "\"한 곳서 해킹 징후 포착하면 금융권 전체로\"…금감원, AI 해킹 공동대응",
+          "url": "https://www.fnnews.com/news/202612291031046668",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625910?sid=101",
+          "summary": "나아가 보험사와 증권사 등 모든 금융사가 해커의 인터넷주소(IP)부터 방어 방법까지 공유한다. 인공지능(AI)... 대형 금융사 52곳부터 참여…중소형 금융사 보안 격차 줄인다 위협정보 제공에는 자체적으로 유의미한 공격...",
+          "pubDateISO": "2026-12-29T12:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "하반기 IPO 한파에 주관사도 35억 평가손실…공모가·수급 이중고",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04211526645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006432335?sid=101",
+          "summary": "대신증권은 7억 6783만원, 한국투자증권은 7억 5044만원의 평가손실을 기록했다. 삼성증권과 KB증권도 각각 3억 4008만원, 3억 3473만원의 손실을 냈다. IBK투자증권은 3719만원, NH투자증권은 196만원의 평가손실을...",
+          "pubDateISO": "2026-12-29T15:53:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "내년부터 상장사 육아휴직 사용률·임원 보수산정액 공개…금감원 공시...",
+          "url": "https://biz.sbs.co.kr/article_hub/20000355555?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000551870?sid=101",
+          "summary": "금감원은 그간 일·가정 양립 공시와 임원 보수 비교 공시를 운영하는 과정에서 구체적인 산출 기준이 부족해... 이에 금감원은 고용노동부, 한국여성정책연구원과 함께 개별 지표의 산출 기준을 구체적인 예시와 함께...",
+          "pubDateISO": "2026-12-29T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "브리지론 불 껐더니 본PF로 번진 연체…증권사 30% 육박",
+          "url": "https://www.fnnews.com/news/202612291114588907",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625916?sid=101",
+          "summary": "부동산 프로젝트파이낸싱(PF) 부실이 브리지론에서 본PF로 옮겨가는 양상이다. 금융권 브리지론 연체율은 7%대로 떨어졌는데 본PF 연체율이 4분기 연속 상승하며 4%대를 넘어섰다. 특히 증권사의 본PF 연체율은 30...",
+          "pubDateISO": "2026-12-29T12:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "증권사 IB 새판짜기…조직 바꾸고 세대교체",
+          "url": "https://www.mk.co.kr/article/12245278",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784292?sid=101",
+          "summary": "올해 인사 중심에는 투자은행(IB) 조직이 있었다. 전반적으로 보면 IB를 총괄하던 중간 조직을 걷어내는 한편 기업공개(IPO) 중심에서 벗어나 고객 단위 기업금융으로 사업 영역을 넓히려는 움직임이 감지된다. 또...",
+          "pubDateISO": "2026-12-29T17:27:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "AI에 투자한 큰손들, 부도보험 든다…내년에만 1250조 빚 내는 빅테크",
+          "url": "https://www.mk.co.kr/article/12245625",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784483?sid=101",
+          "summary": "내년 AI 부채발행 1330조원 매출 부진 오픈AI IPO 난항 데이터센터 건설 차질 속출 인공지능(AI) 투자 열풍을... 기업공개(IPO)도 난항이 예상된다. 28일(현지시간) 영국 파이낸셜타임스(FT)에 따르면 AI 붐을 이끄는...",
+          "pubDateISO": "2026-12-30T05:58:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "연합뉴스",
+          "title": "금융투자협회, 비상근 부회장 등 임원·자율규제위원 선임",
+          "url": "https://www.yna.co.kr/view/AKR20261229159600008?input=1195m",
+          "naverUrl": "https://n.news.naver.com/mnews/article/001/0016526475?sid=101",
+          "summary": "또 자율규제위원으로 고경모 유진투자증권 대표이사가 연임됐다. 자율규제위원회는 금융투자회사들이 건전한 영업 질서를 지키고 투자자를 보호하도록 감독·심의·제재하는 의사결정 기구로, 위원장을 포함해...",
+          "pubDateISO": "2026-12-29T17:26:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헤럴드경제",
+          "title": "저축은행 구조조정 특별계정 운영 기한 1년 연장…예금자보호법 개정안...",
+          "url": "https://biz.heraldcorp.com/article/10983371?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/016/0002743041?sid=101",
+          "summary": "특별계정 기간은 올 연말까지였으나 금융당국은 금융시스템 안정을 위한 비용은 모든 업권이 부담한다는 특별계정 설치 취지를 고려해 운영 기한을 1년 더 연장하는 방안을 마련한 바 있다. 법안이 통과되면서...",
+          "pubDateISO": "2026-12-29T18:12:00+09:00"
+        }
+      ]
     }
   }
 }
