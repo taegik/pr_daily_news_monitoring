@@ -389,6 +389,97 @@
           "pubDateISO": "2026-12-29T16:00:00+09:00"
         }
       ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.30",
+      "quote": "미래를 예측하는 가장 좋은 방법은 미래를 만들어 가는 것이다.",
+      "author": "앨런 케이",
+      "articles": [
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "내년 약·의료기기 수출 증가 반토막 전망…\"원자재 국산화해야\"",
+          "url": "https://biz.sbs.co.kr/article_hub/20000355505?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000551804?sid=101",
+          "summary": "중국의 자국산 우선 구매 정책과 유럽 의료기기 데이터베이스(EUDAMED) 의무화 등에 대응하기 위해 수술로봇·재활로봇·AI 의료기기 등 혁신 제품을 차세대 수출 동력으로 집중 육성해야 한다는 분석입니다. 또한 해외...",
+          "pubDateISO": "2026-12-29T08:22:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "데일리팜",
+          "title": "[데일리팜]의료기기 심사비 최대 6.8배로…업계, 신제품 개발 위축 우려",
+          "url": "https://www.dailypharm.com/user/news/346223",
+          "summary": "의료기기 허가·심사 수수료가 내년 3월부터 최대 6.8배로 오를 전망이다. 반면 허가 신청서상 처리기간은 현행 65~80일로 유지된다. 임상시험자료 심사가 필요한 의료기기는 제조허가와 한 차례 변경허가에 드는 수수료가 250만원에서 1008만원으로 4배 뛴다. 다품종 소량생산 구조의 국내 중소기업을 중심으로 신제품 개발이 위축될 수 있다는 우려가 나온다.",
+          "pubDateISO": "2026-12-29T12:00:35+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "healthcaren",
+          "title": "AI 의료기술 믿어도 될까?…혁신의료기술 59.1% 임상근거 보완해야 - 헬스케어N - 헬스조선,헬스케어엔",
+          "url": "https://m.healthcaren.com/news/news_article_yong.jsp?mn_idx=587202",
+          "summary": "의료진이 인공지능(AI)으로 분석한 뇌 자기공명영상(MRI)을 검토하는 모습. 의료 AI의 진단 성능뿐 아니라 실제 환자의 치료 결과 개선 효과를 입증하는 것이 과제로 꼽힌다. [",
+          "pubDateISO": "2026-12-30T07:50:05.612293+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "전자신문",
+          "title": "K의료AI, 새해 해외 매출 성장세 잇는다…유럽 국가검진·美 진단시장 주목",
+          "url": "https://www.etnews.com/20261229000331",
+          "summary": "올해 국내 의료 인공지능(AI) 기업들이 해외 각국의 국가 암 검진사업을 잇달아 수주하며 글로벌 시장에서 입지를 넓혔다. 국내 의료기관에서 축적한 임상 근거와 검진사업 운영 경험이 해외에서 경쟁력을 발휘했다. 새해에는 미국과 유럽을 중심으로 해외 매출 성장세를 이어간다는 전략이다.",
+          "pubDateISO": "2026-12-29T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스통",
+          "title": "뉴스통",
+          "url": "https://www.newstong.co.kr/view3.aspx?seq=14911383",
+          "summary": "뉴스통, 뉴스와 빠르게 소통하는 방법",
+          "pubDateISO": "2026-12-30T07:50:05.612293+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헬스조선",
+          "title": "유방촬영술 판독에 AI 쓰려면 ‘추가 비용’… “건강 불평등 우려”",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902954.html",
+          "summary": "의료 AI 이용한 판독, 추가 비용 필요하기도. 비용 부담스러운 사람에 대해 건강 불평등 심화 우려.",
+          "pubDateISO": "2026-12-29T18:08:25+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "labpress",
+          "title": "Aiforia Launches CE-Marked AI for Colonoscopy Biopsies – LabPress",
+          "url": "https://www.labpress.net/aiforia-ce-ivd-ai-colonoscopy-biopsies/",
+          "summary": "The software flags abnormal tissue and prepares draft report fields for pathologists reviewing digitized colonoscopy biopsies.",
+          "pubDateISO": "2026-12-30T07:50:05.612293+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "Science",
+          "title": "Open-Type Gastric Atrophy Linked to More CAD EYE Alerts in Endoscopy",
+          "url": "https://scienmag.com/open-type-gastric-atrophy-linked-to-more-cad-eye-alerts-in-endoscopy/",
+          "summary": "In a retrospective study of 440 endoscopy patients, open-type gastric atrophy was associated with higher adjusted odds of at least one eligible CAD EYE alert.",
+          "pubDateISO": "2026-12-30T04:59:28+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "경북매일",
+          "title": "계명대 동산의료원, AI·데이터 기반 스마트병원 구축 성과 공유",
+          "url": "https://www.kbmaeil.com/article/20261229500382",
+          "summary": "계명대학교 동산의료원이 인공지능(AI)과 의료데이터를 활용한 스마트병원 구축 성과를 점검하고 향후 의료 현장의 AI 활용 확대 방안을 논의했다. 29일 계명대 동산의료원에 따르면 의료원은 최근 동산병원 시온실에서 한국보건의료정보원, 한국마이크로소프트, 에스핀테크놀로지",
+          "pubDateISO": "2026-12-30T07:50:05.612293+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 29일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241762",
+          "summary": "■이화의료아카데미·데이터사업단, ‘이화 메디컬 랄프톤’ 개최이화여자대학교 의료원 이화의료아카데미(한승호 원장)는 지난 19일 이대서울병원 지하 2층 컨벤션센터 대강당에서 ‘이화 메디컬 랄프톤’을 개최했다.‘랄프톤’은 비식별 처리된 수술 데이터를 AI 에이전트가 분석하고, 참가자들이 이를 검증해 임상 연구와 의료용 시제품 개발로 연결하는 방식이다.",
+          "pubDateISO": "2026-12-29T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
