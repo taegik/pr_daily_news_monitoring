@@ -24,6 +24,22 @@
       "thumb": "assets/pages/2026-12-28-sangsangin-thumb.jpg",
       "full": "assets/pages/2026-12-28-sangsangin-full.jpg",
       "label": "조선일보 12/25(금) A21면"
+    },
+    {
+      "affiliate": "sangsangin",
+      "date": "2026.12.30",
+      "match": "20261229000275",
+      "thumb": "assets/pages/2026-12-30-sangsangin-etnews-thumb.jpg",
+      "full": "assets/pages/2026-12-30-sangsangin-etnews-full.jpg",
+      "label": "전자신문 12/30(수) 11면"
+    },
+    {
+      "affiliate": "sangsangin",
+      "date": "2026.12.30",
+      "match": "03381686645683440",
+      "thumb": "assets/pages/2026-12-30-sangsangin-edaily-thumb.jpg",
+      "full": "assets/pages/2026-12-30-sangsangin-edaily-full.jpg",
+      "label": "이데일리 12/30(수) 26면"
     }
   ]
 }
