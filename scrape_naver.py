@@ -586,9 +586,10 @@ def compute_quick_rank(item, kw_all, core_kw):
 NAVER_NEW_AT = datetime(2027, 1, 25, 16, 0, tzinfo=KST)
 NAVER_NEW_DISPLAY = 20
 NAVER_NEW_LAST_START = 181
-NAVER_DAILY_BUDGET = 4800      # 하루 한도 5,000건에 닿기 전에 멈추는 기준
+NAVER_DAILY_LIMIT = 3000       # 네이버클라우드 콘솔에 설정된 하루 한도(pr-daily-news). 콘솔 값을 바꾸면 여기도 같이 바꿈 (최대 5,000)
+NAVER_DAILY_BUDGET = NAVER_DAILY_LIMIT - 200   # 한도에 닿기 전에 멈추는 기준
 NAVER_WORKERS = 8              # 동시에 보내는 요청 수
-GOOGLE_MATCH_CAP = 100         # 계열사별로 네이버에서 다시 찾아볼 구글 기사 수(1건당 호출 1회)
+GOOGLE_MATCH_CAP = 50         # 계열사별로 네이버에서 다시 찾아볼 구글 기사 수(1건당 호출 1회)
 NAVER_MIN_GAP = 0.08           # 요청 사이 최소 간격(초) → 초당 12.5건 이하
 
 
@@ -695,7 +696,7 @@ class NaverClient:
     def over_budget(self, n):
         return self.used_today + self.calls + n > NAVER_DAILY_BUDGET
 
-    def collect(self, query, more, pages=3):
+    def collect(self, query, more, pages=3, limit=200):
         """검색어 하나의 기사를 최신순으로 돌려줌.
         이전 규칙: 100건씩 최신순. more(batch) 가 참이면 다음 쪽도 읽음(최대 pages 쪽).
         새 규칙: 관련도순으로 최대 200건을 모두 읽은 뒤 여기서 최신순으로 정렬."""
@@ -715,9 +716,9 @@ class NaverClient:
                 self.new_spec = True
         if query in self._cache:                                  # 여러 계열사가 같은 검색어를 쓰면 다시 부르지 않음
             return list(self._cache[query])
-        starts = list(range(1, NAVER_NEW_LAST_START + 1, NAVER_NEW_DISPLAY))
+        starts = list(range(1, min(limit, NAVER_NEW_LAST_START + 1), NAVER_NEW_DISPLAY))
         if self.over_budget(len(starts)):
-            raise NaverQuotaError(f"오늘 네이버 호출이 {self.used_today + self.calls}건이라 하루 한도(5,000건)를 넘지 않게 멈췄습니다.")
+            raise NaverQuotaError(f"오늘 네이버 호출이 {self.used_today + self.calls}건이라 하루 한도({NAVER_DAILY_LIMIT:,}건)를 넘지 않게 멈췄습니다.")
         out = self.search(query, display=NAVER_NEW_DISPLAY, start=starts[0])
         if len(out) >= NAVER_NEW_DISPLAY:
             with ThreadPoolExecutor(max_workers=NAVER_WORKERS) as ex:
@@ -1199,7 +1200,7 @@ def _hot_search(naver, query, start_dt, now_dt, exclude_re, pages):
     """검색어 1개 → 기간 안 기사들. 최신순이라 기간보다 오래된 기사가 나오면 거기서 멈춤"""
     t0 = start_dt.timestamp()
     try:
-        items = naver.collect(query, lambda b: sum(1 for it in b if _naver_ts(it) < t0) < len(b) * 0.8, pages)
+        items = naver.collect(query, lambda b: sum(1 for it in b if _naver_ts(it) < t0) < len(b) * 0.8, pages, limit=100)      # 새 규칙에서는 호출을 아끼려고 검색어당 100건까지만
     except (NaverAuthError, NaverQuotaError):
         raise
     except Exception as e:
@@ -1496,7 +1497,7 @@ def run_scrape():
     pool_data["diagnostics"] = {
         "runAt": pool_data["updatedAt"], "mode": kind, "targets": targets, "windows": windows,
         "range": range_label if explicit_range else ' / '.join(f"{k}: {v}" for k, v in windows.items()),
-        "naverConfigured": bool(naver), "naverNewSpec": bool(naver and naver.new_spec), "naverApiCalls": naver.calls if naver else 0,
+        "naverConfigured": bool(naver), "naverNewSpec": bool(naver and naver.new_spec), "naverDailyLimit": NAVER_DAILY_LIMIT, "naverApiCalls": naver.calls if naver else 0,
         **diag
     }
     save_json(POOL_FILE, pool_data)

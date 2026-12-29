@@ -681,7 +681,7 @@
       var td = u[today] || 0, mo = Object.keys(u).filter(function (k) { return k.slice(0, 7) === ym; }).reduce(function (a, k) { return a + (u[k] || 0); }, 0);
       el.className = 'status ' + (d ? 'ok' : 'warn');
       el.innerHTML = '<div class="grow">' + (d ? '<b>마지막 수집</b> ' + esc(d.runAt || '-') + ' · ' + esc(d.mode || '') + '<br>대상 ' + (d.targets || []).map(function (k) { return esc((P.AFFILIATES[k] || {}).name || k); }).join(', ') : '아직 수집 기록이 없습니다.') +
-        '<br><b>네이버 API 호출</b> 오늘 ' + td + '회' + (d && d.naverNewSpec ? ' (하루 한도 5,000회)' : '') + ' · 이번 달 ' + mo + '회 <span style="font-weight:500;">(수집 실행 기준 집계)</span></div>';
+        '<br><b>네이버 API 호출</b> 오늘 ' + td + '회' + (d && d.naverDailyLimit ? ' (하루 한도 ' + d.naverDailyLimit.toLocaleString() + '회)' : '') + ' · 이번 달 ' + mo + '회 <span style="font-weight:500;">(수집 실행 기준 집계)</span></div>';
     }
     function renderMainLock() {
       var ok = mainOk(); $('runLock').hidden = ok; $('runWrap').hidden = !ok; $('holBox').hidden = !ok;
