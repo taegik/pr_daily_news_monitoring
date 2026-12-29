@@ -588,7 +588,7 @@ NAVER_NEW_DISPLAY = 20
 NAVER_NEW_LAST_START = 181
 NAVER_DAILY_BUDGET = 4800      # 하루 한도 5,000건에 닿기 전에 멈추는 기준
 NAVER_WORKERS = 8              # 동시에 보내는 요청 수
-GOOGLE_RESOLVE_CAP = 150       # 계열사별로 원문 주소를 찾아 줄 구글 기사 수
+GOOGLE_MATCH_CAP = 100         # 계열사별로 네이버에서 다시 찾아볼 구글 기사 수(1건당 호출 1회)
 NAVER_MIN_GAP = 0.08           # 요청 사이 최소 간격(초) → 초당 12.5건 이하
 
 
@@ -692,6 +692,9 @@ class NaverClient:
                     pass
             raise first
 
+    def over_budget(self, n):
+        return self.used_today + self.calls + n > NAVER_DAILY_BUDGET
+
     def collect(self, query, more, pages=3):
         """검색어 하나의 기사를 최신순으로 돌려줌.
         이전 규칙: 100건씩 최신순. more(batch) 가 참이면 다음 쪽도 읽음(최대 pages 쪽).
@@ -713,7 +716,7 @@ class NaverClient:
         if query in self._cache:                                  # 여러 계열사가 같은 검색어를 쓰면 다시 부르지 않음
             return list(self._cache[query])
         starts = list(range(1, NAVER_NEW_LAST_START + 1, NAVER_NEW_DISPLAY))
-        if self.used_today + self.calls + len(starts) > NAVER_DAILY_BUDGET:
+        if self.over_budget(len(starts)):
             raise NaverQuotaError(f"오늘 네이버 호출이 {self.used_today + self.calls}건이라 하루 한도(5,000건)를 넘지 않게 멈췄습니다.")
         out = self.search(query, display=NAVER_NEW_DISPLAY, start=starts[0])
         if len(out) >= NAVER_NEW_DISPLAY:
@@ -935,33 +938,56 @@ def load_google_supplement(kws, start_dt, end_dt, state, diag):
     return {kw: cache[key(kw)] for kw in kws}
 
 
-def resolve_pool_google_links(articles, past):
-    """후보에 남은 구글 기사의 주소를 언론사 원문 주소로 바꿈 (못 바꾸면 구글 주소 그대로). 원문 주소가 이미 있는 기사와 같으면 뺌"""
-    gs = [a for a in articles if a['source'] == 'google' and 'news.google.com' in a['url']][:GOOGLE_RESOLVE_CAP]
-    if not gs:
-        return articles, 0, 0
-    have = {a['url'] for a in articles if a not in gs}
+def match_google_with_naver(articles, naver, past, diag):
+    """후보에 남은 구글 기사를 제목으로 네이버에서 다시 찾아 언론사 원문 주소·네이버 링크·요약을 붙임.
+    못 찾으면 구글 주소 그대로 둠(누르면 원문으로 이동). 이미 후보에 있거나 발행한 기사로 확인되면 뺌"""
+    gs = [a for a in articles if a['source'] == 'google'][:GOOGLE_MATCH_CAP]
+    if not gs or not naver:
+        return articles, 0, len(gs)
+    ids = {id(a) for a in gs}
+    have = {a['url'] for a in articles if id(a) not in ids}
     drop, done = set(), 0
 
     def one(a):
+        if naver.over_budget(1):
+            return None
         try:
-            return resolve_google_news_url(a['url'], a['title'], a['press'])
+            items = naver.search(a['title'], display=NAVER_NEW_DISPLAY, start=1)
         except Exception:
-            return a['url']
+            return None
+        norm, best = normalize_title(a['title']), None
+        g = _bigrams(norm)
+        for it in items:
+            n = normalize_title(clean_html(it.get('title', '')))
+            link = it.get('originallink') or it.get('link') or ''
+            if not n or not link or abs(_naver_ts(it) - a['pubTs']) > 86400:
+                continue
+            same_press = extract_press(link) == a['press']
+            score = 2 if n == norm else _jaccard(g, _bigrams(n))
+            if score >= (0.6 if same_press else 0.85) and (best is None or (same_press, score) > best[0]):
+                best = ((same_press, score), it)
+        return best and best[1]
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        for a, url in zip(gs, ex.map(one, gs)):
-            if not url or 'news.google.com' in url:
+    with ThreadPoolExecutor(max_workers=NAVER_WORKERS) as ex:
+        for a, it in zip(gs, ex.map(one, gs)):
+            if not it:
                 continue
             done += 1
-            m = past.match(a['title'], (url,)) if past else None
+            url = it.get('originallink') or it.get('link')
+            nlink = it.get('link', '') if 'naver.com' in (it.get('link') or '') else ''
+            m = past.match(a['title'], (url, nlink)) if past else None
             if url in have or (m and m['kind'] in ('exact', 'url')):
                 drop.add(id(a))
                 continue
             have.add(url)
             a['url'] = url
-            if '.' in a['press']:                     # 구글이 언론사 이름 대신 주소를 준 경우
-                a['press'] = extract_press(url)
+            a['press'] = extract_press(url)
+            a['source'] = 'naver'
+            if nlink:
+                a['naverUrl'] = nlink
+            if it.get('description'):
+                a['summary'] = clean_html(it['description'])[:200]
+    diag['googleMatched'] = diag.get('googleMatched', 0) + done
     return [a for a in articles if id(a) not in drop], done, len(gs)
 
 
@@ -1088,8 +1114,8 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
 
     keep, cut_info = cap_pool(aff_key, collected, kw_groups)
     if both:
-        keep, n_ok, n_all = resolve_pool_google_links(keep, past)
-        log(f"  → 구글로 채운 후보의 원문 주소 확인: {n_all}건 중 {n_ok}건")
+        keep, n_ok, n_all = match_google_with_naver(keep, None if state['naver_disabled'] else naver, past, diag)
+        log(f"  → 구글로 채운 후보를 네이버에서 다시 찾음: {n_all}건 중 {n_ok}건 (나머지는 구글 링크)")
     diag.setdefault('poolCut', {})[aff_key] = cut_info
     return keep, len(collected)
 
@@ -1186,6 +1212,83 @@ def _hot_search(naver, query, start_dt, now_dt, exclude_re, pages):
             out.append(art)
     time.sleep(0.05)
     return out
+
+
+def _hot_google_topic(topic, start_dt, now_dt, exclude_re):
+    """구글 뉴스 분야별 헤드라인 RSS (순서 = 구글이 보는 중요도). 실패하면 빈 목록"""
+    try:
+        url = f"https://news.google.com/rss/headlines/section/topic/{topic}?hl=ko&gl=KR&ceid=KR:ko"
+        req = urllib.request.Request(url, headers={"User-Agent": UA_HEADER["User-Agent"]})
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            root = ET.fromstring(resp.read().decode('utf-8'))
+    except Exception as e:
+        log(f"  [INFO] 구글 헤드라인({topic})은 읽지 못했습니다(네이버 결과만 사용): {e}")
+        return []
+    out = []
+    for rank, item in enumerate(root.findall('.//item')):
+        raw = (item.findtext('title') or '').strip()
+        link = (item.findtext('link') or '').strip()
+        src = item.find('source')
+        press = src.text.strip() if (src is not None and src.text) else ''
+        title = raw
+        d = raw.rfind(' - ')
+        if d > 0:
+            title = raw[:d].strip()
+            press = press or raw[d + 3:].strip()
+        if not title or not link or exclude_re.search(title) or is_analyst_report(title):
+            continue
+        try:
+            pub_dt = parsedate_to_datetime(item.findtext('pubDate') or '').astimezone(KST)
+        except Exception:
+            continue
+        if pub_dt < start_dt or pub_dt > now_dt:
+            continue
+        out.append({"press": press or '주요언론', "title": title, "url": link, "pubDateISO": pub_dt.isoformat(),
+                    "pubTs": pub_dt.timestamp(), "tier": press_tier(press), "gnews": True, "grank": rank})
+    return out
+
+
+def _hot_cluster(items):
+    """제목이 닮은 기사끼리 한 이슈로 묶기 (주소가 같은 기사는 하나로)"""
+    seen, uniq = set(), []
+    for it in items:
+        if it['url'] in seen:
+            continue
+        seen.add(it['url'])
+        uniq.append(it)
+    uniq.sort(key=lambda x: x['pubTs'])
+    clusters = []
+    for it in uniq:
+        g = _bigrams(normalize_title(it['title']))
+        it['_g'] = g
+        hit = None
+        if len(g) >= SIM_MIN_GRAMS:
+            for c in clusters:
+                if _jaccard(g, c['g']) >= HOT_SIM:
+                    hit = c
+                    break
+        if hit:
+            hit['items'].append(it)
+        else:
+            clusters.append({'g': g, 'items': [it]})
+    return clusters
+
+
+def _hot_score(c, now_dt):
+    presses = {x['press'] for x in c['items']}
+    best_tier = min(x['tier'] for x in c['items'])
+    newest = max(x['pubTs'] for x in c['items'])
+    hrs = max(0.0, (now_dt.timestamp() - newest) / 3600)
+    s = min(len(presses), 15) * 6 + (10 if best_tier == 1 else 6 if best_tier == 2 else 0)
+    s += 8 if hrs <= 6 else 5 if hrs <= 12 else 2 if hrs <= 24 else 0
+    if c.get('grank') is not None:
+        s += max(4.0, 14 - c['grank'] * 0.4)
+    return s, len(presses)
+
+
+def _hot_rep(c):
+    """묶음의 대표 기사: 주요 언론 > 네이버 기사 주소가 있는 것 > 최신"""
+    return sorted(c['items'], key=lambda x: (x['tier'], 0 if x.get('naverUrl') else 1, -x['pubTs']))[0]
 
 
 def collect_hot(naver, now_dt, pool_data, pub_data):

@@ -23,5 +23,5 @@ for a in ('sangsangin','mitech','synergy','medica'):
     top=sorted(o[0],key=lambda x:-x['rank'])[:100];tn=[N(x['title']) for x in top];nk={N(x['title']) for x in n[1]}
     print('==',a,'old raw',len(on),'found by new',len(on&nn),'by naver only',len(on&nv),'| new-only',len(nn-on),'| old top100 in new raw',sum(x in nn for x in tn),'(naver only',sum(x in nv for x in tn),') in new pool',sum(x in nk for x in tn))
     p=[N(x['title']) for x in pub['published'][a]['articles']]
-    print('   published today',len(p),'old raw',sum(x in on for x in p),'new raw',sum(x in nn for x in p),'naver-only',sum(x in nv for x in p),'new pool',sum(x in nk for x in p))
+    print('   published today',len(p),'old raw',sum(x in on for x in p),'new raw',sum(x in nn for x in p),'naver-only',sum(x in nv for x in p),'old pool',sum(x in {N(y['title']) for y in o[1]} for x in p),'new pool',sum(x in nk for x in p))
     g=[x for x in n[1] if x['source']=='google'];print('   google unresolved in pool',sum('news.google.com' in x['url'] for x in g),'/',len(g),[ (x['press'],x['title'][:25],x['url'][:50]) for x in g[:4]])
