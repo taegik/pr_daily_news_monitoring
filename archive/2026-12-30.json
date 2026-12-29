@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-30",
+  "affiliates": {
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.30",
+      "quote": "미래를 예측하는 가장 좋은 방법은 미래를 만들어 가는 것이다.",
+      "author": "앨런 케이",
+      "articles": [
+        {
+          "category": "own",
+          "press": "데일리팜",
+          "title": "메디카코리아, 3000억 향한 질주…스타틴 13종 집중 육성",
+          "url": "https://www.dailypharm.com/user/news/346215?REFERER=NP",
+          "summary": "4년 새 매출 79% 성장세를 기록한 메디카코리아가 스타틴을 앞세워 매출 3000억원에 도전한다. 내년 약가인하에 대비해 집중 육성하기로 한 29개 품목 중 절반 가까이를 스타틴 계열 이상지질혈증 치료제로...",
+          "pubDateISO": "2026-12-30T06:02:00+09:00",
+          "head": 1
+        },
+        {
+          "category": "comp",
+          "press": "한국경제",
+          "title": "앱클론, 혈액암 세포치료제 임상 성공",
+          "url": "https://www.hankyung.com/article/2026122991941",
+          "naverUrl": "https://n.news.naver.com/mnews/article/015/0005371131?sid=105",
+          "summary": "큐로셀의 ‘림카토’에 이어 토종 2호 CAR-T 치료제가 된다. 앱클론의 2대주주인 종근당이 국내 유통과 영업을 맡는다. 이종서 앱클론 대표는 “이번 임상 결과를 근거로 해외 기술수출 확대에도 힘쓸 것”이라고 말했다.",
+          "pubDateISO": "2026-12-29T18:27:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "뉴시스",
+          "title": "차세대는 알레르기?…유한양행, 잇단 기술 도입",
+          "url": "https://www.newsis.com/view/NISX20261229_0003927679",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014412423?sid=102",
+          "summary": "유한양행이 지아이이노베이션의 알레르기 신약을 잇달아 도입하며 파이프라인을 확장하고 있는 가운데... 29일 제약바이오업계에 따르면 유한양행은 지난 28일 지아이이노베이션의 전임상 단계 알레르기...",
+          "pubDateISO": "2026-12-29T14:19:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "재고 1년치 쌓은 대웅, 재고 되사온 휴젤…美서 갈린 K보톡스 셈법",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02486246645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006431992?sid=105",
+          "summary": "대웅제약(069620)과 휴젤(145020)이 세계 최대 보툴리눔 톡신 시장인 미국에서 '파트너 판매'와 '직접판매(직판)'라는 엇갈린 전략으로 맞붙었다. 대웅제약 '나보타'의 미국 파트너사 에볼루스는 관세에 대비해 1년치...",
+          "pubDateISO": "2026-12-29T08:02:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "한국경제TV",
+          "title": "JW중외제약 비만약 '보팡글루타이드' 국내 임상 3상 IND 승인",
+          "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290133&t=NN",
+          "naverUrl": "https://n.news.naver.com/mnews/article/215/0001277886?sid=101",
+          "summary": "JW중외제약이 비만·당뇨병 신약후보물질 ‘보팡글루타이드(Bofanglutide)’의 비만 적응증에 대한 국내 임상 3상 시험계획(IND)을 식품의약품안전처로부터 승인받았다고 29일 밝혔다. JW중외제약은 앞서 2형 당뇨병에...",
+          "pubDateISO": "2026-12-29T17:38:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "지엘팜텍 \"안구건조증 신약 태국 첫 수출, 글로벌 확장\"",
+          "url": "https://www.fnnews.com/news/202612291407419321",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625996?sid=101",
+          "summary": "이어 \"여기에 추후 매출 구간별로 경상 기술료(로열티)와 완제의약품 공급 대금을 별도로 받을 예정\"이라며 \"이번 태국 수출에 이어 중국과 유럽, 중동, 남미 등 해외 각지로 안구건조증 신약 수출을 확대할 방침\"이라고...",
+          "pubDateISO": "2026-12-29T14:12:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "삼성바이오, 노사갈등 해결 실마리… '매출 7조' 도약 채비",
+          "url": "https://www.mt.co.kr/thebio/2026/12/30/2026122919380923532",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005461667?sid=101",
+          "summary": "삼성바이오로직스는 폴리펩타이드그룹을 인수해 급성장하는 펩타이드 분야로 CDMO(바이오의약품 위탁개발생산) 영역을 확장하겠다고 29일 밝혔다. 펩타이드는 비만 및 당뇨 치료제의 핵심물질이다. 전세계 펩타이드...",
+          "pubDateISO": "2026-12-30T03:00:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "동아에스티, 당뇨병 복합제 '슈가노바서방정' 식약처 승인",
+          "url": "https://www.fnnews.com/news/202612291451067749",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005626032?sid=101",
+          "summary": "허가 이후 약가 협상과 출시 초기 시장 점유 확보가 남아 있고, 당뇨병 치료제는 제네릭과 복합제 경쟁이 치열해 제형 차별화가 실제 매출 반영의 관건이다. 약가 제도 개편으로 제네릭과 특허만료 의약품의 약가...",
+          "pubDateISO": "2026-12-29T14:54:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "머니투데이",
+          "title": "셀트리온, 자가면역질환 치료제 'CT-P77' 임상 진입…\"신약 개발 가속\"",
+          "url": "https://www.mt.co.kr/thebio/2026/12/29/2026122909230620949",
+          "naverUrl": "https://n.news.naver.com/mnews/article/008/0005461233?sid=101",
+          "summary": "셀트리온은 비만치료제 개발에서도 성과를 내고 있다. 이달 4중 작용 비만치료제 후보물질 'CT-G32/SCO-940'의 주요 독성시험을 완료한 데 이어 내년 1월 FDA에 IND를 제출할 계획이다. 셀트리온 관계자는 \"CT-P77의...",
+          "pubDateISO": "2026-12-29T09:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "비만약 '오남용 우려 의약품' 지정, 결국 해 넘긴다",
+          "url": "https://www.news1.kr/bio/general/6402190",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009371507?sid=105",
+          "summary": "식품의약품안전처가 연내 마무리하려던 비만치료제의 '오남용 우려 의약품' 지정이 결국 해를 넘길 것으로 전망된다. 국내 비만치료제 수요가 급증하면서 오남용에 대한 우려도 커졌지만, 정부 내에서 규제 강화에 대한...",
+          "pubDateISO": "2026-12-30T06:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "매일경제",
+          "title": "\"비만약 써도 부위별 감량 달라 … 다음 시장은 국소 지방 제거\"",
+          "url": "https://www.mk.co.kr/article/12245262",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784280?sid=103",
+          "summary": "따라서 앞으로 신체 부위별 지방을 줄이는 시장이 뜰 겁니다.\" 이스라엘 바이오기업 라지엘테라퓨틱스(이하 라지엘)의 창업자인 알론 블루멘펠드 최고경영자(CEO)는 최근 매일경제와의 인터뷰에서 비만치료제 시장이...",
+          "pubDateISO": "2026-12-29T17:25:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴스1",
+          "title": "국산 농축산물에 기능성 입혔더니…기업 매출·수출 '쑥쑥'",
+          "url": "https://www.news1.kr/economy/trend/6401020",
+          "naverUrl": "https://n.news.naver.com/mnews/article/421/0009369744?sid=101",
+          "summary": "올해 건강기능식품 개별인정원료 6건을 인정받고 특허 11건을 등록하는 등 기술 경쟁력을 높인 가운데, 관련... 3만 달러 규모의 미국 수출을 시작으로 러시아와 중국, 일본 등으로 판로를 넓히고 있다. 정경석 농식품부...",
+          "pubDateISO": "2026-12-29T11:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "내년 약·의료기기 수출 증가 반토막 전망…\"원자재 국산화해야\"",
+          "url": "https://biz.sbs.co.kr/article_hub/20000355505?division=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/374/0000551804?sid=101",
+          "summary": "내년 4월경 예정된 바이오시밀러 관세 제외 재검토와 제네릭 관세 부과 예고, 최혜국대우(MFN) 약가 합의 확대 등 미국의 관세·약가 정책 변화에 대비한 선제적 통상 대응을 강화해야 한단 제언입니다. 두 자릿수 고성장이...",
+          "pubDateISO": "2026-12-29T08:22:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디칼타임즈",
+          "title": "비만약과 손잡는 디지털치료기기…임상 지침 마련",
+          "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172768&ref=naverpc",
+          "summary": "위고비와 마운자로 등 비만치료제의 등장으로 체중 감량 효과가 획기적으로 개선되면서 제약업계의 관심이 감량 이후 체중 유지와 생활습관 관리로 확대되고 있다.근손실과 투약 중단 이후 체중 재증가 문제를 해결하기...",
+          "pubDateISO": "2026-12-29T12:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "해외서 검증된 맛과 멋…한국식 ‘생산·유통·판매’ 통째 심는다",
+          "url": "https://www.sedaily.com/article/20132309?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004697719?sid=101",
+          "summary": "의류 브랜드 ‘마르디 메크르디’를 운영하는 피스피스스튜디오는 중국 사업을 기존 라이선스 방식에서... ‘본투스탠드아웃’ 역시 프랑스·영국·이탈리아 직영 플래그십 스토어 오픈을 예고했으며, 현대백화점은...",
+          "pubDateISO": "2026-12-29T18:03:00+09:00"
+        }
+      ]
+    }
+  }
+}
