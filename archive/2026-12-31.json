@@ -279,6 +279,98 @@
           "pubDateISO": "2026-12-30T16:00:00+09:00"
         }
       ]
+    },
+    "mitech": {
+      "name": "엠아이텍",
+      "manager": "PR팀",
+      "date": "2026.12.31",
+      "quote": "우리에게 주어진 시간이 짧은 것이 아니라, 우리가 그 시간을 많이 낭비하는 것이다.",
+      "author": "세네카",
+      "articles": [
+        {
+          "category": "ind",
+          "press": "이데일리",
+          "title": "신장결석 제거술에도 일회용 내시경…국제학회서 활용법 공유",
+          "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03831046645683768",
+          "summary": "신장결석을 제거하는 수술에 일회용 디지털 내시경을 활용하는 방안이 국제학술대회에서 소개됐다. 미국 캘리포니아대 샌디에이고(UCSD) 연구팀이 아르헨티나 부에노스아이레스에서 열린 제43회 세계내비뇨기과학회(WCET 2026)에서 요관경 설계가 결석 제거 효율과 의료진...",
+          "pubDateISO": "2026-12-30T14:39:33+09:00",
+          "head": 1
+        },
+        {
+          "category": "ind",
+          "press": "대한경제",
+          "title": "진단 넘어 일상·회복까지…의료AI, 인허가·현장 확산 본격화",
+          "url": "https://www.medicalworldnews.co.kr/news/view.php?idx=1510979218",
+          "summary": "과학기술정보통신부와 정보통신산업진흥원(NIPA)이 지난 12월 16일 서울 강남구 오크우드 프리미어 코엑스센터에서 의료기관·기업·연구기관 관계자 등 약 250명이 참석한 가운데 ‘2026년 의료AI 혁신 성과보고회’를 열고, 진단 보조를 넘어 일상 건강관리와 치료 후 회복까지 넓어진 의료AI 8개 과제의 성과를 공유했다.",
+          "pubDateISO": "2026-12-31T08:08:40.808783+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헬스조선",
+          "title": "“의료 AI, 도입 비용과 사용 성과 고려한 수가 체계 필요”",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001677.html",
+          "summary": "의료 AI 업계, 도입비와 근거 수준 고려한 수가 책정 요청. 사용 횟수 대신 ‘의료 질 개선 정도’ 따져야 한다는 주장도.",
+          "pubDateISO": "2026-12-30T13:19:47+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리메디",
+          "title": "국가암AI데이터센터 구축 시동…아크릴 ‘수주’",
+          "url": "https://www.dailymedi.com/news/news_view.php?ca_id=22&wr_id=944201",
+          "summary": "﻿﻿﻿﻿국가암AI데이터센터 구축을 위한 초기 인프라 조성 사업에 인공지능(AI) 기업 아크릴이 참여하면서 국가 차원 암(癌) AI 연구개발 기반 마련이 본격화되고 있다.30일 의료계에 따르면 국립암센터는 총 25억5000만원 규모 ‘온프레미스 기반 AI 인프라·데이터 허브 구축 및 임상 AI 서비스 실증 사업’을 추진 중이다.",
+          "pubDateISO": "2026-12-31T08:08:40.808783+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "Science",
+          "title": "AI Pipeline Ranked First in Esophageal Lesion Segmentation Study",
+          "url": "https://scienmag.com/ai-pipeline-ranked-first-in-esophageal-lesion-segmentation-study/",
+          "summary": "In a five-center study of precancerous esophageal lesions, the SynPED AI pipeline ranked first for segmentation in a 300-image comparison with six endoscopists, while geographic and deployment limits",
+          "pubDateISO": "2026-12-31T00:06:42+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "Science",
+          "title": "Review Finds AI Improved Adenoma Detection in One Colonoscopy Trial",
+          "url": "https://scienmag.com/review-finds-ai-improved-adenoma-detection-in-one-colonoscopy-trial/",
+          "summary": "A systematic review found higher adenoma detection in one AI-assisted colonoscopy study, while broader clinical benefits remain unestablished.",
+          "pubDateISO": "2026-12-30T18:22:15+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "파이낸셜뉴스",
+          "title": "딥노이드, '의료 AI 판로' 중동으로…UAE 공급 길 열었다",
+          "url": "https://www.fnnews.com/news/202612301157571820",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005626568?sid=101",
+          "summary": "딥노이드가 의료 인공지능(AI) 솔루션의 해외 판로를 중동으로 넓힌다. 아랍에미리트(UAE)에서 흉부와 뇌... 30일 딥노이드에 따르면 최근 UAE 에미리트 의약품청(EDE)으로부터 의료 AI 솔루션 2종에 대한 제품 분류...",
+          "pubDateISO": "2026-12-30T12:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "[단독]루닛, 미군 진출한다…\"의료AI 야전병원 공급\"",
+          "url": "https://www.newsis.com/view/NISX20261229_0003928072",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014413842?sid=102",
+          "summary": "국내 의료 인공지능(AI) 기업 루닛이 미군 야전병원에 의료AI 공급을 추진한다. 대형 의료기관을 중심으로 공급해 온 AI 기술의 활용 범위를 군 의료시설과 오지 등으로 넓힌다. 30일 의료기기 업계에 따르면 루닛은...",
+          "pubDateISO": "2026-12-30T08:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[의료기기업계 소식] 12월 30일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241804",
+          "summary": "■ HEM파마, 암웨이 공동개발 프로바이오틱스 美 첫 수출HEM파마(대표 지요셉)는 글로벌 헬스케어 파트너사 암웨이와 공동개발한 ‘뉴트리라이트 프로바이오틱스(Nutrilite Probiotics)’의 미국향 초도 물량 선적을 완료했다고 지난 24일 밝혔다. 이번 물량을 더해 2026년 암웨이향 제품·상품 누적 수주는 145억원을 넘어섰다.",
+          "pubDateISO": "2026-12-30T16:00:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "의사신문",
+          "title": "[병원계 소식] 12월 30일",
+          "url": "http://www.doctorstimes.com/news/articleView.html?idxno=241781",
+          "summary": "■경희대병원, 차세대 로봇수술 시스템 ‘다빈치5’ 도입경희대병원(원장 김종우)은 지난 12월29일 5세대 로봇수술 시스템인 ‘다빈치5(Da Vinci 5)’를 추가 도입하고 본격적인 운영에 들어갔다. 이로써 기존 다빈치X, 다빈치SP를 포함해 총 3대의 로봇수술 시스템을 갖추게 됐다.",
+          "pubDateISO": "2026-12-30T16:00:00+09:00"
+        }
+      ]
     }
   }
 }
