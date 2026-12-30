@@ -11,6 +11,7 @@ import os
 import re
 import sys
 import json
+import threading
 import time
 import glob
 import html
@@ -581,6 +582,21 @@ def compute_quick_rank(item, kw_all, core_kw):
 # ---------------------------------------------------------------------------
 # 네이버 검색 API
 # ---------------------------------------------------------------------------
+# 2027-01-25(월) 16시부터 네이버 검색 API 규칙이 바뀝니다: 한 번에 20건, 검색어당 200건, 최신순 없음(관련도순만), 하루 5,000건·초당 20건
+NAVER_NEW_AT = datetime(2027, 1, 25, 16, 0, tzinfo=KST)
+NAVER_NEW_DISPLAY = 20
+NAVER_NEW_LAST_START = 181
+NAVER_DAILY_LIMIT = 3000       # 네이버클라우드 콘솔에 설정된 하루 한도(pr-daily-news). 콘솔 값을 바꾸면 여기도 같이 바꿈 (최대 5,000)
+NAVER_DAILY_BUDGET = NAVER_DAILY_LIMIT - 200   # 한도에 닿기 전에 멈추는 기준
+NAVER_WORKERS = 8              # 동시에 보내는 요청 수
+GOOGLE_MATCH_CAP = 50         # 계열사별로 네이버에서 다시 찾아볼 구글 기사 수(1건당 호출 1회)
+NAVER_MIN_GAP = 0.08           # 요청 사이 최소 간격(초) → 초당 12.5건 이하
+
+
+class NaverQuotaError(Exception):
+    """하루 호출 한도에 가까워져 이번 실행에서 네이버 수집을 멈춤"""
+
+
 class NaverAuthError(Exception):
     """인증/권한 오류 - 재시도해도 소용없으므로 이번 실행에서 네이버 사용을 중단"""
 
@@ -609,20 +625,35 @@ class NaverClient:
     # 이전 방식(개발자센터 발급 키) - 예전 키가 남아 있는 경우만 보조로 사용
     OPENAPI = "https://openapi.naver.com/v1/search/news.json"
 
-    def __init__(self, client_id, client_secret):
+    def __init__(self, client_id, client_secret, now_dt=None, used_today=0):
         self.cid = client_id
         self.secret = client_secret
         self.base = 'hub'
         self.calls = 0
+        spec = os.environ.get('NAVER_SPEC', '').strip()          # 시험용: old / new. 비우면 날짜로 자동 전환
+        self.new_spec = spec == 'new' or (spec != 'old' and (now_dt or datetime.now(KST)) >= NAVER_NEW_AT)
+        self.used_today = used_today
+        self._lock = threading.Lock()
+        self._next_at = 0.0
+        self._cache = {}
+
+    def _tick(self):
+        """호출 수를 세고, 초당 요청 한도를 넘지 않게 간격을 둠 (여러 스레드 공용)"""
+        with self._lock:
+            self.calls += 1
+            t = max(time.monotonic(), self._next_at)
+            self._next_at = t + NAVER_MIN_GAP
+        time.sleep(max(0.0, t - time.monotonic()))
 
     def _build(self, base, query, display, start):
         q = urllib.parse.quote(query)
+        sort = '' if self.new_spec else '&sort=date'
         if base == 'openapi':
-            req = urllib.request.Request(f"{self.OPENAPI}?query={q}&display={display}&start={start}&sort=date")
+            req = urllib.request.Request(f"{self.OPENAPI}?query={q}&display={display}&start={start}{sort}")
             req.add_header("X-Naver-Client-Id", self.cid)
             req.add_header("X-Naver-Client-Secret", self.secret)
         else:
-            req = urllib.request.Request(f"{self.HUB}?query={q}&display={display}&start={start}&sort=date")
+            req = urllib.request.Request(f"{self.HUB}?query={q}&display={display}&start={start}{sort}")
             req.add_header("X-NCP-APIGW-API-KEY-ID", self.cid)
             req.add_header("X-NCP-APIGW-API-KEY", self.secret)
         return req
@@ -631,7 +662,7 @@ class NaverClient:
         last = None
         for attempt in range(3):
             try:
-                self.calls += 1
+                self._tick()
                 with urllib.request.urlopen(self._build(base, query, display, start), timeout=12) as resp:
                     return json.loads(resp.read().decode('utf-8')).get('items', [])
             except urllib.error.HTTPError as e:
@@ -661,6 +692,54 @@ class NaverClient:
                 except NaverAuthError:
                     pass
             raise first
+
+    def over_budget(self, n):
+        return self.used_today + self.calls + n > NAVER_DAILY_BUDGET
+
+    def collect(self, query, more, pages=3, limit=200):
+        """검색어 하나의 기사를 최신순으로 돌려줌.
+        이전 규칙: 100건씩 최신순. more(batch) 가 참이면 다음 쪽도 읽음(최대 pages 쪽).
+        새 규칙: 관련도순으로 최대 200건을 모두 읽은 뒤 여기서 최신순으로 정렬."""
+        if not self.new_spec:
+            try:
+                out = []
+                for pg in range(pages):
+                    batch = self.search(query, display=100, start=pg * 100 + 1)
+                    out.extend(batch)
+                    if len(batch) < 100 or not more(batch):
+                        break
+                return out
+            except RuntimeError as e:
+                if 'HTTP 400' not in str(e):
+                    raise
+                warn(f"네이버가 이전 방식의 요청을 거절해 새 규칙(20건씩, 관련도순)으로 바꿉니다: {e}")
+                self.new_spec = True
+        if query in self._cache:                                  # 여러 계열사가 같은 검색어를 쓰면 다시 부르지 않음
+            return list(self._cache[query])
+        starts = list(range(1, min(limit, NAVER_NEW_LAST_START + 1), NAVER_NEW_DISPLAY))
+        if self.over_budget(len(starts)):
+            raise NaverQuotaError(f"오늘 네이버 호출이 {self.used_today + self.calls}건이라 하루 한도({NAVER_DAILY_LIMIT:,}건)를 넘지 않게 멈췄습니다.")
+        out = self.search(query, display=NAVER_NEW_DISPLAY, start=starts[0])
+        if len(out) >= NAVER_NEW_DISPLAY:
+            with ThreadPoolExecutor(max_workers=NAVER_WORKERS) as ex:
+                for batch in ex.map(lambda st: self.search(query, display=NAVER_NEW_DISPLAY, start=st), starts[1:]):
+                    out.extend(batch)
+        seen, uniq = set(), []
+        for it in out:                                            # 쪽을 넘기는 사이 순위가 바뀌어 겹친 기사 제거
+            k = it.get('link') or it.get('originallink') or it.get('title')
+            if k not in seen:
+                seen.add(k)
+                uniq.append(it)
+        uniq.sort(key=_naver_ts, reverse=True)
+        self._cache[query] = uniq
+        return list(uniq)
+
+
+def _naver_ts(item):
+    try:
+        return parsedate_to_datetime(item.get('pubDate', '')).timestamp()
+    except Exception:
+        return 0.0
 
 
 # ---------------------------------------------------------------------------
@@ -834,6 +913,85 @@ def resolve_targets(target, schedule, now_dt, available, hol=None):
 # ---------------------------------------------------------------------------
 # 수집 (scrape)
 # ---------------------------------------------------------------------------
+def load_google_supplement(kws, start_dt, end_dt, state, diag):
+    """새 규칙에서 네이버(관련도순 200건)가 놓친 새 기사를 채울 구글 뉴스 결과를 검색어별로 미리 읽어 둠 (실패한 검색어는 빈 목록)"""
+    cache = state.setdefault('google', {})
+    key = lambda kw: (kw, start_dt.date(), end_dt.date())
+    todo = [kw for kw in kws if key(kw) not in cache]
+
+    def one(kw):
+        for wait in (0, 3):
+            time.sleep(wait)
+            try:
+                return fetch_google_rss_fallback(kw, start_dt, end_dt)
+            except Exception as e:
+                err = e
+        log(f"  [WARN] 구글 함께 수집 실패 ({kw}): {err}")
+        return None
+
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for kw, items in zip(todo, ex.map(one, todo)):
+            if items is None:
+                diag['googleFailed'] += 1
+            else:
+                diag['googleSupp'] = diag.get('googleSupp', 0) + 1
+            cache[key(kw)] = items or []
+    return {kw: cache[key(kw)] for kw in kws}
+
+
+def match_google_with_naver(articles, naver, past, diag):
+    """후보에 남은 구글 기사를 제목으로 네이버에서 다시 찾아 언론사 원문 주소·네이버 링크·요약을 붙임.
+    못 찾으면 구글 주소 그대로 둠(누르면 원문으로 이동). 이미 후보에 있거나 발행한 기사로 확인되면 뺌"""
+    gs = [a for a in articles if a['source'] == 'google'][:GOOGLE_MATCH_CAP]
+    if not gs or not naver:
+        return articles, 0, len(gs)
+    ids = {id(a) for a in gs}
+    have = {a['url'] for a in articles if id(a) not in ids}
+    drop, done = set(), 0
+
+    def one(a):
+        if naver.over_budget(1):
+            return None
+        try:
+            items = naver.search(a['title'], display=NAVER_NEW_DISPLAY, start=1)
+        except Exception:
+            return None
+        norm, best = normalize_title(a['title']), None
+        g = _bigrams(norm)
+        for it in items:
+            n = normalize_title(clean_html(it.get('title', '')))
+            link = it.get('originallink') or it.get('link') or ''
+            if not n or not link or abs(_naver_ts(it) - a['pubTs']) > 86400:
+                continue
+            same_press = extract_press(link) == a['press']
+            score = 2 if n == norm else _jaccard(g, _bigrams(n))
+            if score >= (0.6 if same_press else 0.85) and (best is None or (same_press, score) > best[0]):
+                best = ((same_press, score), it)
+        return best and best[1]
+
+    with ThreadPoolExecutor(max_workers=NAVER_WORKERS) as ex:
+        for a, it in zip(gs, ex.map(one, gs)):
+            if not it:
+                continue
+            done += 1
+            url = it.get('originallink') or it.get('link')
+            nlink = it.get('link', '') if 'naver.com' in (it.get('link') or '') else ''
+            m = past.match(a['title'], (url, nlink)) if past else None
+            if url in have or (m and m['kind'] in ('exact', 'url')):
+                drop.add(id(a))
+                continue
+            have.add(url)
+            a['url'] = url
+            a['press'] = extract_press(url)
+            a['source'] = 'naver'
+            if nlink:
+                a['naverUrl'] = nlink
+            if it.get('description'):
+                a['summary'] = clean_html(it['description'])[:200]
+    diag['googleMatched'] = diag.get('googleMatched', 0) + done
+    return [a for a in articles if id(a) not in drop], done, len(gs)
+
+
 def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, now_dt, history_set, diag, past=None):
     all_kws = []
     for g in ('own', 'comp', 'ind'):
@@ -843,26 +1001,16 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
     collected = []
     seen_norms = set()
     seq = 0
+    both = bool(naver and naver.new_spec)             # 새 규칙부터는 네이버와 구글을 항상 함께 수집
+    supp = load_google_supplement(all_kws, start_dt, end_dt, state, diag) if both else {}
 
     for kw in all_kws:
         items = []
         src = None
         if naver and not state['naver_disabled']:
             try:
-                page = 1
-                while page <= 3:
-                    batch = naver.search(kw, display=100, start=(page - 1) * 100 + 1)
-                    items.extend(batch)
-                    if len(batch) < 100:
-                        break
-                    # 100건이 모두 기간 안이면 다음 페이지도 조회
-                    try:
-                        oldest = parsedate_to_datetime(batch[-1].get('pubDate', '')).astimezone(KST)
-                        if oldest < start_dt:
-                            break
-                    except Exception:
-                        break
-                    page += 1
+                # 100건이 모두 기간 안이면 다음 페이지도 조회 (이전 규칙에서만 사용)
+                items = naver.collect(kw, lambda b: _naver_ts(b[-1]) >= start_dt.timestamp())
                 src = 'naver'
                 diag['naverKeywordsOk'] += 1
             except NaverAuthError as e:
@@ -870,12 +1018,23 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
                 diag['authError'] = str(e)
                 warn(f"네이버 API 인증/권한 오류로 이번 실행에서 네이버를 중단합니다: {e}")
                 items = []
+            except NaverQuotaError as e:
+                state['naver_disabled'] = True
+                diag['quotaStop'] = str(e)
+                warn(f"{e} 남은 검색어는 구글 보조로 수집합니다.")
+                items = []
             except Exception as e:
                 diag['naverKeywordsFailed'] += 1
                 if len(diag['errors']) < 8:
                     diag['errors'].append(f"{aff_key}/{kw}: {e}")
                 log(f"  [WARN] 네이버 실패 ({aff_key}/{kw}): {e}")
                 items = []
+
+        if both:
+            if src is None:
+                diag['googleKeywords'] += 1
+            src = src or 'google'
+            items = items + supp.get(kw, [])          # 네이버 기사가 먼저라, 같은 제목이면 네이버 쪽(요약·네이버 링크 있음)이 남음
 
         if src is None:
             try:
@@ -935,7 +1094,7 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
                 "time": pub_dt.strftime('%Y.%m.%d %H:%M'),
                 "pubTs": pub_dt.timestamp(),
                 "matchedKw": kw,
-                "source": src,
+                "source": 'google' if item.get('customPress') else src,
                 "duplicate": norm in history_set,
                 "selected": False
             }
@@ -955,6 +1114,9 @@ def collect_for_affiliate(aff_key, kw_groups, naver, state, start_dt, end_dt, no
     collected.sort(key=lambda x: (-x['rank'], -x['pubTs']))
 
     keep, cut_info = cap_pool(aff_key, collected, kw_groups)
+    if both:
+        keep, n_ok, n_all = match_google_with_naver(keep, None if state['naver_disabled'] else naver, past, diag)
+        log(f"  → 구글로 채운 후보를 네이버에서 다시 찾음: {n_all}건 중 {n_ok}건 (나머지는 구글 링크)")
     diag.setdefault('poolCut', {})[aff_key] = cut_info
     return keep, len(collected)
 
@@ -1036,27 +1198,20 @@ def _hot_parse_item(it, query, start_dt, now_dt, exclude_re):
 
 def _hot_search(naver, query, start_dt, now_dt, exclude_re, pages):
     """검색어 1개 → 기간 안 기사들. 최신순이라 기간보다 오래된 기사가 나오면 거기서 멈춤"""
+    t0 = start_dt.timestamp()
+    try:
+        items = naver.collect(query, lambda b: sum(1 for it in b if _naver_ts(it) < t0) < len(b) * 0.8, pages, limit=100)      # 새 규칙에서는 호출을 아끼려고 검색어당 100건까지만
+    except (NaverAuthError, NaverQuotaError):
+        raise
+    except Exception as e:
+        log(f"  [WARN] 핫픽 검색 실패 ({query}): {e}")
+        return []
     out = []
-    for pg in range(pages):
-        try:
-            items = naver.search(query, display=100, start=1 + pg * 100)
-        except NaverAuthError:
-            raise
-        except Exception as e:
-            log(f"  [WARN] 핫픽 검색 실패 ({query}): {e}")
-            break
-        if not items:
-            break
-        stale = 0
-        for it in items:
-            art, pub_dt = _hot_parse_item(it, query, start_dt, now_dt, exclude_re)
-            if art:
-                out.append(art)
-            elif pub_dt is not None and pub_dt < start_dt:
-                stale += 1
-        if stale >= len(items) * 0.8:
-            break
-        time.sleep(0.05)
+    for it in items:
+        art, _ = _hot_parse_item(it, query, start_dt, now_dt, exclude_re)
+        if art:
+            out.append(art)
+    time.sleep(0.05)
     return out
 
 
@@ -1169,7 +1324,11 @@ def collect_hot(naver, now_dt, pool_data, pub_data):
             cc = (cfg.get('cats') or {}).get(cat) or {}
             items = []
             for q in cc.get('queries', []):
-                items += _hot_search(naver, q, start_dt, now_dt, exclude_re, pages)
+                try:
+                    items += _hot_search(naver, q, start_dt, now_dt, exclude_re, pages)
+                except NaverQuotaError as e:            # 한도에 가까우면 지금까지 모은 기사와 구글 헤드라인으로 만듦
+                    log(f"  [WARN] AI 핫픽: {e}")
+                    break
             clusters = _hot_cluster(items)
             if cc.get('google'):                        # 구글 헤드라인 순위 보너스 (읽히면 사용)
                 for gi in _hot_google_topic(cc['google'], start_dt, now_dt, exclude_re):
@@ -1259,7 +1418,8 @@ def run_scrape():
 
     naver = None
     if client_id and client_secret:
-        naver = NaverClient(client_id, client_secret)
+        naver = NaverClient(client_id, client_secret, now_dt, (pool_data.get("usage") or {}).get(now_dt.strftime('%Y-%m-%d'), 0))
+        log(f"[INFO] 네이버 검색 규칙: {'새 규칙(20건씩, 관련도순 최대 200건)' if naver.new_spec else '이전 규칙(100건씩, 최신순)'}")
         log(f"[INFO] 네이버 API 키 감지됨 (ID 길이 {len(client_id)}, Secret 길이 {len(client_secret)})")
     else:
         warn("NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 이 비어 있어 구글 보조 수집만 가능합니다. GitHub Secrets를 확인하세요.")
@@ -1337,7 +1497,7 @@ def run_scrape():
     pool_data["diagnostics"] = {
         "runAt": pool_data["updatedAt"], "mode": kind, "targets": targets, "windows": windows,
         "range": range_label if explicit_range else ' / '.join(f"{k}: {v}" for k, v in windows.items()),
-        "naverConfigured": bool(naver), "naverApiCalls": naver.calls if naver else 0,
+        "naverConfigured": bool(naver), "naverNewSpec": bool(naver and naver.new_spec), "naverDailyLimit": NAVER_DAILY_LIMIT, "naverApiCalls": naver.calls if naver else 0,
         **diag
     }
     save_json(POOL_FILE, pool_data)

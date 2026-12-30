@@ -1,0 +1,20 @@
+name: Compare Naver Spec (temporary)
+on:
+  push:
+    branches: ['claude/naver-new-spec-2']
+permissions:
+  contents: read
+jobs:
+  c:
+    if: contains(github.event.head_commit.message, '[compare]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install holidays -q
+      - run: python -u tools/compare_spec.py
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
