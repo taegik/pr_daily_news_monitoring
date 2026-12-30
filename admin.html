@@ -239,6 +239,8 @@
       <section class="panel" id="p-cand">
         <div class="bk-list" id="bookList" hidden></div>
         <div class="status warn" id="poolStatus">⏳ 수집된 기사를 불러오는 중…</div>
+        <div class="status bad" id="surgeBar" hidden></div>
+        <div class="status ok" id="kwSug" hidden></div>
         <div class="pills" id="catPills"></div>
         <div class="row" style="margin:10px 0 0;">
           <input class="input grow" id="q" type="search" placeholder="🔎 제목·언론사 검색" style="min-height:42px;">
@@ -569,7 +571,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite">알림</div>
   <div class="refl" id="reflBar" role="status" aria-live="polite" hidden></div>
 
-  <script src="assets/common.js?v=20261221a"></script>
+  <script src="assets/common.js?v=20261230a"></script>
   <script>
   (function () {
     'use strict';
@@ -630,7 +632,7 @@
     function cfg() { return P.AFFILIATES[A.aff]; }
     function L(c) { return P.catLabel(A.aff, c); }               // 분류 이름 (사회공헌은 SI 고정 / Weekly SI / CSR 트렌드)
     // 계열사별 자동 선정 자리(2026-12-14 주간 리뷰 반영). 여기 있는 계열사는 [설정]의 자사·경쟁사 최대 대신 이 값을 씁니다. (목표·언론사당 최대는 설정값)
-    var AFF_SEATS = { sangsangin: { own: 2, comp: 3 }, mitech: { own: 1, comp: 1 }, synergy: { own: 1, comp: 1 } };
+    var AFF_SEATS = { sangsangin: { own: 2, comp: 4 }, mitech: { own: 1, comp: 1 }, synergy: { own: 1, comp: 1 } };
     function quotaNow() { var c = cfg(); if (c.type === 'report' && c.quota) return c.quota; return Object.assign({}, quota, AFF_SEATS[A.aff] || {}); }
     var CIRC = ['①', '②', '③'], CATS3 = ['own', 'comp', 'ind'];
     function key(a) { return P.shortHash(a.url + '|' + a.title); }
@@ -748,6 +750,10 @@
       return { b: b, why: b ? '지난 선정 기사와 유사' : '' };
     }
     var BG = new WeakMap();
+    function pressPref(press) {                                     // 담당자가 자주 고른 매체 정도(0~3). 학습 3회 이상부터 (learnBonus 와 같은 기준)
+      var L = A.pub && A.pub.learn && A.pub.learn[A.aff]; if (!L || !(L.n >= 3)) return 0;
+      var c = (L.press || {})[press] || 0; return c >= 5 ? 3 : (c >= 2.5 ? 2 : (c >= 1 ? 1 : 0));
+    }
     function markCoverage(list) {                                   // 같은 이슈 묶기: 제목이 어느 정도 닮은 기사를 이어 붙여 하나의 묶음으로 (표현이 다른 기사도 연결)
       var n = list.length, par = [], i, k;
       for (i = 0; i < n; i++) { par[i] = i; if (!BG.has(list[i])) BG.set(list[i], bigrams(list[i].title)); }
@@ -762,8 +768,8 @@
         var idx = grp[r], ps = {}, best = idx[0];
         idx.forEach(function (x) {
           ps[list[x].press || ''] = 1;
-          var t1 = tierOf(list[x].press), t0 = tierOf(list[best].press);                 // 대표 기사 = 언론사 등급이 높고, 같으면 최신
-          if (t1 < t0 || (t1 === t0 && (list[x].pubTs || 0) > (list[best].pubTs || 0))) best = x;
+          var t1 = tierOf(list[x].press), t0 = tierOf(list[best].press), q1 = pressPref(list[x].press), q0 = pressPref(list[best].press);   // 대표 기사 = 담당자가 자주 고른 매체 > 언론사 등급 > 최신
+          if (q1 > q0 || (q1 === q0 && (t1 < t0 || (t1 === t0 && (list[x].pubTs || 0) > (list[best].pubTs || 0))))) best = x;
         });
         var cov = Object.keys(ps).length;
         idx.forEach(function (x) { list[x]._cid = idx.length > 1 ? 'c' + r : ''; list[x]._cov = cov; list[x]._lead = (x === best); list[x]._csz = idx.length; });
@@ -810,6 +816,12 @@
             var tt = t.replace(/\s+/g, ''), inTitle = allKws().some(function (k) { k = String(k || '').replace(/\s+/g, '').toLowerCase(); return k && tt.indexOf(k) >= 0; });
             if (!inTitle) { tb -= (I.WEAK_PENALTY || 20); reasons.push('기관명·일반어 본문만 일치(후순위)'); weakHit = true; }
           }
+        } catch (x) {}
+      }
+      if (!moHit && !weakHit && I.WEAK_TITLE && I.WEAK_TITLE[A.aff]) {                                      // ⑥-2 제목에 자사·경쟁사·다른 업계 키워드 없이 기관명·일반어(식약처 등)만 일치하면 감점
+        try {
+          var wt = I.WEAK_TITLE[A.aff], wre = new RegExp(wt.re), wk = Object.keys(matched);
+          if (wk.length && wk.every(function (k) { return wre.test(String(k).replace(/\s+/g, '')); })) { tb -= (wt.p || 8); reasons.push('기관명·일반어만 일치(후순위)'); }
         } catch (x) {}
       }
       if (a.matchedKw && !moHit && !weakHit) {                                                               // ⑦ 제목 기준: 키워드가 본문에만 있는 기사 (한국모니터링 선정 경향 반영)
@@ -1048,6 +1060,36 @@
       el.className = 'status ' + (noNaver ? 'bad' : (bad ? 'warn' : 'ok'));
       el.innerHTML = (noNaver || bad ? '⚠️' : '✅') + '<div class="grow">' + esc(info.scrapedAt) + '<br>기간 ' + esc(info.dateRange || '-') + ' · 후보 ' + total + '건' + (noNaver ? '<br><b>네이버 수집이 되지 않았습니다.</b> [수집] 탭 ▸ 연동 진단을 확인하세요.' : d.quotaStop ? '<br><b>오늘 네이버 하루 한도에 가까워 일부 검색어는 구글로만 수집했습니다.</b> 내일은 다시 정상 수집됩니다.' : d.naverKeywordsFailed > 0 ? '<br><b>검색어 ' + d.naverKeywordsFailed + '개는 네이버 수집에 실패해 구글로 보완했습니다.</b>' : '') + '</div>';
     }
+    /* 자사 이슈 급증 경고: 제목에 자사명이 있는 자사 기사가 많거나, 한 이슈를 여러 매체가 보도하면 후보 화면 맨 위에 알림 (2026-12-28: 12/21 자사 74건·71개 매체, 12/23 32건·23개 매체) */
+    function renderSurge() {
+      var el = $('surgeBar'); if (!el) return;
+      var S = (P.INTEREST || {}).SURGE || {}, own = [], mx = 0, top = null, risk = 0;
+      if (cfg().type !== 'report') cands().forEach(function (a) { if (pd(a) || catOf(a) !== 'own' || ownBodyOnly(a)) return; own.push(a); if (a._risk) risk++; if ((a._cov || 1) > mx) { mx = a._cov || 1; top = a; } });
+      if (!(own.length >= (S.own || 15) || mx >= (S.cov || 10))) { el.hidden = true; return; }
+      el.hidden = false;
+      el.innerHTML = '🔥<div class="grow"><b>자사 이슈 급증</b> · 제목에 자사명이 있는 기사 ' + own.length + '건' + (top && mx >= 3 ? ' · “' + esc(String(top.title).slice(0, 36)) + '” 등 ' + mx + '개 매체 보도' : '') + (risk ? ' · ⚠ 리스크 ' + risk + '건(자동 선정에서 제외됨)' : '') +
+        '<br><button class="chip" data-f="own">자사 기사 보기</button> <button class="chip" data-f="risk">⚠ 리스크만 보기</button></div>';
+    }
+    /* 직접 추가한 기사 제목에서 키워드에 없는 이름 찾기(참고용 제안) */
+    var KW_SUF = /(소프트|바이오텍|바이오|메디칼|메디|헬스케어|헬스|제약|테라퓨틱스|로직스|사이언스|랩스|테크|텍|케어|로보틱스|파마)$/;
+    var KW_SKIP = /^(정부|국내|글로벌|한국|미국|중국|일본|유럽|서울|대한|보건|복지부|식약처|의료|병원|시장|기술|개발|산업|기업|업계|제품|서비스|플랫폼|사업|투자|협력|지원|확대|공급|출시|공개|선정|획득|개최|추진|진행|발표|도입|구축|신규|올해|내년|오늘|이번|지난|최초|세계|공략|확보|참여|체결|제약바이오|디지털헬스|의료기기|바이오)$/;
+    function suggestTerms(title) {
+      var t = String(title || '').replace(/\[[^\]]*\]/g, ' '), out = [], seen = {}, all = allKws().map(function (k) { return String(k).replace(/\s+/g, '').toLowerCase(); });
+      function ok(w) { var n = w.replace(/\s+/g, '').toLowerCase(); return w.length >= 2 && w.length <= 12 && !KW_SKIP.test(w) && !/^\d/.test(w) && !seen[n] && !all.some(function (k) { return k && (n.indexOf(k) >= 0 || k.indexOf(n) >= 0); }); }
+      function add(w) { if (out.length < 3 && ok(w)) { seen[w.replace(/\s+/g, '').toLowerCase()] = 1; out.push(w); } }
+      var m = t.match(/^\s*["'“‘]?([가-힣A-Za-z0-9&.]{2,12})\s*[,·…]/);       // '씨어스, 글로벌…' 처럼 제목 맨 앞 주어
+      if (m) add(m[1]);
+      t.split(/[^가-힣A-Za-z0-9&.]+/).forEach(function (w) { if (w.length >= 3 && KW_SUF.test(w)) add(w); });
+      return out;
+    }
+    function sugLog() { var s = store.get('pr_kwsug_' + A.aff, null); return (s && s.day === P.todayIso() && s.items) || []; }
+    function showKwSug(list) {
+      var el = $('kwSug'); if (!el) return;
+      if (!list || !list.length) { el.hidden = true; return; }
+      el.hidden = false;
+      el.innerHTML = '💡<div class="grow"><b>키워드 제안</b> · 직접 추가한 기사 제목에서 아직 키워드에 없는 이름이에요(참고용). 눌러서 ‘업계’ 키워드로 저장할 수 있어요.<br>' +
+        list.map(function (w) { return '<button class="chip" data-kwsug="' + esc(w) + '">＋ ' + esc(w) + '</button>'; }).join(' ') + ' <button class="chip" data-kwsugx="1">닫기</button></div>';
+    }
     function renderBar() {
       var l = selectedList(), c = { own: 0, comp: 0, ind: 0 }; l.forEach(function (a) { c[catOf(a)]++; });
       var tg = P.targetOf(A.aff), mn = P.minOf(A.aff), mx = P.maxOf(A.aff);
@@ -1055,7 +1097,7 @@
       $('selTarget').textContent = tg + ' · 최대 ' + mx;
       $('selBreak').textContent = L('own') + ' ' + c.own + ' · ' + L('comp') + ' ' + c.comp + ' · ' + L('ind') + ' ' + c.ind + (l.length && l.length < mn ? ' · 최소 ' + mn + '건 권장' : '') + (l.length ? ' · 탭: 순서·★설정' : '');
     }
-    function renderCand() { renderPoolStatus(); renderPills(); renderKwBar(); renderList(); renderBar(); }
+    function renderCand() { renderPoolStatus(); renderPills(); renderSurge(); renderKwBar(); renderList(); renderBar(); }
 
     /* ═════════ URL로 기사 직접 추가 ═════════ */
     function autoCat(title) {
@@ -1122,6 +1164,7 @@
       var k = cands().filter(function (x) { return x.url === url; })[0]; if (k) setSel(k._k, true);
       ['auUrl', 'auTitle', 'auPress', 'auSum'].forEach(function (id) { $(id).value = ''; });
       renderCand(); closeSheets(); P.toast('✅ 기사를 추가하고 선정했습니다.');
+      try { var sg = suggestTerms(title), lg = sugLog(); if (sg.length) { lg.push({ t: title.slice(0, 60), terms: sg }); store.set('pr_kwsug_' + A.aff, { day: P.todayIso(), items: lg }); } showKwSug(sg); } catch (x) {}
     }
 
     /* ═════════ 자동 선정 ═════════ */
@@ -1152,15 +1195,18 @@
       var picked = [], pressCnt = {}, catCnt = { own: 0, comp: 0, ind: 0 };
       var Q = quotaNow();
       var caps = { own: Q.own, comp: Q.comp, ind: Q.ind != null ? Q.ind : 99 };
-      var tryAdd = function (a, respectCap) {
+      var kwCnt = {}, kwCap = (P.INTEREST || {}).KW_CAP || 0;       // 같은 검색어로 걸린 기사는 KW_CAP건까지만(한 주제 쏠림 방지, 직접 추가 제외)
+      var tryAdd = function (a, respectCap, respectKw) {
         if (picked.length >= Q.target || picked.indexOf(a) >= 0) return;
-        var c = catOf(a), p = a.press || '';
+        var c = catOf(a), p = a.press || '', kk = (kwCap && !a.manual) ? String(a.matchedKw || '').split(',')[0].trim() : '';
         if ((pressCnt[p] || 0) >= Q.press) return;
         if (respectCap && catCnt[c] >= caps[c]) return;
-        picked.push(a); pressCnt[p] = (pressCnt[p] || 0) + 1; catCnt[c]++;
+        if (respectKw && kk && (kwCnt[kk] || 0) >= kwCap) return;
+        picked.push(a); pressCnt[p] = (pressCnt[p] || 0) + 1; catCnt[c]++; if (kk) kwCnt[kk] = (kwCnt[kk] || 0) + 1;
       };
-      ['own', 'comp', 'ind'].forEach(function (c) { kept.filter(function (a) { return catOf(a) === c; }).forEach(function (a) { tryAdd(a, true); }); });
-      kept.forEach(function (a) { tryAdd(a, false); });             // 남은 자리는 분류 상한 없이 점수순
+      ['own', 'comp', 'ind'].forEach(function (c) { kept.filter(function (a) { return catOf(a) === c; }).forEach(function (a) { tryAdd(a, true, true); }); });
+      kept.forEach(function (a) { tryAdd(a, false, true); });       // 남은 자리는 분류 상한 없이 점수순(검색어 상한은 유지)
+      kept.forEach(function (a) { tryAdd(a, false, false); });      // 그래도 모자라면 검색어 상한 없이
       return picked;
     }
     $('btnAuto').addEventListener('click', function () {
@@ -1664,8 +1710,19 @@
       top.forEach(function (k) { keep[k] = 1; });
       var item = function (a) { return { k: a._k, t: a.title, p: a.press || '', c: catOf(a), s: Math.round((a._score || 0) * 10) / 10, kw: a.matchedKw || '', why: (a._why || []).slice(0, 4), cid: a._cid || '', cov: a._cov || 0, m: a.manual ? 1 : 0 }; };
       var L = A.pub && A.pub.learn && A.pub.learn[A.aff];
+      var inCl = {}; cl.forEach(function (a) { inCl[a._k] = 1; });
+      var items = cl.filter(function (a) { return keep[a._k]; }).map(item);
+      selectedList().forEach(function (a) { if (!inCl[a._k]) { var it = item(a); it.x = 1; items.push(it); } });   // 후보에서 숨겨진(과거 발행 중복 등) 선정 기사도 저장 (x:1)
+      var kwStat = {}, fs = {}, as = {}, aas = {}, ownN = 0, ownCov = 0;                                       // 검색어별 [후보 수, 자동선정 수, 알고리즘 자동선정 수, 최종 수] — 저장 후보(300건) 밖까지 전체 기준
+      fin.forEach(function (k) { fs[k] = 1; }); auto.forEach(function (k) { as[k] = 1; }); autoAlgo.forEach(function (k) { aas[k] = 1; });
+      cl.forEach(function (a) {
+        var kk = String(a.matchedKw || '').split(',')[0].trim() || '-', r = kwStat[kk] || (kwStat[kk] = [0, 0, 0, 0]);
+        r[0]++; if (as[a._k]) r[1]++; if (aas[a._k]) r[2]++; if (fs[a._k]) r[3]++;
+        if (catOf(a) === 'own' && !ownBodyOnly(a)) { ownN++; if ((a._cov || 0) > ownCov) ownCov = a._cov || 0; }
+      });
       return { v: 1, aff: A.aff, name: e.name, date: e.date, savedAt: new Date().toISOString(), nCand: cl.length, learnN: (L && L.n) || 0,
-        cands: cl.filter(function (a) { return keep[a._k]; }).map(item), auto: auto, autoAlgo: autoAlgo, final: fin, head: fin.filter(function (k) { return A.head[k]; }).slice(0, 3) };
+        cands: items, auto: auto, autoAlgo: autoAlgo, final: fin, head: fin.filter(function (k) { return A.head[k]; }).slice(0, 3),
+        kwStat: kwStat, ownTitleN: ownN, ownMaxCov: ownCov, kwSug: sugLog() };
     }
     async function snapshotReview(e) {
       var snap = buildSnapshot(e), iso = P.toIso(e.date);
@@ -2346,6 +2403,14 @@
         if (['own', 'comp', 'ind'].every(function (c) { return o[c].indexOf(k) < 0; })) o[g].push(k);
       });
       $('kwNew').value = ''; renderKw();
+    });
+    $('kwSug').addEventListener('click', async function (e) {
+      var b = e.target.closest && e.target.closest('button'); if (!b) return;
+      if (b.dataset.kwsugx) { $('kwSug').hidden = true; return; }
+      var w = b.dataset.kwsug; if (!w) return;
+      if (!allKws().some(function (k) { return k === w; })) kwObj().ind.push(w);
+      try { await putJson('keywords.json', A.kw, 'chore: add monitoring keyword (' + w + ')'); P.toast('💾 키워드 “' + w + '”를 저장했어요. 다음 수집부터 적용됩니다.'); b.remove(); }
+      catch (err) { P.toast('❌ ' + err.message, 4000); }
     });
     $('kwSave').addEventListener('click', async function () {
       var b = $('kwSave'); b.disabled = true; b.textContent = '⏳ 저장 중…';
