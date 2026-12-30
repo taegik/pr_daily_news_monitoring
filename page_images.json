@@ -40,6 +40,14 @@
       "thumb": "assets/pages/2026-12-30-sangsangin-edaily-thumb.jpg",
       "full": "assets/pages/2026-12-30-sangsangin-edaily-full.jpg",
       "label": "이데일리 12/30(수) 26면"
+    },
+    {
+      "affiliate": "sangsangin",
+      "date": "2026.12.31",
+      "match": "0005461801",
+      "thumb": "assets/pages/2026-12-31-sangsangin-mt-thumb.jpg",
+      "full": "assets/pages/2026-12-31-sangsangin-mt-full.jpg",
+      "label": "머니투데이 12/31(목) 27면"
     }
   ]
 }
