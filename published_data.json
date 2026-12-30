@@ -3690,97 +3690,124 @@
     ]
   },
   "hot": {
-    "date": "2026.12.30",
-    "dayLabel": "수",
-    "publishedAt": "2026-12-29T21:11:22.057Z",
+    "date": "2026.12.31",
+    "dayLabel": "목",
+    "publishedAt": "2026-12-30T21:19:31.457Z",
     "items": [
       {
-        "cat": "tech",
-        "press": "연합뉴스",
-        "title": "내년 산업 기상도, 반도체만 맑음…철강·석화 4년째 흐림",
-        "url": "https://www.yna.co.kr/view/AKR20261228061100003?input=1195m",
-        "naverUrl": "https://n.news.naver.com/mnews/article/001/0016523187?sid=101",
-        "summary": "다만 프리미엄 스마트폰 신제품 출시와 정보기술(IT) 기기·차량용 패널 시장 확대로 고부가 유기발광다이오드(OLED) 패널 수요는 늘어날 것으로 예상됐다. 중국발 공급 과잉으로 가격 경쟁력이 떨어지는 산업 전망은..",
-        "pubDateISO": "2026-12-28T12:00:00+09:00",
-        "n": 10
-      },
-      {
-        "cat": "tech",
-        "press": "파이낸셜뉴스",
-        "title": "우주항공산업 매출 13.4조원, 전년비 19.9%↑...수출 5조원 육박",
-        "url": "https://www.fnnews.com/news/202612281143296373",
-        "naverUrl": "https://n.news.naver.com/mnews/article/014/0005625312?sid=105",
-        "summary": "주요 세부 분야별로는 우주 분야에서는 발사체 제작(매출 4861억원, 169.9%↑), 위성체 제작(매출 1조187억 원, 65.9%↑) 분야의 매출 증가율이 두드러졌다. 항공제조 분야에서는 항공제조 관련 기타(매출",
-        "pubDateISO": "2026-12-28T12:06:00+09:00",
+        "cat": "ent",
+        "press": "한겨레",
+        "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+        "url": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html",
+        "naverUrl": "https://m.entertain.naver.com/article/028/0002839267",
+        "summary": "‘신인감독 김연경2’의 권락희 피디(PD)는 패배로 마무리된 시즌2의 마지막 경기를 떠올리며 “아쉬운 마무리라고 생각할 수 있겠지만, 그 패배가 시청률과 화제성에서 가장 큰 반응을 얻었다”며 “패배를 앞두고도...",
+        "pubDateISO": "2026-12-30T17:56:00+09:00",
         "n": 8
       },
       {
-        "cat": "sports",
+        "cat": "ent",
         "press": "매일경제",
-        "title": "박지수, 여자프로농구 3라운드 MVP 선정...통산 22번째 수상",
-        "url": "https://www.mk.co.kr/article/12244299",
-        "naverUrl": "https://m.sports.naver.com/basketball/article/410/0001151600",
-        "summary": "청주 KB스타즈 센터 박지수가 여자프로농구 3라운드 최우수선수(MVP)에 선정됐다. 한국여자농구연맹(WKBL)은 28일 ‘KB스타뱅킹 2026-2027 여자프로농구’ 3라운드 MVP 투표 결과 박지수가 언론사 기자단",
-        "pubDateISO": "2026-12-28T16:59:00+09:00",
-        "n": 15
+        "title": "“모든 순간 감사해…일터 지키기 위해 노력” 유재석, 통산 22번째 대상...",
+        "url": "https://www.mk.co.kr/article/12246589",
+        "naverUrl": "https://m.entertain.naver.com/article/009/0005785067",
+        "summary": "다음은 2026 SBS 연예대상 수상자(작) 명단 ▲대상 = 유재석 ▲올해의 예능인상 = 김구라, 전현무, 유재석, 지석진, 이서진, 신동엽 ▲프로듀서상 = 이서진, 김광규 ▲골든 프로그램상 = 미운 우리 새끼 ▲최",
+        "pubDateISO": "2026-12-31T01:03:00+09:00",
+        "n": 7
+      },
+      {
+        "cat": "ent",
+        "press": "뉴시스",
+        "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합)",
+        "url": "https://www.newsis.com/view/NISX20261231_0003930341",
+        "naverUrl": "https://m.entertain.naver.com/article/003/0014416206",
+        "summary": "이 드라마는 닐슨코리아 전국 기준 13.6%의 최고 시청률을 기록하며 MBC 금토드라마 역대 최고 시청률 5위에도 이름을 올렸다. 지성은 \"이 상은 제가 잘해서라기보다 모두에게 주는 상이라고 생각한다\"며 \"빈말이 아",
+        "pubDateISO": "2026-12-31T01:13:00+09:00",
+        "n": 6
+      },
+      {
+        "cat": "tech",
+        "press": "동아일보",
+        "title": "스페이스X, 달-지구 잇는 위성통신 ‘루나링크’ 추진",
+        "url": "https://www.donga.com/news/Economy/article/all/20261230/135293751/2",
+        "naverUrl": "https://n.news.naver.com/mnews/article/020/0003773620?sid=101",
+        "summary": "미국 항공우주국(NASA)은 2028년 유인 달 착륙을 목표로 삼고 달 기지 건설도 단계적으로 추진하고 있다. 한국 우주항공청 역시 2029년 발사를 목표로 내년부터 달 궤도 통신위성 개발에 나선다.",
+        "pubDateISO": "2026-12-31T00:31:00+09:00",
+        "n": 8
+      },
+      {
+        "cat": "tech",
+        "press": "조선비즈",
+        "title": "백화점 최대 70%·마트 한우 반값… 유통가, 새해 첫 할인전",
+        "url": "https://biz.chosun.com/distribution/channel/2026/12/30/INHBDV5S5VHVTMUD7BZ7VMAIHI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+        "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214759?sid=101",
+        "summary": "하이마트, 갤럭시Z폴드8 500대 한정 107만원 유통가가 2027년 정미년(丁未年) 새해 첫 할인 행사에 일제히... 삼성전자 ‘갤럭시Z폴드8(256GB)’은 제휴카드로 결제하고 행사 요금제로 개통하면 500대 한",
+        "pubDateISO": "2026-12-30T08:16:00+09:00",
+        "n": 7
+      },
+      {
+        "cat": "sports",
+        "press": "동아일보",
+        "title": "원태인 놓친 NC, 통 큰 베팅…박건우와 4년 총액 60억 원 비FA 다년계약",
+        "url": "https://www.donga.com/news/Sports/article/all/20261230/135290616/1",
+        "naverUrl": "https://m.sports.naver.com/kbaseball/article/020/0003773576",
+        "summary": "재도약이 절실한 프로야구 NC가 연일 통 큰 베팅을 하고 있다. 자유계약선수(FA) 투수 최대어 원태인(26·삼성) 영입전에서 빈손으로 돌아선 뒤 내부 핵심 선수들을 붙잡기 위해 지갑을 활짝 열고 있는 것....",
+        "pubDateISO": "2026-12-30T19:56:00+09:00",
+        "n": 12
       },
       {
         "cat": "sports",
         "press": "YTN",
-        "title": "NC, 'MLB 7시즌 활약' 우완 우드포드 영입",
-        "url": "https://www.ytn.co.kr/_ln/0107_202612281528209535",
-        "naverUrl": "https://m.sports.naver.com/kbaseball/article/052/0002452917",
-        "summary": "프로야구 NC 다이노스가 미국 메이저리그에서 7시즌을 보낸 베테랑 투수 제이크 우드포드를 새 외국인 선수로 영입했습니다. NC 구단은 우드포드와 계약금 14만 달러, 연봉 56만 달러, 옵션 20만 달러 등 총액 9",
-        "pubDateISO": "2026-12-28T15:28:00+09:00",
-        "n": 10
+        "title": "이랜드, J리그 출신 도다 감독 선임...K리그 첫 일본인 사령탑",
+        "url": "https://www.ytn.co.kr/_ln/0107_202612302333052003",
+        "naverUrl": "https://m.sports.naver.com/kfootball/article/052/0002454160",
+        "summary": "프로축구 K리그1 서울 이랜드FC가 새로운 사령탑으로 일본 J리그 출신 도다 미쓰히로 감독을 선임했습니다. 이랜드 구단은 일본 J리그에서 10년 이상 지도자 생활을 한 도다 감독이 공격 전술 구축과 공격수 육성에..",
+        "pubDateISO": "2026-12-30T23:33:00+09:00",
+        "n": 6
       },
       {
-        "cat": "sports",
-        "press": "이데일리",
-        "title": "'성탄절 꼴찌' 굴욕 털어낸 맨유…시즌 첫 무실점 승리로 강등권 탈출",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=02151686645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "naverUrl": "https://m.sports.naver.com/wfootball/article/018/0006431455",
-        "summary": "프리미어리그(EPL) 17라운드 홈 경기에서 노팅엄 포리스트를 2-0으로 꺾었다. 최근 2연패에서 벗어난 맨유는... EPL 역대 최다 우승(13회)에 빛나는 맨유로서는 강등 위기에서 벗어나기 위해 꾸준히 승점을 쌓",
-        "pubDateISO": "2026-12-28T09:31:00+09:00",
-        "n": 5
+        "cat": "issue",
+        "press": "TV조선",
+        "title": "31일부터 다시 눈비…새해 첫날 서울 체감 영하 22도",
+        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/30/2026123090265.html",
+        "naverUrl": "https://n.news.naver.com/mnews/article/448/0000660688?sid=102",
+        "summary": "성탄절 한파가 지나가고 오늘 추위는 견딜만하다고 느끼셨을텐데요, 다시 추워집니다. 올해 마지막날인... 새해 첫날에는 서울 아침 기온이 영하 13도까지 떨어지는 등 연휴 내내 극한 한파가 이어질 전망입니다. 춘천..",
+        "pubDateISO": "2026-12-30T21:35:00+09:00",
+        "n": 4
+      },
+      {
+        "cat": "issue",
+        "press": "연합뉴스TV",
+        "title": "트럼프-푸틴 통화…\"1월 우크라 평화협상 재개\"",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBual82Mm5XSEh0NWt3TXJLRHZnMmVQNkhLVTVPdXFackg4X2EyOVYzRXliNkRUV3BnbW1zRUxPOFdZQjVkS2I1UFQtcHFhZVViaFVvWDBNZk1xN0hhVFZOSlZUMUNvazg?oc=5",
+        "pubDateISO": "2026-12-31T05:40:00+09:00",
+        "n": 1
       },
       {
         "cat": "issue",
         "press": "한겨레",
-        "title": "트럼프, 쿠바까지 때렸다…중남미 긴장 최고조",
-        "url": "https://search1.daumcdn.net/search/statics/common/img/2026/0303/favicon.ico",
-        "pubDateISO": "2026-12-29T00:17:00+09:00",
+        "title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5",
+        "pubDateISO": "2026-12-30T18:06:00+09:00",
         "n": 1
       },
       {
         "cat": "life",
-        "press": "이데일리",
-        "title": "중소기업 10곳 중 7곳 자금난…내년엔 경영 자체 위협",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=02745366645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "naverUrl": "https://n.news.naver.com/mnews/article/018/0006431592?sid=101",
-        "summary": "은행 대출과 관련해 가장 바라는 사항 역시 대출금리 인하(78.4%)였다. 중소기업에 가장 필요한 금융지원으로도 금리부담 완화 정책 확대(48.0%)가 1위를 차지했다. 정책자금 대출 확대(27.2%), 경기불황 시",
-        "pubDateISO": "2026-12-28T12:02:00+09:00",
-        "n": 12
-      },
-      {
-        "cat": "life",
-        "press": "TV조선",
-        "title": "재경부 올해 최고 정책은 '청년 일자리 대책'",
-        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890196.html",
-        "naverUrl": "https://n.news.naver.com/mnews/article/448/0000660160?sid=101",
-        "summary": "우수상에는 전략경제정책관의 대미투자 추진체계 마련, 공공정책국의 공공기관 기능 개혁, 국고정책관의 퇴직연금형 개인투자용 국채 도입이, 장려상에는 경제정책국의 중동발 경제충격 대응이 각각 선정됐다. 올해...",
-        "pubDateISO": "2026-12-28T16:10:00+09:00",
+        "press": "헤럴드경제",
+        "title": "내년부터 66세 이상 의료급여 수급자도 ‘피검사·구강검진’ 무료로",
+        "url": "https://biz.heraldcorp.com/article/10983756?ref=naver",
+        "naverUrl": "https://n.news.naver.com/mnews/article/016/0002743230?sid=101",
+        "summary": "오는 2027년 1월 1일부터 66세 이상 의료급여 수급권자도 건강보험 가입자와 똑같은 수준의 국가건강검진 혜택을 누릴 수 있게 된다. 흉부방사선·혈액·소변·혈압·구강검진 등 5개 필수 항목이 추가돼 검진 항목이 기",
+        "pubDateISO": "2026-12-30T10:02:00+09:00",
         "n": 11
       },
       {
         "cat": "life",
-        "press": "서울경제",
-        "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-        "url": "https://www.sedaily.com/article/20131563?ref=naver",
-        "naverUrl": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101",
-        "summary": "‘소상공인 건강돌봄 지원사업’을 신설해 건강검진을 받은 소상공인 약 130만 명에게 연 1회 최대 10만 원의 휴업·대체인력 비용을 지원한다. 창업 5년 미만 청년을 위한 ‘청년창업 안심보험’도 신설한다. 약 4만.",
-        "pubDateISO": "2026-12-28T12:01:00+09:00",
-        "n": 6
+        "press": "메트로신문",
+        "title": "경기도, 삶 만족도 최고치…저출산 원인 '일·가정 양립 미흡' 1위",
+        "url": "https://www.metroseoul.co.kr/article/20261230500135",
+        "summary": "반면 취업 연계 지원(7.5%), 보육시설 확충(10.2%), 육아휴직제 확대 등 제도 개선(20.0%)은 증가했다. ‘결혼은 반드시 해야 한다’는 응답은 49.9%, ‘자녀는 반드시 있어야 한다’는 응답은 51.8",
+        "pubDateISO": "2026-12-30T13:26:00+09:00",
+        "n": 11
       }
     ]
   },
@@ -3900,6 +3927,18 @@
     "트럼프쿠바까지때렸다중남미긴장최고조",
     "중소기업10곳중7곳자금난내년엔경영자체위협",
     "재경부올해최고정책은청년일자리대책",
-    "내년소상공인지원86조원정책자금45조풀린다"
+    "내년소상공인지원86조원정책자금45조풀린다",
+    "김연경mbc연예대상수상여성운동선수최초",
+    "모든순간감사해일터지키기위해노력유재석통산22번째대상",
+    "지성mbc연기대상수상킬미힐미이후11년만에두번째종합",
+    "스페이스x달지구잇는위성통신루나링크추진",
+    "백화점최대70마트한우반값유통가새해첫할인전",
+    "원태인놓친nc통큰베팅박건우와4년총액60억원비fa다년계약",
+    "이랜드j리그출신도다감독선임k리그첫일본인사령탑",
+    "31일부터다시눈비새해첫날서울체감영하22도",
+    "트럼프푸틴통화1월우크라평화협상재개",
+    "쿠바에집착하는미국트럼프돈로주의카리브해수렁에빠지나",
+    "내년부터66세이상의료급여수급자도피검사구강검진무료로",
+    "경기도삶만족도최고치저출산원인일가정양립미흡1위"
   ]
 }
