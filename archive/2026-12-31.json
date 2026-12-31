@@ -371,6 +371,139 @@
           "pubDateISO": "2026-12-30T16:00:00+09:00"
         }
       ]
+    },
+    "medica": {
+      "name": "메디카코리아",
+      "manager": "PR팀",
+      "date": "2026.12.31",
+      "quote": "우리에게 주어진 시간이 짧은 것이 아니라, 우리가 그 시간을 많이 낭비하는 것이다.",
+      "author": "세네카",
+      "articles": [
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "달바·닥터지·동국제약 등 ‘할인율 뻥튀기’…과징금 15.8억",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05166006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006433007?sid=101",
+          "summary": "(사진=공정거래위원회) 공정위는 달바글로벌, 엘오케이(옛 고운세상코스메틱), 글로비언트, 동국제약, 제이에이치와이그룹, 에프앤코 등 6개 뷰티 사업자의 표시광고법 위반 행위에 대해 시정명령과 공표명령, 과징금...",
+          "pubDateISO": "2026-12-30T18:38:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "매일경제",
+          "title": "제테마, ‘에피티크’ 필러 3종 유럽 CE MDR 인증 획득…글로벌 공략 가...",
+          "url": "https://www.mk.co.kr/article/12245861",
+          "naverUrl": "https://n.news.naver.com/mnews/article/009/0005784600?sid=101",
+          "summary": "글로벌 메디컬 에스테틱 전문기업 제테마는 히알루론산(HA) 필러 브랜드 ‘에피티크(e.p.t.q.)’의 리도카인... 제테마는 이번 인증으로 강화된 국제 규제 대응력과 제조·품질관리 경쟁력을 입증했다고 평가했다. 회사...",
+          "pubDateISO": "2026-12-30T10:51:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "파이낸셜뉴스",
+          "title": "AI로 유망 후보물질 찾는다...유한양행, AI 신약개발 플랫폼 내년 구축",
+          "url": "https://www.fnnews.com/news/202612301121456557",
+          "naverUrl": "https://n.news.naver.com/mnews/article/014/0005626667?sid=103",
+          "summary": "유한양행이 인공지능(AI)을 활용해 신약 후보물질 발굴에 속도를 낸다. 자체 AI 플랫폼을 기반으로 연구개발(R... 30일 제약업계에 따르면 유한양행은 내년 상반기까지 자체 AI 신약 개발 플랫폼 '유니버스(Yu-NIVUS)'를 구축할...",
+          "pubDateISO": "2026-12-30T15:00:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "조선비즈",
+          "title": "식약처, 리브스메드 수술로봇 허가 신청 반려…상용화 계획 차질",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/30/COQE4SCLZJHWPCGWDW6LI37IX4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214935?sid=101",
+          "summary": "리브스메드는 전날 식품의약품안전처로부터 임상시험 자료 미제출 등을 사유로 스타크의 품목허가 신청에 대한 반려 통지를 받았다고 30일 밝혔다. 스타크는 리브스메드의 주력 제품인 다관절 복강경 수술기구...",
+          "pubDateISO": "2026-12-30T15:59:00+09:00"
+        },
+        {
+          "category": "comp",
+          "press": "이데일리",
+          "title": "소마젠, 모더나 암백신 수혜…지니너스는 첫 기술수출 기대[바이오맥짚...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02397686645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "naverUrl": "https://n.news.naver.com/mnews/article/018/0006432540?sid=101",
+          "summary": "글로벌 빅파마들이 신규 표적 발굴에 막대한 자금을 쏟아붓는 이유다. 실제 올해 1월 미국 화이자는... (자료=지니너스·그랜드뷰리서치, 그래픽=챗GPT) 신한투자증권이 지니너스에 주목한 이유는 단일세포 분석과...",
+          "pubDateISO": "2026-12-30T07:32:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "톡신 수출 1년새 3.7억 → 5.1억弗…스킨부스터·에스테틱 기기도 질주",
+          "url": "https://www.sedaily.com/article/20132831?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004698171?sid=101",
+          "summary": "톡신 분야에서는 대웅제약(069620) ‘나보타’의 수출 확대가 두드러졌다. 올해 1~3분기 수출액은 2433억 원으로, 지난해 연간 실적(1931억 원)을 이미 넘어섰다. 브라질과 태국 등으로 수출 기반을 넓히고 있는 가운데...",
+          "pubDateISO": "2026-12-30T17:59:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "SBS",
+          "title": "2027 외식 트렌드 '슬림 다이닝'…고물가·비만약이 바꾼 식탁",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915936&plink=ORI&cooper=NAVER",
+          "naverUrl": "https://n.news.naver.com/mnews/article/055/0001414119?sid=102",
+          "summary": "▲ 삼성웰스토리 2027년 F&B 트렌드 비만치료제의 확산도 식품 소비와 제품 개발에 영향을 미칠 것으로 전망됩니다. 삼성웰스토리는 내년 식음료 산업을 이끌 9대 키워드 중 하나로 'GLP-1 푸드노믹스'를 꼽았습니다....",
+          "pubDateISO": "2026-12-30T10:20:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "뉴시스",
+          "title": "\"복합제네릭 개발지원\"…동등성 가이드라인 발간",
+          "url": "https://www.newsis.com/view/NISX20261230_0003928827",
+          "naverUrl": "https://n.news.naver.com/mnews/article/003/0014414049?sid=102",
+          "summary": "식품의약품안전처가 복합제네릭의 개발을 지원하기 위해 가이드라인을 마련했다. 식약처 소속 식품의약품안전평가원은 지난 29일 국내 제약업계의 복합제네릭 개발 및 제품화를 지원하기 위한 목적으로 품목별 특성을...",
+          "pubDateISO": "2026-12-30T09:41:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "헬스조선",
+          "title": "세포치료제부터 비만약까지… 올해 허가된 국산 신약은?",
+          "url": "https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001938.html",
+          "naverUrl": "https://n.news.naver.com/mnews/article/346/0000121114?sid=103",
+          "summary": "30일 업계에 따르면 올해 식품의약품안전처 허가를 받은 국산 신약은 총 4개로 집계됐다. ▲큐로셀 ‘림카토’ ▲퓨쳐켐 ‘프로스타뷰’ ▲아주약품·지엘팜텍 ‘라티카’ ▲한미약품 ‘에페’다. 5개가 허가된 2021년...",
+          "pubDateISO": "2026-12-30T14:27:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "조선비즈",
+          "title": "LG화학 기술수출 신약, 아스트라제네카 품으로…복잡해진 로열티 셈법",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/30/NKGBMKEFKZHFTALQGQTQMPKJBQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "naverUrl": "https://n.news.naver.com/mnews/article/366/0001214742?sid=101",
+          "summary": "희귀비만 치료제 개발사 리듬파마슈티컬스를 최대 112억달러(약 16조원)에 인수하기로 하면서 LG화학에 시장의 이목이 쏠린다. 리듬의 기존 치료제와 후속 파이프라인이 글로벌 빅파마의 자본력과 상업화 기반을...",
+          "pubDateISO": "2026-12-30T06:01:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "서울경제",
+          "title": "복지부 R&D 예산 줄어도…신약·재생의료 투자는 26% 늘린다",
+          "url": "https://www.sedaily.com/article/20132685?ref=naver",
+          "naverUrl": "https://n.news.naver.com/mnews/article/011/0004698046?sid=103",
+          "summary": "글로벌 시장을 겨냥한 의약품 위탁연구개발생산(CRDMO) 기업 육성에는 78억 원을 신규 투입한다. CRDMO는 의약품의 개발과 생산을 대행하는 위탁개발생산(CDMO)에서 한발 더 나아가 신약 개발 초기 연구까지 맡는 사업...",
+          "pubDateISO": "2026-12-30T15:40:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "아시아경제",
+          "title": "타임X AI, '알츠온' 출시 4주년…중국·중동 이어 美 시장 공략",
+          "url": "https://view.asiae.co.kr/article/2026123009500254362",
+          "naverUrl": "https://n.news.naver.com/mnews/article/277/0005862423?sid=101",
+          "summary": "혈액 기반 알츠하이머병 조기진단 기업 타임X AI가 진단 브랜드 '알츠온(AlzOn)' 출시 4주년을 맞아 글로벌... 측정해 알츠하이머병 위험도 평가를 돕는 제품이다. 회사는 2018년 식품의약품안전처 의료기기 품목허가와...",
+          "pubDateISO": "2026-12-30T09:50:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "데일리팜",
+          "title": "리리카 제네릭 한달 새 최저가 경신...계단식 인하 직격탄",
+          "url": "https://www.dailypharm.com/user/news/346263?REFERER=NP",
+          "summary": "즉, 프레가발린처럼 종전 계단식 약가인하가 적용된 품목은 45% 산정률을 기준으로 두 가지 기준 요건을 모두 충족하지 못했을 때의 산정금액에 85%를 적용한다. 이달 등재한 프리렙톨캡슐에 이 기준이 적용됐고...",
+          "pubDateISO": "2026-12-30T12:02:00+09:00"
+        },
+        {
+          "category": "ind",
+          "press": "메디파나뉴스",
+          "title": "[결산] 제약·바이오 ESG 'A+등급', HK이노엔 등 5곳으로 늘어",
+          "url": "https://www.medipana.com/news/articleView.html?idxno=425527",
+          "summary": "셀트리온제약 C에서 A로…등급변화 활발 셀트리온과 GC녹십자, 유한양행, 보령, 종근당홀딩스, 한독 등은... 종근당과 대웅제약은 사회 등급이 A+에서 A로 한 단계, 지배구조 등급이 B+에서 C로 두 단계 하락했다. 이에...",
+          "pubDateISO": "2026-12-31T06:06:00+09:00"
+        }
+      ]
     }
   }
 }
